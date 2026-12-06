@@ -104,7 +104,7 @@
    }
   ],
   "map": {
-   "year": 1914,
+   "year": 1925,
    "view": "world",
    "layers": [
     "land",
@@ -112,9 +112,9 @@
    ],
    "highlight": {
     "polities": [
-     "Russian Empire",
+     "Union of Soviet Socialist Republics",
      "United States of America",
-     "German Empire"
+     "Weimar Republic"
     ]
    }
   }
@@ -215,12 +215,18 @@
   "major": true,
   "deep": true,
   "map": {
-   "year": 1939,
+   "year": 1938,
    "view": "world",
    "layers": [
     "land",
-    "borders"
+    "polities"
    ],
+   "highlight": {
+    "polities": [
+     "Nazi Germany",
+     "Empire of Japan"
+    ]
+   },
    "labels": [
     {
      "lat": 50.03,
@@ -599,7 +605,7 @@
     "internet-world"
    ],
    "from": 1985,
-   "title": "Share of people using the internet, 2005 to 2025",
+   "title": "Share of people using the internet",
    "marks": [
     {
      "year": 1989,

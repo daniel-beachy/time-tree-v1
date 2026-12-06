@@ -27,7 +27,8 @@ function one(y: Year): string {
 export function fmtWhen(year: Year, yearEnd?: Year, precision: 'exact' | 'circa' | 'range' = 'exact'): string {
   const about = precision === 'circa' || isDeep(year) ? 'about ' : '';
   if (yearEnd == null) return about + one(year);
-  const a = one(year), b = one(yearEnd);
+  // A span that starts before 10,000 BCE keeps one style at both ends: "about 20,000 to 11,800 years ago".
+  const a = one(year), b = isDeep(year) && !isDeep(yearEnd) ? `${num(yearsAgo(yearEnd))} years ago` : one(yearEnd);
   // Share the unit when both ends have the same one: "60,000 to 50,000 years ago", "2600 to 1900 BCE".
   for (const unit of [' years ago', ' BCE', ' CE']) {
     if (a.endsWith(unit) && b.endsWith(unit)) return `${about}${a.slice(0, -unit.length)} to ${b}`;

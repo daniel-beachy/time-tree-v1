@@ -19,7 +19,7 @@ export const YEARS = [
   // 1 CE to 1800: every 100 years (there is no year 0, so the first slice is 1 CE).
   1, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800,
   // After 1800: the years chapters 8 and 9 turn on.
-  1850, 1900, 1914, 1950, 2000,
+  1850, 1900, 1914, 1925, 1938, 1950, 2000,
 ];
 
 mkdirSync(CACHE, { recursive: true });

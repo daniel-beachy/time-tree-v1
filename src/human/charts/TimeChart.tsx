@@ -68,7 +68,9 @@ export function TimeChart({ series, from, to, log, at, marks = [], height, compa
   if (!data.length) return null;
 
   const format = data[0].s.format;
-  const x0 = Math.min(...data.map((d) => d.pts[0][0])), x1 = Math.max(...data.map((d) => d.pts[d.pts.length - 1][0]));
+  // The axis runs from `from` to `to` when they are given, even where a series has no data yet,
+  // so marks for events before the first data point still show.
+  const x0 = Math.min(from ?? Infinity, ...data.map((d) => d.pts[0][0])), x1 = Math.max(to ?? -Infinity, ...data.map((d) => d.pts[d.pts.length - 1][0]));
   const modern = x0 >= 1000;
   const many = data.length > 1;
   // On a narrow chart the legend alone names the lines, and the readout appears only when asked for.
