@@ -1,6 +1,7 @@
 [
  {
   "id": "little-ice-age",
+  "checked": "2026-12-05",
   "kind": "event",
   "title": "The Little Ice Age",
   "year": 1450,
@@ -58,6 +59,7 @@
  },
  {
   "id": "ottomans-safavids-mughals",
+  "checked": "2026-12-05",
   "kind": "map",
   "title": "Ottomans, Safavids and Mughals",
   "year": 1453,
@@ -133,6 +135,7 @@
  },
  {
   "id": "songhai-benin-kongo",
+  "checked": "2026-12-05",
   "kind": "map",
   "title": "Songhai, Benin and Kongo",
   "year": 1468,
@@ -208,6 +211,7 @@
  },
  {
   "id": "sea-routes-join-the-oceans",
+  "checked": "2026-12-05",
   "kind": "map",
   "title": "Sea routes join the oceans",
   "year": 1488,
@@ -368,7 +372,7 @@
   "themes": [
    "health"
   ],
-  "blurb": "Smallpox, measles, typhus and other diseases from Afro-Eurasia reached peoples in the Americas who had never met them. Epidemics came in waves, alongside conquest and war. A 2019 review estimates that about 90 percent of the Indigenous population died within a century of 1492, some 56 million people. Central Mexico, home to just under 15 million people in 1519, had about 1.5 million a century later.",
+  "blurb": "Smallpox, measles, typhus and other diseases from Afro-Eurasia reached peoples in the Americas who had never met them. Epidemics came in waves, alongside conquest and war. A 2019 review estimates that about 90 percent of the Indigenous population died within a century of 1492. Central Mexico, home to just under 15 million people in 1519, had about 1.5 million a century later.",
   "confidence": "debated",
   "debate": "Published estimates of the population in 1492 range from about 8 million to over 110 million. Koch and colleagues combine them into a middle estimate of about 60 million.",
   "sources": [
@@ -426,6 +430,7 @@
  },
  {
   "id": "atlantic-slave-trade",
+  "checked": "2026-12-05",
   "kind": "map",
   "title": "The transatlantic slave trade",
   "year": 1501,
@@ -650,6 +655,7 @@
  },
  {
   "id": "new-science",
+  "checked": "2026-12-05",
   "kind": "event",
   "title": "A new science: from Copernicus to Newton",
   "year": 1543,
@@ -721,6 +727,7 @@
  },
  {
   "id": "potosi-silver",
+  "checked": "2026-12-05",
   "kind": "map",
   "title": "Silver, Potosí and the first global economy",
   "year": 1545,
@@ -795,6 +802,7 @@
  },
  {
   "id": "tokugawa-and-qing",
+  "checked": "2026-12-05",
   "kind": "map",
   "title": "Tokugawa Japan and Qing China",
   "year": 1600,
@@ -812,13 +820,12 @@
    "power",
    "exchange"
   ],
-  "blurb": "In 1600 Tokugawa Ieyasu won a decisive battle at Sekigahara, and in 1603 he became shogun, Japan's military ruler; his descendants governed for over 250 years. By the late 1630s foreigners were barred, except Chinese and Dutch merchants trading at Nagasaki. In 1644 the Manchus, from north-east of the Great Wall, conquered the Ming and founded the Qing dynasty, which lasted nearly 300 years.",
+  "blurb": "In 1600 Tokugawa Ieyasu won the battle of Sekigahara and reunified Japan under the Tokugawa shogunate, a government of military rulers; his descendants governed for over 250 years. By the late 1630s foreigners were barred, except Chinese and Dutch merchants trading at Nagasaki. In 1644 the Manchus, from north-east of the Great Wall, conquered the Ming and founded the Qing dynasty, which lasted nearly 300 years.",
   "confidence": "established",
   "sources": [
-   "pitt-tokugawa",
+   "afe-tokugawa",
    "met-edo",
-   "met-qing-painting",
-   "met-qing-courtiers"
+   "met-qing-painting"
   ],
   "links": [
    {
@@ -861,6 +868,7 @@
  },
  {
   "id": "dutch-east-india-company",
+  "checked": "2026-12-05",
   "kind": "event",
   "title": "Joint-stock companies and the Amsterdam market",
   "year": 1602,
@@ -925,6 +933,7 @@
  },
  {
   "id": "enlightenment-begins",
+  "checked": "2026-12-05",
   "kind": "event",
   "title": "The Enlightenment begins",
   "year": 1687,

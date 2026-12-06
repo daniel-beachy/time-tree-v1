@@ -816,3 +816,23 @@ The run was asked to work on Opus. A session cannot change its own model (the sw
 - **Checks.** `build-human.mjs`, `npm run build` and `check-links.mjs --dois` passed before every commit; all 183 DOI and link checks were fine on the last run. No changes under `src/`.
 - **Next.** The fact-check pass, in the order given above (7, 5, 3, 1, 6, then 2, 4, 8, 9). After it, the remaining deep dives (chapter 4, `scramble-for-africa`) and a look at the new maps.
 - **Usage at handoff:** 5-hour window 81% at the last reading, weekly (all models) 61%.
+
+### Map and chart fixes (2026-12-05, Opus)
+
+- Border slices for 1925 and 1938 were added (`fetch-polities.mjs`). `revolution-and-depression` now shows the 1925 map (Soviet Union, Weimar Republic, United States) and `second-world-war` the 1938 map (Nazi Germany and the Empire of Japan highlighted). Map data is now 3.1 MB.
+- `TimeChart` takes its axis from `chart.from` and `chart.to` when they reach past the data, so the internet chart's 1989 and 1993 marks now show. Its title no longer says "2005 to 2025".
+- A span that starts before 10,000 BCE reads in "years ago" at both ends ("about 20,000 to 11,800 years ago").
+- Looked at in the browser: every chapter 9 map and chart, `songhai-benin-kongo`, `faiths-cross-borders`, `empires-end`. No console errors.
+
+### Fact-check pass: chapter 7 (2026-12-05, Opus)
+
+10 of 14 stops are `checked`; records are in `content/human/checks/one-world.json`, including records for the four that are not.
+
+- **Fixed while checking:** `tokugawa-and-qing` no longer gives 1603 (no openable source; it now says Ieyasu won at Sekigahara in 1600 and founded the shogunate, from Columbia's Asia for Educators, which replaces the Pittsburgh page that refuses every visitor). `met-qing-courtiers` dropped (it supported nothing). `great-dying`: "some 56 million people" removed (the Koch abstract gives 90 percent of 60.5 million and 55.8 million *hectares*; the number had been confused); "half or more" of the CO₂ drop is now "about half to two-thirds" (47–67 percent). `atlantic-slave-trade`: the 9-to-20-percent mortality range and an unsourced caution about Nunn were cut; the 12 percent now reads as the database sample. `potosi-silver`: the claim that the mita expanded an older Andean draft was replaced by what Lane says (Toledo transformed Potosí), and an unsourced hedge was cut.
+- **Not checked, and what each needs:**
+  - `columbian-exchange` and `great-dying` rest on Nunn & Qian (2010), whose full text could not be opened (Cloudflare on aeaweb.org; a firewall on Harvard's repository). Either a person downloads the PDF, or the claims move to other sources. `columbian-exchange` also says the galleons sailed "each year from 1565", which no listed source says.
+  - `printing-and-reformation`: Luther's 1517 theses rest only on the Pitts exhibit, which has moved (URL updated) and could not be opened. Needs another source for the date.
+  - `fall-of-aztec-and-inca`: the AHA page is behind a bot check, and the Mariners' Museum page puts Cajamarca in November 1531, not 1532. Needs a better source for both halves.
+- **Method notes for the next chapters.** The browser pane reads pages that refuse scripts (the Met, the University of London Press reader, the SlaveVoyages estimates table), using in-page text search so only the relevant passages are returned. OpenAlex (`api.openalex.org/works/doi:<doi>`) gives abstracts that Crossref lacks for paywalled papers (Nunn 2008, Dittmar 2011, Dell 2010, Koch 2019, and most of Parker 2008). Sites behind a Cloudflare or OUP bot check (aeaweb.org PDFs, academic.oup.com, historians.org) cannot be opened, and the checker must not try to get past them.
+- **Process note.** The protocol asks for a session that did not write the chapter. This session did not write chapter 7 but had read the handoff notes, which list where its sourcing is weak.
+- **Cost.** This chapter, plus the map and chart fixes above, took about 40 percent of a 5-hour window and 5 percent of the weekly limit.

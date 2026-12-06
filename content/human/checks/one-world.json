@@ -1,0 +1,172 @@
+{
+ "stops": {
+  "little-ice-age": {
+   "hash": "5a27f66a3942",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "blurb", "text": "Between the 1400s and the 1700s the climate in many regions turned colder, with several especially chilly spells", "verdict": "supported", "source": "degroot-2018", "evidence": "Abstract: Little Ice Age between 15th and 18th centuries; 'four particularly chilly periods'"},
+    {"in": "blurb", "text": "Many historians link the cold to failed harvests, famines, revolts, wars and epidemics", "verdict": "supported", "source": "degroot-2018", "evidence": "Abstract: food shortages, famines, rebellions, wars and epidemic disease"},
+    {"in": "blurb", "text": "Historians point to a wave of crises in the mid-1600s", "verdict": "supported", "source": "parker-2008", "evidence": "Opening: the mid-seventeenth century saw more simultaneous state breakdown than any other age"},
+    {"in": "blurb", "text": "The coldest decades came in the 1400s in the Pacific and the 1600s in north-western Europe", "verdict": "supported", "source": "neukom-2019", "evidence": "Abstract: coldest in the fifteenth century in the Pacific, seventeenth in northwestern Europe"},
+    {"in": "blurb", "text": "Some researchers stress that political and economic choices made societies vulnerable or resilient", "verdict": "supported", "source": "degroot-2018", "evidence": "Abstract: 'vulnerable' versus 'resilient' societies; decisions and institutions magnified or mitigated impact"},
+    {"in": "blurb", "text": "Koch and colleagues link part of the cooling to forests regrowing in the depopulated Americas", "verdict": "supported", "source": "koch-2019", "evidence": "Abstract: regrowth on abandoned land explains 47–67% of the late-1500s CO2 decline that cooled the globe"}
+   ]
+  },
+  "ottomans-safavids-mughals": {
+   "hash": "eb0a933953f9",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "blurb", "text": "In 1453 the Ottomans under Mehmed II captured Constantinople and made it their capital", "verdict": "supported", "source": "met-ottomans", "evidence": "Second paragraph: 1453 capture of Constantinople; 'new capital'; Mehmet II rebuilt the city"},
+    {"in": "blurb", "text": "In 1501 Ismail was crowned the first Safavid shah of Iran", "verdict": "supported", "source": "met-safavids", "evidence": "'Isma‘il was crowned in Tabriz as the first Safavid shah (r. 1501–24)'"},
+    {"in": "blurb", "text": "Shah Abbas moved the capital to Isfahan in 1597–98", "verdict": "supported", "source": "met-safavids", "evidence": "'In 1597–98, Shah ‘Abbas transferred his capital to Isfahan'"},
+    {"in": "blurb", "text": "In 1526 Babur seized the Delhi Sultanate from Ibrahim Lodi", "verdict": "supported", "source": "vam-mughal", "evidence": "'founded in 1526 when Babur… seized the Delhi Sultanate from its ruler, Ibrahim Lodi'"},
+    {"in": "blurb", "text": "Babur's grandson Akbar built the Mughal Empire", "verdict": "supported", "source": "met-mughals", "evidence": "Humayun was Babur's son; 'Humayun's son Akbar… real foundation of the Mughal empire'"},
+    {"in": "map", "text": "The map shows the Ottoman Empire, the Safavid state and the Mughal Empire around 1600", "verdict": "supported", "source": "cliopatria-2025", "evidence": "The 1600 slice built from the dataset has 'Ottoman Empire', 'Safavid Dynasty' and 'Mughal Empire'"}
+   ]
+  },
+  "songhai-benin-kongo": {
+   "hash": "280de332aacc",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "blurb", "text": "Sunni Ali's Songhai empire took Timbuktu and Gao in 1468", "verdict": "supported", "source": "sahistory-songhai", "evidence": "Timeline: '1468 - Songhay Empire established by Sunni Ali. Took over Timbuktu and Gao'"},
+    {"in": "blurb", "text": "Timbuktu's scholars were known across the Islamic world", "verdict": "supported", "source": "loc-timbuktu", "evidence": "'famous for educating important scholars who were well known throughout the Islamic world'"},
+    {"in": "blurb", "text": "The empire lasted until Moroccan forces conquered it in 1591", "verdict": "supported", "source": "sahistory-songhai", "evidence": "Timeline: '1591 - Timbuktu and the Songhay Empire conquered by Moroccans'"},
+    {"in": "blurb", "text": "In Benin, Edo casters turned brass rings brought by Portuguese traders into sculpture", "verdict": "supported", "source": "skowronek-2023", "evidence": "Abstract and introduction: manillas shipped with the Portuguese trade were the brass of the Benin Bronzes"},
+    {"in": "blurb", "text": "Kongo's kings sold foreign captives but at first protected their own freeborn people from the Atlantic trade", "verdict": "supported", "source": "heywood-2009", "evidence": "Abstract: kings distinguished foreign-born captives from freeborn Kongos, who were largely protected"},
+    {"in": "blurb", "text": "The Portuguese trade with Benin opened in the late 1400s", "verdict": "supported", "source": "skowronek-2023", "evidence": "Introduction: manillas shipped 'with the opening of the Portuguese trade in the late 15th century'"}
+   ]
+  },
+  "sea-routes-join-the-oceans": {
+   "hash": "6a4873df6444",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "blurb", "text": "In 1488 Bartolomeu Dias rounded the Cape of Good Hope", "verdict": "supported", "source": "museogalileo-africa", "evidence": "'rounding the Cape of Good Hope in May 1488'"},
+    {"in": "blurb", "text": "In 1492 Columbus reached Guanahani in the Bahamas, home of the Taíno, and believed to the end he had reached Asia", "verdict": "supported", "source": "loc-columbus-taino", "evidence": "Arrived on Guanahani in 1492 and met the Taíno; 'firmly believed to the end was a part of Asia'"},
+    {"in": "blurb", "text": "In May 1498 Vasco da Gama reached Calicut in India", "verdict": "supported", "source": "museogalileo-africa", "evidence": "'On May 20, 1498, the first Portuguese ship entered the port of Calicut'"},
+    {"in": "blurb", "text": "In 1522 one ship of Magellan's five returned to Seville, the first to sail around the world", "verdict": "supported", "source": "princeton-magellan", "evidence": "Five ships; 'Victoria alone returned to Spain in September 1522'; first circumnavigation"},
+    {"in": "blurb", "text": "Magellan was killed in 1521 at Mactan, fighting forces led by Lapulapu, and Elcano brought the last ship home", "verdict": "supported", "source": "princeton-magellan", "evidence": "Lapu Lapu of Mactan challenged him; battle of 27 April 1521; Elcano led the survivors in Seville"}
+   ]
+  },
+  "columbian-exchange": {
+   "hash": "ce4b13caf26d",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "deep", "text": "American crops reached Chinese farms through the Manila galleons", "verdict": "supported", "source": "flynn-giraldez-2002", "evidence": "Abstract: 'New American crops were also introduced to Chinese agriculture via the Manila galleons'"},
+    {"in": "deep", "text": "The Manila galleons crossed the Pacific each year from 1565", "verdict": "unsupported", "source": "flynn-giraldez-2002", "evidence": "The abstract gives Manila's founding in 1571, not 1565 or a yearly sailing"},
+    {"in": "blurb", "text": "Crop lists, diet evidence, the potato estimate and the syphilis review", "verdict": "unreachable", "source": "nunn-qian-2010", "evidence": "Full text could not be opened (Cloudflare on aeaweb.org, firewall on Harvard DASH); the abstract has none of these claims"}
+   ]
+  },
+  "great-dying": {
+   "hash": "5ebbb76f1e77",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "blurb", "text": "About 90 percent of the Indigenous population died within a century of 1492", "verdict": "supported", "source": "koch-2019", "evidence": "Abstract: 'European epidemics removed 90% (IQR 87–92%)… over the next century'"},
+    {"in": "deep", "text": "Koch and colleagues combined 119 published estimates: about 60.5 million in 1492, likely range about 45 to 78 million", "verdict": "supported", "source": "koch-2019", "evidence": "Abstract: 119 estimates; 60.5 million (IQR 44.8–78.2 million)"},
+    {"in": "deep", "text": "Regrowth on about 56 million hectares explains about half to two-thirds of the late-1500s CO2 drop", "verdict": "supported", "source": "koch-2019", "evidence": "Abstract: 55.8 Mha; '47–67% of the atmospheric CO2 decline'. Draft said 'some 56 million people' and 'half or more'; corrected"},
+    {"in": "deep", "text": "Vågene and colleagues recovered Salmonella Paratyphi C genomes from ten people at Teposcolula-Yucundaa, linked to the 1545–1550 cocoliztli", "verdict": "supported", "source": "vagene-2018", "evidence": "Abstract gives the cemetery, the epidemic, ten individuals and the serovar"},
+    {"in": "blurb", "text": "Central Mexico had just under 15 million people in 1519 and about 1.5 million a century later; Cook's 80/90/100 percent figures; comparison with the Black Death", "verdict": "unreachable", "source": "nunn-qian-2010", "evidence": "Full text could not be opened; the AHA page (fitch-aha-conquest) is behind a bot check"}
+   ]
+  },
+  "atlantic-slave-trade": {
+   "hash": "8a6226d19a15",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "blurb", "text": "Between the early 1500s and 1866 about 12.5 million enslaved Africans were carried across the Atlantic", "verdict": "supported", "source": "slavevoyages-estimates", "evidence": "Estimates table, 1501–1866: total embarked 12,521,337"},
+    {"in": "blurb", "text": "About 10.7 million survived the voyage", "verdict": "supported", "source": "eltis-slavevoyages-method", "evidence": "'the Estimates pages suggests that 10.7 million enslaved Africans disembarked'"},
+    {"in": "blurb", "text": "Some 4.7 million were taken before 1750, and the trade grew larger after that", "verdict": "supported", "source": "slavevoyages-estimates", "evidence": "Rows 1501–1750 sum to about 4.71 million; each 25-year period 1751–1825 is about 1.9–2.0 million"},
+    {"in": "blurb", "text": "West-Central Africa was the largest source", "verdict": "supported", "source": "eltis-richardson-maps", "evidence": "'West-Central Africa was the largest regional departure point for captives'"},
+    {"in": "blurb", "text": "About 95 percent of the captives were landed in the Caribbean and South America, most of them in sugar-growing regions", "verdict": "supported", "source": "eltis-richardson-maps", "evidence": "Map 8: Caribbean and South America received 95 percent; 'Eighty percent… sugar-growing areas'"},
+    {"in": "blurb", "text": "The figures are built from records of about 36,000 voyages", "verdict": "supported", "source": "eltis-slavevoyages-method", "evidence": "'The 36,000 trans-Atlantic voyages contained in the database'"},
+    {"in": "deep", "text": "About 2.2 million were carried before 1700 and about 2.6 million between 1700 and 1750; nearly 2 million in each 25-year period from 1751 to 1825", "verdict": "supported", "source": "slavevoyages-estimates", "evidence": "Rows 1501–1700 sum to 2.15 million; 1701–1750 to 2.56 million; 1751–1825 rows 1.93, 2.01, 1.88 million"},
+    {"in": "deep", "text": "Less than 4 percent landed in North America", "verdict": "supported", "source": "eltis-richardson-maps", "evidence": "Map 8: 'Less than 4 percent disembarked in North America'"},
+    {"in": "deep", "text": "Ships from seven ports carried almost three-quarters of all captives taken from Africa by sea", "verdict": "supported", "source": "eltis-richardson-maps", "evidence": "Map 5: Rio de Janeiro, Bahia, Liverpool, London, Nantes, Bristol, Pernambuco: 'almost three-quarters'"},
+    {"in": "deep", "text": "The database has some record of almost 80 percent of the ships that landed captives", "verdict": "supported", "source": "eltis-slavevoyages-method", "evidence": "'some record of almost 80 percent of vessels disembarking captives'"},
+    {"in": "deep", "text": "In the database's sample about 12 percent of those on board died during the crossing", "verdict": "supported", "source": "eltis-slavevoyages-method", "evidence": "Voyage outcomes: 'about 12 percent in the present sample died during the voyage'"},
+    {"in": "deep", "text": "Other estimates of the trade's size exist; one puts departures at 15.4 million", "verdict": "supported", "source": "eltis-slavevoyages-method", "evidence": "'there are other estimates… a higher estimate of, say, 15.4 million departures'"},
+    {"in": "deep", "text": "Nunn found the countries from which most people were taken are poorer today, tested for selection, and concluded the trades held back development", "verdict": "supported", "source": "nunn-2008", "evidence": "Abstract: robust negative relationship; examines selection, instruments; 'adverse effect on economic development'"},
+    {"in": "deep", "text": "The trade bound Africa, Europe and the Americas into one Atlantic system", "verdict": "supported", "source": "eltis-richardson-maps", "evidence": "Map 5: 'Few commercial centers in the Atlantic world were untouched by the slave trade'"}
+   ]
+  },
+  "printing-and-reformation": {
+   "hash": "03eeb6f9055d",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "blurb", "text": "Cities with a press in the 1400s grew about 60 percent faster between 1500 and 1600", "verdict": "supported", "source": "dittmar-2011", "evidence": "Abstract: 'grew 60% faster than otherwise similar cities'"},
+    {"in": "blurb", "text": "Cities with a press by 1500 were at least 29 percentage points more likely to be Protestant by 1600", "verdict": "supported", "source": "rubin-2014", "evidence": "Abstract gives the 29 percentage points"},
+    {"in": "blurb", "text": "On 31 October 1517 Luther published 95 theses against the sale of indulgences, generally seen as the start of the Reformation", "verdict": "unreachable", "source": "pitts-95-theses", "evidence": "The exhibit has moved to exhibitions.pitts.emory.edu (URL updated); neither curl nor the browser pane could open it"}
+   ]
+  },
+  "fall-of-aztec-and-inca": {
+   "hash": "68da476007d3",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "blurb", "text": "Pizarro, arriving during an Inca civil war, captured Atahualpa, took a ransom and had him killed in 1533", "verdict": "supported", "source": "mariners-pizarro", "evidence": "Biography: civil war; ransom of gold; 'Pizarro still had Atahualpa killed in 1533'"},
+    {"in": "blurb", "text": "The capture happened between 1532 and 1533", "verdict": "contradicted", "source": "mariners-pizarro", "evidence": "The page puts the meeting at Cajamarca in November 1531; most historians give 1532. Needs a second source"},
+    {"in": "blurb", "text": "Cortés landed in 1519, allied with Tlaxcala, smallpox weakened the defenders, the city fell in 1521", "verdict": "unreachable", "source": "fitch-aha-conquest", "evidence": "historians.org is behind a Cloudflare bot check; could not be opened"}
+   ]
+  },
+  "new-science": {
+   "hash": "a4dc09bdac1e",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "blurb", "text": "In 1543 Copernicus published a book placing the Sun, not the Earth, near the centre of the universe", "verdict": "supported", "source": "mactutor-copernicus", "evidence": "Published De revolutionibus (Nuremberg, 1543); summary: Earth moved around the Sun"},
+    {"in": "blurb", "text": "In 1610 Galileo described mountains on the Moon and four moons circling Jupiter, seen through his telescope", "verdict": "supported", "source": "mactutor-galileo", "evidence": "Starry Messenger, May 1610: mountains on the Moon, four bodies orbiting Jupiter"},
+    {"in": "blurb", "text": "In 1633 the Inquisition condemned him", "verdict": "supported", "source": "mactutor-galileo", "evidence": "Could not travel to Rome until 1633; 'Found guilty, Galileo was condemned to lifelong imprisonment'"},
+    {"in": "blurb", "text": "The Royal Society first met in London in 1660", "verdict": "supported", "source": "st-andrews-phil-trans", "evidence": "'inaugural meeting of what was to become the Royal Society… Gresham College in late November 1660'"},
+    {"in": "blurb", "text": "Newton's Principia of 1687 showed one law of gravity governing planets, comets and tides", "verdict": "supported", "source": "mactutor-newton", "evidence": "Principia 1687; universal gravitation explained comets' orbits and the tides"}
+   ]
+  },
+  "potosi-silver": {
+   "hash": "56c3d819ce0d",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "blurb", "text": "In 1545 rich silver ore was found in the Cerro Rico at Potosí", "verdict": "supported", "source": "lane-2021-potosi", "evidence": "'Apparently discovered in 1545 by an Andean prospector named Diego Huallpa, the Cerro Rico'"},
+    {"in": "blurb", "text": "From 1573 a forced labour draft, the mita, sent Indigenous men to the mines", "verdict": "supported", "source": "dell-2010", "evidence": "Abstract: the mita, 'forced mining labor system in effect in Peru and Bolivia between 1573 and 1812'"},
+    {"in": "blurb", "text": "By 1592 the city held nearly 100,000 people", "verdict": "supported", "source": "lane-2021-potosi", "evidence": "'By the time silver production peaked in 1592… population nearing 100,000'"},
+    {"in": "blurb", "text": "China had moved its money and taxes onto silver, which made silver worth more there", "verdict": "supported", "source": "flynn-giraldez-2002", "evidence": "Abstract: China's silver standard doubled silver's value there by the early 1500s"},
+    {"in": "blurb", "text": "American and Japanese silver flowed towards China by every route", "verdict": "supported", "source": "flynn-giraldez-2002", "evidence": "Abstract: silver 'destined ultimately for China' via Europe, overland, the Pacific; Japan's exports"},
+    {"in": "deep", "text": "The find is traditionally credited to an Andean prospector, Diego Huallpa; the name means 'rich hill'", "verdict": "supported", "source": "lane-2021-potosi", "evidence": "'Cerro Rico or ‘Rich Hill’'; discovered 'by an Andean prospector named Diego Huallpa'"},
+    {"in": "deep", "text": "Lane credits the viceroy Toledo with Potosí's industrial transformation; mercury mills were built after 1572; production peaked in 1592", "verdict": "supported", "source": "lane-2021-potosi", "evidence": "Toledo 'credited and blamed for this quasi-industrial transformation'; amalgamation after 1572; peak 1592"},
+    {"in": "deep", "text": "From 1573 to 1812 the mita sent Indigenous men from Peru and Bolivia to the mines", "verdict": "supported", "source": "dell-2010", "evidence": "Abstract: Peru and Bolivia, 1573 to 1812"},
+    {"in": "deep", "text": "Manila was founded in 1571 and galleons carried American silver west and Chinese goods east", "verdict": "supported", "source": "met-manila-galleon", "evidence": "Galleons brought Chinese goods to Mexico 'in exchange for New World silver'"},
+    {"in": "deep", "text": "About 50 tons a year reached China across the Pacific after 1571; tens of thousands of tons passed through Europe", "verdict": "supported", "source": "flynn-giraldez-2002", "evidence": "Abstract gives both figures and the 1571 founding of Manila"},
+    {"in": "deep", "text": "Japan exported large amounts of silver to China until the late 1600s", "verdict": "supported", "source": "flynn-giraldez-2002", "evidence": "'Japan exported huge quantities of silver to China until the late seventeenth century'"},
+    {"in": "deep", "text": "Flynn and Giráldez argue against treating societies of this period as separate or weakly connected", "verdict": "supported", "source": "flynn-giraldez-2002", "evidence": "Abstract: 'a mistake to view societies… as independent of or weakly connected'"},
+    {"in": "deep", "text": "Inside the old mita boundary households consume about a quarter less today and children are more often stunted", "verdict": "supported", "source": "dell-2010", "evidence": "Abstract: consumption lower by around 25%; stunting up about 6 percentage points"},
+    {"in": "deep", "text": "The trade carried American crops into China, helping its population more than double in the 1700s", "verdict": "supported", "source": "flynn-giraldez-2002", "evidence": "Abstract: crops via the Manila galleons; 'doubling or more of Chinese population'"}
+   ]
+  },
+  "tokugawa-and-qing": {
+   "hash": "cefaedd4f85b",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "blurb", "text": "In 1600 Tokugawa Ieyasu won the battle of Sekigahara and reunified Japan under the Tokugawa shogunate", "verdict": "supported", "source": "afe-tokugawa", "evidence": "Ieyasu 'establishes the Tokugawa Shogunate… following the Battle of Sekigahara in 1600'"},
+    {"in": "blurb", "text": "His descendants governed for over 250 years", "verdict": "supported", "source": "met-edo", "evidence": "'governed for over 250 years by the descendants of Tokugawa Ieyasu'"},
+    {"in": "blurb", "text": "By the late 1630s foreigners were barred, except Chinese and Dutch merchants trading at Nagasaki", "verdict": "supported", "source": "met-edo", "evidence": "'By the late 1630s… prohibition of foreigners'; Chinese and Dutch trade permitted in Nagasaki"},
+    {"in": "blurb", "text": "In 1644 the Manchus, from north-east of the Great Wall, conquered the Ming and founded the Qing, which lasted nearly 300 years", "verdict": "supported", "source": "met-qing-painting", "evidence": "'In 1644, the Manchus… from northeast of the Great Wall… lasted nearly 300 years'"}
+   ]
+  },
+  "dutch-east-india-company": {
+   "hash": "d22774e1744b",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "blurb", "text": "The VOC was founded in 1602 to trade with Asia", "verdict": "supported", "source": "gelderblom-jonker-2004", "evidence": "Title and abstract: finance of the Dutch East India trade, 1595–1612, and the VOC"},
+    {"in": "blurb", "text": "Its shares could be sold on, and a busy market in them and related loans grew up in Amsterdam", "verdict": "supported", "source": "gelderblom-jonker-2004", "evidence": "Abstract: transferable VOC shares created 'a booming secondary market' with allied credit"},
+    {"in": "blurb", "text": "By 1609 the market was strong enough to set terms for government borrowing", "verdict": "supported", "source": "gelderblom-jonker-2004", "evidence": "'By 1609 this market had become sufficiently strong to dictate terms for new public debt'"},
+    {"in": "blurb", "text": "With England's East India Company, the VOC is seen as an early model for the modern corporation", "verdict": "supported", "source": "gelderblom-2013", "evidence": "Abstract: VOC and EIC 'considered institutional breakthroughs'; title: formative years of the modern corporation"},
+    {"in": "blurb", "text": "Gelderblom and colleagues argue limited liability for managers was added step by step to solve money problems", "verdict": "supported", "source": "gelderblom-2013", "evidence": "Abstract: managerial limited liability emerged after experiments with financial bottlenecks"}
+   ]
+  },
+  "enlightenment-begins": {
+   "hash": "eb30b6cd21fe",
+   "date": "2026-12-05",
+   "claims": [
+    {"in": "blurb", "text": "Inspired by the new science, writers argued that reason rather than tradition or authority should guide knowledge and public life", "verdict": "supported", "source": "sep-enlightenment", "evidence": "Introduction: 'dramatic success of the new science' makes reason an independent authority"},
+    {"in": "blurb", "text": "The movement had centres in France, Scotland and the German lands, and thinkers across Europe and America", "verdict": "supported", "source": "sep-enlightenment", "evidence": "Introduction: France, a 'Scottish Enlightenment', a 'German Enlightenment'; hubs in Europe and America"},
+    {"in": "blurb", "text": "In 1784 Kant defined enlightenment as humanity's release from its self-incurred immaturity", "verdict": "supported", "source": "sep-enlightenment", "evidence": "Kant, 'What is Enlightenment?' (1784): 'release from its self-incurred immaturity'"},
+    {"in": "blurb", "text": "Its roots lie in the scientific revolution, and the 1790s are a common end point", "verdict": "supported", "source": "sep-enlightenment", "evidence": "Origin in the scientific revolution; the Terror in the 1790s 'can serve' as an end"},
+    {"in": "blurb", "text": "The stop starts with Newton's Principia of 1687", "verdict": "supported", "source": "mactutor-newton", "evidence": "'(1687) Newton published the Philosophiae naturalis principia mathematica'"}
+   ]
+  }
+ }
+}

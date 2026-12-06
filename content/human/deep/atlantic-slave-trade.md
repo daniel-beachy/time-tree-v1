@@ -8,11 +8,11 @@ West-Central Africa was the largest region of departure through most of the trad
 
 ## How we know
 
-Slaving voyages left records in archives on both sides of the Atlantic. The SlaveVoyages database gathers records of about 36,000 voyages across the Atlantic, some record of almost 80 percent of the ships that landed captives. From these, David Eltis and colleagues estimate the voyages that left no trace. On the voyages where deaths were recorded, about 12 percent of the people on board died during the crossing, called the Middle Passage. The rate varied from about 9 to nearly 20 percent depending on where the ship had left from.
+Slaving voyages left records in archives on both sides of the Atlantic. The SlaveVoyages database gathers records of about 36,000 voyages across the Atlantic, some record of almost 80 percent of the ships that landed captives. From these, David Eltis and colleagues estimate the voyages that left no trace. In the database's sample of voyages, about 12 percent of the people on board died during the crossing, called the Middle Passage.
 
 ## What's debated
 
-The SlaveVoyages figures are widely used, but Eltis notes that other estimates of the trade's size exist, and the database is revised as new records come to light. Historians also debate the long-term effects on Africa. Using records of where captives came from, the economist Nathan Nunn found that the African countries from which the most people were taken are poorer today. He tested whether places that were already poorer were simply more exposed to the trade, and concluded that the slave trades held back economic development. Others caution that this kind of link is hard to prove, since places already in turmoil may both have lost more people and grown more slowly.
+Eltis notes that other estimates of the trade's size exist; one puts departures from Africa at 15.4 million. Historians also debate the long-term effects on Africa. Using records of where captives came from, the economist Nathan Nunn found that the African countries from which the most people were taken are poorer today. He tested whether places that were already poorer were simply more exposed to the trade, and concluded that the slave trades held back economic development.
 
 ## Why it matters
 

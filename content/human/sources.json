@@ -1550,7 +1550,7 @@
   "id": "pitts-95-theses",
   "type": "museum",
   "citation": "Pitts Theology Library, Emory University (2017). The Image of a Fractured Church: Martin Luther and the 95 Theses.",
-  "url": "https://pitts.emory.edu/exhibits/95theses2017/index.cfm",
+  "url": "https://exhibitions.pitts.emory.edu/exhibitions/image-of-fractured-church/",
   "accessed": "2026-11-13"
  },
  {
@@ -2301,5 +2301,12 @@
   "citation": "Natural History Museum, London. Charles Darwin: history's most famous biologist.",
   "url": "https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html",
   "accessed": "2026-11-15"
+ },
+ {
+  "id": "afe-tokugawa",
+  "type": "web",
+  "citation": "Asia for Educators, Columbia University. Japan: the Tokugawa (1600–1868), key points 1450–1750.",
+  "url": "https://afe.easia.columbia.edu/main_pop/kpct/kp_tokugawa.htm",
+  "accessed": "2026-12-05"
  }
 ]
