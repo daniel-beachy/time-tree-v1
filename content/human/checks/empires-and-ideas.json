@@ -1,0 +1,219 @@
+{
+ "stops": {
+  "iron-spreads": {
+   "hash": "b408ad806435",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "Smiths in Anatolia had smelted small amounts of iron since the early second millennium BCE", "verdict": "supported", "source": "erb-satullo-2019", "evidence": "Abstract: Anatolian origin for iron smelting 'on a limited scale sometime in the early 2nd millennium BC'"},
+    {"in": "blurb", "text": "Only after about 1200 BCE did iron come into wide use across the Near East", "verdict": "supported", "source": "erb-satullo-2019", "evidence": "Abstract: first major expansion of iron across the wider Near East in the late second and early first millennium BC"},
+    {"in": "blurb", "text": "South of the Sahara, people were smelting iron during the first millennium BCE, perhaps earlier", "verdict": "supported", "source": "alpern-2005", "evidence": "Opening: reports claims of an African origin 'dating to before 1000 BCE' and of dates back to the mid-second millennium BC"},
+    {"in": "blurb", "text": "Kush later worked iron at its capital, Meroe", "verdict": "supported", "source": "unesco-meroe", "evidence": "Outstanding Universal Value: Meroe 'the capital'; evidence of production 'including ceramics and iron-works'"},
+    {"in": "blurb", "text": "Scholars disagree whether sub-Saharan iron smelting was invented there or learned from the north, and how early it began", "verdict": "supported", "source": "alpern-2005", "evidence": "Title and opening: the long-running debate over independent invention versus diffusion, and the very early dates claimed"}
+   ]
+  },
+  "phoenician-alphabet": {
+   "hash": "f27774bccaea",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "The Phoenicians lived in port cities such as Tyre, Sidon and Byblos on the Levant coast", "verdict": "supported", "source": "met-phoenicians", "evidence": "Opening: people of the Levant coast; 'Their major cities were Tyre, Sidon, Byblos, and Arwad'"},
+    {"in": "blurb", "text": "They traded cedar wood, purple dye and metalwork", "verdict": "supported", "source": "met-phoenicians", "evidence": "Main resources 'the prized cedars of Lebanon and murex shells used to make the purple dye'; artisans skilled in metalworking; a confederation of maritime traders"},
+    {"in": "blurb", "text": "By the late 700s BCE they had trading posts around the Mediterranean, including Carthage", "verdict": "supported", "source": "met-phoenicians", "evidence": "'By the late eighth century B.C.' trading posts around the entire Mediterranean; Carthage 'a Phoenician colony'"},
+    {"in": "blurb", "text": "Their alphabet was taken up by the Greeks and became the root of most European alphabets", "verdict": "supported", "source": "met-phoenicians", "evidence": "'an alphabetic writing system that became the root of the Western alphabets when the Greeks adopted it'"},
+    {"in": "blurb", "text": "Byblos was a Phoenician city tied to the spread of the alphabet", "verdict": "supported", "source": "unesco-byblos", "evidence": "Description: 'one of the oldest Phoenician cities'; directly associated with the diffusion of the Phoenician alphabet (Ahiram inscription)"},
+    {"in": "blurb", "text": "Carthage's founding date of 814 BCE comes from later tradition", "verdict": "supported", "source": "met-phoenicians", "evidence": "'Carthage (a Phoenician colony traditionally founded in 814 B.C.)'"}
+   ]
+  },
+  "bantu-expansion": {
+   "hash": "011beba8d781",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "More than 500 related Bantu languages are spoken today", "verdict": "supported", "source": "koile-2022", "evidence": "Abstract: 'the more than 500 current Bantu languages'"},
+    {"in": "blurb", "text": "They spread from a homeland in west-central Africa near today's Cameroon and Nigeria", "verdict": "supported", "source": "koile-2022", "evidence": "Discussion: homeland 'around the border between current Nigeria and Cameroon'; Introduction gives the same"},
+    {"in": "blurb", "text": "Farming people moved south through and around the rainforest, then east and south", "verdict": "supported", "source": "patin-2017", "evidence": "Abstract: early Bantu speakers first moved southward through the rainforest before spreading toward eastern and southern Africa"},
+    {"in": "blurb", "text": "Farming played a growing part in their way of life", "verdict": "supported", "source": "grollemund-2015", "evidence": "Abstract: spread 'a new way of life in which farming played an increasingly important role'"},
+    {"in": "blurb", "text": "Their genes show they mixed with people already living in each region", "verdict": "supported", "source": "fortes-lima-2023", "evidence": "Abstract: Bantu speakers 'received significant gene flow from local groups in regions they expanded into'"},
+    {"in": "blurb", "text": "The spread began roughly 5,000 to 4,000 years ago", "verdict": "supported", "source": "grollemund-2015", "evidence": "Abstract: expansion out of West Central Africa 'beginning ∼5,000 y ago'; Koile gives 4,420 BP"},
+    {"in": "blurb", "text": "Researchers disagree whether speakers crossed the rainforest early or waited for savannah corridors", "verdict": "supported", "source": "koile-2022", "evidence": "Abstract compares a corridor route around 2,500 BP with a rainforest route at about 4,400 BP"},
+    {"in": "deep", "text": "About 310 million people speak Bantu languages", "verdict": "supported", "source": "patin-2017", "evidence": "Abstract: 'Bantu languages are spoken by about 310 million Africans'"},
+    {"in": "deep", "text": "Languages spread east toward the Great Lakes and south toward South Africa; many communities later worked iron", "verdict": "supported", "source": "koile-2022", "evidence": "Introduction: Eastern Bantu from Lake Victoria to South Africa; expansion associated with iron working; significant iron working by about 2,400 BP"},
+    {"in": "deep", "text": "Hunter-gatherers and other peoples already lived there, and newcomers mixed with them", "verdict": "supported", "source": "fortes-lima-2023", "evidence": "Results: rainforest hunter-gatherer, Khoe-San and Afro-Asiatic-related ancestry in Bantu speakers; gene flow from local groups"},
+    {"in": "deep", "text": "A language-tree study found the spread followed savannah where it could and the rainforest slowed it", "verdict": "supported", "source": "grollemund-2015", "evidence": "Abstract: dated tree of ∼400 languages; followed savannah corridors; rainforest delayed movement by about 300 years"},
+    {"in": "deep", "text": "A study of more than 1,700 people found genetic diversity falls with distance from western Africa, with Zambia and DR Congo a crossroads", "verdict": "supported", "source": "fortes-lima-2023", "evidence": "Abstract: 1,763 participants; diversity declines with distance from western Africa; Zambia and DRC possible crossroads"},
+    {"in": "deep", "text": "DNA has been read from a few ancient skeletons", "verdict": "supported", "source": "fortes-lima-2023", "evidence": "Abstract: whole-genome sequences from 12 Late Iron Age individuals"},
+    {"in": "deep", "text": "One view: speakers waited for corridors around 2,500 years ago; a 2022 study with a new migration model put the forest entry at about 4,400 years ago", "verdict": "supported", "source": "koile-2022", "evidence": "Abstract: 'break-away' diffusion model; Sangha River corridor around 2,500 BP versus forest route at 4,420 BP"},
+    {"in": "deep", "text": "Farming, population growth and iron are possible drivers of the spread", "verdict": "supported", "source": "koile-2022", "evidence": "Introduction: agricultural innovations 'fueled the expansion'; another account has pottery allowing demographic growth; iron working associated"},
+    {"in": "deep", "text": "It is one of the largest movements of people and languages in Africa's history", "verdict": "supported", "source": "fortes-lima-2023", "evidence": "Abstract: 'the most dramatic demographic event in Late Holocene Africa'"}
+   ]
+  },
+  "kush-and-aksum": {
+   "hash": "0a6bdcf20045",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "The kingdom of Kush on the Nile lasted about a thousand years", "verdict": "supported", "source": "unesco-meroe", "evidence": "OUV: Kushite state shaped the Nile valley 'for more than 1000 years (8th century BC-4th century AD)'"},
+    {"in": "blurb", "text": "Its rulers were buried in pyramids at Meroe, a city of iron-working", "verdict": "supported", "source": "unesco-meroe", "evidence": "OUV: Meroe 'with its associated extensive burial grounds of pyramid tombs'; evidence of iron-works"},
+    {"in": "blurb", "text": "Aksum grew rich from Red Sea trade through its port of Adulis", "verdict": "supported", "source": "met-aksum", "evidence": "'Linked to the Red Sea trade routes by its port city of Adulis'"},
+    {"in": "blurb", "text": "Aksum controlled Red Sea trade through Adulis", "verdict": "supported", "source": "unesco-aksum", "evidence": "Brief synthesis: 'its fleets controlled the Red Sea trade through the port of Adulis'"},
+    {"in": "blurb", "text": "Aksum minted its own coins", "verdict": "supported", "source": "met-aksum", "evidence": "'The minting of Aksumite coins begins in the third century A.D.'"},
+    {"in": "blurb", "text": "In the 300s CE its king Ezana became a Christian", "verdict": "supported", "source": "met-aksum", "evidence": "Frumentius converted the king; 'King Ezana (r. 320–350)' then adopted the cross"},
+    {"in": "blurb", "text": "Kush began about 750 BCE and Aksum flourished in the first centuries CE", "verdict": "supported", "source": "unesco-aksum", "evidence": "Brief synthesis: Aksumite kingdom 'lasted from the 1st to the 8th centuries AD'; Ezana inscriptions of the 4th century"}
+   ]
+  },
+  "persian-empire": {
+   "hash": "cfc3c169989f",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "From 550 BCE Cyrus and his heirs built an empire from Egypt to northwestern India", "verdict": "supported", "source": "met-achaemenid", "evidence": "Formation began in 550 B.C. when Cyrus defeated Astyages; empire extended from Egypt to northern India; Darius added northwestern India"},
+    {"in": "blurb", "text": "Darius I set up provinces under governors and built roads", "verdict": "supported", "source": "met-achaemenid", "evidence": "'roads for communication and a system of governors (satraps) established'"},
+    {"in": "blurb", "text": "The road had relay stations", "verdict": "supported", "source": "herodotus-royal-road", "evidence": "5.52: 'All along it are the king's road stations and very good resting places'"},
+    {"in": "blurb", "text": "The first coins were made about a century earlier, probably by Lydian kings", "verdict": "supported", "source": "mq-ephesus-coins", "evidence": "Earliest coins at Ephesus, pot dated 650–625; 'it was probably a Lydian ruler who issued them'"},
+    {"in": "blurb", "text": "Cyrus let the Judeans held in Babylon return home", "verdict": "supported", "source": "britannica-babylonian-captivity", "evidence": "'formally ended in 538 BCE when … Cyrus the Great, gave the Jews permission to return'"},
+    {"in": "blurb", "text": "Alexander conquered the empire by 330 BCE", "verdict": "supported", "source": "met-achaemenid", "evidence": "Darius III (r. 336–330) faced Alexander, who claimed the empire, 'taking every province by force'"},
+    {"in": "deep", "text": "Cyrus defeated the Medes in 550, took Lydia and Sardis, entered Babylon in 539; Cambyses took Egypt in 525", "verdict": "supported", "source": "met-achaemenid", "evidence": "Paragraphs 1–2: Astyages defeated 550; Sardis fell after a siege; Babylon entered 539; Cambyses routed Egypt 525"},
+    {"in": "deep", "text": "Darius ruled 522–486, added northwestern India; the largest empire yet seen", "verdict": "supported", "source": "met-achaemenid", "evidence": "'Darius I (\"the Great\") emerged as king (r. 522–486 B.C.)'; added northwestern India; 'the largest that the ancient world had seen'"},
+    {"in": "deep", "text": "Darius began the Persepolis terrace around 518 BCE; Xerxes I and Artaxerxes I built palaces there", "verdict": "supported", "source": "unesco-persepolis", "evidence": "Brief synthesis: terrace begun about 518 BCE by Darius; Darius I, Xerxes I and Artaxerxes I built the palatial complex"},
+    {"in": "deep", "text": "Reliefs show people from many lands bringing gifts", "verdict": "supported", "source": "met-achaemenid", "evidence": "Reliefs 'show tributaries from different parts of the empire processing toward the enthroned king'"},
+    {"in": "deep", "text": "Persia lost at Marathon in 490, and at Salamis and Plataea after Xerxes invaded in 480", "verdict": "supported", "source": "met-achaemenid", "evidence": "Attack 'repulsed at Marathon in 490 B.C.'; Xerxes led forces against Greece in 480; Greek victories at Salamis and Plataea"},
+    {"in": "deep", "text": "Herodotus counts 111 stages from Sardis to Susa and about 90 days of travel", "verdict": "supported", "source": "herodotus-royal-road", "evidence": "5.53 (next page of the cited passage): 'the sum total of stages is one hundred and eleven'; 'the sum of days spent is ninety'"},
+    {"in": "deep", "text": "The earliest coins, of electrum, were found at the temple of Artemis at Ephesus; a group buried in a pot about 650–625", "verdict": "supported", "source": "mq-ephesus-coins", "evidence": "Electrum lumps 'represent the earliest coins'; 19 coins in a pitcher dated to the third quarter of the seventh century"},
+    {"in": "deep", "text": "Croesus later issued separate gold and silver coins", "verdict": "supported", "source": "mq-ephesus-coins", "evidence": "A gold fraction from Sardis 'confirms that Croesus did issue a bi-metalic coinage'"},
+    {"in": "deep", "text": "Cyrus ended the Judeans' exile and many returned to Jerusalem", "verdict": "supported", "source": "britannica-babylonian-captivity", "evidence": "Captivity ended 538 BCE with Cyrus's permission; returning Jews left Babylonia at various times; biblical books cover the return to Jerusalem"},
+    {"in": "deep", "text": "Much evidence is Greek and shows Persians as luxurious and decadent; Alexander had to take every province", "verdict": "supported", "source": "met-achaemenid", "evidence": "Evidence 'dependent on contemporary Greek sources'; tales of 'moral decadence, and unrestrained luxury'; Alexander fought for every province, empire 'not in a state of decay'"}
+   ]
+  },
+  "age-of-ideas": {
+   "hash": "dcf6da3b0270",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "Confucius taught ritual and benevolence", "verdict": "supported", "source": "sep-confucius", "evidence": "Central behaviours of the Analects include 'benevolence (ren)' and 'ritual propriety (li)'"},
+    {"in": "blurb", "text": "The Buddha taught a middle path to end suffering", "verdict": "supported", "source": "sep-buddha", "evidence": "He 'calls his teachings a middle path'; teachings concern 'the quest for liberation from suffering'"},
+    {"in": "blurb", "text": "Judeans reshaped their sacred writings during and after exile in Babylon", "verdict": "supported", "source": "britannica-babylonian-captivity", "evidence": "Stories 'revised and compiled into the Torah during and soon after the exile'"},
+    {"in": "blurb", "text": "Later faiths such as Christianity and Islam grew partly from these traditions", "verdict": "supported", "source": "baumard-2015", "evidence": "Abstract: Axial-age religions 'with later offshoots, such as Christianity, Manichaeism, and Islam'"},
+    {"in": "blurb", "text": "Older estimates put the Buddha's death around 480 BCE; many scholars now say around 405", "verdict": "supported", "source": "sep-buddha", "evidence": "'his dates were thought to be approximately 560–480 BCE, but many scholars now hold that he must have died around 405 BCE'"},
+    {"in": "blurb", "text": "Confucius traditionally lived 551 to 479 BCE", "verdict": "supported", "source": "sep-confucius", "evidence": "Opening: 'Confucius (trad. 551–479 BCE)'"},
+    {"in": "blurb", "text": "Some see a single Axial Age; others find its traits appeared centuries apart", "verdict": "supported", "source": "mullins-2018", "evidence": "Abstract: concept 'remains controversial'; traits appeared 'hundreds, and in some cases thousands, of years prior'"},
+    {"in": "deep", "text": "Between about 500 and 300 BCE similar traditions arose in China, the Mediterranean and the Ganges valley, including Jainism and the Stoics", "verdict": "supported", "source": "baumard-2015", "evidence": "Abstract: 'Between roughly 500 BCE and 300 BCE' in three regions; Buddhism, Jainism, Daoism, Second Temple Judaism, Stoicism; emphasis on self-discipline"},
+    {"in": "deep", "text": "Confucius served as an official in the state of Lu", "verdict": "supported", "source": "sep-confucius", "evidence": "Section 1: 'Confucius travelled to Lu and began a career as an official'"},
+    {"in": "deep", "text": "The Buddha taught that suffering comes from desire and ignorance", "verdict": "supported", "source": "sep-buddha", "evidence": "Section 2: appropriation leads to 'desire and aversion' and ignorance, which ensure rebirth and suffering"},
+    {"in": "deep", "text": "The Analects was fixed long after Confucius's death and scholars disagree how much records his words", "verdict": "supported", "source": "sep-confucius", "evidence": "Section 1: debate over authority; 'the fixing of the Analects text in the second century BCE'"},
+    {"in": "deep", "text": "Early Buddhist texts were passed on orally and written down later", "verdict": "supported", "source": "sep-buddha", "evidence": "Discourses 'preserved through oral transmission'; texts 'not written down until several centuries after his death'"},
+    {"in": "deep", "text": "Karl Jaspers named 800 to 200 BCE the Axial Age, a time of parallel new ideas", "verdict": "supported", "source": "mullins-2018", "evidence": "Open preprint (osf.io/r9czx), section 2: Jaspers argued communalities 'between 800 and 200 BCE' marked a singular epoch"},
+    {"in": "deep", "text": "One study linked these traditions to rising affluence and a shift to self-control and long-term goals", "verdict": "supported", "source": "baumard-2015", "evidence": "Abstract: economic development accounts for timing; affluence promoted 'self-control techniques' and long-term strategies"},
+    {"in": "deep", "text": "A database study found Axial traits, such as moral codes and limits on rulers' power, appeared centuries or millennia earlier", "verdict": "supported", "source": "mullins-2018", "evidence": "Abstract and preprint section 2: traits include 'reductions in the degree of arbitrary power claimed by rulers'; appeared hundreds or thousands of years earlier"}
+   ]
+  },
+  "athens-to-alexandria": {
+   "hash": "af3297351127",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "In 508 BCE Cleisthenes reorganized the citizens of Athens and created a council of 500", "verdict": "supported", "source": "britannica-cleisthenes", "evidence": "'In 508 … reformed by Cleisthenes'; citizens put in 10 tribes; tribes chose 'a new … Council of Five Hundred'"},
+    {"in": "blurb", "text": "It was a step toward rule by citizens, but most adults, many of them enslaved, had no say", "verdict": "supported", "source": "britannica-democracy", "evidence": "Classical Greece: Athens 'excluded so many adults from the dēmos'; perhaps 150,000 slaves; dēmos 10 to 15 percent of people"},
+    {"in": "blurb", "text": "After Alexander, Egypt's Greek kings founded a great library at Alexandria around 295 BCE", "verdict": "supported", "source": "britannica-library-alexandria", "evidence": "Ptolemy I 'about 295 BCE, charged him with the task of founding the library'"},
+    {"in": "blurb", "text": "Eratosthenes ran the library from about 255 BCE", "verdict": "supported", "source": "britannica-eratosthenes", "evidence": "'settled in Alexandria about 255 BCE and became director of the great library'"},
+    {"in": "blurb", "text": "He used the Sun's angle at two cities and the distance between them to estimate the Earth's size", "verdict": "supported", "source": "britannica-eratosthenes", "evidence": "Sun vertical at Syene, 7.2° at Alexandria; 'Given an estimate of the distance between the two cities' he calculated the circumference"},
+    {"in": "blurb", "text": "The accuracy depends on the unknown length of his stadium", "verdict": "supported", "source": "britannica-eratosthenes", "evidence": "'The exact length of the units (stadia) he used is doubtful, and the accuracy of his result is therefore uncertain'"}
+   ]
+  },
+  "faiths-cross-borders": {
+   "hash": "f3ef2762f73c",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "About 262 BCE Ashoka conquered Kalinga, eight years after his coronation, and recorded his remorse", "verdict": "supported", "source": "dhammika-asoka-edicts", "evidence": "Introduction: 'In 262 B.C., eight years after his coronation'; Rock Edict 13: 'deep remorse for having conquered the Kalingas'"},
+    {"in": "blurb", "text": "He turned to the Buddha's teaching and reached as far as Sri Lanka and the Greek kingdoms", "verdict": "supported", "source": "dhammika-asoka-edicts", "evidence": "Rock Edict 13: conquest by Dhamma won where Antiochos rules and 'as far as Tamraparni'; mentions his envoys; note 3: Tamraparni is Sri Lanka"},
+    {"in": "blurb", "text": "Merchants and pilgrims carried Buddhism to China by the second century CE", "verdict": "supported", "source": "spice-buddhism", "evidence": "'Merchants, traders, and Buddhist pilgrims helped spread Buddhist ideas to China by the second century C.E.'"},
+    {"in": "blurb", "text": "Christianity began in first-century Palestine; by 300 about one Roman in twenty was Christian", "verdict": "supported", "source": "fousek-2018", "evidence": "Abstract: 'small and marginal movement in the first century Palestine'; Data section: about 5 percent of 60 million by 300"},
+    {"in": "blurb", "text": "Under Theodosius I Christianity became the empire's official religion", "verdict": "supported", "source": "fordham-theodosian-code", "evidence": "Introduction: under Theodosius I (379–395) 'Christianity made the official religion of the Empire'"},
+    {"in": "deep", "text": "The edict counts 150,000 deported and 100,000 killed; Dhamma is the best conquest", "verdict": "supported", "source": "dhammika-asoka-edicts", "evidence": "Rock Edict 13: 'One hundred and fifty thousand were deported, one hundred thousand were killed'; conquest by Dhamma 'the best conquest'"},
+    {"in": "deep", "text": "Merchants and bankers were early donors, seeking protection on journeys; trade and Buddhism fed each other in the 1st–5th centuries", "verdict": "supported", "source": "neelis-buddhism-trade", "evidence": "'earliest donors … were caravan merchants and wealthy bankers'; refuge and protection while traveling; 'first to the fifth centuries AD'; 'mutually reinforced'"},
+    {"in": "deep", "text": "Buddhism brought monks and monasteries to China and spread to Central and Southeast Asia, Korea and Japan", "verdict": "supported", "source": "spice-buddhism", "evidence": "Buddhism offered the Chinese 'monks, and monasteries'; spread 'throughout Central and Southeast Asia, through China, Korea, and Japan'"},
+    {"in": "deep", "text": "Congregations numbered 54 by 100, 111 by 200, 594 by 304; the travel model links 648 cities", "verdict": "supported", "source": "fousek-2018", "evidence": "Data section: congregations 'by the year 100 (N = 54), 200 (N = 111) and 304 (N = 594)'; ORBIS 'includes 648 cities'"},
+    {"in": "deep", "text": "In 313 Constantine and Licinius allowed anyone to follow the Christian religion", "verdict": "supported", "source": "fordham-edict-milan", "evidence": "Edict of 313: no one 'should be denied the opportunity to give his heart to the observance of the Christian religion'"},
+    {"in": "deep", "text": "Prinsep deciphered a Delhi pillar inscription in 1837, revealing Ashoka's edicts", "verdict": "supported", "source": "dhammika-asoka-edicts", "evidence": "Introduction: 'in 1837, James Prinsep succeeded in deciphering an ancient inscription on a large stone pillar in Delhi'"},
+    {"in": "deep", "text": "Edicts are unclear and translations differ; Ashoka's early Buddhism was perhaps lukewarm and political", "verdict": "supported", "source": "dhammika-asoka-edicts", "evidence": "Preface: 'far from clear in meaning'; Introduction: 'only lukewarm and perhaps had a political motive'"},
+    {"in": "deep", "text": "An estimate of 2.5–3.5 million Christians by 300, called conservative and to be taken with caution; urban character challenged", "verdict": "supported", "source": "fousek-2018", "evidence": "Data section: '2,500,000–3,500,000 in 300 CE'; 'rather conservative estimate'; 'taken with reservation'; urban phenomenon 'recently been challenged'"},
+    {"in": "deep", "text": "Inscriptions in India record merchants' gifts to Buddhist sites", "verdict": "supported", "source": "neelis-buddhism-trade", "evidence": "'Epigraphic records of donations to Buddhist stupas and monasteries in India attest to the importance of commercial … patronage'"}
+   ]
+  },
+  "qin-han": {
+   "hash": "b6b015dac1c5",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "In 221 BCE the king of Qin conquered his rivals and became first emperor", "verdict": "supported", "source": "met-qin", "evidence": "Captured the remaining six warring states and 'proclaimed himself First Emperor'; dynasty 221–206 B.C."},
+    {"in": "blurb", "text": "He standardized script, coinage and measures and built roads", "verdict": "supported", "source": "met-qin", "evidence": "'standardized the Chinese script, currency, and system of measurements, and expanded the network of roads'"},
+    {"in": "blurb", "text": "Over 7,000 clay soldiers guard his tomb", "verdict": "supported", "source": "met-qin", "evidence": "'over 7,000 lifesize terracotta figures from the vast army guarding the tomb'"},
+    {"in": "blurb", "text": "The terracotta army surrounds the tomb of China's first unifier", "verdict": "supported", "source": "unesco-qin-mausoleum", "evidence": "Description: Qin, 'the first unifier of China, is buried, surrounded by the famous terracotta warriors'"},
+    {"in": "blurb", "text": "The Han lasted about four centuries and trained officials in Confucian learning", "verdict": "supported", "source": "met-han", "evidence": "Han 206 B.C.–220 A.D.; Wudi made Confucianism the basis of 'the educational curriculum'; bureaucracy grounded in Confucian writings"},
+    {"in": "blurb", "text": "Paper came into wide use; tradition credits Cai Lun with inventing it around 105 CE", "verdict": "supported", "source": "britannica-cai-lun", "evidence": "'traditionally credited with the invention of paper'; 'About the year 105'; process 'rapidly adopted throughout China'"}
+   ]
+  },
+  "silk-roads-monsoon": {
+   "hash": "9d372c961232",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "From the 100s BCE chains of merchants carried silk west and wine, grapes and other goods east", "verdict": "supported", "source": "met-han", "evidence": "After 101 B.C. 'In return for its silk and gold, China received wine, spices, woolen fabrics, grapes'"},
+    {"in": "blurb", "text": "Trade rose in the 2nd century BCE and goods passed through a string of merchants", "verdict": "supported", "source": "unesco-silk-roads", "evidence": "Description: 'by the 2nd century BC the volume of exchange had increased'; goods moved 'probably by a string of different merchants'"},
+    {"in": "blurb", "text": "Sailors used monsoon winds between Egypt's Red Sea ports and India, trading gold for pepper", "verdict": "supported", "source": "simmons-2023", "evidence": "Abstract: seasonal monsoon winds; introduction: Egyptian ports Berenike and Myos Hormos; traders 'bring gold and depart with pepper'"},
+    {"in": "blurb", "text": "Ships linked India with Southeast Asia, and Buddhism spread to Central Asia and China along trade routes", "verdict": "supported", "source": "met-south-asia-1-500", "evidence": "Key events: trade with 'parts of Southeast Asia'; 'Buddhism spreads to Central Asia and China via the Silk Road'"},
+    {"in": "deep", "text": "In 101 BCE a Han army conquered Ferghana and seized its horses; alfalfa came east", "verdict": "supported", "source": "met-han", "evidence": "'conquest of Ferghana … in 101 B.C., which allowed the Han to seize a large number of the \"heavenly\" … horses'; alfalfa listed"},
+    {"in": "deep", "text": "The Silk Roads run over 35,000 km; the listed corridor is about 5,000 km from Chang'an", "verdict": "supported", "source": "unesco-silk-roads", "evidence": "'extending to in excess of 35,000 km'; 'a 5,000 km section … stretching from Chang'an/Luoyang'"},
+    {"in": "deep", "text": "Ships waited months for the monsoon to turn; Roman gold coins paid for pepper", "verdict": "supported", "source": "simmons-2023", "evidence": "Winds allowed sailing 'in one direction for months at a time'; traders waited to return; 'Roman gold coins for Malabar peppercorns'"},
+    {"in": "deep", "text": "Goods crossed the Kra isthmus overland between the Bay of Bengal and the Gulf of Thailand", "verdict": "supported", "source": "borell-2014", "evidence": "Section 1: Isthmus of Kra a 'stepping stone' joining the Gulf of Bengal and Gulf of Thailand networks with land crossings"},
+    {"in": "deep", "text": "The Periplus records coins for pepper at Muziris; Tamil poems describe gold for pepper", "verdict": "supported", "source": "simmons-2023", "evidence": "Introduction: Periplus 'outlines the exchange of Roman coins for black pepper at … Muziris'; Caṅkam poet: traders bring gold, leave with pepper"},
+    {"in": "deep", "text": "Tamil and Prakrit writing at Berenike and Myos Hormos; Roman goods at Arikamedu and Pattanam", "verdict": "supported", "source": "simmons-2023", "evidence": "Section 'Players': Tamil names on pottery at Berenike and Myos Hormos; Prakrit graffito at Myos Hormos; Roman pottery at Arikamedu and Pattanam"},
+    {"in": "deep", "text": "Pendants copying Roman coins found at Óc Eo and in Thailand; a mould shows local making", "verdict": "supported", "source": "borell-2014", "evidence": "Abstract: pendants imitating Roman coins from Óc Eo and U Thong, Khlong Thom in Thailand; 'The find of a mould leads to the conclusion of local production'"},
+    {"in": "deep", "text": "Pliny's figure of 100 million sesterces is questioned; older views put Rome, then India, at the centre", "verdict": "supported", "source": "simmons-2023", "evidence": "Introduction: Pliny's 'questionable deficit figure of 100 million sesterces'; Raj-era view of Roman control, post-colonial India-centred view"}
+   ]
+  },
+  "teotihuacan-maya": {
+   "hash": "a8c6aad1481a",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "Teotihuacan was the largest city in the ancient Americas, with huge pyramids and apartment compounds", "verdict": "supported", "source": "met-teotihuacan", "evidence": "Opening: 'the largest city of the ancient Americas'; monumental architecture; 'apartment compounds between around 250–550 CE'"},
+    {"in": "blurb", "text": "Tikal raised carved stone monuments that record their kings", "verdict": "supported", "source": "unesco-tikal", "evidence": "Criterion (iii): records 'register the lives of 33 rulers'; earliest stone sculpture Stela 29"},
+    {"in": "blurb", "text": "The Long Count has dates from 36 BCE and later used a zero, invented separately from the Old World", "verdict": "supported", "source": "rojo-garibaldi-2021", "evidence": "Section 2: earliest Long Count 'corresponding to 36 BCE'; 'the New World discovered zero on its own'"},
+    {"in": "blurb", "text": "Teotihuacan grew from about 100 BCE and its centre burned around 550", "verdict": "supported", "source": "met-teotihuacan", "evidence": "Opening: 'ca. 100 BCE–800 CE'; 'In around 550 CE, the city's core monuments were burned by unidentified persons'"},
+    {"in": "blurb", "text": "Population estimates range from at least 25,000", "verdict": "supported", "source": "unesco-teotihuacan", "evidence": "Brief synthesis: 'one of the largest ancient cities in the Americas, with at least 25,000 inhabitants'"},
+    {"in": "deep", "text": "The Sun Pyramid measures 225 by 222 m at the base and 75 m high", "verdict": "supported", "source": "unesco-teotihuacan", "evidence": "Criterion (i): Pyramid of the Sun 'measures 225 x 222 meters at the base, and is 75 meters high'"},
+    {"in": "deep", "text": "Monuments built about 100–250 CE; streets laid out in a grid along an avenue; by 400 CE the city covered about 20 sq km", "verdict": "supported", "source": "met-teotihuacan", "evidence": "Opening: monuments 'built ca. 100–250 CE'; 'eight square miles' at ca. 400 CE; layout: 'gridded street system' off the Street of the Dead"},
+    {"in": "deep", "text": "Population fell after the fire; only about thirty of 2,000 or more compounds have been excavated", "verdict": "supported", "source": "met-teotihuacan", "evidence": "'After 600 CE … population dropped markedly'; 2,000–2,300 compounds; 'Only around thirty … have been partially or fully excavated'"},
+    {"in": "deep", "text": "Teotihuacan dealt with Tikal, Copán and Monte Albán", "verdict": "supported", "source": "met-teotihuacan", "evidence": "Opening: 'interacted with … Tikal, Guatemala and Copán, Honduras and also developed relations with the Zapotec of Monte Albán'"},
+    {"in": "deep", "text": "Tikal settled from about 600 BCE; inscriptions describe ties with Teotihuacan", "verdict": "supported", "source": "unesco-tikal", "evidence": "Description: remains 'from the Preclassic Period (600 BC)'; inscriptions show relationships with 'centres as far away as Teotihuacan'"},
+    {"in": "deep", "text": "The Long Count came from earlier peoples such as the epi-Olmec; no zero before 162 CE; zero first a placeholder", "verdict": "supported", "source": "rojo-garibaldi-2021", "evidence": "Section 2: epi-Olmec and proto-Maya produced the Long Count; 'Neither 0 nor 20 appears … from 36 BCE to 162 CE'; zero 'at first as a placeholder'"},
+    {"in": "deep", "text": "The Met cites 125,000 to 200,000 around 400 CE", "verdict": "supported", "source": "met-teotihuacan", "evidence": "Opening: 'At its height in ca. 400 CE … an estimated population of 125,000–200,000 residents'"}
+   ]
+  },
+  "roman-empire": {
+   "hash": "6f771fe753ea",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "From 27 BCE Rome was ruled by emperors", "verdict": "supported", "source": "met-roman-empire", "evidence": "'In 27 B.C., Gaius Julius Caesar Octavianus was awarded the honorific title of Augustus … So began the Roman empire'"},
+    {"in": "blurb", "text": "At its height the empire stretched from Britain to Egypt and Syria", "verdict": "supported", "source": "eurekalert-itinere-2025", "evidence": "'At its height in the second century CE, the Roman Empire … stretched from modern day Britain to Egypt and Syria'"},
+    {"in": "blurb", "text": "A new digital map counts about 300,000 km of roads around 150 CE", "verdict": "supported", "source": "eurekalert-itinere-2025", "evidence": "Itiner-e maps roads 'around the year 150 CE'; 'includes 299,171 kilometres of roads'"},
+    {"in": "blurb", "text": "The exact route of most roads is uncertain", "verdict": "supported", "source": "desoto-2025", "evidence": "Abstract: 'the location of only 2.737% are known with certainty'"},
+    {"in": "blurb", "text": "Romans hot-mixed concrete with lime, leaving lumps that can help fill cracks", "verdict": "supported", "source": "seymour-2023", "evidence": "Abstract: Romans 'employed hot mixing, using quicklime'; lime clasts a source of calcium for 'pore and crack-filling'; self-healing shown"},
+    {"in": "blurb", "text": "Roman concrete has lasted millennia", "verdict": "supported", "source": "seymour-2023", "evidence": "Abstract: 'Ancient Roman concretes have survived millennia'"}
+   ]
+  },
+  "plagues-and-falls": {
+   "hash": "5bff2113d7e0",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "From about 165 CE a pandemic, probably smallpox, struck the empire, and another around 250", "verdict": "supported", "source": "harper-2016", "evidence": "Section on demography: 'the Antonine pandemic ca. AD 165', called 'the smallpox pandemic'; Plague of Cyprian 'ca. AD 250–270'"},
+    {"in": "blurb", "text": "The Yellow Turbans rose in 184 behind a Daoist healer and the Han ended in 220", "verdict": "supported", "source": "britannica-yellow-turbans", "evidence": "Rebellion '(184–c. 204 CE)'; 'Led by Zhang Jue, a Daoist faith healer'; Han dynasty '(206 BCE–220 CE)'"},
+    {"in": "blurb", "text": "The Han dynasty ended in 220", "verdict": "supported", "source": "met-han", "evidence": "Title and opening: Han Dynasty '206 B.C.–220 A.D.'; Eastern Han '25–220 A.D.'"},
+    {"in": "blurb", "text": "In 476 the last western emperor was removed while the eastern empire continued", "verdict": "supported", "source": "britannica-romulus-augustulus", "evidence": "'last of the Western Roman emperors (475–476)'; Odoacer took power in 476; an Eastern emperor still reigned"},
+    {"in": "blurb", "text": "Mortality estimates range from 2 to 50 percent; more recent ones from 10 to 30", "verdict": "supported", "source": "harper-2016", "evidence": "'estimates varying wildly, from 2 percent to 50 percent; more recent estimates range from 10–30 percent'"}
+   ]
+  },
+  "gupta-mathematics": {
+   "hash": "38580ffba582",
+   "date": "2026-12-07",
+   "claims": [
+    {"in": "blurb", "text": "The Gupta kings united much of northern India in the 300s; Buddhism flourished and Hindu temples multiplied", "verdict": "supported", "source": "met-south-asia-1-500", "evidence": "Overview: north 'brought together under the Gupta dynasty in the fourth century'; 'Mahayana Buddhism flourishes'; 'Hindu sculptures and temples proliferate'"},
+    {"in": "blurb", "text": "In 499, in the Gupta empire, Aryabhata finished his book at age 23", "verdict": "supported", "source": "mactutor-aryabhata", "evidence": "'twenty-three years of age when he wrote Aryabhatiya which he finished in 499'; wrote in Kusumapura when Pataliputra was the Gupta capital"},
+    {"in": "blurb", "text": "It gives pi as 3.1416", "verdict": "supported", "source": "mactutor-aryabhata", "evidence": "Mathematics section: 'This gives π = 62832/20000 = 3.1416'"},
+    {"in": "blurb", "text": "Indian mathematicians were developing place-value numbers with zero", "verdict": "supported", "source": "mactutor-aryabhata", "evidence": "Ifrah: 'extremely likely that Aryabhata knew the sign for zero and the numerals of the place value system'"},
+    {"in": "blurb", "text": "The Bakhshali manuscript uses a dot for zero, radiocarbon dates suggested great age, and specialists dispute them", "verdict": "supported", "source": "wujastyk-2017", "evidence": "Section 1: samples dated 224–383, 680–779, 885–993 CE; the earliest folio unlikely to date the text; footnote 26: 'the zero-dot'"}
+   ]
+  }
+ }
+}

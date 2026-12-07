@@ -1,10 +1,10 @@
 ## What happened
 
-In 550 BCE Cyrus, a ruler from Persia in southwestern Iran, defeated the king of the Medes. Within about a decade he had taken Lydia and its capital, Sardis, in western Anatolia, and in 539 BCE he entered Babylon. His son Cambyses conquered Egypt in 525 BCE. Darius I, who ruled from 522 to 486 BCE, pushed the frontier into northwestern India. The result was the largest empire the world had yet seen, stretching from the Nile to the Indus.
+In 550 BCE Cyrus, a ruler from Persia in southwestern Iran, defeated the king of the Medes. He then took Lydia and its capital, Sardis, in western Anatolia, and in 539 BCE he entered Babylon. His son Cambyses conquered Egypt in 525 BCE. Darius I, who ruled from 522 to 486 BCE, pushed the frontier into northwestern India. The result was the largest empire the world had yet seen.
 
 Darius divided the empire into provinces, each run by a governor called a satrap. He built a network of roads with relay stations so that officials and messages could travel fast. Around 518 BCE he began a great terrace at Persepolis, where he and his successors Xerxes I and Artaxerxes I built palaces and halls. Persian rule also changed life for subject peoples. When Cyrus took Babylon, he ended the exile of the Judeans whom the Babylonians had carried off decades before, and many returned to Jerusalem.
 
-The empire fought long wars with Greek cities, losing at Marathon in 490 BCE and at Salamis and Plataea in 480 and 479 BCE. In the 330s BCE Alexander of Macedon conquered it province by province.
+The empire fought long wars with Greek cities, losing at Marathon in 490 BCE, and again at Salamis and Plataea after Xerxes invaded Greece in 480 BCE. In the 330s BCE Alexander of Macedon conquered it province by province.
 
 ## How we know
 
@@ -14,7 +14,7 @@ Coins are another clue. The earliest known coins were made of electrum, a natura
 
 ## What's debated
 
-Because so much of the evidence is Greek, historians debate how far it gives a fair picture. Greek writers often showed the Persians as luxurious and tyrannical. Modern scholars try to balance this with Persian, Babylonian and Egyptian sources. The numbers in Herodotus, such as army sizes, are often doubted, though his description of the road fits other evidence for a royal relay system.
+Because so much of the evidence is Greek, historians debate how far it gives a fair picture. Greek writers often showed the Persians as luxurious and decadent. Yet Alexander had to take the empire province by province, which suggests it was far from falling apart.
 
 ## Why it matters
 

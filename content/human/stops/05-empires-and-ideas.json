@@ -1,6 +1,7 @@
 [
  {
   "id": "iron-spreads",
+  "checked": "2026-12-07",
   "kind": "event",
   "title": "The age of iron",
   "year": -1200,
@@ -13,7 +14,7 @@
   "themes": [
    "technology"
   ],
-  "blurb": "Iron changed what everyday tools and weapons were made of. Smiths in Anatolia had smelted small amounts of iron since the early second millennium BCE, but only after about 1200 BCE did it come into wide use across the Near East. South of the Sahara, people were smelting iron during the first millennium BCE, perhaps earlier. Kush later worked iron on a large scale at Meroe.",
+  "blurb": "Iron changed what everyday tools and weapons were made of. Smiths in Anatolia had smelted small amounts of iron since the early second millennium BCE, but only after about 1200 BCE did it come into wide use across the Near East. South of the Sahara, people were smelting iron during the first millennium BCE, perhaps earlier. Kush later worked iron at its capital, Meroe.",
   "confidence": "debated",
   "dateNote": "Iron use grew slowly: small amounts from about 2000 BCE, wide use only from about 1200 to 800 BCE, at different times in different places.",
   "debate": "Scholars disagree on whether iron smelting south of the Sahara was invented there or learned from North Africa or the Near East, and on how early it began.",
@@ -63,6 +64,7 @@
  },
  {
   "id": "phoenician-alphabet",
+  "checked": "2026-12-07",
   "kind": "map",
   "title": "Phoenician traders and the alphabet",
   "year": -1000,
@@ -132,6 +134,7 @@
  },
  {
   "id": "bantu-expansion",
+  "checked": "2026-12-07",
   "kind": "map",
   "title": "Bantu-speaking farmers spread across Africa",
   "year": -1000,
@@ -195,6 +198,7 @@
  },
  {
   "id": "kush-and-aksum",
+  "checked": "2026-12-07",
   "kind": "event",
   "title": "Kush and Aksum",
   "year": -750,
@@ -261,6 +265,7 @@
  },
  {
   "id": "persian-empire",
+  "checked": "2026-12-07",
   "kind": "map",
   "title": "The Persian Empire",
   "year": -550,
@@ -275,7 +280,7 @@
    "power",
    "exchange"
   ],
-  "blurb": "From 550 BCE, Cyrus of Persia and his heirs built an empire from Egypt to the Indus valley. Darius I divided it into provinces run by governors and linked them with roads and relay stations. The first coins had been made shortly before in Lydia, which Cyrus conquered. Cyrus also let the Judeans held in Babylon return home. Alexander conquered the empire by 330 BCE.",
+  "blurb": "From 550 BCE, Cyrus of Persia and his heirs built an empire from Egypt to northwestern India. Darius I divided it into provinces run by governors and linked them with roads and relay stations. The first coins had been made about a century earlier, probably by the kings of Lydia, which Cyrus conquered. Cyrus also let the Judeans held in Babylon return home. Alexander conquered the empire by 330 BCE.",
   "confidence": "established",
   "sources": [
    "met-achaemenid",
@@ -333,6 +338,7 @@
  },
  {
   "id": "age-of-ideas",
+  "checked": "2026-12-07",
   "kind": "event",
   "title": "Teachers of a new kind",
   "year": -550,
@@ -348,9 +354,9 @@
    "belief",
    "knowledge"
   ],
-  "blurb": "In a few centuries, teachers in several regions asked how a person should live. Confucius in China taught ritual and kindness. The Buddha in the Ganges valley taught a middle path to end suffering. Judean scribes reshaped their sacred writings after exile in Babylon, and Greek thinkers argued about the good life. Their schools still shape the beliefs of billions of people.",
+  "blurb": "In a few centuries, teachers in several regions asked how a person should live. Confucius in China taught ritual and benevolence. The Buddha in the Ganges valley taught a middle path to end suffering. Judeans reshaped their sacred writings during and after exile in Babylon, and Greek thinkers argued about the good life. Later faiths such as Christianity and Islam grew partly from these traditions.",
   "confidence": "debated",
-  "dateNote": "The Buddha's dates are uncertain: older estimates put his death around 480 BCE, many scholars now say around 400 BCE. Confucius traditionally lived 551 to 479 BCE.",
+  "dateNote": "The Buddha's dates are uncertain: older estimates put his death around 480 BCE, many scholars now say around 405 BCE. Confucius traditionally lived 551 to 479 BCE.",
   "debate": "Some scholars see a single 'Axial Age' of new ideas; others find that the same traits appeared in different places centuries apart, so there was no single age.",
   "sources": [
    "sep-confucius",
@@ -412,6 +418,7 @@
  },
  {
   "id": "athens-to-alexandria",
+  "checked": "2026-12-07",
   "kind": "event",
   "title": "From Athens to Alexandria",
   "year": -508,
@@ -425,13 +432,14 @@
    "power",
    "knowledge"
   ],
-  "blurb": "In 508 BCE, Cleisthenes reorganized the citizens of Athens and gave a council of 500 more say, a step toward rule by citizens, though women and enslaved people had none. After Alexander's conquests, Egypt's Greek kings founded a great library at Alexandria. Eratosthenes, who ran the library from about 255 BCE, used shadows and distances to estimate the size of the Earth.",
+  "blurb": "In 508 BCE, Cleisthenes reorganized the citizens of Athens and created a new council of 500, a step toward rule by citizens, though most adults, many of them enslaved, had no say. After Alexander's conquests, Egypt's Greek kings founded a great library at Alexandria. Eratosthenes, who ran the library from about 255 BCE, used the Sun's angle at two cities and the distance between them to estimate the Earth's size.",
   "confidence": "established",
   "dateNote": "The library was founded around 295 BCE. The exact accuracy of Eratosthenes' result depends on the length of his 'stadium', which is unknown.",
   "sources": [
    "britannica-cleisthenes",
    "britannica-library-alexandria",
-   "britannica-eratosthenes"
+   "britannica-eratosthenes",
+   "britannica-democracy"
   ],
   "links": [
    {
@@ -480,6 +488,7 @@
  },
  {
   "id": "faiths-cross-borders",
+  "checked": "2026-12-07",
   "kind": "map",
   "title": "Faiths that crossed borders",
   "year": -262,
@@ -562,6 +571,7 @@
  },
  {
   "id": "qin-han",
+  "checked": "2026-12-07",
   "kind": "event",
   "title": "Qin and Han unite China",
   "year": -221,
@@ -576,7 +586,7 @@
   ],
   "blurb": "In 221 BCE the king of Qin conquered his rivals and became China's first emperor. He made one script, one coinage and one set of measures, and built roads. Over 7,000 clay soldiers guard his tomb. The Han dynasty that followed lasted about four centuries, trained officials in Confucian learning, and saw paper come into wide use.",
   "confidence": "established",
-  "dateNote": "Cai Lun is traditionally credited with improving paper around 105 CE, but simpler paper existed earlier.",
+  "dateNote": "Tradition credits Cai Lun with inventing paper around 105 CE.",
   "sources": [
    "met-qin",
    "met-han",
@@ -625,6 +635,7 @@
  },
  {
   "id": "silk-roads-monsoon",
+  "checked": "2026-12-07",
   "kind": "map",
   "title": "Silk Roads and monsoon seas",
   "year": -200,
@@ -642,7 +653,7 @@
    "movement",
    "belief"
   ],
-  "blurb": "From the 100s BCE, chains of merchants carried Chinese silk west across Central Asia, and horses, grapes and other goods east. At sea, sailors used the monsoon winds to cross between Egypt's Red Sea ports and India, trading gold for pepper. Ships linked India with Southeast Asia too. Along these routes travelled Buddhist monks, who carried their faith to Central Asia and China.",
+  "blurb": "From the 100s BCE, chains of merchants carried Chinese silk west across Central Asia, and wine, grapes and other goods east. At sea, sailors used the monsoon winds to cross between Egypt's Red Sea ports and India, trading gold for pepper. Ships linked India with Southeast Asia too. Along these routes travelled Buddhist monks, who carried their faith to Central Asia and China.",
   "confidence": "established",
   "sources": [
    "unesco-silk-roads",
@@ -708,6 +719,7 @@
  },
  {
   "id": "teotihuacan-maya",
+  "checked": "2026-12-07",
   "kind": "event",
   "title": "Teotihuacan and the Maya",
   "year": -100,
@@ -779,6 +791,7 @@
  },
  {
   "id": "roman-empire",
+  "checked": "2026-12-07",
   "kind": "map",
   "title": "Rome's empire of roads",
   "year": -27,
@@ -793,12 +806,13 @@
    "power",
    "technology"
   ],
-  "blurb": "From 27 BCE, Rome was ruled by emperors, and its empire circled the Mediterranean. A new digital map counts about 300,000 kilometres of Roman roads around 150 CE, though the exact route of most of them is uncertain. Roman builders also mixed concrete with hot lime, which left small lumps that can help seal cracks. Much of their concrete has lasted two thousand years.",
+  "blurb": "From 27 BCE, Rome was ruled by emperors, and at its height it stretched from Britain to Egypt and Syria. A new digital map counts about 300,000 kilometres of Roman roads around 150 CE, though the exact route of most of them is uncertain. Roman builders also mixed concrete with hot lime, which left small lumps that can help seal cracks. Much of their concrete has lasted two thousand years.",
   "confidence": "established",
   "sources": [
    "desoto-2025",
    "eurekalert-itinere-2025",
-   "seymour-2023"
+   "seymour-2023",
+   "met-roman-empire"
   ],
   "links": [
    {
@@ -846,6 +860,7 @@
  },
  {
   "id": "plagues-and-falls",
+  "checked": "2026-12-07",
   "kind": "event",
   "title": "Plagues, rebellions and falls",
   "year": 165,
@@ -863,7 +878,7 @@
   "blurb": "From about 165 CE a pandemic, probably smallpox, swept the Roman Empire, and another struck around 250. In China, the Yellow Turban rebels rose in 184 behind a Daoist healer, and the Han dynasty ended in 220. In 476 the last Roman emperor in the west was removed, while the Roman Empire in the east carried on.",
   "confidence": "debated",
   "dateNote": "476 CE is a traditional end date; the western empire had been shrinking for decades.",
-  "debate": "Estimates of how many people the Antonine pandemic killed range from 2 to 50 percent; recent studies suggest about 10 to 20 percent.",
+  "debate": "Estimates of how many people the Antonine pandemic killed range from 2 to 50 percent; more recent estimates range from 10 to 30 percent.",
   "sources": [
    "harper-2016",
    "britannica-yellow-turbans",
@@ -916,6 +931,7 @@
  },
  {
   "id": "gupta-mathematics",
+  "checked": "2026-12-07",
   "kind": "event",
   "title": "Gupta India and new mathematics",
   "year": 350,
@@ -928,7 +944,7 @@
    "knowledge",
    "belief"
   ],
-  "blurb": "The Gupta kings united much of northern India in the 300s CE. Buddhist monasteries flourished and Hindu temples multiplied. In 499 CE, near the Gupta capital, the astronomer Aryabhata finished a book of mathematics and astronomy at the age of 23. It gives pi as 3.1416. Indian mathematicians were developing the place-value numbers, with zero, that most of the world now uses.",
+  "blurb": "The Gupta kings united much of northern India in the 300s CE. Buddhism flourished and Hindu temples multiplied. In 499 CE, in the Gupta empire, the astronomer Aryabhata finished a book of mathematics and astronomy at the age of 23. It gives pi as 3.1416. Indian mathematicians were developing the place-value numbers, with zero, that most of the world now uses.",
   "confidence": "debated",
   "dateNote": "When zero first appeared in Indian writing is unclear, because the Bakhshali manuscript is hard to date.",
   "debate": "Radiocarbon tests suggested parts of the Bakhshali manuscript, which uses a dot for zero, are very old, but specialists dispute what those dates mean.",

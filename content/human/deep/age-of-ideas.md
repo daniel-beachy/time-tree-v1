@@ -1,12 +1,12 @@
 ## What happened
 
-Between about 600 and 300 BCE, new kinds of teachers appeared in several parts of Asia and the Mediterranean. They asked how a person should live, what makes a good ruler, and how to escape suffering.
+Between about 500 and 300 BCE, new kinds of teachers appeared in several parts of Asia and the Mediterranean. They asked how a person should live, what makes a good ruler, and how to escape suffering.
 
-In China, Confucius, traditionally said to have lived from 551 to 479 BCE, came from a small state called Lu. He taught that people become good by practising ritual and by cultivating ren, often translated as kindness or humaneness. In the Ganges valley of northern India, the Buddha taught that suffering comes from craving and that it can end by following a middle path between pleasure and harsh self-denial. In the same region, the Jain tradition was taking shape. Judean scribes, after their exile in Babylon, gathered and reworked the writings that became the Hebrew Bible. Greek thinkers debated the nature of the good life, and later schools such as the Stoics taught self-control.
+In China, Confucius, traditionally said to have lived from 551 to 479 BCE, served as an official in the state of Lu. He taught that people become good by practising ritual and by cultivating ren, often translated as benevolence. In the Ganges valley of northern India, the Buddha taught that suffering comes from desire and ignorance, and that it can end. He called his teaching a middle path. In the same region, the Jain tradition was taking shape. Judeans, during and soon after their exile in Babylon, revised and gathered the stories that became the Torah, the first part of the Hebrew Bible. Greek thinkers debated the nature of the good life, and later schools such as the Stoics taught self-control.
 
 ## How we know
 
-Most of what we know comes from texts written down later by followers. The Analects, the main collection of sayings of Confucius, was put together long after his death, and scholars disagree about how much of it records his words. The earliest Buddhist texts were passed on by memory before being written down, so even the Buddha's dates are uncertain. Older estimates put his death around 480 BCE; many scholars now favour a date around 400 BCE.
+Most of what we know comes from texts written down later by followers. The Analects, the main collection of sayings of Confucius, was put together long after his death, and scholars disagree about how much of it records his words. The earliest Buddhist texts were passed on by memory before being written down, so even the Buddha's dates are uncertain. Older estimates put his death around 480 BCE; many scholars now favour a date around 405 BCE.
 
 ## What's debated
 
@@ -16,4 +16,4 @@ One study argued that these traditions arose in places that had become richer. W
 
 ## Why it matters
 
-Whatever we call this period, the traditions that began in it are still alive. Confucian, Buddhist, Jain, Jewish and Greek ideas shaped the faiths and philosophies of later centuries. Today they influence how billions of people think about right and wrong, family, and the meaning of a good life.
+Whatever we call this period, the traditions that began in it are still alive. Confucian, Buddhist, Jain, Jewish and Greek ideas shaped the faiths and philosophies of later centuries. Christianity and Islam also grew partly from them.

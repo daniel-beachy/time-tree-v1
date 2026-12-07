@@ -134,8 +134,8 @@
   "from": -1200,
   "to": 500,
   "color": "#e28c3a",
-  "status": "draft",
-  "intro": "Iron tools, alphabets and coins spread widely. Empires grew larger than anything before them: Persia, the Mauryas, Han China, Rome. Teachers in China, India, Israel and Greece asked how a person should live, and their answers still shape billions of lives. In Africa, Bantu-speaking farmers spread across half a continent, and in Mexico, Teotihuacan grew into a great city. Roads and sea lanes began to link distant peoples.",
+  "status": "complete",
+  "intro": "Iron tools, alphabets and coins spread widely. Great empires rose: Persia, the Mauryas, Han China, Rome. Teachers in China, India, Israel and Greece asked how a person should live, and faiths still alive today grew from their answers. In Africa, Bantu-speaking farmers spread across central, eastern and southern Africa, and in Mexico, Teotihuacan grew into a great city. Roads and sea lanes began to link distant peoples.",
   "map": {
    "year": -1200,
    "view": "world",

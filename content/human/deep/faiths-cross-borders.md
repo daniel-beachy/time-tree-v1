@@ -16,7 +16,7 @@ For Buddhism, inscriptions at shrines and monasteries in India record gifts from
 
 Parts of the edicts are far from clear in meaning, so translations differ. Ashoka seems to have called himself a Buddhist before the Kalinga war, and one translator suspects his early commitment was lukewarm and perhaps political.
 
-Nobody counted early Christians. One estimate is 2.5 to 3.5 million by 300 CE, about 5 percent of the empire's 60 million people, and its authors call it conservative and uncertain. Whether Christianity was mainly a religion of cities has also been challenged.
+Nobody counted early Christians. One estimate is 2.5 to 3.5 million by 300 CE, about 5 percent of the empire's 60 million people. A study that uses it calls it conservative and says it should be taken with caution. Whether Christianity was mainly a religion of cities has also been challenged.
 
 ## Why it matters
 

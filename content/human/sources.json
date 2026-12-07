@@ -2308,5 +2308,19 @@
   "citation": "Asia for Educators, Columbia University. Japan: the Tokugawa (1600–1868), key points 1450–1750.",
   "url": "https://afe.easia.columbia.edu/main_pop/kpct/kp_tokugawa.htm",
   "accessed": "2026-12-05"
+ },
+ {
+  "id": "britannica-democracy",
+  "type": "reference",
+  "citation": "Democracy: Classical Greece. Encyclopaedia Britannica.",
+  "url": "https://www.britannica.com/topic/democracy",
+  "accessed": "2026-12-07"
+ },
+ {
+  "id": "met-roman-empire",
+  "type": "museum",
+  "citation": "The Roman Empire (27 B.C.–393 A.D.). Heilbrunn Timeline of Art History, The Metropolitan Museum of Art.",
+  "url": "https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d",
+  "accessed": "2026-12-07"
  }
 ]
