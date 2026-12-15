@@ -1,6 +1,6 @@
 ## What happened
 
-Farming produced more food from each patch of land, and the number of people grew. But for the people who lived through the change, it was not simply an improvement. Early farmers in many regions were shorter than the foragers before them, worked harder, and were sicker. Their villages were crowded, close to their animals and to their own waste. Over the following millennia, farming societies also became more unequal.
+After farming began, the number of people grew fast. But for the people who lived through the change, it was not simply an improvement. Early farmers in many regions were shorter than the foragers before them, worked harder, and were sicker. Their villages were crowded, close to their animals and to their own waste. Over the following millennia, farming societies also became more unequal.
 
 ## How we know
 
@@ -12,7 +12,7 @@ Cemeteries around the world also show a sudden rise in the share of young people
 
 ## What's debated
 
-Much of this is inference. The rise in births is read from the ages of skeletons in cemeteries, not counted directly. The pattern is also not the same everywhere: the review of stature found that most, but not all, studies show a decline. Why inequality grew more in Eurasia is argued over. Kohler and colleagues suggest that large domestic animals, such as oxen for ploughing and later horses for warriors, let some households and states grow far richer than others, but this is one explanation among several.
+Much of this is inference. The rise in births is read from the ages of skeletons in cemeteries, not counted directly. The pattern is also not the same everywhere: the review of stature found that most, but not all, studies show a decline. Why inequality grew more in Eurasia is harder to show. Kohler and colleagues argue that large domestic animals, such as oxen for ploughing and later horses for mounted warriors, let some households grow richer and some states grow larger.
 
 ## Why it matters
 

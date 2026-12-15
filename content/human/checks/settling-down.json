@@ -1,0 +1,217 @@
+{
+ "stops": {
+  "goebekli-tepe": {
+   "hash": "fb999cc4d752",
+   "date": "2026-12-15",
+   "claims": [
+    {"in": "blurb", "text": "Rings of carved limestone pillars raised from around 9600 BCE", "verdict": "supported", "source": "unesco-gobekli", "evidence": "Description: megalithic structures erected by hunter-gatherers 'between 9,600 and 8,200 BCE'; limestone T-shaped pillars"},
+    {"in": "blurb", "text": "The tallest stand over five metres", "verdict": "supported", "source": "unesco-gobekli", "evidence": "Brief synthesis: T-shaped pillars 'some of which are up to 5.50 meters tall'"},
+    {"in": "blurb", "text": "Many carry animals in relief", "verdict": "supported", "source": "dietrich-2012", "evidence": "p. 675: pillars 'decorated with varied animal motifs', foxes, snakes, boars, aurochs, gazelle and others"},
+    {"in": "blurb", "text": "The builders were hunter-gatherers who had not domesticated plants or animals", "verdict": "supported", "source": "dietrich-2012", "evidence": "p. 684: 'neither domesticated plants nor animals are known from the site'; builders 'still hunter-gatherers'"},
+    {"in": "blurb", "text": "Excavators think people gathered to feast, perhaps drinking beer from wild grain", "verdict": "supported", "source": "dietrich-2012", "evidence": "Abstract: congregating hunter-gatherers, feasting, 'almost certainly, the drinking of beer made from fermented wild crops'"},
+    {"in": "blurb", "text": "Excavators see ritual and feasting places; Banning argues they may be houses rich in symbolic art", "verdict": "supported", "source": "banning-2011", "evidence": "Abstract: buildings 'may actually be houses, albeit ones that are rich in symbolic content'; excavator claims only temples"},
+    {"in": "deep", "text": "Round and rectangular enclosures in the Germuş mountains of southeastern Turkey", "verdict": "supported", "source": "unesco-gobekli", "evidence": "Description: 'Located in the Germuş mountains of south-eastern Anatolia'; 'round-oval and rectangular megalithic structures'"},
+    {"in": "deep", "text": "T-shaped pillars ringed the enclosures, with two larger pillars in the middle", "verdict": "supported", "source": "dietrich-2012", "evidence": "p. 675: T-shaped pillars in circle-like enclosures 'around two even taller central pillars'"},
+    {"in": "deep", "text": "Pillars cut from the bedrock nearby", "verdict": "supported", "source": "unesco-gobekli", "evidence": "Criterion (iv): pillars 'carved from the adjacent limestone plateau'"},
+    {"in": "deep", "text": "Some pillars have arms, hands and belts, suggesting human-like beings", "verdict": "supported", "source": "dietrich-2012", "evidence": "pp. 675, 678: arms and hands show 'stylised human-like individuals'; Enclosure D pillars with hands, decorated belts and loincloth"},
+    {"in": "deep", "text": "Building went on until about 8200 BCE", "verdict": "supported", "source": "unesco-gobekli", "evidence": "Description: built 'between 9,600 and 8,200 BCE'"},
+    {"in": "deep", "text": "Bones mostly gazelle, aurochs and wild ass; plant remains all wild cereals", "verdict": "supported", "source": "dietrich-2012", "evidence": "p. 690: species most frequent 'gazelle, aurochs and Asian wild ass'; macro remains 'entirely of wild cereals'"},
+    {"in": "deep", "text": "Large limestone vessels and bones led excavators to propose feasting with beer", "verdict": "supported", "source": "dietrich-2012", "evidence": "pp. 688-690: six limestone vessels up to 160 litres; bone amounts a 'strong indication of large-scale feasting'"},
+    {"in": "deep", "text": "Excavators called it a sanctuary", "verdict": "supported", "source": "dietrich-2012", "evidence": "p. 675: Göbekli Tepe's role 'not as a settlement, but as a hill sanctuary'"},
+    {"in": "deep", "text": "UNESCO calls them communal buildings, probably for social events and rituals", "verdict": "supported", "source": "unesco-gobekli", "evidence": "Brief synthesis: 'monumental communal buildings'; 'probably used in connection with social events and rituals'"},
+    {"in": "deep", "text": "In 2011 Banning argued they might be houses; evidence for temples often weak", "verdict": "supported", "source": "banning-2011", "evidence": "Abstract: evidence for cult buildings 'is often equivocal'; buildings 'may actually be houses'"},
+    {"in": "deep", "text": "Recent digs found traces of what seem to be ordinary houses", "verdict": "supported", "source": "unesco-gobekli", "evidence": "Brief synthesis: remains of non-monumental structures 'which appear to stem from domestic buildings'"},
+    {"in": "deep", "text": "Built in the region where wild wheat was later domesticated", "verdict": "supported", "source": "dietrich-2012", "evidence": "p. 674: the transition of two wheat species to domesticated crops 'has been pinpointed to this area'"},
+    {"in": "deep", "text": "Feasting needs may have pushed people toward farming; beliefs and big projects did not wait for agriculture", "verdict": "supported", "source": "dietrich-2012", "evidence": "pp. 684-690: social systems changed 'before, not as a result of' farming; feast food a possible reason for domestication"}
+   ]
+  },
+  "fertile-crescent": {
+   "hash": "1b823a8f6a63",
+   "date": "2026-12-15",
+   "claims": [
+    {"in": "blurb", "text": "People in the arc from the Levant to the Zagros tended wild cereals and managed herds before domestic forms", "verdict": "supported", "source": "zeder-2008", "evidence": "Abstract: herd management and crop cultivation 'at least 1,000 years earlier than the morphological changes'; Zagros to southeastern Anatolia"},
+    {"in": "blurb", "text": "Wild-plant cultivation in the Zagros of Iran, including wild barley, lentil and pea", "verdict": "supported", "source": "riehl-2013", "evidence": "Abstract: Chogha Golan, 2200 years of cultivating wild barley, 'wild lentil and pea', then domestic-type emmer"},
+    {"in": "blurb", "text": "This pre-domestication cultivation lasted for centuries", "verdict": "supported", "source": "larson-2014", "evidence": "Text: pre-domestication cultivation periods 'lasted for many centuries before fully domesticated cereals appeared'"},
+    {"in": "blurb", "text": "Crops and livestock were domesticated in different parts of the arc", "verdict": "supported", "source": "zeder-2008", "evidence": "Abstract: 'Different species seem to have been domesticated in different parts of the Fertile Crescent'"},
+    {"in": "blurb", "text": "A slow process spread over a region, not a single invention", "verdict": "supported", "source": "zeder-2008", "evidence": "Text: plant domestication 'now recognized as an extended process'; multiple domestic lineages for each species"},
+    {"in": "blurb", "text": "Date note: cultivation and herding began by about 9500 BCE; domestic forms took one to two thousand years more", "verdict": "supported", "source": "zeder-2008", "evidence": "Text: plant management back to ca. 12,000 BP; nonshattering cereals not established until ca. 10,500 BP"}
+   ]
+  },
+  "farming-worldwide": {
+   "hash": "fca596518289",
+   "date": "2026-12-15",
+   "claims": [
+    {"in": "blurb", "text": "Farming began separately in at least eleven regions", "verdict": "supported", "source": "larson-2014", "evidence": "Text: 'At least 11 regions of the Old and New World were involved as independent centers'"},
+    {"in": "blurb", "text": "Regions far apart and cut off from one another", "verdict": "supported", "source": "larson-2014", "evidence": "Text: centres encompass 'geographically isolated regions on most continents'"},
+    {"in": "blurb", "text": "Wheat and goats in southwest Asia", "verdict": "supported", "source": "zeder-2008", "evidence": "Text: Near East the source of domestic wheat, barley and pulses; goats domesticated from the Zagros to southeastern Anatolia"},
+    {"in": "blurb", "text": "Taro and bananas in New Guinea", "verdict": "supported", "source": "denham-2003", "evidence": "Abstract: taro used in the early Holocene; bananas intensively cultivated by 6950-6440 cal BP"},
+    {"in": "blurb", "text": "Sorghum in Africa", "verdict": "supported", "source": "winchell-2017", "evidence": "Abstract: domesticated sorghum in eastern Sudan in the fourth millennium BC"},
+    {"in": "blurb", "text": "Date note: centres from earliest good evidence, about 9500 to 3000 BCE", "verdict": "supported", "source": "smith-2006", "evidence": "Text: 'Between approximately 11,000 and 5,000 years ago' many regions brought species under domestication"},
+    {"in": "deep", "text": "Several more regions have been suggested", "verdict": "supported", "source": "larson-2014", "evidence": "Text: 'but several more have been suggested'"},
+    {"in": "deep", "text": "Broomcorn millet stored at Cishan by about 8300 to 6700 BCE", "verdict": "supported", "source": "lu-2009", "evidence": "Abstract: common millet from storage pits at Cishan 'between ca. 10,300 and ca. 8,700' cal BP"},
+    {"in": "deep", "text": "Rice slowly domesticated along the Yangtze", "verdict": "supported", "source": "fuller-2009", "evidence": "Abstract: nonshattering spikelets at Tianluoshan rose from 27% to 39% over 6900-6600 years ago"},
+    {"in": "deep", "text": "Kuk Swamp: cultivation by about 8000 BCE, bananas in mounds by about 5000 to 4500 BCE", "verdict": "supported", "source": "denham-2003", "evidence": "Abstract: some cultivation at 10,220-9910 cal BP; mounding and bananas by 6950-6440 cal BP"},
+    {"in": "deep", "text": "Squash domesticated in Mexico by 8,000 years ago", "verdict": "supported", "source": "smith-1997", "evidence": "Abstract: domesticated C. pepo cultivated at Guilá Naquitz 'between 10,000 to 8000 calendar years ago'"},
+    {"in": "deep", "text": "Maize in Mexico by about 6700 BCE", "verdict": "supported", "source": "piperno-2009", "evidence": "Abstract: maize present at Xihuatoxtla 'by 8,700 calendrical years ago'"},
+    {"in": "deep", "text": "Manioc and squash grown in the Bolivian Amazon over 10,000 years ago", "verdict": "supported", "source": "lombardo-2020", "evidence": "Abstract: Cucurbita at ca. 10,250 and Manihot at ca. 10,350 cal yr BP in the Llanos de Moxos"},
+    {"in": "deep", "text": "Eastern North America: squash, sunflower, marshelder, chenopod, from about 5,000 years ago, local", "verdict": "supported", "source": "smith-2006", "evidence": "Abstract: all four independently domesticated; Table 1: earliest, pepo squash, at 5,025 cal BP"},
+    {"in": "deep", "text": "Sorghum impressions in eastern Sudan pottery, 3500 to 3000 BCE", "verdict": "supported", "source": "winchell-2017", "evidence": "Abstract: chaff impressions in Butana Group sherds near Kassala, domesticated types, fourth millennium BC"},
+    {"in": "deep", "text": "Squash seeds and stalks grow larger; radiocarbon dating of the remains", "verdict": "supported", "source": "smith-1997", "evidence": "Abstract: increased seed length and peduncle diameter; nine AMS radiocarbon dates on the specimens"},
+    {"in": "deep", "text": "Starch grains and phytoliths survive on tools and in soil", "verdict": "supported", "source": "piperno-2009", "evidence": "Abstract: starch grain and phytolith data from Xihuatoxtla"},
+    {"in": "deep", "text": "Genes of modern crops point to wild ancestors' homes", "verdict": "supported", "source": "lombardo-2020", "evidence": "Abstract: molecular markers of similarity between crops and wild relatives point to SW Amazonia"},
+    {"in": "deep", "text": "Once argued as 100-200 years; now 2,000-4,000 years for wheat, barley, rice; gene flow blurs the trail", "verdict": "supported", "source": "larson-2014", "evidence": "Text: '100–200 y has been suggested'; '∼2,000–4,000 y' for nonshattering; admixture makes crops appear to arise elsewhere"},
+    {"in": "deep", "text": "Some studies suggested eastern North America borrowed crops from Mexico; review found them local", "verdict": "supported", "source": "smith-2006", "evidence": "Abstract: status 'recently been called into question'; evidence 'provides strong support' for independent domestication"},
+    {"in": "deep", "text": "Farming began in the six thousand years or so after the ice age", "verdict": "supported", "source": "smith-2006", "evidence": "Text: 'Between approximately 11,000 and 5,000 years ago'"},
+    {"in": "deep", "text": "Not one discovery spreading from a single cradle", "verdict": "supported", "source": "larson-2014", "evidence": "Text: skepticism of 'traditional models that purport rapid events taking place in a single location'"},
+    {"in": "deep", "text": "Sorghum and millet still among the world's important foods", "verdict": "supported", "source": "winchell-2017", "evidence": "Abstract: sorghum 'is one of the world's most important cereals'"}
+   ]
+  },
+  "jericho-catalhoyuk": {
+   "hash": "93ab927e20be",
+   "date": "2026-12-15",
+   "claims": [
+    {"in": "blurb", "text": "Jericho beside a spring in the Jordan valley", "verdict": "supported", "source": "unesco-jericho", "evidence": "Description: tell in the Jordan Valley including 'the adjacent perennial spring' of 'Ain es-Sultan"},
+    {"in": "blurb", "text": "Stone walls and a tower more than 8 metres high around 8300 BCE", "verdict": "supported", "source": "wang-jericho-2023", "evidence": "Introduction: 'a stone tower that is over 8.5 m high and the walls dating to roughly 8300 BC'"},
+    {"in": "blurb", "text": "Çatalhöyük from about 7100 BCE", "verdict": "supported", "source": "larsen-2019", "evidence": "Abstract: Neolithic Çatalhöyük '(7100–5950 cal BCE)'"},
+    {"in": "blurb", "text": "Several thousand people", "verdict": "supported", "source": "larsen-2019", "evidence": "Text: 'peak population size of ∼3,500 to 8,000 individuals in the Middle Period'"},
+    {"in": "blurb", "text": "No streets; people walked across roofs and climbed down into homes", "verdict": "supported", "source": "unesco-catalhoyuk", "evidence": "Description: 'a unique streetless settlement of houses clustered back to back with roof access'"},
+    {"in": "blurb", "text": "Debate: Kenyon saw a defence; Bar-Yosef a barrier against floods", "verdict": "supported", "source": "wang-jericho-2023", "evidence": "Introduction: walls 'may have potentially served as defensive fortifications or flood prevention barriers' (refs Kenyon 1956, Bar-Yosef 1986)"},
+    {"in": "deep", "text": "A ditch ran beside the wall", "verdict": "supported", "source": "unesco-jericho", "evidence": "Description: monumental features 'such as a wall with a ditch and a tower'"},
+    {"in": "deep", "text": "Çatalhöyük lived in 7100-5950 BCE, peak 6700-6500 BCE with 3,500 to 8,000 people", "verdict": "supported", "source": "larsen-2019", "evidence": "Text: Middle Period 6700-6500 cal BCE; peak '∼3,500 to 8,000 individuals in the Middle Period'"},
+    {"in": "deep", "text": "Houses built wall to wall; walls carried paintings and reliefs", "verdict": "supported", "source": "unesco-catalhoyuk", "evidence": "Description: 'wall paintings, reliefs, sculptures'; houses 'clustered back to back'"},
+    {"in": "deep", "text": "Kenyon's excavations defined the early farming periods", "verdict": "supported", "source": "wang-jericho-2023", "evidence": "Introduction: PPNA and PPNB terminology 'was first defined by Kenyon during her excavations at Jericho'"},
+    {"in": "deep", "text": "Skeletons record diet, disease, injury and walking", "verdict": "supported", "source": "larsen-2019", "evidence": "Abstract and text: isotopes for diet, subperiosteal lesions, cranial injuries, and biomechanics of mobility"},
+    {"in": "deep", "text": "Houses of similar sizes suggest a society without strong ranks", "verdict": "supported", "source": "unesco-catalhoyuk", "evidence": "Criterion (iv): 'comparable sizes of the dwellings' illustrate 'community and egalitarian ideals'"},
+    {"in": "deep", "text": "Growth and crowding peaked in the middle levels of an egalitarian community", "verdict": "supported", "source": "hodder-2014", "evidence": "Abstract: increase in size and density into the middle levels 'within an aggressively egalitarian community'"},
+    {"in": "deep", "text": "Kenyon: fortification; Bar-Yosef 1986: flood barriers; others: communal or ritual meaning", "verdict": "supported", "source": "wang-jericho-2023", "evidence": "Introduction: defensive fortifications (Kenyon 1956), flood prevention (Bar-Yosef 1986), or 'communal or ritual significance'"},
+    {"in": "deep", "text": "UNESCO sees a move toward a town; Larsen calls it a protocity", "verdict": "supported", "source": "larsen-2019", "evidence": "Abstract: 'early farming settlement having the attributes of a protocity'"},
+    {"in": "deep", "text": "Rubbish, animal pens, faeces in walls and floors; head wounds up when most crowded", "verdict": "supported", "source": "osu-catalhoyuk-2019", "evidence": "Press release: traces of animal and human faecal matter; cranial injuries increased in the Middle period, 'largest and most dense'"},
+    {"in": "deep", "text": "Refuse areas and animal pens close to houses", "verdict": "supported", "source": "larsen-2019", "evidence": "Text: 'refuse areas, latrines, and pens for domestic animals were in close proximity to houses'"}
+   ]
+  },
+  "millet-and-rice": {
+   "hash": "c82a745c793e",
+   "date": "2026-12-15",
+   "claims": [
+    {"in": "blurb", "text": "Cishan storing broomcorn millet about 8300-6700 BCE, East Asia's first dry-land crop", "verdict": "supported", "source": "lu-2009", "evidence": "Abstract: Cishan storage pits 10,300-8,700 cal BP; common millet 'the earliest dry farming crop in East Asia'"},
+    {"in": "blurb", "text": "Nonshattering rice still increasing around 4900-4600 BCE", "verdict": "supported", "source": "fuller-2009", "evidence": "Abstract: nonshattering spikelet bases rose 27% to 39% between 6900 and 6600 years ago"},
+    {"in": "blurb", "text": "Jiahu residues: fermented rice, honey and fruit drink in the seventh millennium BCE", "verdict": "supported", "source": "mcgovern-2004", "evidence": "Abstract: mixed fermented beverage of rice, honey and fruit 'as early as the seventh millennium' BC"}
+   ]
+  },
+  "squash-and-maize": {
+   "hash": "175d97012465",
+   "date": "2026-12-15",
+   "claims": [
+    {"in": "blurb", "text": "Squash one of the first American crops; Guilá Naquitz squash 10,000-8,000 years ago", "verdict": "supported", "source": "smith-1997", "evidence": "Abstract: domesticated C. pepo 10,000-8000 years ago, predating maize and beans 'by more than 4000 years'"},
+    {"in": "blurb", "text": "Maize in the Central Balsas valley by about 6700 BCE", "verdict": "supported", "source": "piperno-2009", "evidence": "Abstract: Xihuatoxtla, Central Balsas Valley, maize 'by 8,700 calendrical years ago'"},
+    {"in": "blurb", "text": "Manioc and squash in the Bolivian Amazon over 10,000 years ago", "verdict": "supported", "source": "lombardo-2020", "evidence": "Abstract: Manihot ca. 10,350 and Cucurbita ca. 10,250 cal yr BP, Llanos de Moxos"},
+    {"in": "blurb", "text": "Early gardens in northern Peru with squash, peanuts and cotton", "verdict": "supported", "source": "dillehay-2007", "evidence": "Abstract: peanut, squash, cotton; 'garden plots' on western slopes of the northern Peruvian Andes"}
+   ]
+  },
+  "cost-of-farming": {
+   "hash": "f252719be537",
+   "date": "2026-12-15",
+   "claims": [
+    {"in": "blurb", "text": "In most regions studied, adults grew shorter as farming took hold", "verdict": "supported", "source": "mummert-2011", "evidence": "Abstract: 'the majority of studies finding stature to decline as the reliance on agriculture increased'"},
+    {"in": "blurb", "text": "Crowded villages beside animals and rubbish had more infections; grain diets brought tooth decay", "verdict": "supported", "source": "larsen-2019", "evidence": "Text: animal pens and refuse areas near houses; crowding promoted pathogens; carbohydrates promoted dental caries"},
+    {"in": "blurb", "text": "More children, populations grew fast", "verdict": "supported", "source": "bocquet-appel-2011", "evidence": "Abstract: 'estimated increase in the total fertility rate of two births per woman'"},
+    {"in": "blurb", "text": "Over the long run, wealth gaps widened", "verdict": "supported", "source": "kohler-2017", "evidence": "Abstract: 'wealth disparities generally increased with the domestication of plants and animals'"},
+    {"in": "deep", "text": "Height fell in Europe, Africa, the Middle East, Asia, South and North America, whenever farming arrived", "verdict": "supported", "source": "mummert-2011", "evidence": "Abstract: observed across the globe 'regardless of the temporal period', listing these regions"},
+    {"in": "deep", "text": "Earlier survey: declining health in 19 of 21 societies", "verdict": "supported", "source": "mummert-2011", "evidence": "Abstract: trend toward declining health 'observed for 19 of 21 societies' (Cohen and Armelagos 1984)"},
+    {"in": "deep", "text": "93 skulls, 25 healed fractures, 12 hurt more than once, more than half women", "verdict": "supported", "source": "osu-catalhoyuk-2019", "evidence": "Press release: 25 of 93 skulls; 12 victimized more than once; 'More than half of the victims were women'"},
+    {"in": "deep", "text": "10-13% of adult teeth had cavities; up to a third of early people show infection", "verdict": "supported", "source": "osu-catalhoyuk-2019", "evidence": "Press release: 'about 10 to 13 percent of teeth of adults'; 'Up to one-third of remains from the Early period'"},
+    {"in": "deep", "text": "Later residents walked further as fields and pastures moved away", "verdict": "supported", "source": "osu-catalhoyuk-2019", "evidence": "Press release: Late period residents 'walked significantly more'; had to move farming and grazing farther"},
+    {"in": "deep", "text": "Early farmers worked harder and were sicker; populations grew", "verdict": "supported", "source": "larsen-2019", "evidence": "Abstract: elevated disease and labour demands; population growth 'fueled by elevated fertility'"},
+    {"in": "deep", "text": "Cemeteries show a sudden rise in young people, read as about two more births per woman", "verdict": "supported", "source": "bocquet-appel-2011", "evidence": "Abstract: 'abrupt increase in the proportion of juvenile skeletons'; two more births per woman"},
+    {"in": "deep", "text": "House sizes show wealth gaps grew after domestication, most in Eurasia", "verdict": "supported", "source": "kohler-2017", "evidence": "Abstract: Gini coefficients from house sizes; 'generally higher wealth disparities identified in post-Neolithic Eurasia'"},
+    {"in": "deep", "text": "Kohler argues large domestic animals, ploughing oxen and mounted warriors, explain it", "verdict": "supported", "source": "kohler-2017", "evidence": "Abstract: large domesticable mammals and 'a mounted warrior elite able to expand polities'; text: plow animals multiplied labour"},
+    {"in": "deep", "text": "Most but not all stature studies show a decline", "verdict": "supported", "source": "mummert-2011", "evidence": "Abstract: 'the majority of studies' find stature decline"}
+   ]
+  },
+  "mehrgarh": {
+   "hash": "36d9066e530a",
+   "date": "2026-12-15",
+   "claims": [
+    {"in": "blurb", "text": "Mehrgarh in Baluchistan, mostly barley with some wheat", "verdict": "supported", "source": "gangal-2014", "evidence": "Text: Mehrgarh in Baluchistan; crops 'more than 90% barley and a small amount of wheat'"},
+    {"in": "blurb", "text": "Barley and zebu probably local; wheat from southwest Asia", "verdict": "supported", "source": "gangal-2014", "evidence": "Text: 'good evidence for the local domestication of barley and the zebu cattle'; wheat of Near-Eastern origin"},
+    {"in": "blurb", "text": "Nine adults had molars drilled in life, 9,000-7,500 years ago, an early tradition of dentistry", "verdict": "supported", "source": "coppa-2006", "evidence": "Abstract: eleven drilled molars from nine adults, 7,500-9,000 years ago; 'a long tradition of a type of proto-dentistry'"},
+    {"in": "blurb", "text": "Date note: site dated as early as 8500 BCE", "verdict": "supported", "source": "gangal-2014", "evidence": "Text: Mehrgarh 'is the earliest Neolithic site in the north-west Indian subcontinent, dated as early as 8500 BCE'"}
+   ]
+  },
+  "farmers-into-europe": {
+   "hash": "48da9db7512b",
+   "date": "2026-12-15",
+   "claims": [
+    {"in": "blurb", "text": "First farmers across Europe descended mainly from Aegean and western Turkish people", "verdict": "supported", "source": "hofmanova-2016", "evidence": "Abstract: genomes from northern Greece and NW Turkey; 'direct genetic link' to Mediterranean and Central European farmers"},
+    {"in": "blurb", "text": "Spread 7000-4000 BCE along the Mediterranean by boat and up the Danube", "verdict": "supported", "source": "gangal-2014", "evidence": "Text: farming spread across Europe 'from 9,000 to 6,000 years ago'; accelerated along the Danube and Mediterranean coastline"},
+    {"in": "blurb", "text": "They brought cattle; milk fats in pots by the seventh millennium BCE", "verdict": "supported", "source": "evershed-2008", "evidence": "Abstract: 'milk was in use by the seventh millennium'; cattle important in northwestern Anatolia"},
+    {"in": "deep", "text": "Farming came mostly by migration", "verdict": "supported", "source": "hofmanova-2016", "evidence": "Text: paleogenetic studies 'indicate a dominant role for migration'"},
+    {"in": "deep", "text": "Seafaring colonists set up coastal farming settlements, bringing wheat, barley and livestock", "verdict": "supported", "source": "zeder-2008", "evidence": "Abstract: 'several waves of seafaring colonists who established coastal farming enclaves'; four livestock species dispersed"},
+    {"in": "deep", "text": "Hunter-gatherers sometimes adopted, in places kept old ways for centuries", "verdict": "supported", "source": "zeder-2008", "evidence": "Text: adoption by indigenous populations; in Portugal Mesolithic cultures 'persist for several hundred years'"},
+    {"in": "deep", "text": "Milk especially important in NW Turkey and found in SE Europe by the seventh millennium", "verdict": "supported", "source": "evershed-2008", "evidence": "Abstract: 2,200 vessels; 'Milking was particularly important in northwestern Anatolia'"},
+    {"in": "deep", "text": "Milk use widespread across Europe from then on; 7,000 residues from 550+ sites over 9,000 years", "verdict": "supported", "source": "evershed-2022", "evidence": "Abstract: 'around 7,000 pottery fat residues from more than 550 archaeological sites'; widespread from the Neolithic"},
+    {"in": "deep", "text": "Radiocarbon dates younger with distance, about a kilometre a year", "verdict": "supported", "source": "gangal-2014", "evidence": "Text: 'on average, the Neolithic spread at a constant speed of about 1 km/yr'"},
+    {"in": "deep", "text": "Lactase variant appeared about 4700-4600 BCE, common only about 1000 BCE", "verdict": "supported", "source": "bristol-lactase-2022", "evidence": "Press release: not common 'until around 1,000 BC', first detected 'around 4,700–4,600 BC'"},
+    {"in": "deep", "text": "Milk amount did not explain the rise; famine and disease drove selection", "verdict": "supported", "source": "evershed-2022", "evidence": "Abstract: milk exploitation 'no better at explaining'; non-persistent milk drinking harmful under famine or pathogens"},
+    {"in": "deep", "text": "The usual explanation was a milk drinkers' advantage", "verdict": "supported", "source": "bristol-lactase-2022", "evidence": "Press release: thought to have emerged 'because it allowed people to consume more milk'"}
+   ]
+  },
+  "doggerland-drowns": {
+   "hash": "861859396df0",
+   "date": "2026-12-15",
+   "claims": [
+    {"in": "blurb", "text": "Rising sea covered the plain joining Britain to Europe", "verdict": "supported", "source": "gaffney-2020", "evidence": "Abstract: marine inundation in the mid-Holocene, 'ultimately separating the British landmass from the rest of Europe'"},
+    {"in": "blurb", "text": "By about 6200 BCE only low coast and islands left", "verdict": "supported", "source": "walker-2020", "evidence": "Figure 2 and text: 'Dogger Archipelago c. 8200 cal BP'"},
+    {"in": "blurb", "text": "Undersea landslide off Norway sent a tsunami across the North Sea", "verdict": "supported", "source": "walker-2020", "evidence": "Text: 'largest known Holocene submarine landslides' on the shelf 'west of southern Norway'; tsunami c. 8150 cal BP"},
+    {"in": "blurb", "text": "Cores show it struck the coast; the land recovered before rising seas covered it", "verdict": "supported", "source": "walker-2020", "evidence": "Text: sedaDNA suggests 'recovery of the land'; final inundation from 'inexorable sea-level rise'"},
+    {"in": "blurb", "text": "Debate: long thought to end Doggerland at a stroke; effects local", "verdict": "supported", "source": "gaffney-2020", "evidence": "Abstract: effects 'temporary, localized, and mitigated by the dense woodland and topography'"}
+   ]
+  },
+  "copper-smelting": {
+   "hash": "18f829a66eca",
+   "date": "2026-12-15",
+   "note": "Radivojević et al. 2010 could not be opened (ScienceDirect refuses the browser; the UCL repository copy has been removed). Needs an openable source for the Belovode slag, its date of about 5000 BCE, and the multiple-invention view, or the stop must lean on Roberts alone.",
+   "claims": [
+    {"in": "blurb", "text": "Smelting heats ore until metal runs out; developed in SW Asia in the early sixth millennium BCE (Roberts)", "verdict": "supported", "source": "roberts-2009", "evidence": "Abstract: 'In the early sixth millennium BC the techniques of smelting were developed'"},
+    {"in": "blurb", "text": "Roberts and colleagues argue for a single invention", "verdict": "supported", "source": "roberts-2009", "evidence": "Abstract: 'come down firmly on the side of single invention'"},
+    {"in": "blurb", "text": "Slag from Belovode shows copper smelted by about 5000 BCE", "verdict": "unreachable", "source": "radivojevic-2010", "evidence": "Not opened: ScienceDirect refuses the browser and the UCL repository copy has been removed"},
+    {"in": "blurb", "text": "Radivojević sees Belovode as evidence of more than one invention", "verdict": "unreachable", "source": "radivojevic-2010", "evidence": "Not opened (see above)"},
+    {"in": "blurb", "text": "Earlier hammering of native copper into beads; cast tools in the Balkans around 5000 BCE", "verdict": "unreachable", "source": "radivojevic-2010", "evidence": "Not opened; Roberts abstract mentions adornment with naturally occurring metals from the 11th-9th millennium"}
+   ]
+  },
+  "green-sahara-ends": {
+   "hash": "320d0af21bdb",
+   "date": "2026-12-15",
+   "claims": [
+    {"in": "blurb", "text": "Sahara wetter for thousands of years, with grassland and lakes", "verdict": "supported", "source": "demenocal-2000", "evidence": "Abstract (Caltech record): humid period 14.8-5.5 cal ka BP, Sahara 'nearly completely vegetated' with 'numerous perennial lakes'"},
+    {"in": "blurb", "text": "Herders milked cattle in the fifth millennium BCE", "verdict": "supported", "source": "dunne-2012", "evidence": "Abstract (PubMed): milk fats show 'adoption of dairying practices' by Saharan people 'in the fifth millennium bc'"},
+    {"in": "blurb", "text": "Weakening monsoon; Chad lake sediments show trees then grass disappearing; desert by about 750 BCE", "verdict": "supported", "source": "kropelin-2008", "evidence": "Abstract: 'reductions in tropical trees and then Sahelian grassland'; today's desert 'established around 2700 cal yr B.P.'"},
+    {"in": "blurb", "text": "Debate: dust record abrupt end about 3500 BCE", "verdict": "supported", "source": "demenocal-2000", "evidence": "Abstract: termination 'very abrupt'; humid period ends 5.5 cal ka BP off Cap Blanc, Mauritania"},
+    {"in": "blurb", "text": "Debate: Chad gradual drying", "verdict": "supported", "source": "kropelin-2008", "evidence": "Abstract: 'gradual rather than abrupt termination of the African Humid Period'"},
+    {"in": "blurb", "text": "Debate: end came progressively later further south", "verdict": "supported", "source": "shanahan-2015", "evidence": "Abstract: termination 'spatially variable, moving towards progressively lower latitudes'"}
+   ]
+  },
+  "megaliths": {
+   "hash": "83633ca63768",
+   "date": "2026-12-15",
+   "claims": [
+    {"in": "blurb", "text": "Megalithic tombs began in northwest France in the second half of the fifth millennium BCE", "verdict": "supported", "source": "schulz-paulsson-2019", "evidence": "Significance: concept spread 'over sea routes emanating from northwest France'; abstract: second half of fifth millennium"},
+    {"in": "blurb", "text": "Spread by sea along Atlantic and Mediterranean coasts within a few centuries", "verdict": "supported", "source": "schulz-paulsson-2019", "evidence": "Abstract: emerged 'within a brief time interval of 200 y to 300 y'; 'spread of megaliths along the sea route'"},
+    {"in": "blurb", "text": "The tradition lasted two thousand years", "verdict": "supported", "source": "schulz-paulsson-2019", "evidence": "Significance: megalithic building in coastal Europe '(4500–2500 calibrated years BC)'"},
+    {"in": "blurb", "text": "Stonehenge ditch and bank about 3000 BCE, stones about 2500 BCE", "verdict": "supported", "source": "english-heritage-stonehenge", "evidence": "History: 'circular ditch with an inner and outer bank, built about 3000 BC'; stone circle 'about 2500 BC'"},
+    {"in": "blurb", "text": "Debate: older view of separate regional origins", "verdict": "supported", "source": "schulz-paulsson-2019", "evidence": "Abstract: since the 1970s 'an alternative hypothesis arose of regional independent developments'"}
+   ]
+  },
+  "horse-and-wheel": {
+   "hash": "b5e8a6abd4df",
+   "date": "2026-12-15",
+   "claims": [
+    {"in": "blurb", "text": "Around 3500 BCE Botai horses bridled and milked", "verdict": "supported", "source": "outram-2009", "evidence": "Abstract: Botai 'about 3500 B.C.E.'; 'some Botai horses were bridled'; 'processing of mare's milk' in ceramics"},
+    {"in": "blurb", "text": "Today's domestic horses descend from a later Volga-Don population", "verdict": "supported", "source": "librado-2021", "evidence": "Abstract: modern breeds do not descend from Botai; homeland 'especially the lower Volga-Don region'"},
+    {"in": "blurb", "text": "Wheeled vehicles appear in central Europe and Mesopotamia at about the same time", "verdict": "supported", "source": "bakker-1999", "evidence": "Abstract: appearance 'was contemporary in Europe and the Near East'; finds from Poland, Germany, Iraq"},
+    {"in": "blurb", "text": "Date note: Funnel Beaker and Late Uruk", "verdict": "supported", "source": "bakker-1999", "evidence": "Abstract: earliest wheeled vehicles date to the Funnel Beaker (TRB) culture and the Late Uruk period"},
+    {"in": "blurb", "text": "Debate: Botai horses ancestors of Przewalski's horses; early domestication still argued", "verdict": "supported", "source": "gaunitz-2018", "evidence": "Abstract: Przewalski's horses 'feral descendants of horses herded at Botai'; domestication 'remains controversial'"}
+   ]
+  }
+ }
+}

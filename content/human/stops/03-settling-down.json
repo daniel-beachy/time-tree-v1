@@ -1,6 +1,7 @@
 [
  {
   "id": "goebekli-tepe",
+  "checked": "2026-12-15",
   "kind": "event",
   "title": "Göbekli Tepe: monuments before farming",
   "year": -9600,
@@ -59,6 +60,7 @@
  },
  {
   "id": "fertile-crescent",
+  "checked": "2026-12-15",
   "kind": "map",
   "title": "The first farmers of southwest Asia",
   "year": -9500,
@@ -124,6 +126,7 @@
  },
  {
   "id": "farming-worldwide",
+  "checked": "2026-12-15",
   "kind": "map",
   "title": "Farming begins again and again",
   "year": -9500,
@@ -143,10 +146,11 @@
    "food",
    "environment"
   ],
-  "blurb": "Farming was not invented once and then spread. It began separately in at least eleven regions, with different plants and animals: wheat and goats in southwest Asia, millet and rice in China, taro and bananas in New Guinea, squash, maize and manioc in the Americas, sorghum in Africa. The dates differ by thousands of years, and the earliest farmers in each place had no contact with the others.",
+  "blurb": "Farming was not invented once and then spread. It began separately in at least eleven regions, with different plants and animals: wheat and goats in southwest Asia, millet and rice in China, taro and bananas in New Guinea, squash, maize and manioc in the Americas, sorghum in Africa. The dates differ by thousands of years, and many of these regions were far apart and cut off from one another.",
   "confidence": "established",
   "sources": [
    "larson-2014",
+   "zeder-2008",
    "denham-2003",
    "smith-1997",
    "piperno-2009",
@@ -175,6 +179,7 @@
  },
  {
   "id": "jericho-catalhoyuk",
+  "checked": "2026-12-15",
   "kind": "event",
   "title": "Jericho and Çatalhöyük: the first big villages",
   "year": -8300,
@@ -192,11 +197,12 @@
    "settlement",
    "belief"
   ],
-  "blurb": "Farming let villages grow large. At Jericho, beside a spring in the Jordan valley, people built a stone wall and a tower 8.2 metres high between about 8300 and 7800 BCE. At Çatalhöyük in Turkey, from about 7100 BCE, several thousand people lived in mud-brick houses packed so tightly there were no streets. People walked across the roofs and climbed down into their homes.",
+  "blurb": "Farming let villages grow large. At Jericho, beside a spring in the Jordan valley, people built stone walls and a tower more than 8 metres high around 8300 BCE. At Çatalhöyük in Turkey, from about 7100 BCE, several thousand people lived in mud-brick houses packed so tightly there were no streets. People walked across the roofs and climbed down into their homes.",
   "confidence": "established",
-  "debate": "Kathleen Kenyon read Jericho's wall as a defence against attackers; Bar-Yosef argued it was built in stages against floods and mudflows.",
+  "debate": "Kathleen Kenyon read Jericho's wall as a defence against attackers; Bar-Yosef argued it was built against floods.",
   "sources": [
-   "bar-yosef-1986",
+   "wang-jericho-2023",
+   "unesco-jericho",
    "larsen-2019",
    "osu-catalhoyuk-2019",
    "hodder-2014",
@@ -242,6 +248,7 @@
  },
  {
   "id": "millet-and-rice",
+  "checked": "2026-12-15",
   "kind": "event",
   "title": "Millet, rice and the first wine in China",
   "year": -8300,
@@ -259,7 +266,7 @@
    "food",
    "technology"
   ],
-  "blurb": "In northern China, people at Cishan were storing broomcorn millet between about 8300 and 6700 BCE, East Asia's first dry-land crop. Further south, rice changed slowly: plants whose ripe grains stay on the stalk, a sign of domestication, were still increasing around 4900 to 4600 BCE. At Jiahu, residues in pottery show a fermented drink of rice, honey and fruit by about 7000 BCE.",
+  "blurb": "In northern China, people at Cishan were storing broomcorn millet between about 8300 and 6700 BCE, East Asia's first dry-land crop. Further south, rice changed slowly: plants whose ripe grains stay on the stalk, a sign of domestication, were still increasing around 4900 to 4600 BCE. At Jiahu, residues in pottery show a fermented drink of rice, honey and fruit in the seventh millennium BCE.",
   "confidence": "established",
   "sources": [
    "lu-2009",
@@ -305,6 +312,7 @@
  },
  {
   "id": "squash-and-maize",
+  "checked": "2026-12-15",
   "kind": "event",
   "title": "Squash, maize and manioc in the Americas",
   "year": -8300,
@@ -321,7 +329,7 @@
   "themes": [
    "food"
   ],
-  "blurb": "Farming in the Americas began with squash. Seeds from Guilá Naquitz cave in Oaxaca, Mexico, show domesticated squash between 10,000 and 8,000 years ago. Maize was growing in Mexico's Central Balsas valley by about 6700 BCE. In South America, people in the Bolivian Amazon grew manioc and squash more than 10,000 years ago, and early gardens in northern Peru held squash, peanuts and cotton.",
+  "blurb": "Squash was one of the first crops in the Americas. Seeds from Guilá Naquitz cave in Oaxaca, Mexico, show domesticated squash between 10,000 and 8,000 years ago. Maize was growing in Mexico's Central Balsas valley by about 6700 BCE. In South America, people in the Bolivian Amazon grew manioc and squash more than 10,000 years ago, and early gardens in northern Peru held squash, peanuts and cotton.",
   "confidence": "established",
   "sources": [
    "smith-1997",
@@ -356,6 +364,7 @@
  },
  {
   "id": "cost-of-farming",
+  "checked": "2026-12-15",
   "kind": "event",
   "title": "What farming cost",
   "year": -8000,
@@ -410,12 +419,13 @@
  },
  {
   "id": "mehrgarh",
+  "checked": "2026-12-15",
   "kind": "event",
-  "title": "Mehrgarh: barley, zebu and the first dentists",
+  "title": "Mehrgarh: barley, zebu and early dentists",
   "year": -7000,
   "yearEnd": -5500,
   "precision": "range",
-  "dateNote": "Gangal and colleagues date the earliest farming levels as early as 8500 BCE; the drilled teeth are 9,000 to 7,500 years old.",
+  "dateNote": "Gangal and colleagues give the site a date as early as 8500 BCE; the drilled teeth are 9,000 to 7,500 years old.",
   "place": {
    "name": "Mehrgarh, Pakistan",
    "lat": 29.39,
@@ -428,7 +438,7 @@
    "food",
    "health"
   ],
-  "blurb": "At Mehrgarh, at the foot of the hills of Baluchistan in Pakistan, villagers grew mostly barley with some wheat and kept zebu, the humped cattle of South Asia. Barley and zebu were probably domesticated locally; the wheat came from southwest Asia. Nine adults buried here had molars drilled while they were alive, between 9,000 and 7,500 years ago, the oldest known dentistry.",
+  "blurb": "At Mehrgarh, in Baluchistan in Pakistan, villagers grew mostly barley with some wheat and kept zebu cattle. Barley and zebu were probably domesticated locally; the wheat came from southwest Asia. Nine adults buried here had molars drilled while they were alive, between 9,000 and 7,500 years ago, an early tradition of dentistry.",
   "confidence": "established",
   "sources": [
    "gangal-2014",
@@ -464,6 +474,7 @@
  },
  {
   "id": "farmers-into-europe",
+  "checked": "2026-12-15",
   "kind": "map",
   "title": "Farmers move into Europe, and start milking",
   "year": -7000,
@@ -522,6 +533,7 @@
  },
  {
   "id": "doggerland-drowns",
+  "checked": "2026-12-15",
   "kind": "event",
   "title": "The sea drowns Doggerland",
   "year": -6150,
@@ -641,6 +653,7 @@
  },
  {
   "id": "green-sahara-ends",
+  "checked": "2026-12-15",
   "kind": "map",
   "title": "The green Sahara dries out",
   "year": -5000,
@@ -653,7 +666,7 @@
    "environment",
    "food"
   ],
-  "blurb": "For thousands of years after the ice age the Sahara was wetter, with grassland and lakes where there is desert today. Herders kept cattle there, and fats in their pottery show they were milking them in the fifth millennium BCE. As the summer monsoon weakened, the land dried. Lake sediments in Chad show trees, then grass, disappearing, and today's desert in place by about 700 BCE.",
+  "blurb": "For thousands of years after the ice age the Sahara was wetter, with grassland and lakes where there is desert today. Herders kept cattle there, and fats in their pottery show they were milking them in the fifth millennium BCE. As the summer monsoon weakened, the land dried. Lake sediments in Chad show trees, then grass, disappearing, and today's desert in place by about 750 BCE.",
   "confidence": "debated",
   "debate": "A dust record off West Africa suggests the wet period ended abruptly about 3500 BCE; lake sediments in Chad show a gradual drying, and a later synthesis finds the end came progressively later further south.",
   "sources": [
@@ -697,6 +710,7 @@
  },
  {
   "id": "megaliths",
+  "checked": "2026-12-15",
   "kind": "event",
   "title": "Tombs of giant stones",
   "year": -4500,
@@ -760,11 +774,12 @@
  },
  {
   "id": "horse-and-wheel",
+  "checked": "2026-12-15",
   "kind": "event",
   "title": "The horse and the wheel",
   "year": -3500,
   "precision": "circa",
-  "dateNote": "The earliest wheeled vehicles are dated to the later fourth millennium BCE in both Europe and Mesopotamia.",
+  "dateNote": "The earliest wheeled vehicles belong to the Funnel Beaker culture in Europe and the Late Uruk period in Mesopotamia, which were contemporary.",
   "place": {
    "name": "Botai, Kazakhstan",
    "lat": 53.3,
@@ -778,7 +793,7 @@
    "technology",
    "movement"
   ],
-  "blurb": "Around 3500 BCE, people of the Botai culture in Kazakhstan kept horses: wear from bridles and traces of mare's milk in pots show some were harnessed and milked. Yet ancient DNA shows today's domestic horses descend from a later population near the Volga and Don rivers. Wheeled wagons appear in central Europe and Mesopotamia at about the same time as Botai.",
+  "blurb": "Around 3500 BCE, people of the Botai culture in Kazakhstan kept horses: wear from bridles and traces of mare's milk in pots show some were harnessed and milked. Yet ancient DNA shows today's domestic horses descend from a later population near the Volga and Don rivers. Wheeled vehicles appear in central Europe and Mesopotamia at about the same time as each other.",
   "confidence": "debated",
   "debate": "Botai's horses turn out to be ancestors of Przewalski's horses, not of modern domestic breeds, so where and when horses were first tamed for riding is still argued over.",
   "sources": [

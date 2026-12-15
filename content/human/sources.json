@@ -2322,5 +2322,19 @@
   "citation": "The Roman Empire (27 B.C.–393 A.D.). Heilbrunn Timeline of Art History, The Metropolitan Museum of Art.",
   "url": "https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d",
   "accessed": "2026-12-07"
+ },
+ {
+  "id": "wang-jericho-2023",
+  "type": "paper",
+  "citation": "Wang X. et al. (2023). Isotopic and proteomic evidence for communal stability at Pre-Pottery Neolithic Jericho in the Southern Levant. Scientific Reports 13, 16360.",
+  "url": "https://doi.org/10.1038/s41598-023-43549-1",
+  "accessed": "2026-12-14"
+ },
+ {
+  "id": "unesco-jericho",
+  "type": "reference",
+  "citation": "UNESCO World Heritage Centre. Ancient Jericho/Tell es-Sultan.",
+  "url": "https://whc.unesco.org/en/list/1687",
+  "accessed": "2026-12-14"
  }
 ]
