@@ -74,3 +74,18 @@ Nobody can answer questions during these runs. Everything needed is in the repo.
 **Limits:** no map tiles or services. No new projection. **Skip the share-alike literacy chart.** Keep the ochre look.
 
 **Size:** 7%.
+
+---
+
+# Deep Roots: bugs found by a code check (Dec 22)
+
+All in the Tree of Life part, found by reading the code and running a scratch copy of the built site with its own public data. Nothing is fixed yet. **Do these just before D12**, so its look through the site covers them; they go live with D13. Each fix gets a check that fails before it and passes after. The Human Story's build checks, dates and charts were read too, with no bug found.
+
+| Id | Item | Done when | Size |
+|---|---|---|---|
+| B1 | **At least nine species show a photo and Wikipedia page of something else.** When `scripts/build-data.mjs` finds no exact name in the first five iNaturalist results, it takes the first one, whatever it is. The common crane shows pear blossom and the ocean sunfish a sweetgum tree; the Eurasian lynx gets lynx spiders, the magpie woodpeckers, the green iguana all lizards, the fire salamander all amphibians, the American bison the whole cattle family, the eagle-owl its whole genus, and the Banna caecilian another species. *Thermus aquaticus* also points to a different species. Reproduced: all 425 species with an iNaturalist id were compared with the entry it points to, and the crane and sunfish were opened on the site. Ten more names differ, mostly because iNaturalist uses a newer or older one; look at each. Asking for more results with `rank=species` finds the crane and the sunfish; the bison is filed as `Bos bison` | The build never takes a result whose name doesn't match, except through a short list of known other names; it prints any species left without a photo; the ten above show the right species or no photo | 0.5 |
+| B2 | **On Relate, picking the second species first gives an error and loses the pick.** The page writes `_` for the empty first box (`#/relate/_/6645`), then `resolveSpecies` looks up "_" online as if it were a species. That fails, so neither box is filled. Reproduced: pick the octopus in the right-hand box on an empty Relate page | `_` counts as empty; the octopus stays in its box while you pick the other one | 0.1 |
+| B3 | **"Clear" on Build a Tree brings back the dinosaurs.** An empty list leaves no `ids` in the address, and the page reads that as "show the first preset". Removing the last species does the same. Reproduced: choose Primates, press Clear, and the seven species of the dinosaur preset appear | Clear leaves an empty tree with "Add at least two species"; a first visit still opens the preset | 0.1 |
+| B4 | **Splits with no published range say "95% range 0k ya–0k ya".** The quiz answer to "When did they split?" and the pop-up on a fork (`DatedTree.tsx`) print the range without checking there is one; Relate and Explore do check. It affects 7 forks, which cover 1,367 of the 30,628 pairs the quiz can pick from (morel and black truffle, for example). Reproduced on both pages | Where there's no range, the quiz and the pop-up leave it out | 0.1 |
+
+**Size:** 0.8%.
