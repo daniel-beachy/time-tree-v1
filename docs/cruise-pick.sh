@@ -13,7 +13,8 @@ for r in time-tree-v1 nfl-hub gospels-explorer-v1 finance-hub travel-hub daniel-
   [ -z "$d" ] && { echo "MISSING: $r"; continue; }
   b=main; [ "$r" = time-tree-v1 ] && b=human-story
   git -C "$d" fetch -q origin "+refs/heads/$b:refs/remotes/origin/$b" || { echo "FETCH FAILED: $r"; continue; }
-  last=$(git -C "$d" show "origin/$b:docs/cruise-log.md" | grep -E '^[-* ]*20[0-9]{2}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}' | tail -1 | sed 's/^[-* ]*//')
+  # Only event lines count: dated notes under "For the owner" must not hide a lock.
+  last=$(git -C "$d" show "origin/$b:docs/cruise-log.md" | sed 's/^[-* ]*//' | grep -iE '^20[0-9]{2}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}[^|]*\| *(lock|done|blocked|start|end) *(\||$)' | sort -s -k1,2 | tail -1)
   age=$(( (now - $(epoch "${last:0:16}")) / 60 ))
   if echo "$last" | grep -qiE '\| *lock *(\||$)' && [ "$age" -lt 180 ] && [ "$age" -gt -30 ]; then
     active=$((active+1)); echo "BUSY: $r | $last"
