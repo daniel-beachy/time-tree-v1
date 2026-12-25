@@ -89,3 +89,14 @@ All in the Tree of Life part, found by reading the code and running a scratch co
 | B4 | **Splits with no published range say "95% range 0k ya–0k ya".** The quiz answer to "When did they split?" and the pop-up on a fork (`DatedTree.tsx`) print the range without checking there is one; Relate and Explore do check. It affects 7 forks, which cover 1,367 of the 30,628 pairs the quiz can pick from (morel and black truffle, for example). Reproduced on both pages | Where there's no range, the quiz and the pop-up leave it out | 0.1 |
 
 **Size:** 0.8%.
+
+## Extra round: another bug hunt
+
+**Only when nothing else is left.** Take Z1 or Z2 only if every other item in this file is `done` or `blocked`, and the other projects in the picker's list have no ordinary item left either (look at their queues and logs). Until then, leave this section alone.
+
+| Id | Item | Done when | Size |
+|---|---|---|---|
+| Z1 | **Hunt.** Look for real bugs with fresh eyes, first in what changed since Dec 26 and then in the parts no earlier list covers. Use the app the way a visitor would (odd input, empty data, slow or failed loading, back button, keyboard only, 375 px, dark mode), and read the code behind anything that shows a number or a claim. Have a separate subagent try to disprove each find. Keep only what you can reproduce. Write them in `docs/bugs-found.md`, worst first: what happens, how to see it, where in the code | Every bug listed was reproduced, and the steps are written down; or the log says what was checked and that nothing was found | 1 |
+| Z2 | **Fix.** After Z1, by a run that didn't write the list. Reproduce each bug first and drop the ones that don't hold up. Then fix the rest, worst first, each with a test that failed before the fix. Mark each one fixed, dropped or left in the file, with the reason | Checks pass; nothing on the list is unmarked; screens that changed were looked at again; live if this repo publishes | 1.5 |
+
+**Don't** restyle, rename or rewrite working code, or add features. If a find could let someone get at data they shouldn't, fix it and describe it only as "input handling fixed": this repo is public.

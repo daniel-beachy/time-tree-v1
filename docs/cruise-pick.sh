@@ -7,7 +7,7 @@ end=1798909200     # 2027-01-02 17:00 UTC
 if [ "$now" -lt "$start" ] || [ "$now" -ge "$end" ]; then echo "STOP: outside the work week"; exit 0; fi
 epoch() { date -u -d "$1" +%s 2>/dev/null || date -u -j -f '%Y-%m-%d %H:%M' "$1" +%s 2>/dev/null || echo 0; }
 active=0; free=""
-for r in time-tree-v1 nfl-hub gospels-explorer-v1 finance-hub travel-hub daniel-beachy.github.io claude-hub fly-brain-sim genome-hub; do
+for r in time-tree-v1 nfl-hub gospels-explorer-v1 finance-hub travel-hub daniel-beachy.github.io claude-hub fly-brain-sim genome-hub game-pass-companion-v1; do
   d=""
   for c in "${ROOT:-.}/$r" "./$r" "../$r" "/home/user/$r" "/workspace/$r"; do [ -d "$c/.git" ] && { d=$c; break; }; done
   [ -z "$d" ] && { echo "MISSING: $r"; continue; }
