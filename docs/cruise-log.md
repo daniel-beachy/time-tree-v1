@@ -22,6 +22,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 20:16 UTC | done | D6b | Last six stops of chapter 6 checked with records, chapter 6 complete; about fifteen wordings corrected, three sources added; swahili-and-great-zimbabwe and maya-and-cahokia re-opened and both pass. Burger 2021 and Kennett 2012 read as abstracts only, Kulke 2009 as a summary. Subagents: one second reader (Opus)
 2026-12-26 21:06 UTC | lock | D7a
 2026-12-26 21:14 UTC | done | D7a | First six stops of chapter 2 checked with records; one wrong date and one wrong date range fixed, two stops updated for finds of 2025 and 2026, about ten overstatements softened, six sources added; six papers read as abstracts only. D7b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
+2026-12-26 22:06 UTC | lock | D7b
 
 ## For the owner
 
