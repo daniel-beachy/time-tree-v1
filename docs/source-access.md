@@ -67,7 +67,7 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 
 | Source | Opens | Where |
 |---|---|---|
-| `bergstrom-2021` | abstract | PubMed |
+| `bergstrom-2021` | full | https://si.biostat.washington.edu/sites/default/files/modules/Bergstr%C3%B6m%20et%20al%202021%20Origins%20of%20modern%20human%20ancestry.pdf |
 | `sumer-2024` | full | PMC11839475 (E-utilities XML) |
 | `higham-2014` | abstract | PubMed |
 | `chen-2019` | abstract | PubMed |
@@ -88,6 +88,12 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `arranz-otaegui-2018` | full | PMC6077754 (E-utilities XML) |
 | `rasmussen-2006` | full | https://epic.awi.de/id/eprint/12532/1/Ras2005a.pdf |
 | `walker-2009` | abstract | OpenAlex |
+| `oktaviana-2026` | full | PMC12916292 (E-utilities XML) |
+| `fu-harbin-2025` | abstract | PubMed |
+| `tuebingen-flutes-2009` | full | its own page |
+| `usgs-sea-level-2000` | full | its own page |
+| `nps-beringia` | full | its own page |
+| `natgeo-doggerland` | full | its own page |
 
 ## Chapter 3
 
