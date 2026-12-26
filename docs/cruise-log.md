@@ -12,6 +12,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 17:26 UTC | done | D3 | All five flagged stops checked on sources that open, chapter 7 complete; a second reader found eleven overstatements, all fixed. The last small rewording was not looked at on screen
 2026-12-26 17:26 UTC | lock | D4
 2026-12-26 17:34 UTC | done | D4 | Four deep dives written with 34 new sources, blurbs of two stops corrected, none marked checked; key figures spot-checked, the full check is left to D5, D8 and D9. The first D5 run should be one that didn't write D4
+2026-12-26 18:06 UTC | lock | D5a
 
 ## For the owner
 
