@@ -53,6 +53,12 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `lane-2013` | maybe | PMC3657767 (web page; showed a check page) |
 | `petraglia-2007` | abstract | PubMed |
 | `smith-2018` | abstract | PubMed |
+| `marin-monfort-2026` | full | https://doi.org/10.1371/journal.pone.0347480 |
+| `macdonald-2021` | full | https://doi.org/10.1073/pnas.2101108118 |
+| `zohar-2022` | abstract | https://doi.org/10.1038/s41559-022-01910-z |
+| `tuebingen-klasies-2019` | full | https://uni-tuebingen.de/en/university/news-and-publications/news/oldest-evidence-for-cooking-starchy-plants/ |
+| `natgeo-barnham-2025` | full | https://www.nationalgeographic.com/science/article/oldest-fire-making-neanderthals-ancient-humans |
+| `sciam-barnham-2025` | full | https://www.scientificamerican.com/article/ancient-humans-were-making-fire-350-000-years-earlier-than-scientists/ |
 
 ## Chapter 2
 
@@ -157,6 +163,24 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `skoglund-2016` | full | PMC5515717 (E-utilities XML) |
 | `powell-2022` | full | PMC9710885 (E-utilities XML) |
 | `liu-2020` | full | https://www.cambridge.org/core/services/aop-cambridge-core/content/view/38A7B64D6D538A3A7B96F912BBEE9592/S0033822220000909a.pdf/div-class-title-radiocarbon-dating-of-oracle-bones-of-late-shang-period-in-ancient-china-div.pdf |
+| `green-2022-indus` | full | https://doi.org/10.3389/fpos.2022.823071 |
+| `green-2021-indus` | abstract | https://doi.org/10.1007/s10814-020-09147-9 |
+| `green-petrie-2018` | full | https://doi.org/10.1080/00934690.2018.1464332 |
+| `robbins-schug-2013` | full | https://doi.org/10.1371/journal.pone.0084814 |
+| `valentine-2015` | full | https://doi.org/10.1371/journal.pone.0123103 |
+| `shinde-2019` | abstract | https://doi.org/10.1016/j.cell.2019.08.048 |
+| `rao-2010` | full | https://doi.org/10.1162/coli_c_00030 |
+| `kathayat-2017` | full | https://doi.org/10.1126/sciadv.1701296 |
+| `niederman-2021` | full | https://doi.org/10.1038/s41598-021-02496-5 |
+| `manning-2023` | full | https://doi.org/10.1038/s41586-022-05693-y |
+| `middleton-2024` | full | https://doi.org/10.15184/aqy.2023.187 |
+| `archaeology-ugarit-2021` | full | https://archaeology.org/issues/july-august-2021/features/ugarit-bronze-age-archive/ |
+| `archaeology-jaffa-2017` | full | https://archaeology.org/issues/july-august-2017/features/jaffa-egypt-canaan-colony/ |
+| `feldman-2019` | full | https://doi.org/10.1126/sciadv.aax0061 |
+| `kaniewski-2011` | full | https://doi.org/10.1371/journal.pone.0020232 |
+| `hinzen-2018` | abstract | https://doi.org/10.1785/0120170348 |
+| `millek-2023` | full | publisher's sample only |
+| `ebsco-bronze-age-collapse` | full | https://www.ebsco.com/research-starters/anthropology/late-bronze-age-collapse |
 
 ## Chapter 5
 
@@ -336,6 +360,16 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `owid-literacy` | full | https://ourworldindata.org/literacy |
 | `state-haitian-revolution` | full | https://history.state.gov/milestones/1784-1800/haitian-rev |
 | `nhm-darwin` | full | https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html |
+| `paine-2025` | full | https://doi.org/10.1017/S0003055424000054 |
+| `berlin-act-1885` | full | https://loveman.sdsu.edu/docs/1885GeneralActBerlinConference.pdf |
+| `ebsco-adowa` | full | https://www.ebsco.com/research-starters/military-history-and-science/battle-adowa |
+| `ebsco-samory-toure` | full | https://www.ebsco.com/research-starters/history/samory-toure |
+| `zimmerer-2014` | full | https://www.bpb.de/shop/zeitschriften/apuz/186874/widerstand-und-genozid-der-krieg-des-deutschen-reiches-gegen-die-herero-1904-1908/?p=all |
+| `roes-2010` | full | https://doi.org/10.1080/02582473.2010.519937 |
+| `gaddy-gargiulo-2025` | full | https://doi.org/10.4054/DemRes.2025.52.23 |
+| `ghdi-herero` | full | https://germanhistorydocs.org/wilhelmine-germany-and-the-first-world-war-1890-1918/herero-tribesmen-captured-during-the-herero-war-in-german-southwest-africa-1904 |
+| `bomholt-nielsen-2017` | full | https://doi.org/10.1080/03057070.2017.1286843 |
+| `michalopoulos-papaioannou-2016` | abstract | https://doi.org/10.1257/aer.20131311 |
 
 ## Chapter 9
 

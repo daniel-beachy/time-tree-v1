@@ -183,12 +183,22 @@
    "settlement",
    "exchange"
   ],
-  "blurb": "From about 2600 BCE, cities rose along the Indus and neighbouring rivers in what is now Pakistan and northwest India. Mohenjo-daro and Harappa were laid out in an orderly plan, with baked-brick houses, wells, bathing rooms and covered drains. Their people traded by sea with Mesopotamia and used a script nobody has deciphered. After about 1900 BCE the cities emptied, probably as the monsoon weakened.",
+  "blurb": "From about 2600 BCE, cities rose along the Indus and neighbouring rivers in what is now Pakistan and northwest India. Mohenjo-daro and Harappa were laid out in an orderly plan, with baked-brick houses, wells, bathing rooms and street drains. Their people traded with Mesopotamia and used a script nobody has deciphered. After about 1900 BCE the cities emptied, probably as the monsoon weakened.",
   "confidence": "established",
   "sources": [
    "giosan-2012",
-   "unesco-mohenjo-daro"
+   "unesco-mohenjo-daro",
+   "green-2022-indus",
+   "green-2021-indus",
+   "green-petrie-2018",
+   "robbins-schug-2013",
+   "valentine-2015",
+   "shinde-2019",
+   "rao-2010",
+   "kathayat-2017",
+   "niederman-2021"
   ],
+  "deep": true,
   "links": [
    {
     "label": "Indus Valley Civilisation",
@@ -707,13 +717,22 @@
    "exchange",
    "environment"
   ],
-  "blurb": "Within about fifty years of 1200 BCE, the connected world of the eastern Mediterranean came apart. The Hittite empire vanished, the Mycenaean palaces burned, the trading city of Ugarit was destroyed and never rebuilt, and Egypt lost its lands abroad. Historians point to drought, earthquakes, migration and war, and to how much these states had come to depend on one another.",
+  "blurb": "Within about fifty years of 1200 BCE, the connected world of the eastern Mediterranean came apart. The Hittite empire vanished, the Mycenaean palaces were destroyed, the trading city of Ugarit was destroyed and abandoned, and Egypt began to lose its lands abroad. Historians point to drought, earthquakes, migration and war, and to how much these states had come to depend on one another.",
   "confidence": "debated",
   "sources": [
    "knapp-2016",
    "kaniewski-2013",
-   "pulak-1998"
+   "manning-2023",
+   "middleton-2024",
+   "archaeology-ugarit-2021",
+   "archaeology-jaffa-2017",
+   "feldman-2019",
+   "kaniewski-2011",
+   "hinzen-2018",
+   "millek-2023",
+   "ebsco-bronze-age-collapse"
   ],
+  "deep": true,
   "links": [
    {
     "label": "Late Bronze Age collapse",
@@ -721,7 +740,7 @@
    }
   ],
   "major": true,
-  "debate": "No single cause is agreed. Knapp and Manning argue for many local crises over decades; others give more weight to a long drought.",
+  "debate": "No single cause is agreed. Knapp and Manning find no overarching explanation for changes that came at different times; others give more weight to a long drought.",
   "map": {
    "year": -1200,
    "view": {
