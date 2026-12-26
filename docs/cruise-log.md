@@ -7,8 +7,13 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 17:06 UTC | lock | D1
 2026-12-26 17:12 UTC | done | D1 | Host table below and per-source routes in `docs/source-access.md`: 192 of 319 cited sources open in full, 79 as an abstract, 18 on and off, 30 not at all; chapter order unchanged
 2026-12-26 17:12 UTC | lock | D2
+2026-12-26 17:17 UTC | done | D2 | Three stops reworded on sources that open, chapters 3 and 5 complete, 8 unused sources removed, chapter 5 audit passed on 2 stops; Met and Macquarie pages behind unchanged claims not re-read
 
 ## For the owner
+
+- 2026-12-26, D1: merged `claude/wip-` branches can't be deleted from here (the git server answers 403), so they pile up. An item logged `done` is finished even if its branch still exists. They can be deleted on GitHub's branches page.
+- 2026-12-26, D2: "remove sources no stop cites" was read as "sources nothing uses". Eight went; eight that map layers, the city data or the generation length rest on stayed, because the method page will need to credit them. To reverse it, delete them from `content/human/sources.json`.
+- 2026-12-26, D2: the Teotihuacan deep dive got one new sentence about a 2025 study that dates the fires earlier. To reverse it, cut the sentence and check the stop again.
 
 ## D1: which sources open from here (2026-12-26)
 
