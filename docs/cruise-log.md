@@ -23,6 +23,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 21:06 UTC | lock | D7a
 2026-12-26 21:14 UTC | done | D7a | First six stops of chapter 2 checked with records; one wrong date and one wrong date range fixed, two stops updated for finds of 2025 and 2026, about ten overstatements softened, six sources added; six papers read as abstracts only. D7b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 2026-12-26 22:06 UTC | lock | D7b
+2026-12-26 22:15 UTC | done | D7b | Last five stops of chapter 2 checked with records, chapter 2 complete; Monte Verde's date is now shown as disputed (2026 paper and replies), dogs updated for finds of 2026, the route into the Americas left open, nine sources added; giant-animals-vanish and meeting-the-relatives re-opened and both pass; five papers read as abstracts only. Subagents: one second reader (Opus)
 
 ## For the owner
 
@@ -46,6 +47,10 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-26, D7a: `first-pictures` and `reaching-sahul` now mention the hand stencil on Muna (Nature, 2026), and `meeting-the-relatives` the Harbin skull (Cell, 2025), because the older sources had been overtaken. To reverse it, cut those sentences and check the stops again.
 - 2026-12-26, for D12: cards of debated stops never show their date note (`src/human/Chapter.tsx`, lines 167 and 168): it appears only if there is no "What's in question". Either show both or move what matters into the question.
 - 2026-12-26, for H3: in chapter 2, "Doggerland" sits on top of "Ice" on `ice-age-peak`, most of all at 375 px, and the "60,000–50,000 years ago" route label crosses its own line on `first-pictures`.
+- 2026-12-26, D7b: `into-the-americas` no longer uses Monte Verde as proof of an early arrival, because a 2026 paper in Science puts the site at 8,200 to 4,200 years old. The excavators reject that, so both sides are given, and the map label now says "perhaps". If the dispute is settled, edit the stop, its deep dive and `content/human/map/dispersal.geojson`, then check the stop again.
+- 2026-12-26, D7b: the introduction to chapter 2 now ends "By the end, the Neanderthals were gone", because no listed source says ours was the only human species left. To reverse it, cite one that does and edit `content/human/chapters.json`.
+- 2026-12-26, for H5: the map of `natufians` has no marker or label, so nothing shows where the stop is; adding Shubayqa 1 in northeastern Jordan would fix it.
+- 2026-12-26, for H3: on `first-pottery` the marker sits on top of the "Xianrendong" label at every width.
 
 ## D1: which sources open from here (2026-12-26)
 
