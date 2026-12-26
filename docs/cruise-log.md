@@ -7,3 +7,51 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 17:06 UTC | lock | D1
 
 ## For the owner
+
+## D1: which sources open from here (2026-12-26)
+
+"Script" is a plain request, "Chromium" is headless Chromium. Per-source routes: `docs/source-access.md`. Link check: 534 links, 506 fine, 27 blocked, 1 error, no dead links and no DOI that doesn't match its citation.
+
+| Host (sources) | Script | Chromium | Best alternative |
+|---|---|---|---|
+| nature.com and link.springer.com (47) | no (503) | no (503) | PMC through E-utilities, then the PubMed abstract |
+| science.org (31) | no, bot check | no, bot check | same |
+| pnas.org (26) | no, bot check | no, bot check | same |
+| sciencedirect.com, cell.com (17) | no | no, error page or bot check | same; OpenAlex for an abstract PubMed lacks |
+| journals.uchicago.edu, including AJA and BASOR (6) | no, bot check | no, bot check | UCL Discovery for Winchell; OpenAlex abstract |
+| Wiley, AGU, Taylor & Francis, SAGE, MIT Press, Oxford, Royal Society, BMJ, AEA, Cureus | no, bot check | no, bot check | PMC, a university repository, OpenAlex abstract |
+| elifesciences.org (2) | no, challenge page | no, challenge page | PMC through E-utilities |
+| University of Alberta journal (1) | no, bot check | no, bot check | none found |
+| cambridge.org (13) | yes; the open papers as PDF | yes | |
+| PLOS, Frontiers, Emerging Infectious Diseases | yes | yes | |
+| mdpi.com (1) | yes | no | script |
+| muse.jhu.edu, bibliovault (Chicago books) | abstract page only | abstract page only | |
+| whc.unesco.org (13) | yes, all 13 | no, bot check | script |
+| metmuseum.org (16) | no, checkpoint | no, checkpoint | Asia for Educators, university pages |
+| britannica.com (8) | no | no, bot check | Stanford Encyclopedia, university pages |
+| ourworldindata.org (12), encyclopedia.ushmm.org (7), history.state.gov (6) | yes | yes | |
+| afe.easia.columbia.edu (9), mathshistory.st-andrews.ac.uk (5), plato.stanford.edu (3) | yes | yes | |
+| un.org (4), eurekalert.org (3), yadvashem.org, bristol.ac.uk | yes | no (403) | script |
+| ageofrevolution.org | empty page | yes | Chromium |
+| read.uolpress.co.uk | partly | yes | Chromium |
+| loc.gov (2), arts.st-andrews.ac.uk, artsci.usu.edu | on and off (server errors) | on and off | try again later |
+| exhibitions.pitts.emory.edu | no (503) | no (502) | another source for 1517 |
+| historians.org, mq.edu.au, japanpitt.pitt.edu | no | no | another source |
+| the other 42 hosts (archives, universities, museums) | yes | yes, except two PDFs that download | |
+| pmc.ncbi.nlm.nih.gov (79 papers) | on and off: a check page after a few pages | check page | `efetch.fcgi?db=pmc&id=<number>` gives the full text of 54 of the 79 and was not blocked |
+| PubMed (E-utilities), OpenAlex, Crossref | yes | not needed | |
+| europepmc.org web pages, jstor.org, worldhistory.org, britishmuseum.org | no | no | archive.org and penn.museum open |
+
+| Chapter | Sources | Full text | Maybe (PMC page) | Abstract only | Nothing |
+|---|---|---|---|---|---|
+| 1 | 42 | 15 | 3 | 23 | 1 |
+| 2 | 21 | 11 | 1 | 9 | 0 |
+| 3 | 45 | 19 | 7 | 16 | 3 |
+| 4 | 23 | 14 | 1 | 7 | 1 |
+| 5 | 51 | 28 | 0 | 6 | 17 |
+| 6 | 37 | 32 | 3 | 2 | 0 |
+| 7 | 41 | 19 | 0 | 14 | 8 |
+| 8 | 20 | 16 | 1 | 3 | 0 |
+| 9 | 48 | 44 | 2 | 2 | 0 |
+
+**Order of the chapters: unchanged.** Of the 21 hosts behind chapters 1 and 6, six don't open (29%, under the one-third line). Chapter 6 is nearly all readable. Chapter 1 leans on journals: 23 of its 42 sources open only as an abstract, so its claims may need cutting back to the abstracts.
