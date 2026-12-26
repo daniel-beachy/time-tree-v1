@@ -9,12 +9,15 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 17:12 UTC | lock | D2
 2026-12-26 17:17 UTC | done | D2 | Three stops reworded on sources that open, chapters 3 and 5 complete, 8 unused sources removed, chapter 5 audit passed on 2 stops; Met and Macquarie pages behind unchanged claims not re-read
 2026-12-26 17:17 UTC | lock | D3
+2026-12-26 17:26 UTC | done | D3 | All five flagged stops checked on sources that open, chapter 7 complete; a second reader found eleven overstatements, all fixed. The last small rewording was not looked at on screen
 
 ## For the owner
 
 - 2026-12-26, D1: merged `claude/wip-` branches can't be deleted from here (the git server answers 403), so they pile up. An item logged `done` is finished even if its branch still exists. They can be deleted on GitHub's branches page.
 - 2026-12-26, D2: "remove sources no stop cites" was read as "sources nothing uses". Eight went; eight that map layers, the city data or the generation length rest on stayed, because the method page will need to credit them. To reverse it, delete them from `content/human/sources.json`.
 - 2026-12-26, D2: the Teotihuacan deep dive got one new sentence about a 2025 study that dates the fires earlier. To reverse it, cut the sentence and check the stop again.
+- 2026-12-26, D3: `mansa-musa` cites a history newsletter (African History Extra) for the doubt about the size of the caravan, because no journal article on it opens from here. To reverse it, cut the two sentences on the numbers and check the stop again.
+- 2026-12-26, for D12: "What's in question" is only shown on stops marked debated or uncertain (`src/human/Chapter.tsx`, line 167), so the notes on nine stops marked established never appear. Either show them or decide they aren't needed.
 
 ## D1: which sources open from here (2026-12-26)
 
@@ -46,6 +49,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 | exhibitions.pitts.emory.edu | no (503) | no (502) | another source for 1517 |
 | historians.org, mq.edu.au, japanpitt.pitt.edu | no | no | another source |
 | the other 42 hosts (archives, universities, museums) | yes | yes, except two PDFs that download | |
+| dash.harvard.edu, eprints.whiterose.ac.uk, discovery.ucl.ac.uk, ebsco.com research starters | yes | not tried | good places to look for a paper the publisher blocks |
 | pmc.ncbi.nlm.nih.gov (79 papers) | on and off: a check page after a few pages | check page | `efetch.fcgi?db=pmc&id=<number>` gives the full text of 54 of the 79 and was not blocked |
 | PubMed (E-utilities), OpenAlex, Crossref | yes | not needed | |
 | europepmc.org web pages, jstor.org, worldhistory.org, britishmuseum.org | no | no | archive.org and penn.museum open |
