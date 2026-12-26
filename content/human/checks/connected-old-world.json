@@ -4,23 +4,559 @@
    "hash": "2bb7284a889a",
    "date": "2026-12-26",
    "claims": [
-    {"in": "blurb", "text": "From the 700s to the 1500s camel caravans carried West African gold across the Sahara", "verdict": "supported", "source": "northwestern-caravans", "evidence": "Opening paragraph: caravans crossed 'from the 8th to the 16th centuries' carrying gold"},
-    {"in": "blurb", "text": "In 1324 Mansa Musa, ruler of Mali, passed through Cairo on pilgrimage to Mecca", "verdict": "supported", "source": "bu-al-umari", "evidence": "Headnote: 'the visit to Cairo in 1324 by the King of Mali, Mansa Musa'"},
-    {"in": "blurb", "text": "Al-Umari wrote that he gave away and spent so much gold that its price in Egypt fell for years", "verdict": "supported", "source": "bu-al-umari", "evidence": "Final paragraphs: price low 'for about twelve years … by reason of the large amount of gold which they brought into Egypt and spent there'"},
-    {"in": "blurb", "text": "Timbuktu grew into a centre of Islamic learning", "verdict": "supported", "source": "northwestern-mansa-musa", "evidence": "Last paragraph: Timbuktu 'drew scholars from all over the Islamic world'"},
-    {"in": "deep", "text": "Sijilmasa stood at the northern edge of the desert; Tadmekka and Timbuktu at the southern edge, linked to the Niger; the gold was prized for purity and minted into coins", "verdict": "supported", "source": "northwestern-caravans", "evidence": "Second and third paragraphs give the three towns, the Niger link, purity and minting"},
-    {"in": "deep", "text": "Mali spread over lands that today lie in Mauritania, Senegal, Mali, Niger and beyond", "verdict": "supported", "source": "northwestern-mansa-musa", "evidence": "Fourth paragraph lists the modern countries the kingdom covered"},
-    {"in": "deep", "text": "He stayed in Cairo, where he met the sultan, al-Malik al-Nasir", "verdict": "supported", "source": "bu-al-umari", "evidence": "First paragraph of the account names the sultan and describes the audience. The draft said 'Mamluk sultans', which no listed source says; reworded."},
-    {"in": "deep", "text": "He brought back scholars and an Andalusian architect, who built Djinguereber", "verdict": "supported", "source": "northwestern-mansa-musa", "evidence": "Fifth paragraph: 'he brought back scholars and an Andalusian architect from Cairo to build a great mosque — Djinguereber'"},
-    {"in": "deep", "text": "Al-Umari was a 14th-century Arab historian who wrote at least a decade after the visit", "verdict": "supported", "source": "bu-al-umari", "evidence": "Headnote says he came to Cairo years later; his text says prices had stayed low 'about twelve years until this day'"},
-    {"in": "deep", "text": "Musa said he came for the pilgrimage and nothing else, sent unworked gold to the treasury, and gave gold to every emir and officeholder", "verdict": "supported", "source": "bu-al-umari", "evidence": "The emir's report in the first paragraph, and the 'flooded Cairo with his benefactions' paragraph"},
-    {"in": "deep", "text": "The mithqal was worth at least 25 dirhams before the visit and no more than 22 for about twelve years after", "verdict": "supported", "source": "bu-al-umari", "evidence": "Last paragraph gives 25 dirhams, 22 dirhams and twelve years"},
-    {"in": "deep", "text": "Finds from Tadmekka include glazed pottery, glass, beads and silk", "verdict": "supported", "source": "northwestern-caravans", "evidence": "Caption of finds from Essouk-Tadmekka: glazed ceramics, stone beads, 'a fragment of silk textile', vessel glass"},
-    {"in": "deep", "text": "Finds in Mali suggest Arabic was spreading south of the Sahara by the 900s", "verdict": "supported", "source": "northwestern-caravans", "evidence": "Section 'All that Glitters': Esmeralda Kale on Arabic 'making inroads' in the 10th century"},
-    {"in": "map", "text": "The map shows the Mali Empire's extent around 1300", "verdict": "supported", "source": "cliopatria-2025", "evidence": "The 1300 slice built from the dataset has one polity named 'Mali Empire'"},
-    {"in": "deep", "text": "One modern account gives 8,000 courtiers and 12,000 servants", "verdict": "supported", "source": "northwestern-mansa-musa", "evidence": "First paragraph: '8,000 courtiers, 12,000 servants and 100 camel loads of pure gold'"},
-    {"in": "deep", "text": "Another gives 60,000 porters and 500 slaves", "verdict": "supported", "source": "ebsco-mansa-musa", "evidence": "Full article: 'sixty thousand porters, preceded by five hundred slaves'"},
-    {"in": "deep", "text": "The earliest Egyptian accounts mention only companions; totals appear in later writers and grow", "verdict": "supported", "source": "samuel-mansa-musa", "evidence": "al-Nuwayri 'company', al-Dawadari 'companions'; first figure, 10,000, in the late 1340s, 'further exaggerated in later accounts'"}
+    {
+     "in": "blurb",
+     "text": "From the 700s to the 1500s camel caravans carried West African gold across the Sahara",
+     "verdict": "supported",
+     "source": "northwestern-caravans",
+     "evidence": "Opening paragraph: caravans crossed 'from the 8th to the 16th centuries' carrying gold"
+    },
+    {
+     "in": "blurb",
+     "text": "In 1324 Mansa Musa, ruler of Mali, passed through Cairo on pilgrimage to Mecca",
+     "verdict": "supported",
+     "source": "bu-al-umari",
+     "evidence": "Headnote: 'the visit to Cairo in 1324 by the King of Mali, Mansa Musa'"
+    },
+    {
+     "in": "blurb",
+     "text": "Al-Umari wrote that he gave away and spent so much gold that its price in Egypt fell for years",
+     "verdict": "supported",
+     "source": "bu-al-umari",
+     "evidence": "Final paragraphs: price low 'for about twelve years … by reason of the large amount of gold which they brought into Egypt and spent there'"
+    },
+    {
+     "in": "blurb",
+     "text": "Timbuktu grew into a centre of Islamic learning",
+     "verdict": "supported",
+     "source": "northwestern-mansa-musa",
+     "evidence": "Last paragraph: Timbuktu 'drew scholars from all over the Islamic world'"
+    },
+    {
+     "in": "deep",
+     "text": "Sijilmasa stood at the northern edge of the desert; Tadmekka and Timbuktu at the southern edge, linked to the Niger; the gold was prized for purity and minted into coins",
+     "verdict": "supported",
+     "source": "northwestern-caravans",
+     "evidence": "Second and third paragraphs give the three towns, the Niger link, purity and minting"
+    },
+    {
+     "in": "deep",
+     "text": "Mali spread over lands that today lie in Mauritania, Senegal, Mali, Niger and beyond",
+     "verdict": "supported",
+     "source": "northwestern-mansa-musa",
+     "evidence": "Fourth paragraph lists the modern countries the kingdom covered"
+    },
+    {
+     "in": "deep",
+     "text": "He stayed in Cairo, where he met the sultan, al-Malik al-Nasir",
+     "verdict": "supported",
+     "source": "bu-al-umari",
+     "evidence": "First paragraph of the account names the sultan and describes the audience. The draft said 'Mamluk sultans', which no listed source says; reworded."
+    },
+    {
+     "in": "deep",
+     "text": "He brought back scholars and an Andalusian architect, who built Djinguereber",
+     "verdict": "supported",
+     "source": "northwestern-mansa-musa",
+     "evidence": "Fifth paragraph: 'he brought back scholars and an Andalusian architect from Cairo to build a great mosque — Djinguereber'"
+    },
+    {
+     "in": "deep",
+     "text": "Al-Umari was a 14th-century Arab historian who wrote at least a decade after the visit",
+     "verdict": "supported",
+     "source": "bu-al-umari",
+     "evidence": "Headnote says he came to Cairo years later; his text says prices had stayed low 'about twelve years until this day'"
+    },
+    {
+     "in": "deep",
+     "text": "Musa said he came for the pilgrimage and nothing else, sent unworked gold to the treasury, and gave gold to every emir and officeholder",
+     "verdict": "supported",
+     "source": "bu-al-umari",
+     "evidence": "The emir's report in the first paragraph, and the 'flooded Cairo with his benefactions' paragraph"
+    },
+    {
+     "in": "deep",
+     "text": "The mithqal was worth at least 25 dirhams before the visit and no more than 22 for about twelve years after",
+     "verdict": "supported",
+     "source": "bu-al-umari",
+     "evidence": "Last paragraph gives 25 dirhams, 22 dirhams and twelve years"
+    },
+    {
+     "in": "deep",
+     "text": "Finds from Tadmekka include glazed pottery, glass, beads and silk",
+     "verdict": "supported",
+     "source": "northwestern-caravans",
+     "evidence": "Caption of finds from Essouk-Tadmekka: glazed ceramics, stone beads, 'a fragment of silk textile', vessel glass"
+    },
+    {
+     "in": "deep",
+     "text": "Finds in Mali suggest Arabic was spreading south of the Sahara by the 900s",
+     "verdict": "supported",
+     "source": "northwestern-caravans",
+     "evidence": "Section 'All that Glitters': Esmeralda Kale on Arabic 'making inroads' in the 10th century"
+    },
+    {
+     "in": "map",
+     "text": "The map shows the Mali Empire's extent around 1300",
+     "verdict": "supported",
+     "source": "cliopatria-2025",
+     "evidence": "The 1300 slice built from the dataset has one polity named 'Mali Empire'"
+    },
+    {
+     "in": "deep",
+     "text": "One modern account gives 8,000 courtiers and 12,000 servants",
+     "verdict": "supported",
+     "source": "northwestern-mansa-musa",
+     "evidence": "First paragraph: '8,000 courtiers, 12,000 servants and 100 camel loads of pure gold'"
+    },
+    {
+     "in": "deep",
+     "text": "Another gives 60,000 porters and 500 slaves",
+     "verdict": "supported",
+     "source": "ebsco-mansa-musa",
+     "evidence": "Full article: 'sixty thousand porters, preceded by five hundred slaves'"
+    },
+    {
+     "in": "deep",
+     "text": "The earliest Egyptian accounts mention only companions; totals appear in later writers and grow",
+     "verdict": "supported",
+     "source": "samuel-mansa-musa",
+     "evidence": "al-Nuwayri 'company', al-Dawadari 'companions'; first figure, 10,000, in the late 1340s, 'further exaggerated in later accounts'"
+    }
+   ]
+  },
+  "plague-of-justinian": {
+   "hash": "eec7d43db527",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "It broke out in 541, in the reign of Justinian",
+     "verdict": "supported",
+     "source": "mordechai-2019",
+     "evidence": "Laws section: 'reign of Justinian (527 to 565)'; 'the first outbreak of plague in 541'"
+    },
+    {
+     "in": "blurb",
+     "text": "Outbreaks returned for two centuries, until about 750",
+     "verdict": "supported",
+     "source": "keller-2019",
+     "evidence": "Significance: 'continued for around 200 y'; Abstract: 'until 750'"
+    },
+    {
+     "in": "blurb",
+     "text": "DNA from graves in Britain, France, Spain and Germany",
+     "verdict": "supported",
+     "source": "keller-2019",
+     "evidence": "Significance: 'eight genomes from Britain, France, Germany, and Spain'. The draft added Austria, but Table 1 gives its one site 0 of 3 samples positive"
+    },
+    {
+     "in": "blurb",
+     "text": "The cause was Yersinia pestis, the germ of the later Black Death",
+     "verdict": "supported",
+     "source": "keller-2019",
+     "evidence": "Abstract: pandemic 'caused by Yersinia pestis'; text on the Second Pandemic and the Black Death"
+    },
+    {
+     "in": "blurb",
+     "text": "Many estimates put deaths in the tens of millions; Mordechai and colleagues see no such collapse in coins, laws, papyri, pollen and graves",
+     "verdict": "supported",
+     "source": "mordechai-2019",
+     "evidence": "Abstract: 'tens of millions'; datasets listed; text: 'there was no 6th century population collapse'"
+    }
+   ]
+  },
+  "rise-of-islam": {
+   "hash": "6b3520d569b1",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Muhammad of Mecca preached a new faith based on revelations",
+     "verdict": "supported",
+     "source": "damen-usu-islam",
+     "evidence": "'the founder of Islam, was born and grew up in Mecca'; the angel Gabriel 'had brought Muhammad his first divine message'"
+    },
+    {
+     "in": "blurb",
+     "text": "In 622 he and his followers moved to Medina, year one of the Muslim calendar",
+     "verdict": "supported",
+     "source": "damen-usu-islam",
+     "evidence": "Hegira of 622 CE to Yathrib, remembered as 'year one' of the Muslim calendar"
+    },
+    {
+     "in": "blurb",
+     "text": "He died in 632 and caliphs succeeded him",
+     "verdict": "supported",
+     "source": "damen-usu-islam",
+     "evidence": "'sudden death in 632 CE'; caliph means '(Muhammad's) successor'"
+    },
+    {
+     "in": "blurb",
+     "text": "Within about a century the caliphs ruled from Persia to Spain",
+     "verdict": "supported",
+     "source": "damen-usu-islam",
+     "evidence": "By 651 the Persian empire was taken; 'By 711 they reached and crossed the straits of Gibraltar'; expansion ended by 732"
+    },
+    {
+     "in": "map",
+     "text": "The map shows the Umayyad Caliphate",
+     "verdict": "supported",
+     "source": "cliopatria-2025",
+     "evidence": "Table of largest polities lists the Umayyad Caliphate for 700 and 750 CE"
+    }
+   ]
+  },
+  "maya-and-cahokia": {
+   "hash": "b1922fafdcb0",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "High rainfall helped Maya political centres multiply",
+     "verdict": "supported",
+     "source": "kennett-2012",
+     "evidence": "Abstract: 'anomalously high rainfall favored … the proliferation of political centers between 440 and 660 C.E.'"
+    },
+    {
+     "in": "blurb",
+     "text": "A drying trend from about 660 may have brought warfare and piecemeal breakup",
+     "verdict": "supported",
+     "source": "kennett-2012",
+     "evidence": "Abstract: 'drying trend between 660 and 1000 C.E. … increased warfare, and the asynchronous disintegration of polities'"
+    },
+    {
+     "in": "blurb",
+     "text": "A long drought from 1020 to 1100",
+     "verdict": "supported",
+     "source": "kennett-2012",
+     "evidence": "Abstract: 'extended drought between 1020 and 1100 C.E.'"
+    },
+    {
+     "in": "blurb",
+     "text": "The Maya link to climate is contested",
+     "verdict": "supported",
+     "source": "kennett-2012",
+     "evidence": "Abstract: the role of climate 'remains controversial'"
+    },
+    {
+     "in": "blurb",
+     "text": "Cahokia was the largest town in what is now the United States",
+     "verdict": "supported",
+     "source": "white-2019",
+     "evidence": "Abstract: 'the largest prehistoric population center in the United States'"
+    },
+    {
+     "in": "blurb",
+     "text": "Floods and droughts around 1150 may have strained it",
+     "verdict": "supported",
+     "source": "white-2019",
+     "evidence": "Abstract: flooding and warm season droughts 'ca. 1150 CE and possibly generated significant stress'"
+    },
+    {
+     "in": "blurb",
+     "text": "Climate is one of several proposed causes",
+     "verdict": "supported",
+     "source": "white-2019",
+     "evidence": "Abstract: 'hydroclimatic variations, environmental degradation and disturbance, and sociopolitical disintegration'"
+    }
+   ]
+  },
+  "house-of-wisdom": {
+   "hash": "81c862f9d99e",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "The Abbasids founded Baghdad in 762",
+     "verdict": "supported",
+     "source": "damen-usu-islam",
+     "evidence": "'From its ground-breaking in 762 CE'; 'they established their capital city Baghdad'"
+    },
+    {
+     "in": "blurb",
+     "text": "Al-Mamun ruled from 813",
+     "verdict": "supported",
+     "source": "mactutor-khwarizmi",
+     "evidence": "'al-Amin was defeated and killed in 813. Following this, al-Mamun became Caliph'"
+    },
+    {
+     "in": "blurb",
+     "text": "Greek science and philosophy were translated at the House of Wisdom, and observatories built",
+     "verdict": "supported",
+     "source": "mactutor-khwarizmi",
+     "evidence": "'Greek philosophical and scientific works were translated'; 'al-Mamun set up observatories'"
+    },
+    {
+     "in": "blurb",
+     "text": "Al-Khwarizmi's book gave us the word algebra",
+     "verdict": "supported",
+     "source": "mactutor-khwarizmi",
+     "evidence": "'It is the title of this text that gives us the word algebra'"
+    },
+    {
+     "in": "blurb",
+     "text": "Another book explained the Indian numerals with nine digits and zero",
+     "verdict": "supported",
+     "source": "mactutor-khwarizmi",
+     "evidence": "'the Hindu place-value system of numerals based on 1, 2, 3, 4, 5, 6, 7, 8, 9, and 0'"
+    },
+    {
+     "in": "blurb",
+     "text": "He lived from about 780 to about 850",
+     "verdict": "supported",
+     "source": "mactutor-khwarizmi",
+     "evidence": "Quick Info: 'Born about 780'; 'Died about 850'"
+    }
+   ]
+  },
+  "chinese-inventions": {
+   "hash": "e7fdf5699b25",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "The Diamond Sutra of 868 is the oldest dated printed book",
+     "verdict": "supported",
+     "source": "lindahall-diamond-sutra",
+     "evidence": "'the oldest complete dated printed book known in the world'"
+    },
+    {
+     "in": "blurb",
+     "text": "Movable type of clay",
+     "verdict": "supported",
+     "source": "afe-song-printing",
+     "evidence": "'Movable type was first created by Bi Sheng (990-1051), who used baked clay'"
+    },
+    {
+     "in": "blurb",
+     "text": "First government paper money in the 1020s",
+     "verdict": "supported",
+     "source": "afe-song-money",
+     "evidence": "'in the 1020s … the world's first government-issued paper money'"
+    },
+    {
+     "in": "blurb",
+     "text": "A written gunpowder recipe in 1044",
+     "verdict": "supported",
+     "source": "afe-song-gunpowder",
+     "evidence": "'a military manual from 1044 CE, records the first true gunpowder formula'"
+    },
+    {
+     "in": "blurb",
+     "text": "By 1095, the first known account of a compass needle",
+     "verdict": "supported",
+     "source": "sparavigna-2017",
+     "evidence": "Shen Kuo (1031-1095) 'made the first known explicit reference to the magnetic compass-needle'"
+    },
+    {
+     "in": "deep",
+     "text": "Sutras printed from blocks by the late 600s, in Korea and Japan by 800; Wang Jie, for his parents, 868; sealed at Dunhuang before 1000, found around 1900, now in the British Library",
+     "verdict": "supported",
+     "source": "lindahall-diamond-sutra",
+     "evidence": "Main text, paragraphs on the colophon, the Mogao caves and early printing"
+    },
+    {
+     "in": "deep",
+     "text": "A whole page of text and pictures was carved into one block",
+     "verdict": "supported",
+     "source": "afe-song-printing",
+     "evidence": "'Each block consisted of an entire page of text and illustrations'"
+    },
+    {
+     "in": "deep",
+     "text": "Merchants traded deposit receipts from about 900; the oldest surviving note is from 1375",
+     "verdict": "supported",
+     "source": "afe-song-money",
+     "evidence": "'late Tang times (c. 900 CE)'; 'earliest example of paper currency that survives … 1375 CE'"
+    },
+    {
+     "in": "deep",
+     "text": "Shen Kuo noted the needle does not point exactly south",
+     "verdict": "supported",
+     "source": "sparavigna-2017",
+     "evidence": "Quotes him: 'the needle will point south but with a deviation'"
+    },
+    {
+     "in": "deep",
+     "text": "His remarks are in Brush Talks from Dream Brook, written in retirement after 1086",
+     "verdict": "supported",
+     "source": "mactutor-shen-kua",
+     "evidence": "Pardon in 1086, then retirement at Dream Brook; the book has 'a reference to a magnetic compass'"
+    },
+    {
+     "in": "deep",
+     "text": "A lodestone spoon in a text of 70 to 80 CE and floating fish-shaped pointers in 1044",
+     "verdict": "supported",
+     "source": "sparavigna-2017",
+     "evidence": "Section on early compasses: the south-pointing spoon and the 'magnetized fish-shaped objects' in a bowl of water"
+    },
+    {
+     "in": "deep",
+     "text": "A smaller needle on a fixed stem, sometimes cased for sea travel, reported from 1119",
+     "verdict": "supported",
+     "source": "afe-song-compass",
+     "evidence": "'reduced in size and attached to a fixed stem'; 'The first reports … date to 1119'"
+    },
+    {
+     "in": "deep",
+     "text": "Movable type was little used in China because blocks were cheaper; Korean metal type by the 1230s; cheap books helped literacy and drama",
+     "verdict": "supported",
+     "source": "afe-song-printing",
+     "evidence": "'never widely used in China because whole-block printing was less expensive'; 'first font … cast there in the 1230s'"
+    },
+    {
+     "in": "deep",
+     "text": "The Jikji was printed with metal type in 1377, 78 years before the Gutenberg Bible",
+     "verdict": "supported",
+     "source": "bnf-jikji",
+     "evidence": "'printed in 1377 … 78 years before the Gutenberg Bible'; held by the BnF"
+    },
+    {
+     "in": "deep",
+     "text": "Fire lances, bombs, rockets and early cannons, taken up by the Mongols and others",
+     "verdict": "supported",
+     "source": "afe-song-gunpowder",
+     "evidence": "'early types of rockets, cannons, bombs'; 'fire-spurting lances'; Mongols, Khitans and Jurchens 'equally ready to adopt'"
+    }
+   ]
+  },
+  "swahili-and-great-zimbabwe": {
+   "hash": "555782e9acb9",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Swahili towns traded across eastern Africa and the Indian Ocean; among the first sub-Saharan people to practise Islam",
+     "verdict": "supported",
+     "source": "brielle-2023",
+     "evidence": "Abstract, first sentence"
+    },
+    {
+     "in": "blurb",
+     "text": "African and mostly Persian Asian ancestry mixing by about 1000",
+     "verdict": "supported",
+     "source": "brielle-2023",
+     "evidence": "Abstract: 'began to mix by about ad 1000'; '80–90% of the Asian DNA originating from Persian men'"
+    },
+    {
+     "in": "blurb",
+     "text": "Great Zimbabwe held Chinese porcelain, Islamic glass and glass beads from long-distance trade",
+     "verdict": "supported",
+     "source": "chirikure-2017",
+     "evidence": "'glass beads, Chinese celadon, Chinese porcelain and Islamic glass … long-distance trading networks'"
+    },
+    {
+     "in": "blurb",
+     "text": "The usual estimate is 18,000 to 20,000 people",
+     "verdict": "supported",
+     "source": "chirikure-2017",
+     "evidence": "'unquestioningly accepted as being between 18,000 and 20,000 people'"
+    },
+    {
+     "in": "blurb",
+     "text": "Chirikure and colleagues: about 2,000 at most at its busiest, probably no more than 10,000 in all over nearly 800 years",
+     "verdict": "supported",
+     "source": "chirikure-2017",
+     "evidence": "Period IV: 'between 1,148 and 2,009 people'; Abstract: total over 'nearly 800-year occupational duration … unlikely to have exceeded 10,000'"
+    }
+   ]
+  },
+  "norse-in-newfoundland": {
+   "hash": "2cd39f32a17d",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "A small Norse camp at L'Anse aux Meadows around the year 1000",
+     "verdict": "supported",
+     "source": "parks-canada-lam",
+     "evidence": "'a small group of Norse sailors. The remains of their camp'; buildings like those of 'just before and after the year 1000'"
+    },
+    {
+     "in": "blurb",
+     "text": "Trees cut with metal tools were felled in 1021, dated by a cosmic-ray burst in 993",
+     "verdict": "supported",
+     "source": "kuitems-2021",
+     "evidence": "Abstract and Results: waney edge 'in all three cases is ad 1021'; 'ad 993' anomaly"
+    },
+    {
+     "in": "blurb",
+     "text": "Perhaps they stayed only a few years",
+     "verdict": "supported",
+     "source": "parks-canada-saga",
+     "evidence": "'We do not know how long they stayed—perhaps only a few years'"
+    },
+    {
+     "in": "blurb",
+     "text": "The oldest known European site in the Americas",
+     "verdict": "supported",
+     "source": "parks-canada-lam",
+     "evidence": "'the oldest known European settlement of the New World'"
+    },
+    {
+     "in": "deep",
+     "text": "Eight buildings, sod over frames, as in Iceland and Greenland",
+     "verdict": "supported",
+     "source": "parks-canada-lam",
+     "evidence": "'eight Norse buildings … sod, laid over a supporting frame'"
+    },
+    {
+     "in": "deep",
+     "text": "Workshops and a small forge, the first iron smelted in the Americas",
+     "verdict": "supported",
+     "source": "parks-canada-saga",
+     "evidence": "'for the first time iron was smelted in the New World'"
+    },
+    {
+     "in": "deep",
+     "text": "Sagas written from the 1100s; Leif Eriksson sets up camp; a later expedition clashes with the skrælings and leaves, outnumbered",
+     "verdict": "supported",
+     "source": "parks-canada-saga",
+     "evidence": "Earliest written version '12th century'; '13th century Greenlanders' Saga'; 'Greatly outnumbered, the Norse returned to Greenland'"
+    },
+    {
+     "in": "deep",
+     "text": "Found in 1960 by Helge Ingstad, led by George Decker; eight years of digging; slag and rivets showed it was Norse; spindle whorl and needle suggest women",
+     "verdict": "supported",
+     "source": "parks-canada-lam",
+     "evidence": "Paragraphs on the discovery and finds: 'This, more than any other find, led archaeologists to identify the site as Norse'"
+    },
+    {
+     "in": "deep",
+     "text": "Metal blades were not made by the Indigenous people of the area then",
+     "verdict": "supported",
+     "source": "kuitems-2021",
+     "evidence": "'Such implements were not manufactured by the Indigenous inhabitants of the area at the time'"
+    },
+    {
+     "in": "deep",
+     "text": "About thirteen years from one saga, at least about three from the other",
+     "verdict": "supported",
+     "source": "kuitems-2021",
+     "evidence": "Extended Data Fig. 4: 'about thirteen years' and 'about three years'; 'differing scenarios for the frequency and duration'"
+    },
+    {
+     "in": "deep",
+     "text": "A base for exploring further south",
+     "verdict": "supported",
+     "source": "kuitems-2021",
+     "evidence": "'a base camp from which other locations, including regions further south, were explored'"
+    },
+    {
+     "in": "deep",
+     "text": "People had lived there on and off for thousands of years",
+     "verdict": "supported",
+     "source": "parks-canada-lam",
+     "evidence": "'In the past four to five thousand years, many people have lived at L'Anse aux Meadows; some stayed longer than others'"
+    },
+    {
+     "in": "deep",
+     "text": "The first known time humans circled the globe",
+     "verdict": "supported",
+     "source": "kuitems-2021",
+     "evidence": "Abstract: 'the first known point at which humans encircled the globe'"
+    }
    ]
   }
  }
