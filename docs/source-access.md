@@ -81,19 +81,28 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `dillehay-2015` | full | PMC4651426 (E-utilities XML) |
 | `potter-2018` | full | PMC6082647 (E-utilities XML) |
 | `bergstrom-2020-dogs` | full | PMC7116352 (E-utilities XML) |
-| `perri-2021` | maybe | PMC8017920 (web page; showed a check page) |
+| `perri-2021` | full | PMC8017920 (web page; opened on the second try on Dec 26) |
 | `sandom-2014` | full | PMC4071532 (E-utilities XML) |
 | `wu-2012` | abstract | PubMed |
 | `craig-2013` | full | https://pure.rug.nl/ws/files/119648239/Earliest_evidence_for_the_use_of_pottery.pdf |
 | `arranz-otaegui-2018` | full | PMC6077754 (E-utilities XML) |
 | `rasmussen-2006` | full | https://epic.awi.de/id/eprint/12532/1/Ras2005a.pdf |
-| `walker-2009` | abstract | OpenAlex |
+| `walker-2009` | full | https://stratigraphy.org/gssps/files/holocene.pdf |
 | `oktaviana-2026` | full | PMC12916292 (E-utilities XML) |
 | `fu-harbin-2025` | abstract | PubMed |
 | `tuebingen-flutes-2009` | full | its own page |
 | `usgs-sea-level-2000` | full | its own page |
 | `nps-beringia` | full | its own page |
 | `natgeo-doggerland` | full | its own page |
+| `marsh-2026` | full | https://eprints.whiterose.ac.uk/id/eprint/239626/1/s41586-026-10170-x.pdf |
+| `holliday-2025` | abstract | PubMed (PMC12175891 exists, not tried) |
+| `ua-white-sands-2025` | full | its own page |
+| `pino-dillehay-2023` | full | https://www.cambridge.org/core/product/CF19BDBDE1ECE700EE59C7BF7CF502FF/core-reader |
+| `surovell-2026` | abstract | PubMed |
+| `dillehay-2026` | full | https://bpb-us-w2.wpmucdn.com/people.smu.edu/dist/f/584/files/2026/09/Archaeological-and-Geological-Evidence-at-Monte-Verde-II-Chile-Supports-a-Human-Occupation-at-14-500-Years-Ago-1.pdf |
+| `livescience-monte-verde-2026` | full | its own page |
+| `wang-sebillaud-2019` | full | https://hal.science/hal-02440392v1/file/Wang%20and%20Sebillaud%20Emergence%20Early%20Pottery%202019%20pour%20HAL.pdf |
+| `kuzmin-2015` | abstract | OpenAlex (the journal's own PDF answered 403) |
 
 ## Chapter 3
 

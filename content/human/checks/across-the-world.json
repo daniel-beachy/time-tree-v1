@@ -539,6 +539,491 @@
      "evidence": "Setting section: 'dry land connections between Australia, New Guinea, and Tasmania'; lowest sea at 20 ka"
     }
    ]
+  },
+  "first-dogs": {
+   "hash": "e1b32aa96a2b",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Dogs were the first domestic animal",
+     "verdict": "supported",
+     "source": "bergstrom-2020-dogs",
+     "evidence": "Abstract: 'Dogs were the first domestic animal'"
+    },
+    {
+     "in": "blurb",
+     "text": "One study suggests dogs were domesticated in Siberia by about 23,000 years ago, perhaps in ice-age isolation",
+     "verdict": "supported",
+     "source": "perri-2021",
+     "evidence": "Abstract: 'domesticated in Siberia by ∼23,000 y ago, possibly while both people and wolves were isolated'"
+    },
+    {
+     "in": "blurb",
+     "text": "Dogs probably came with the first people into the Americas",
+     "verdict": "supported",
+     "source": "perri-2021",
+     "evidence": "Conclusion: 'the first people to enter the Americas likely did so with their dogs'"
+    },
+    {
+     "in": "blurb",
+     "text": "The oldest dog confirmed by its DNA lived in Türkiye about 15,800 years ago",
+     "verdict": "supported",
+     "source": "marsh-2026",
+     "evidence": "Abstract: genomes from Pınarbaşı in Türkiye (15,800 years ago); earliest unequivocal genetic evidence before that about 10,900 years ago"
+    },
+    {
+     "in": "blurb",
+     "text": "Where and when dogs were first domesticated is still unknown (what's in question)",
+     "verdict": "supported",
+     "source": "marsh-2026",
+     "evidence": "Introduction: 'the temporal and geographic origins of dog domestication remain unknown'"
+    },
+    {
+     "in": "deep",
+     "text": "The only animal to have joined human life during the ice age; its wolf population appears extinct",
+     "verdict": "supported",
+     "source": "perri-2021",
+     "evidence": "Introduction: 'only species that entered into a domestic relationship with people during the Pleistocene'; the specific wolf population 'appears to be extinct'"
+    },
+    {
+     "in": "deep",
+     "text": "Dogs crossed the land bridge and spread through the continent from about 15,000 years ago",
+     "verdict": "supported",
+     "source": "perri-2021",
+     "evidence": "Dogs were south of the ice sheets 'by the time the A2b lineage radiated at ∼15 ka'"
+    },
+    {
+     "in": "deep",
+     "text": "Dogs lived with hunter-gatherers from Britain to Türkiye by at least 14,300 years ago",
+     "verdict": "supported",
+     "source": "marsh-2026",
+     "evidence": "Abstract: 'widely distributed across Europe and Anatolia during the Late Upper Palaeolithic (by at least 14,300 years ago)'"
+    },
+    {
+     "in": "deep",
+     "text": "At least five major lineages by 11,000 years ago",
+     "verdict": "supported",
+     "source": "bergstrom-2020-dogs",
+     "evidence": "Abstract: 'By 11,000 years ago, at least five major ancestry lineages had diversified'"
+    },
+    {
+     "in": "deep",
+     "text": "Bonn-Oberkassel: a young dog buried with two people over 14,000 years ago, ill and cared for",
+     "verdict": "supported",
+     "source": "marsh-2026",
+     "evidence": "Introduction: about 14,300 years, 'co-interred alongside a dual human burial', pathologies 'lethal if not for prolonged human care'"
+    },
+    {
+     "in": "deep",
+     "text": "The Bonn-Oberkassel dog was young",
+     "verdict": "supported",
+     "source": "perri-2021",
+     "evidence": "Section on the earliest dogs: 'The morphology and genetics of this young dog'"
+    },
+    {
+     "in": "deep",
+     "text": "Older skulls put forward as dogs belonged to wolves now extinct",
+     "verdict": "supported",
+     "source": "marsh-2026",
+     "evidence": "Introduction: genomes from Goyet, Předmostí, Razboinichya and Eliseevichi 'belonged to now-extinct wolf populations'"
+    },
+    {
+     "in": "deep",
+     "text": "27 ancient dogs up to 10,900 years old; one shared ancestry distinct from present-day wolves",
+     "verdict": "supported",
+     "source": "bergstrom-2020-dogs",
+     "evidence": "Abstract and introduction: '27 ancient dog genomes up to 10,900 years old from Europe, the Near East and Siberia'; 'a common ancestry distinct from present-day wolves'"
+    },
+    {
+     "in": "deep",
+     "text": "Dog and human lineages in Siberia, Beringia and North America split and moved at about the same times",
+     "verdict": "supported",
+     "source": "perri-2021",
+     "evidence": "Abstract: 'a close correlation in the movement and divergences of their respective lineages'"
+    },
+    {
+     "in": "deep",
+     "text": "Pınarbaşı, about 15,800, and Gough's Cave, about 14,300: both dogs",
+     "verdict": "supported",
+     "source": "marsh-2026",
+     "evidence": "Results: both individuals 'clustered with modern and ancient dogs'"
+    },
+    {
+     "in": "deep",
+     "text": "No securely identified dog of that age from Siberia; the 2021 study had no genomes from possible later ones",
+     "verdict": "supported",
+     "source": "perri-2021",
+     "evidence": "Afontova Gora, Diuktai Cave and others: 'their status has yet to be established'; genomes 'have yet to be analyzed'"
+    },
+    {
+     "in": "deep",
+     "text": "Eastern and western dogs had already parted by the time of the oldest confirmed dogs",
+     "verdict": "supported",
+     "source": "marsh-2026",
+     "evidence": "Results: 'pushes the divergence of eastern–western dog populations to at least 15,800 years ago'"
+    },
+    {
+     "in": "deep",
+     "text": "How often, and in what circumstances, dogs were domesticated is unresolved",
+     "verdict": "supported",
+     "source": "perri-2021",
+     "evidence": "Introduction: circumstances, time frame, number and locations of domestication 'remain unresolved'"
+    },
+    {
+     "in": "deep",
+     "text": "Dog history often follows ours, though not always; dogs came with the first farmers into Europe",
+     "verdict": "supported",
+     "source": "bergstrom-2020-dogs",
+     "evidence": "Abstract: aspects 'that mirror humans', 'Other aspects differ'; Neolithic section: farmers' expansion 'also associated with an ancestry transformation for dogs'"
+    },
+    {
+     "in": "deep",
+     "text": "Dogs moved with early Arctic peoples in North America",
+     "verdict": "supported",
+     "source": "perri-2021",
+     "evidence": "Introduction: dogs 'accompanied Paleo-Inuit groups as they moved into the region ∼5,000 y ago'"
+    }
+   ]
+  },
+  "into-the-americas": {
+   "hash": "0e7bdbf772b9",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "The Americas were among the last lands people reached",
+     "verdict": "supported",
+     "source": "perri-2021",
+     "evidence": "'The Americas were one of the last regions of the world to be settled by people'"
+    },
+    {
+     "in": "blurb",
+     "text": "White Sands footprints dated to 23,000 to 21,000 years ago, in the coldest part of the ice age",
+     "verdict": "supported",
+     "source": "bennett-2021",
+     "evidence": "Abstract: footprints bracketed by seed layers of about 23 to 21 ka, 'during the Last Glacial Maximum'"
+    },
+    {
+     "in": "blurb",
+     "text": "Monte Verde was long dated to about 14,500 years ago",
+     "verdict": "supported",
+     "source": "dillehay-2015",
+     "evidence": "Introduction: 'one valid human site (MV-II) dated ~14,500 cal BP'"
+    },
+    {
+     "in": "blurb",
+     "text": "A 2026 study argues it is less than 8,200 years old",
+     "verdict": "supported",
+     "source": "surovell-2026",
+     "evidence": "Abstract: 'cannot be older than the Middle Holocene (8200 to 4200 years B.P.)'"
+    },
+    {
+     "in": "blurb",
+     "text": "The excavators reject that",
+     "verdict": "supported",
+     "source": "dillehay-2026",
+     "evidence": "Title and conclusion: evidence supports 'a well-preserved late Pleistocene occupation dated to approximately 14.5 ka'"
+    },
+    {
+     "in": "blurb",
+     "text": "The White Sands date and the route are still disputed (what's in question)",
+     "verdict": "supported",
+     "source": "livescience-monte-verde-2026",
+     "evidence": "Surovell on White Sands: 'One possible explanation is that that site has been misinterpreted'; coast and corridor both described"
+    },
+    {
+     "in": "deep",
+     "text": "People came from northeast Asia by way of Beringia and moved south",
+     "verdict": "supported",
+     "source": "dillehay-2015",
+     "evidence": "Introduction: 'general agreement that people migrated from Asia to North America across Beringia, and then dispersed'"
+    },
+    {
+     "in": "deep",
+     "text": "Beringia joined Siberia to Alaska when the sea was low",
+     "verdict": "supported",
+     "source": "nps-beringia",
+     "evidence": "Sea level was up to 300 feet lower; the result was 'a land bridge connecting the continents of Asia and North America'"
+    },
+    {
+     "in": "deep",
+     "text": "DNA suggests spread and growth after about 16,000 years ago",
+     "verdict": "supported",
+     "source": "potter-2018",
+     "evidence": "Abstract: 'ancestral Native American population expansion occurred after 16,000 years ago'"
+    },
+    {
+     "in": "deep",
+     "text": "People lived widely across both continents by about 13,000 years ago",
+     "verdict": "supported",
+     "source": "potter-2018",
+     "evidence": "'widespread occupations south of glacial ice in the Americas after 13,500 years ago'; Clovis and Fishtail points 'continent-wide in North and South America'"
+    },
+    {
+     "in": "deep",
+     "text": "One population that separated from East Asians more than 23,000 years ago",
+     "verdict": "supported",
+     "source": "potter-2018",
+     "evidence": "'a single population that separated from East Asians by 26,100 to 23,900 years ago'"
+    },
+    {
+     "in": "deep",
+     "text": "Monte Verde: a long tent-like dwelling, hearths, tools and edible plants",
+     "verdict": "supported",
+     "source": "dillehay-2015",
+     "evidence": "Site background: 'a long tent-like dwelling, the foundation of another structure, hearths, human footprints, economic plants'"
+    },
+    {
+     "in": "deep",
+     "text": "The remains were preserved under peat",
+     "verdict": "supported",
+     "source": "pino-dillehay-2023",
+     "evidence": "Introduction: a peat bog formed after the site was abandoned, 'sealing and preserving it under a layer of anaerobic peat'"
+    },
+    {
+     "in": "deep",
+     "text": "Tracks in layers beside an old lake, dated by seeds",
+     "verdict": "supported",
+     "source": "bennett-2021",
+     "evidence": "Main text: footprints on multiple horizons interbedded with seed layers; 'the shallow lake margin that hosts the human trackways'"
+    },
+    {
+     "in": "deep",
+     "text": "In 2023 members of the same team got the same result from pollen, and from the sediment by another method",
+     "verdict": "supported",
+     "source": "pigati-2023",
+     "evidence": "Abstract: 14C ages of terrestrial pollen and 'optically stimulated luminescence ages of sediments' show the chronology 'is robust'"
+    },
+    {
+     "in": "deep",
+     "text": "In 2025 mud from the old lake gave similar ages at two other laboratories",
+     "verdict": "supported",
+     "source": "holliday-2025",
+     "evidence": "Abstract: '26 additional radiocarbon dates on palustrine mud determined by two labs independent of the original investigations'"
+    },
+    {
+     "in": "deep",
+     "text": "Clovis first: big-game hunters about 13,000 years ago, challenged over the past 30 years",
+     "verdict": "supported",
+     "source": "pino-dillehay-2023",
+     "evidence": "Introduction: entry 'no earlier than c. 13 000 cal BP', 'big-game hunting'; replaced 'over the past 30 years'"
+    },
+    {
+     "in": "deep",
+     "text": "Monte Verde did much to overturn Clovis first",
+     "verdict": "supported",
+     "source": "livescience-monte-verde-2026",
+     "evidence": "The date 'fundamentally changed the way archaeologists thought the first Americans arrived'; textbooks from the late 1990s"
+    },
+    {
+     "in": "deep",
+     "text": "The 2026 team sampled creek banks nearby and argued that older wood had been washed in",
+     "verdict": "supported",
+     "source": "livescience-monte-verde-2026",
+     "evidence": "Samples from 'areas near the MV-II occupational site'; older materials 'were actually redeposited onto a much younger site'"
+    },
+    {
+     "in": "deep",
+     "text": "The camp would be 8,200 to 4,200 years old, on the evidence of a volcanic ash layer",
+     "verdict": "supported",
+     "source": "surovell-2026",
+     "evidence": "Abstract: 'a tephra dated to 11,000 years B.P. stratigraphically underlying the archaeological component'"
+    },
+    {
+     "in": "deep",
+     "text": "The excavators say no such ash lies under the site and the layers above run in order",
+     "verdict": "supported",
+     "source": "dillehay-2026",
+     "evidence": "'there is no ∼11 ka Lepué Tephra' below the site; 'intact chronostratigraphic sequence of strata MV-1 to MV-5'"
+    },
+    {
+     "in": "deep",
+     "text": "Other specialists have criticised the study; other pre-Clovis sites are claimed and some doubted",
+     "verdict": "supported",
+     "source": "livescience-monte-verde-2026",
+     "evidence": "Waters and Meltzer criticise it; Paisley, Friedkin, Gault and Page-Ladson listed; Surovell argues material drifted down at some of them"
+    },
+    {
+     "in": "deep",
+     "text": "The authors of the 2026 study have published replies",
+     "verdict": "supported",
+     "source": "dillehay-2026",
+     "evidence": "Reference list: Surovell et al. 2026b, 'Reply to Waters et al.', and Méndez et al. 2026, 'A Reply to Dillehay et al.'"
+    },
+    {
+     "in": "deep",
+     "text": "Critics: water plants can take up old carbon and look too old",
+     "verdict": "supported",
+     "source": "bennett-2021",
+     "evidence": "Dating aquatic plants 'may be subject to hard-water (or reservoir) effects that could conceivably make these ages too old'"
+    },
+    {
+     "in": "deep",
+     "text": "No tools or camps found with the footprints; critics questioned the dates for years",
+     "verdict": "supported",
+     "source": "ua-white-sands-2025",
+     "evidence": "'Why are there no signs of artifacts or settlements left behind'; 'Critics have spent the last four years questioning the 2021 findings'"
+    },
+    {
+     "in": "deep",
+     "text": "Some think the inland gap opened too late and favour the coast",
+     "verdict": "supported",
+     "source": "perri-2021",
+     "evidence": "Route 'must have been along the Pacific coast'; the ice-free corridor 'had yet to open'"
+    },
+    {
+     "in": "deep",
+     "text": "Others find neither route can be ruled out",
+     "verdict": "supported",
+     "source": "potter-2018",
+     "evidence": "Abstract: inland or Pacific coastal routes or both, 'but neither can be rejected at present'"
+    }
+   ]
+  },
+  "first-pottery": {
+   "hash": "e1ed899360cc",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Pottery was invented by hunter-gatherers",
+     "verdict": "supported",
+     "source": "craig-2013",
+     "evidence": "First sentence: 'Pottery was a hunter-gatherer innovation that first emerged in East Asia'"
+    },
+    {
+     "in": "blurb",
+     "text": "Xianrendong pots date to 20,000 to 19,000 years ago, near the coldest part of the ice age",
+     "verdict": "supported",
+     "source": "wu-2012",
+     "evidence": "Abstract: '20,000 to 19,000 calendar years before the present'; foragers 'during the Late Glacial Maximum'"
+    },
+    {
+     "in": "blurb",
+     "text": "The oldest known pots; the older dates are now mostly accepted (date note)",
+     "verdict": "supported",
+     "source": "wang-sebillaud-2019",
+     "evidence": "Chronology section: 'now mostly accepted as the earliest known pottery remains anywhere in the world'"
+    },
+    {
+     "in": "blurb",
+     "text": "In southern China, some 10,000 years before rice was grown there",
+     "verdict": "supported",
+     "source": "craig-2013",
+     "evidence": "'some 10,000 yr before the earliest evidence of rice cultivation in that region'"
+    },
+    {
+     "in": "blurb",
+     "text": "Crusts on Jōmon pots of about 15,000 to 11,800 years ago come mostly from freshwater and marine foods",
+     "verdict": "supported",
+     "source": "craig-2013",
+     "evidence": "Abstract: 'about 15,000 to 11,800 cal BP'; in most cases 'unequivocally derived from processing freshwater and marine organisms'"
+    },
+    {
+     "in": "blurb",
+     "text": "A 2015 review puts the earliest pots in southern China at about 18,000 years ago (date note)",
+     "verdict": "supported",
+     "source": "kuzmin-2015",
+     "evidence": "Abstract: oldest centres 'situated in South China (dated to c. 18 000 calBP)'"
+    }
+   ]
+  },
+  "ice-age-ends": {
+   "hash": "812ae9d13f08",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Yearly layers counted in Greenland's ice record the end of the ice age",
+     "verdict": "supported",
+     "source": "rasmussen-2006",
+     "evidence": "Abstract: annual layers identified and counted in the NGRIP and GRIP cores for 7.9 to 14.8 ka before present"
+    },
+    {
+     "in": "blurb",
+     "text": "About 14,700 years ago the climate warmed into a milder phase",
+     "verdict": "supported",
+     "source": "rasmussen-2006",
+     "evidence": "Abstract: 'The transition from the glacial into the Bølling interstadial is dated to 14,692 b2k'"
+    },
+    {
+     "in": "blurb",
+     "text": "Then came a cold spell, the Younger Dryas",
+     "verdict": "supported",
+     "source": "rasmussen-2006",
+     "evidence": "Section 4.2.2: 'cold periods like the Younger Dryas'; onset 12,896 b2k in the table of transitions"
+    },
+    {
+     "in": "blurb",
+     "text": "It ended 11,700 years ago in an abrupt shift, the start of the Holocene",
+     "verdict": "supported",
+     "source": "walker-2009",
+     "evidence": "Abstract: 'an abrupt shift in deuterium excess values'; '11 700 calendar yr b2 k (before AD 2000) for the base of the Holocene'"
+    },
+    {
+     "in": "blurb",
+     "text": "The Holocene is a warm epoch that continues today",
+     "verdict": "supported",
+     "source": "walker-2009",
+     "evidence": "Introduction: it 'extends to and includes the present day'; abstract: its base is the first sign 'of climatic warming'"
+    },
+    {
+     "in": "blurb",
+     "text": "Ice-core dates count years before 2000 CE (date note)",
+     "verdict": "supported",
+     "source": "walker-2009",
+     "evidence": "Abstract: 'b2 k (before AD 2000)'"
+    }
+   ]
+  },
+  "natufians": {
+   "hash": "205d9bc277f6",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Natufian hunter-gatherers of southwest Asia",
+     "verdict": "supported",
+     "source": "arranz-otaegui-2018",
+     "evidence": "Abstract: 'Shubayqa 1, a Natufian hunter-gatherer site located in northeastern Jordan'; one of the oldest such sites in southwest Asia"
+    },
+    {
+     "in": "blurb",
+     "text": "Shubayqa 1 was used from about 14,600 to 11,600 years ago",
+     "verdict": "supported",
+     "source": "arranz-otaegui-2018",
+     "evidence": "Site section: 'dated to the early and late Natufian (from 14.6 to 11.6 ka cal BP)'"
+    },
+    {
+     "in": "blurb",
+     "text": "A half-sunken building with a floor of basalt flagstones",
+     "verdict": "supported",
+     "source": "arranz-otaegui-2018",
+     "evidence": "Site section: 'a semisubterranean building with a carefully built flagstone pavement made of local basalt stones'"
+    },
+    {
+     "in": "blurb",
+     "text": "Charred crumbs of flat, bread-like food in its fireplaces, about 14,400 years old",
+     "verdict": "supported",
+     "source": "arranz-otaegui-2018",
+     "evidence": "24 bread-like remains, 22 in the oldest fireplace and 2 in the youngest; fireplaces used around 14.4–14.2 ka cal BP"
+    },
+    {
+     "in": "blurb",
+     "text": "Made from wild cereals such as einkorn, some with club-rush tubers",
+     "verdict": "supported",
+     "source": "arranz-otaegui-2018",
+     "evidence": "Abstract: wild einkorn and club-rush tubers; results: 'At least five of the bread-like remains showed the presence of noncereal components'"
+    },
+    {
+     "in": "blurb",
+     "text": "Thousands of years before farming began in southwest Asia",
+     "verdict": "supported",
+     "source": "arranz-otaegui-2018",
+     "evidence": "Abstract: 'predated the emergence of agriculture by at least 4,000 years'"
+    }
+   ]
   }
  }
 }

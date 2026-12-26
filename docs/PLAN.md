@@ -948,3 +948,17 @@ All five are `checked`. Chapter 7 is `complete` (14 of 14), and `mansa-musa` is 
 - **Chapter intro:** one wording changed ("ours was the only human species left"). Taming the wolf and the arrival in the Americas belong to stops in D7b, which should check those lines.
 - A second reader, given only the packet and the sources, found seven problems in the corrected text. All were fixed. It also asked for a note that the date shown for `reaching-sahul` is the later estimate; that is under "What's in question", because cards of debated stops don't show their date note.
 - **Read as abstracts only:** Higham 2014, Chen 2019, Clarkson 2017, Clark 2009, Conard 2009 and Fu 2025.
+
+### D7b: chapter 2, last five stops (2026-12-26, Opus)
+
+`first-dogs`, `into-the-americas`, `first-pottery`, `ice-age-ends` and `natufians` are `checked`, so chapter 2 is `complete`.
+
+- **Overtaken by newer work:** a 2026 paper in Science argues that Monte Verde is 8,200 to 4,200 years old, not 14,500; the excavators and other specialists reject it, and its authors have replied. The stop used that date as proof of an early arrival. It now gives both sides, and the map label says "perhaps". White Sands has a third set of dates (2025). Dogs are now confirmed by DNA at 15,800 years ago in Türkiye and 14,300 in Britain (2026), so Bonn-Oberkassel is no longer called the oldest accepted dog.
+- **Against a listed source:** people came "probably" down the Pacific coast. Potter 2018 leans towards the inland route and says neither can be ruled out. The route is now left open.
+- **In no listed source, cut:** 15,000 kilometres from Alaska to Monte Verde, 15,000 years of separation "with no knowledge of each other", and the Holocene as the epoch of all farming and written history.
+- **Stronger than the source, now softened:** dogs "travelled with" the first Americans; "bread" (the paper says bread-like); farming "at least 4,000 years" later, which also clashed with chapter 3's start date; the Natufian dates belong to one site and end 11,600 years ago.
+- **Pottery:** the paper with doubts about the oldest dates (Kuzmin 2015) is now cited in the date note.
+- **Chapter intro:** "ours was the only human species left" was in no source; it now says that the Neanderthals were gone.
+- **Audit of D7a:** `giant-animals-vanish` and `meeting-the-relatives` were re-opened against their sources and both pass.
+- A second reader, given only the packet and the sources, found eight points and a doubt about the intro. All were acted on.
+- **Read as abstracts only:** Pigati 2023, Holliday 2025, Surovell 2026, Wu 2012 and Kuzmin 2015.

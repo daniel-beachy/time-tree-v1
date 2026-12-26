@@ -347,12 +347,13 @@
    "food",
    "movement"
   ],
-  "blurb": "Dogs were the first domestic animal. Comparing the DNA of ancient people and dogs suggests that wolves became dogs in Siberia by about 23,000 years ago, perhaps while people and wolves were cut off there by the cold of the last ice age. Dogs then travelled with the first people into the Americas. By 11,000 years ago at least five distinct dog lineages had formed.",
+  "blurb": "Dogs were the first domestic animal. One study, comparing the DNA of ancient people and dogs, suggests that wolves became dogs in Siberia by about 23,000 years ago, perhaps while both were cut off there by the cold of the last ice age. Dogs probably came with the first people into the Americas. The oldest dog confirmed by its DNA lived in Türkiye about 15,800 years ago.",
   "confidence": "debated",
-  "debate": "The Siberian origin and the date of about 23,000 years ago are inferred from how human and dog lineages split and moved. Where and when dogs were first domesticated is still argued over.",
+  "debate": "The Siberian origin and the date of about 23,000 years ago are inferred from how human and dog lineages split and moved. The oldest dogs confirmed by DNA come from Türkiye and Europe, and where and when dogs were first domesticated is still unknown.",
   "sources": [
    "perri-2021",
-   "bergstrom-2020-dogs"
+   "bergstrom-2020-dogs",
+   "marsh-2026"
   ],
   "deep": true,
   "links": [
@@ -387,7 +388,8 @@
      "text": "Beringia"
     }
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "into-the-americas",
@@ -402,13 +404,21 @@
   "themes": [
    "movement"
   ],
-  "blurb": "The Americas were the last continents people reached. A camp at Monte Verde in Chile shows they were far to the south by about 14,500 years ago, probably after travelling down the Pacific coast. Fossil footprints at White Sands in New Mexico have been dated to between 23,000 and 21,000 years ago. If that holds, people arrived before the ice age peaked.",
+  "blurb": "The Americas were among the last lands people reached. Fossil footprints at White Sands in New Mexico have been dated to between 23,000 and 21,000 years ago, during the coldest part of the ice age. A camp at Monte Verde in southern Chile was long dated to about 14,500 years ago. In 2026 a new study argued that it is less than 8,200 years old, which its excavators reject.",
   "confidence": "debated",
   "sources": [
    "bennett-2021",
    "pigati-2023",
+   "holliday-2025",
+   "ua-white-sands-2025",
    "dillehay-2015",
-   "potter-2018"
+   "pino-dillehay-2023",
+   "surovell-2026",
+   "dillehay-2026",
+   "livescience-monte-verde-2026",
+   "potter-2018",
+   "perri-2021",
+   "nps-beringia"
   ],
   "links": [
    {
@@ -416,7 +426,7 @@
     "url": "https://en.wikipedia.org/wiki/Peopling_of_the_Americas"
    }
   ],
-  "yearEnd": -12000,
+  "yearEnd": -11000,
   "deep": true,
   "major": true,
   "place": {
@@ -424,7 +434,7 @@
    "lat": 32.8,
    "lon": -106.3
   },
-  "debate": "Whether people were in North America before about 16,000 years ago turns mostly on the White Sands footprints and how reliable their dates are.",
+  "debate": "Whether people were in North America as early as 23,000 years ago turns on the White Sands footprints, and when they reached the far south turns largely on Monte Verde. Both dates are disputed, and so is the route: down the Pacific coast, inland between the ice sheets, or both.",
   "map": {
    "year": -13000,
    "view": {
@@ -447,7 +457,8 @@
      "text": "Monte Verde"
     }
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "first-pottery",
@@ -463,11 +474,13 @@
    "technology",
    "food"
   ],
-  "blurb": "Pottery was invented by hunter-gatherers, not farmers. At Xianrendong Cave in southern China, pieces of pots date to 20,000 to 19,000 years ago, near the coldest part of the last ice age and more than 10,000 years before farming. In Japan, pots made by Jōmon foragers between about 15,000 and 11,800 years ago still carry burnt residues from cooking freshwater and marine foods.",
+  "blurb": "Pottery was invented by hunter-gatherers, not farmers. The oldest known pots, from Xianrendong Cave in southern China, date to 20,000 to 19,000 years ago, near the coldest part of the last ice age and some 10,000 years before rice was grown in that region. In Japan, burnt crusts on pots that Jōmon foragers made between about 15,000 and 11,800 years ago come mostly from cooking freshwater and marine foods.",
   "confidence": "established",
   "sources": [
    "wu-2012",
-   "craig-2013"
+   "craig-2013",
+   "wang-sebillaud-2019",
+   "kuzmin-2015"
   ],
   "links": [
    {
@@ -505,7 +518,9 @@
      "text": "Jōmon Japan"
     }
    ]
-  }
+  },
+  "dateNote": "The older dates for Xianrendong are now mostly accepted, but a 2015 review puts the earliest pots in southern China at about 18,000 years ago.",
+  "checked": "2026-12-26"
  },
  {
   "id": "ice-age-ends",
@@ -520,7 +535,7 @@
   "themes": [
    "environment"
   ],
-  "blurb": "Layers of snow counted year by year in Greenland's ice record the end of the last ice age. About 14,700 years ago the climate warmed into a milder phase. Then came a cold spell, the Younger Dryas. At its end, 11,700 years ago, the ice records an abrupt shift: the start of the Holocene, the warm epoch in which all of farming and written history would unfold.",
+  "blurb": "Layers of snow counted year by year in Greenland's ice record the end of the last ice age. About 14,700 years ago the climate warmed into a milder phase. Then came a cold spell, the Younger Dryas. At its end, 11,700 years ago, the ice records an abrupt shift: the start of the Holocene, the warm epoch that continues today.",
   "confidence": "established",
   "sources": [
    "rasmussen-2006",
@@ -540,14 +555,15 @@
     "land",
     "paleo"
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "natufians",
   "kind": "event",
   "title": "Bread before farming: the Natufians",
   "year": -12650,
-  "yearEnd": -9700,
+  "yearEnd": -9650,
   "precision": "range",
   "regions": [
    "sw-asia"
@@ -556,7 +572,7 @@
    "food",
    "settlement"
   ],
-  "blurb": "In the Levant, Natufian hunter-gatherers lived from about 14,600 to 11,700 years ago. At Shubayqa 1 in northeastern Jordan they built a half-sunken house with a floor of basalt flagstones. In its remains, archaeologists found charred crumbs of flat bread made from wild einkorn and club-rush tubers, 14,400 years old: bread was being made at least 4,000 years before farming began.",
+  "blurb": "The Natufians of southwest Asia were hunter-gatherers. At Shubayqa 1 in northeastern Jordan, used from about 14,600 to 11,600 years ago, they built a half-sunken building with a floor of basalt flagstones. In its fireplaces, archaeologists found charred crumbs of flat, bread-like food about 14,400 years old, made from wild cereals such as einkorn, some with club-rush tubers. That is thousands of years before farming began in southwest Asia.",
   "confidence": "established",
   "sources": [
    "arranz-otaegui-2018"
@@ -580,6 +596,7 @@
     "land",
     "paleo"
    ]
-  }
+  },
+  "checked": "2026-12-26"
  }
 ]
