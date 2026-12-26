@@ -514,8 +514,19 @@
   "blurb": "In 1850 the map of Africa still showed many independent states, among them the Ashanti Empire, the Sokoto Caliphate, Morocco and Zululand. By 1914 European powers ruled almost the entire continent: only Ethiopia and Liberia remained independent. Britain, France, Germany, Belgium and others divided it among themselves. In South Asia, India was ruled as the British Raj.",
   "confidence": "established",
   "sources": [
-   "cliopatria-2025"
+   "cliopatria-2025",
+   "paine-2025",
+   "berlin-act-1885",
+   "roes-2010",
+   "zimmerer-2014",
+   "ebsco-adowa",
+   "ebsco-samory-toure",
+   "ghdi-herero",
+   "bomholt-nielsen-2017",
+   "gaddy-gargiulo-2025",
+   "michalopoulos-papaioannou-2016"
   ],
+  "deep": true,
   "dateNote": "The years follow the map's slices for 1850, 1900 and 1914; most of the conquest took place after about 1880.",
   "links": [
    {

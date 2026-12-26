@@ -507,11 +507,18 @@
   "blurb": "Our species inherited fire from older humans. Burnt bone and plant ash show fires inside Wonderwerk Cave in South Africa about a million years ago, and pyrite found with burnt flint at Barnham in England suggests fire was being made there 400,000 years ago. Early Homo sapiens heated stone to make it flake better, and cooked starchy plants in hearths at Klasies River 120,000 years ago.",
   "confidence": "established",
   "sources": [
-   "berna-2012",
    "davis-2025",
+   "berna-2012",
+   "marin-monfort-2026",
+   "macdonald-2021",
    "brown-2009",
-   "larbey-2019"
+   "larbey-2019",
+   "tuebingen-klasies-2019",
+   "zohar-2022",
+   "natgeo-barnham-2025",
+   "sciam-barnham-2025"
   ],
+  "deep": true,
   "links": [
    {
     "label": "Control of fire by early humans",
