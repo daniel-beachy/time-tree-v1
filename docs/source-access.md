@@ -266,7 +266,7 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | Source | Opens | Where |
 |---|---|---|
 | `cliopatria-2025` | full | PMC11822181 (E-utilities XML) |
-| `koch-2019` | abstract | OpenAlex |
+| `koch-2019` | full | PDF at eprints.whiterose.ac.uk/154711 |
 | `nunn-qian-2010` | full | PDF on dash.harvard.edu (link in docs/PLAN.md, D3) |
 | `vagene-2018` | abstract | PubMed |
 | `dittmar-2011` | abstract | OpenAlex |

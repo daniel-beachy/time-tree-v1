@@ -311,7 +311,7 @@
   ],
   "blurb": "After 1492, crops, germs, ideas and people crossed the oceans between the Americas and the rest of the world. Maize, potatoes, sweet potatoes and cassava became staple foods in Africa, Asia and Europe, and chili peppers changed cooking from Hungary to Thailand. Sugar cane, coffee, oranges and bananas went the other way. So did smallpox, measles and other diseases new to the Americas.",
   "confidence": "established",
-  "debate": "How much the new crops raised Old World populations is still being measured. For the potato alone, Nunn and Qian have published estimates of about an eighth and about a quarter of the growth, depending on the method.",
+  "debate": "How much the new crops raised Old World populations is still being measured. For the potato alone, Nunn and Qian put its share of the growth at about an eighth in 2010 and at about a quarter in 2011.",
   "sources": [
    "nunn-qian-2010",
    "nunn-qian-2011",
@@ -375,9 +375,9 @@
   "themes": [
    "health"
   ],
-  "blurb": "Smallpox, measles, typhus and other diseases from Afro-Eurasia reached peoples in the Americas who had never met them. Epidemics came in waves, in the wake of conquest. A 2019 review estimates that about 90 percent of the Indigenous population died within a century of 1492. Central Mexico, home to just under 15 million people in 1519, had about 1.5 million a century later.",
+  "blurb": "Smallpox, measles, typhus and other diseases from Afro-Eurasia reached peoples in the Americas who had no immunity to them. Epidemics came in waves, in the wake of conquest. A 2019 review estimates that about 90 percent of the Indigenous population died within a century of 1492. By one estimate, central Mexico fell from just under 15 million people in 1519 to about 1.5 million a century later.",
   "confidence": "debated",
-  "debate": "Published estimates of the population in 1492 range from about 8 million to over 110 million. Koch and colleagues combine them into a middle estimate of about 60 million.",
+  "debate": "Published estimates of the population in 1492 range from about 8 million to over 110 million. Koch and colleagues combine 119 regional estimates into a total of about 60 million.",
   "sources": [
    "koch-2019",
    "nunn-qian-2010",
@@ -541,7 +541,7 @@
    "belief",
    "technology"
   ],
-  "blurb": "Printing with movable metal type spread across Europe from Mainz in the late 1400s. Between 1500 and 1600, cities that had a press in the 1400s grew about 60 percent faster than similar cities without one. On 31 October 1517 Martin Luther put forward 95 theses attacking the way indulgences were being sold, which launched the Protestant Reformation. Towns with early presses were more likely to turn Protestant.",
+  "blurb": "Printing with movable metal type spread across Europe from Mainz in the late 1400s. Between 1500 and 1600, cities that had a press in the 1400s grew about 60 percent faster than similar cities without one. On 31 October 1517 Martin Luther put forward 95 theses attacking the sale and power of indulgences, which launched the Protestant Reformation. Towns with early presses were more likely to turn Protestant.",
   "confidence": "established",
   "debate": "How much printing caused the Reformation is argued. Rubin estimates that cities with a press by 1500 were at least 29 percentage points more likely to be Protestant by 1600.",
   "sources": [
@@ -614,9 +614,9 @@
    "power",
    "health"
   ],
-  "blurb": "In 1519 Hernán Cortés landed in Mexico. He gained Indigenous allies, the Tlaxcaltec among them, who far outnumbered his own soldiers. Smallpox weakened Tenochtitlan's defenders, and the city fell after a siege in 1521. In November 1532 Francisco Pizarro's small force, arriving as an Inca civil war ended, seized the ruler Atahualpa. In 1533 they executed him despite a huge ransom, then took Cusco.",
+  "blurb": "In 1519 Hernán Cortés landed in Mexico. He gained Indigenous allies, the Tlaxcaltec among them, who far outnumbered his own soldiers. Smallpox weakened Tenochtitlan's defenders, and the city fell after a siege in 1521. In November 1532 Francisco Pizarro's small force seized Atahualpa, who had just won an Inca civil war. In 1533 they executed him despite a huge ransom and took Cusco. An Inca kingdom held out until 1572.",
   "confidence": "established",
-  "debate": "Why so few Spaniards won is still argued. Many accounts stress steel, horses and disease. The Inca scholar R. Alan Covey calls Atahualpa's capture an ambush during talks, not a battle won by superior arms.",
+  "debate": "Why the Spanish side won is still argued. Many accounts stress steel, horses and disease. R. Alan Covey, who studies the Inca, calls Atahualpa's capture an ambush during talks, not a battle won by superior arms.",
   "sources": [
    "natgeo-cortes",
    "ebsco-cortes",

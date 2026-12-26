@@ -48,7 +48,7 @@
    ]
   },
   "columbian-exchange": {
-   "hash": "a348955b6cbf",
+   "hash": "afa38945e2c5",
    "date": "2026-12-26",
    "claims": [
     {"in": "blurb", "text": "After 1492 crops, germs, ideas and people crossed between the Americas and the rest of the world", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 163: 'the exchange of diseases, ideas, food crops, and populations between the New World and the Old World' after 1492"},
@@ -57,24 +57,25 @@
     {"in": "blurb", "text": "Sugar cane, coffee, oranges and bananas went to the Americas", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 167: 'sugar, coffee, soybeans, oranges, and bananas were all introduced to the New World'"},
     {"in": "blurb", "text": "Smallpox, measles and other diseases were new to the Americas", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 165, 'The Spread of Disease from the Old World to the New': lists them; 'no previous contact with Old World diseases'"},
     {"in": "blurb", "text": "One estimate for the potato is about an eighth of population growth", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 170: 'explaining 12 percent of the increase in average population after the adoption of the potato'"},
-    {"in": "blurb", "text": "Another estimate is about a quarter, by a different method", "verdict": "supported", "source": "nunn-qian-2011", "evidence": "Abstract: 'approximately one-quarter of the growth in Old World population and urbanization between 1700 and 1900'"},
+    {"in": "blurb", "text": "The 2011 estimate is about a quarter", "verdict": "supported", "source": "nunn-qian-2011", "evidence": "Abstract: 'approximately one-quarter of the growth in Old World population and urbanization between 1700 and 1900'"},
     {"in": "deep", "text": "Tomatoes, chili peppers, cacao, peanuts and pineapples added few calories but changed cooking; tobacco was adopted widely", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 163: 'Less calorie-intensive foods…' now 'culinary centerpieces'; tobacco 'so universally adopted'"},
     {"in": "deep", "text": "The ten countries that eat the most cassava are outside the Americas; Lesotho gets about 1,500 calories a day from maize", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 169: 'The top ten cassava-consuming countries are all from the Old World'; 'an astonishing 1,500 calories per day from maize'"},
-    {"in": "deep", "text": "The potato explains about 12 percent of the population rise and nearly half the rise in urban share in suitable countries", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 170: compares countries that could and could not adopt it; 12 percent, and '47 percent of the post-adoption increase in urbanization'"},
+    {"in": "deep", "text": "The potato explains about 12 percent of the population rise and nearly half the rise in urban share after it arrived", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 170: compares countries that could and could not adopt it; 12 percent, and '47 percent of the post-adoption increase in urbanization'"},
     {"in": "deep", "text": "Spain founded Manila in 1571", "verdict": "supported", "source": "flynn-giraldez-2002", "evidence": "Abstract: 'after the founding of the Spanish city of Manila in 1571'"},
     {"in": "deep", "text": "Syphilis spread across Europe in the 1490s; Harper places its closest relative in South America; similar symptoms and scars kept the question open", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "pp. 166–167: epidemic within five years of 1493; Harper et al.: closest to yaws from Guyana; 'skeletal remains with scars'"},
     {"in": "deep", "text": "Disease devastated the Americas, and demand for labour on plantation crops drove the slave trade", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 164: 'devastation far exceeding that of even the Black Death'; section on forced migrations: trade 'fueled by the high demand for labor', sugar and coffee"},
     {"in": "deep", "text": "New crops helped feed growing populations in China", "verdict": "supported", "source": "flynn-giraldez-2002", "evidence": "Abstract: American crops contributed 'to a doubling or more of Chinese population in the eighteenth century'"},
-    {"in": "deep", "text": "American crops reached Chinese farms through the Manila galleons", "verdict": "supported", "source": "flynn-giraldez-2002", "evidence": "Abstract: 'New American crops were also introduced to Chinese agriculture via the Manila galleons'"}
+    {"in": "deep", "text": "American crops reached Chinese farms through the Manila galleons", "verdict": "supported", "source": "flynn-giraldez-2002", "evidence": "Abstract: 'New American crops were also introduced to Chinese agriculture via the Manila galleons'"},
+    {"in": "deep", "text": "About a quarter of growth from 1700 to 1900, their most conservative estimate", "verdict": "supported", "source": "nunn-qian-2011", "evidence": "Abstract: 'According to our most conservative estimates … approximately one-quarter of the growth … between 1700 and 1900'"}
    ]
   },
   "great-dying": {
-   "hash": "6b99e3f68795",
+   "hash": "685c03b02520",
    "date": "2026-12-26",
    "claims": [
-    {"in": "blurb", "text": "Smallpox, measles, typhus and other diseases reached peoples who had never met them", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 165: killers 'include smallpox, measles, whooping cough, chicken pox, bubonic plague, typhus, and malaria'; 'no previous contact'"},
+    {"in": "blurb", "text": "Smallpox, measles, typhus and other diseases reached peoples who had no immunity to them", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 165: lists the killers; 'no previous contact with Old World diseases, they were immunologically defenseless'"},
     {"in": "blurb", "text": "Epidemics came in waves in the wake of conquest", "verdict": "supported", "source": "acuna-soto-2002", "evidence": "Opening: epidemics 'in the wake of European conquest', beginning with smallpox in 1519 to 1520, then 1545 and 1576"},
-    {"in": "blurb", "text": "Central Mexico fell from just under 15 million in 1519 to about 1.5 million a century later", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 165: 'from just under 15 million in 1519 to approximately 1.5 million a century later'"},
+    {"in": "blurb", "text": "By one estimate central Mexico fell from just under 15 million in 1519 to about 1.5 million a century later", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 165: 'from just under 15 million in 1519 to approximately 1.5 million a century later'"},
     {"in": "blurb", "text": "Estimates for 1492 range from about 8 million to over 110 million", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 166: 'approximately 8 million (Kroeber, 1939)' to 'over 110 million people (Dobyns, 1966)'; the range 'has not narrowed'"},
     {"in": "deep", "text": "In Mexico smallpox in 1519 and 1520 was followed by catastrophic epidemics from 1545 and 1576", "verdict": "supported", "source": "acuna-soto-2002", "evidence": "Opening: smallpox epidemic of 1519 to 1520; 'catastrophic epidemics that began in 1545 and 1576'"},
     {"in": "deep", "text": "Smallpox weakened Tenochtitlan before the siege of 1521 and killed its ruler Cuitláhuac", "verdict": "supported", "source": "ebsco-cortes", "evidence": "'Significance': 'The pestilence decimated the population of the city'; 'the death by smallpox of … Cuitláhuac'; city fell 13 August 1521"},
@@ -84,8 +85,10 @@
     {"in": "deep", "text": "The devastation was far greater than the Black Death, and the loss of workers helped drive the slave trade", "verdict": "supported", "source": "nunn-qian-2010", "evidence": "p. 164: 'far exceeding that of even the Black Death'; forced migrations: demand for labour driven partly by low population densities after disease"},
     {"in": "blurb", "text": "About 90 percent of the Indigenous population died within a century of 1492", "verdict": "supported", "source": "koch-2019", "evidence": "Abstract: 'European epidemics removed 90% (IQR 87–92%)… over the next century'"},
     {"in": "deep", "text": "Koch and colleagues combined 119 published estimates: about 60.5 million in 1492, likely range about 45 to 78 million", "verdict": "supported", "source": "koch-2019", "evidence": "Abstract: 119 estimates; 60.5 million (IQR 44.8–78.2 million)"},
-    {"in": "deep", "text": "Regrowth on about 56 million hectares explains about half to two-thirds of the late-1500s CO2 drop", "verdict": "supported", "source": "koch-2019", "evidence": "Abstract: 55.8 Mha; '47–67% of the atmospheric CO2 decline'. Draft said 'some 56 million people' and 'half or more'; corrected"},
-    {"in": "deep", "text": "Vågene and colleagues recovered Salmonella Paratyphi C genomes from ten people at Teposcolula-Yucundaa, linked to the 1545–1550 cocoliztli", "verdict": "supported", "source": "vagene-2018", "evidence": "Abstract gives the cemetery, the epidemic, ten individuals and the serovar"}
+    {"in": "deep", "text": "Regrowth on about 56 million hectares, with land-use change elsewhere and carbon feedbacks, explains about half to two-thirds of the drop in CO2", "verdict": "supported", "source": "koch-2019", "evidence": "Abstract: 55.8 Mha; 'Accounting for carbon cycle feedbacks plus LUC outside the Americas … 47–67% of the atmospheric CO2 decline'"},
+    {"in": "deep", "text": "Vågene and colleagues recovered Salmonella Paratyphi C genomes from ten people at Teposcolula-Yucundaa, linked to the 1545–1550 cocoliztli", "verdict": "supported", "source": "vagene-2018", "evidence": "Abstract gives the cemetery, the epidemic, ten individuals and the serovar"},
+    {"in": "deep", "text": "Other estimates for central Mexico in 1519 run from about 2 million to 52 million", "verdict": "supported", "source": "koch-2019", "evidence": "Open copy (White Rose), section on Mexico: Zambardino 'between 2.2 and 28 million'; Dobyns 'up to 52 million for central Mexico'"},
+    {"in": "blurb", "text": "Koch and colleagues combine 119 regional estimates into a total of about 60 million", "verdict": "supported", "source": "koch-2019", "evidence": "Abstract: 'From 119 published regional population estimates we calculate a pre-1492 CE population of 60.5 million'"}
    ]
   },
   "atlantic-slave-trade": {
@@ -109,29 +112,30 @@
    ]
   },
   "printing-and-reformation": {
-   "hash": "842fe0c6bff6",
+   "hash": "55268eaa4668",
    "date": "2026-12-26",
    "claims": [
     {"in": "blurb", "text": "Printing spread from Mainz, with presses in many cities in the 1400s", "verdict": "supported", "source": "dittmar-2011", "evidence": "Abstract: Mainz is 'the birthplace of printing'; cities 'where printing presses were established in the 1400s'"},
     {"in": "blurb", "text": "On 31 October 1517 Luther put forward his 95 theses, which launched the Reformation", "verdict": "supported", "source": "unesco-luther", "evidence": "Description: 'on 31 October 1517, Luther posted his famous 95 Theses, which launched the Reformation'"},
-    {"in": "blurb", "text": "The theses attack the way indulgences were being sold", "verdict": "supported", "source": "luther-95-theses", "evidence": "Title, and theses 27–28: preachers say the soul flies out 'so soon as the penny jingles into the money-box'"},
+    {"in": "blurb", "text": "The theses attack the sale of indulgences and the power claimed for them", "verdict": "supported", "source": "luther-95-theses", "evidence": "Title 'on the Power and Efficacy of Indulgences'; theses 5–6 limit the pope's power; 27: 'so soon as the penny jingles'"},
     {"in": "blurb", "text": "How much printing caused the Reformation is argued", "verdict": "supported", "source": "rubin-2014", "evidence": "Abstract: 'The causes of the Protestant Reformation have long been debated'; tests the link to the press"},
     {"in": "blurb", "text": "Cities with a press in the 1400s grew about 60 percent faster between 1500 and 1600", "verdict": "supported", "source": "dittmar-2011", "evidence": "Abstract: 'grew 60% faster than otherwise similar cities'"},
     {"in": "blurb", "text": "Cities with a press by 1500 were at least 29 percentage points more likely to be Protestant by 1600", "verdict": "supported", "source": "rubin-2014", "evidence": "Abstract gives the 29 percentage points"}
    ]
   },
   "fall-of-aztec-and-inca": {
-   "hash": "cc99047c2122",
+   "hash": "f37c5fb759b9",
    "date": "2026-12-26",
    "claims": [
     {"in": "blurb", "text": "Cortés landed in Mexico in 1519", "verdict": "supported", "source": "natgeo-cortes", "evidence": "'Cortés beginnings' and 'Aztec introductions': set off in February 1519; 'when Cortés first arrived in Mexico in 1519'"},
     {"in": "blurb", "text": "The Tlaxcaltec joined him, and Indigenous allies far outnumbered his own soldiers", "verdict": "supported", "source": "natgeo-cortes", "evidence": "Tlaxcaltec 'incorporated' into his army; 'just under 1,000 soldiers' and '50,000 warriors provided by his indigenous allies'"},
     {"in": "blurb", "text": "Smallpox weakened the city's defenders and the city fell in August 1521", "verdict": "supported", "source": "ebsco-cortes", "evidence": "'Significance': pestilence 'left the Aztecs weakened'; 'on August 13, 1521, the last Aztec warriors were defeated'"},
-    {"in": "blurb", "text": "In November 1532 Pizarro seized Atahualpa, just after his captains had defeated Huascar", "verdict": "supported", "source": "covey-cajamarca", "evidence": "Opening: 'On November 16, 1532'; 'Atahuallpa's captains had just defeated Huascar and captured him near Cuzco'"},
+    {"in": "blurb", "text": "In November 1532 Pizarro seized Atahualpa, who had just won an Inca civil war", "verdict": "supported", "source": "covey-cajamarca", "evidence": "Opening: 'On November 16, 1532'; 'Atahuallpa's captains had just defeated Huascar and captured him near Cuzco'"},
     {"in": "blurb", "text": "They executed him in 1533 despite a ransom, then took Cusco", "verdict": "supported", "source": "ebsco-pizarro", "evidence": "Ransom of gold and silver amassed by June; executed July 26, 1533; forces entered Cuzco on November 15, 1533"},
     {"in": "blurb", "text": "Pizarro's force was small", "verdict": "supported", "source": "ebsco-pizarro", "evidence": "'Pizarro set out for Peru with 180 men and 30 horses'"},
     {"in": "blurb", "text": "Many accounts stress steel, horses and disease", "verdict": "supported", "source": "natgeo-cortes", "evidence": "Title: 'Guns, germs, and horses brought Cortés victory'; 'advanced Spanish weaponry ultimately gave them the upper hand'"},
-    {"in": "blurb", "text": "Covey calls Atahualpa's capture an ambush during talks, not a battle", "verdict": "supported", "source": "covey-cajamarca", "evidence": "'the violent betrayal of ongoing diplomatic efforts'; the misconception 'is that it was a battle'; argues against Diamond's account"}
+    {"in": "blurb", "text": "Covey calls Atahualpa's capture an ambush during talks, not a battle", "verdict": "supported", "source": "covey-cajamarca", "evidence": "'the violent betrayal of ongoing diplomatic efforts'; the misconception 'is that it was a battle'; argues against Diamond's account"},
+    {"in": "blurb", "text": "An Inca kingdom held out until 1572", "verdict": "supported", "source": "ebsco-pizarro", "evidence": "Manco Inca's 'independent kingdom at Vilcapampa, which survived until destroyed by the Spaniards in 1572'"}
    ]
   },
   "new-science": {

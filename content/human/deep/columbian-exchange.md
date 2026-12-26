@@ -6,13 +6,13 @@ From the Americas came four staple crops: maize, potatoes, sweet potatoes and ca
 
 ## How we know
 
-Much of the evidence is the world's diet today. Nathan Nunn and Nancy Qian point out that the ten countries that eat the most cassava per person are all outside the Americas, and that the average person in Lesotho gets about 1,500 calories a day from maize. Written records track when crops arrived: Flynn and Giráldez note that American crops reached Chinese farms through the Manila galleons, the Spanish ships that crossed the Pacific to Manila, a city Spain founded in 1571.
+Today's diets show how far the crops spread. Nathan Nunn and Nancy Qian point out that the ten countries that eat the most cassava per person are all outside the Americas, and that the average person in Lesotho gets about 1,500 calories a day from maize. Written records track when crops arrived: Flynn and Giráldez note that American crops reached Chinese farms through the Manila galleons, the Spanish ships that crossed the Pacific to Manila, a city Spain founded in 1571.
 
-To measure effects, economists compare places that could grow a new crop with places that could not, before and after it arrived. Using this method, Nunn and Qian estimate that the potato explains about 12 percent of the rise in population, and nearly half the rise in the share of people living in cities, in the Old World countries suited to it.
+To measure effects, economists compare places that could grow a new crop with places that could not, before and after it arrived. Using this method, Nunn and Qian estimate that the potato explains about 12 percent of the rise in population, and nearly half the rise in the share of people living in cities, after it arrived in the Old World.
 
 ## What's debated
 
-The size of the crop effects depends on the method and the period chosen. In a later paper the same authors put the potato's share at about a quarter of the growth in Old World population between 1700 and 1900. The origin of venereal syphilis, which spread across Europe in the 1490s, was argued over for decades. Nunn and Qian review genetic work by Harper and colleagues that places the bacterium's closest relatives in South America, which supports an American origin. Accounts of similar symptoms, and skeletons with similar-looking scars, from before 1492 had kept the question open.
+The size of the crop effects is not settled. In a later paper the same authors put the potato's share at about a quarter of the growth in Old World population between 1700 and 1900, and called that their most conservative estimate. The origin of venereal syphilis, which spread across Europe in the 1490s, was argued over for decades. Nunn and Qian review genetic work by Harper and colleagues that places the bacterium's closest relatives in South America, which supports an American origin. Accounts of similar symptoms, and skeletons with similar-looking scars, from before 1492 had kept the question open.
 
 ## Why it matters
 
