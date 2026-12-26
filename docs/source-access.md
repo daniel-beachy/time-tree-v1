@@ -162,7 +162,7 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `damerow-2006` | full | https://cdli.earth/articles/cdlj/2006-1 |
 | `tallet-2014` | abstract | OpenAlex |
 | `dehasque-2024` | abstract | PubMed |
-| `giosan-2012` | maybe | PMC3387054 (web page; showed a check page) |
+| `giosan-2012` | full | PMC3387054 (web page; opened on Dec 26) |
 | `unesco-mohenjo-daro` | full | https://whc.unesco.org/en/list/138 |
 | `shady-2001` | abstract | PubMed |
 | `knapp-2016` | abstract | OpenAlex |
@@ -183,13 +183,13 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `liu-2020` | full | https://www.cambridge.org/core/services/aop-cambridge-core/content/view/38A7B64D6D538A3A7B96F912BBEE9592/S0033822220000909a.pdf/div-class-title-radiocarbon-dating-of-oracle-bones-of-late-shang-period-in-ancient-china-div.pdf |
 | `green-2022-indus` | full | https://doi.org/10.3389/fpos.2022.823071 |
 | `green-2021-indus` | abstract | https://doi.org/10.1007/s10814-020-09147-9 |
-| `green-petrie-2018` | full | https://doi.org/10.1080/00934690.2018.1464332 |
+| `green-petrie-2018` | full | PMC7665814 (E-utilities XML) |
 | `robbins-schug-2013` | full | https://doi.org/10.1371/journal.pone.0084814 |
 | `valentine-2015` | full | https://doi.org/10.1371/journal.pone.0123103 |
-| `shinde-2019` | abstract | https://doi.org/10.1016/j.cell.2019.08.048 |
-| `rao-2010` | full | https://doi.org/10.1162/coli_c_00030 |
-| `kathayat-2017` | full | https://doi.org/10.1126/sciadv.1701296 |
-| `niederman-2021` | full | https://doi.org/10.1038/s41598-021-02496-5 |
+| `shinde-2019` | full | PMC6800651 (E-utilities XML) |
+| `rao-2010` | full | https://aclanthology.org/J10-4016.pdf |
+| `kathayat-2017` | full | PMC5733109 (E-utilities XML) |
+| `niederman-2021` | full | PMC8630182 (E-utilities XML) |
 | `manning-2023` | full | https://doi.org/10.1038/s41586-022-05693-y |
 | `middleton-2024` | full | https://doi.org/10.15184/aqy.2023.187 |
 | `archaeology-ugarit-2021` | full | https://archaeology.org/issues/july-august-2021/features/ugarit-bronze-age-archive/ |
@@ -199,6 +199,14 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `hinzen-2018` | abstract | https://doi.org/10.1785/0120170348 |
 | `millek-2023` | full | publisher's sample only |
 | `ebsco-bronze-age-collapse` | full | https://www.ebsco.com/research-starters/anthropology/late-bronze-age-collapse |
+| `woods-2015` | full | PDF linked from its own page |
+| `ur-2014` | full | https://dash.harvard.edu/server/api/core/bitstreams/7312037d-36f3-6bd4-e053-0100007fdf3b/content (text) |
+| `kelley-2024` | full | https://cris.unibo.it/retrieve/handle/11585/995748/87fad0b2-2340-4637-ac73-2811c3f6ae35/seals-and-signs-tracing-the-origins-of-writing-in-ancient-south-west-asia.pdf |
+| `shady-2006` | full | a course copy at eclass.uoa.gr (search "Archaic_Caral.pdf") |
+| `unesco-caral` | full | its own page |
+| `smithsonian-papyri-2015` | full | its own page |
+| `aera-pyramid-dates` | full | its own page |
+| `cioffi-2025` | full | its own page |
 
 ## Chapter 5
 

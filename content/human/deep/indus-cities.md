@@ -1,6 +1,6 @@
 ## What happened
 
-The cities were the largest of thousands of Indus settlements, spread over a wider area than Mesopotamia or Egypt at the time. Archaeologists usually count five cities. At Mohenjo-daro, neighbourhoods stood on large brick platforms along wide streets that ran north to south, crossed by narrow lanes. Waste water from washing platforms inside the houses ran through pipes to drains in the streets. At Dholavira, people cut a series of linked reservoirs into the bedrock. Towns and villages alike used one system of stone weights.
+The cities were the largest of thousands of Indus settlements, spread over a wider area than Mesopotamia or Egypt at the time. Archaeologists usually count five cities. At Mohenjo-daro, neighbourhoods stood on large brick platforms along wide streets that ran north to south, crossed by narrow lanes. Pipes carried water from bathing platforms inside the houses to drains in the streets. At Dholavira, people cut a series of linked reservoirs into the bedrock. Towns and villages alike used one system of stone weights.
 
 Records from Mesopotamia describe regular trade with a land called Meluhha, identified with the Indus Valley, between 2400 and 2000 BCE.
 

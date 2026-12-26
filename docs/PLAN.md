@@ -962,3 +962,15 @@ All five are `checked`. Chapter 7 is `complete` (14 of 14), and `mansa-musa` is 
 - **Audit of D7a:** `giant-animals-vanish` and `meeting-the-relatives` were re-opened against their sources and both pass.
 - A second reader, given only the packet and the sources, found eight points and a doubt about the intro. All were acted on.
 - **Read as abstracts only:** Pigati 2023, Holliday 2025, Surovell 2026, Wu 2012 and Kuzmin 2015.
+
+### D8a: chapter 4, first six stops (2026-12-26, Opus)
+
+`uruk`, `writing-begins`, `steppe-herders`, `indus-cities`, `caral` and `great-pyramid` are `checked`; records are in `content/human/checks/first-cities.json`. D8b has the other seven.
+
+- **Against its sources:** the Great Pyramid was dated to about 2560 BCE. No source that opens gives that year, and all of them point earlier (2589 to 2504 for the three pyramids; Khufu's burial in 2605), so it is now about 2600 BCE. Caral's 2600 to 2000 BCE is only the range of the first study's dates; people lived there from about 3000, so the stop says "flourished" and the date note explains.
+- **Resting on a book nobody could open:** `uruk` cited only Algaze 2008. It now rests on Woods 2015 (*Visible Language*, free from the University of Chicago), Ur 2014 and Kelley 2024. "Most of whom did not grow their own food" was in none of them and was cut.
+- **In no listed source, cut or replaced:** beer and cloth on the first tablets; laws, contracts, astronomy and medicine as results of writing; Harappa's street plan; "no contact with any other city-builders" at Caral, which is now Ruth Shady's argument, in her name.
+- **Stronger than the source, now softened:** that writing in China and Mesoamerica "is agreed" to be separate (the "best candidates"); that the Indus cities emptied "probably as" the monsoon weakened (now "at a time when"); three-quarters steppe ancestry in "central Europe" (the Corded Ware people of Germany).
+- **Chapter intro:** cities no longer "appeared separately" in five places, since Shady contrasts Peru with regions that were in touch with each other. The rest of the intro (law, mathematics, taxes, bronze, the collapse) belongs to stops in D8b, which should check it.
+- A second reader, given only the packet and the sources, found seven problems in the corrected text. All were fixed.
+- **Read as abstracts only:** Algaze 2008, Tallet 2014, Dehasque 2024, Shady 2001, Heggarty 2023 and Green 2021.

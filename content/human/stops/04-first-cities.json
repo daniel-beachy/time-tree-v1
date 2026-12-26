@@ -12,9 +12,12 @@
    "settlement",
    "power"
   ],
-  "blurb": "By about 3300 BCE, Uruk in southern Mesopotamia had grown into something new: a city of tens of thousands of people, most of whom did not grow their own food. It had huge temple buildings, mass-produced pottery, and officials who kept track of grain, sheep and labour. Its goods and styles turn up from Iran to Syria and Anatolia.",
+  "blurb": "Between about 3350 and 3100 BCE, Uruk in southern Mesopotamia grew into arguably the first true city in the world, with 20,000 to 50,000 people. It had monumental buildings, mass-produced pottery, and officials who kept track of animals, goods and labour. Seals and other objects in its style turn up from Iran to Syria and Turkey.",
   "confidence": "established",
   "sources": [
+   "woods-2015",
+   "ur-2014",
+   "kelley-2024",
    "algaze-2008"
   ],
   "links": [
@@ -49,7 +52,8 @@
      "uruk"
     ]
    }
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "writing-begins",
@@ -67,11 +71,12 @@
    "knowledge",
    "exchange"
   ],
-  "blurb": "The first writing was accounting. Around 3300 BCE, Uruk's administrators pressed signs into clay tablets to record grain, beer, cloth and livestock. Over the next centuries the signs came to stand for sounds, so they could record names, laws, letters and stories. Egyptian hieroglyphs appeared at almost the same time. Writing was later invented from scratch in China and in Mesoamerica.",
+  "blurb": "In Mesopotamia, writing began as accounting. Around 3300 BCE, officials in Uruk marked signs in clay tablets to record grain, livestock, rations and workers. Over the next centuries the signs came to stand for sounds too, so they could record names, and later letters and stories. Egypt's first writing appeared at almost the same time. Writing was probably invented separately in China and in Mesoamerica.",
   "confidence": "established",
   "sources": [
+   "woods-2015",
    "damerow-2006",
-   "algaze-2008"
+   "kelley-2024"
   ],
   "links": [
    {
@@ -90,7 +95,7 @@
    "lat": 31.32,
    "lon": 45.64
   },
-  "dateNote": "The oldest tablets from Uruk are dated to roughly 3350 to 3200 BCE.",
+  "dateNote": "The oldest tablets from Uruk are placed somewhere between about 3350 and 3200 BCE. They were found in rubbish used as building fill, so their exact age is uncertain.",
   "map": {
    "year": -3000,
    "view": {
@@ -111,7 +116,8 @@
      "uruk"
     ]
    }
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "steppe-herders",
@@ -127,7 +133,7 @@
    "movement",
    "exchange"
   ],
-  "blurb": "Around 3300 BCE the Yamnaya herders appeared on the grasslands north of the Black and Caspian Seas, and by 3000 BCE they ranged from Hungary to Kazakhstan. About 4,500 years ago, people in central Europe traced roughly three-quarters of their ancestry to them. Ancient DNA suggests these migrations carried at least some of Europe's Indo-European languages, though where that language family first arose is still argued over.",
+  "blurb": "Around 3300 BCE the Yamnaya herders appeared on the grasslands north of the Black and Caspian Seas, and by 3000 BCE they ranged from Hungary to Kazakhstan. About 4,500 years ago, people of the Corded Ware culture in what is now Germany traced roughly three-quarters of their ancestry to them. Ancient DNA suggests these migrations carried at least some of Europe's Indo-European languages, though where that family arose is disputed.",
   "confidence": "debated",
   "debate": "Where and when the Indo-European languages began. Ancient DNA supports a spread from the steppe into Europe; a 2023 study of vocabulary dates the family's root to about 8,100 years ago, earlier than the steppe migrations.",
   "dateNote": "The Yamnaya culture appeared around 3300 BCE. This stop starts at 3000 BCE, when it reached its widest extent.",
@@ -168,7 +174,8 @@
      "text": "Corded Ware"
     }
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "indus-cities",
@@ -183,7 +190,7 @@
    "settlement",
    "exchange"
   ],
-  "blurb": "From about 2600 BCE, cities rose along the Indus and neighbouring rivers in what is now Pakistan and northwest India. Mohenjo-daro and Harappa were laid out in an orderly plan, with baked-brick houses, wells, bathing rooms and street drains. Their people traded with Mesopotamia and used a script nobody has deciphered. After about 1900 BCE the cities emptied, probably as the monsoon weakened.",
+  "blurb": "From about 2600 BCE, cities rose along the Indus and neighbouring rivers in what is now Pakistan and northwest India. Mohenjo-daro was laid out in an orderly plan, with baked-brick houses, wells, bathing platforms and street drains. Their people traded with Mesopotamia and used a script nobody has deciphered. After about 1900 BCE people left the cities, at a time when the monsoon was weakening.",
   "confidence": "established",
   "sources": [
    "giosan-2012",
@@ -235,7 +242,8 @@
      "gulf-trade"
     ]
    }
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "caral",
@@ -249,10 +257,12 @@
   "themes": [
    "settlement"
   ],
-  "blurb": "While pyramids were rising in Egypt, people on the desert coast of Peru were raising their own. Caral, occupied from about 2600 to 2000 BCE, had six large platform mounds and sunken circular plazas, fed by irrigated fields. Its builders had no pottery and no writing, and no contact with any other city-builders. Cities were invented more than once.",
+  "blurb": "While pyramids were rising in Egypt, people on the desert coast of Peru were raising their own. Caral, which flourished from about 2600 to 2000 BCE, had six large pyramid-shaped mounds, sunken circular plazas and irrigated fields, but no pottery. Archaeologist Ruth Shady, who led the excavations, argues that this civilisation arose in isolation, without the exchange of goods and ideas that linked Egypt, Mesopotamia and India.",
   "confidence": "established",
   "sources": [
-   "shady-2001"
+   "shady-2001",
+   "shady-2006",
+   "unesco-caral"
   ],
   "links": [
    {
@@ -286,13 +296,15 @@
      "caral"
     ]
    }
-  }
+  },
+  "dateNote": "Radiocarbon dates in the first study ran from about 2627 to 1977 BCE. Later work by the site's own project places its development between 3000 and 1800 BCE.",
+  "checked": "2026-12-26"
  },
  {
   "id": "great-pyramid",
   "kind": "event",
   "title": "The Great Pyramid, and the last mammoths",
-  "year": -2560,
+  "year": -2600,
   "precision": "circa",
   "regions": [
    "africa"
@@ -301,10 +313,13 @@
    "power",
    "technology"
   ],
-  "blurb": "Around 2560 BCE, Egypt's king Khufu had the Great Pyramid built at Giza. Papyrus logbooks found at a Red Sea harbour, the oldest inscribed papyri known, record a work crew ferrying limestone blocks to the site. Far to the north, a small herd of woolly mammoths was still alive on Wrangel Island in the Arctic. They died out about 4,000 years ago.",
+  "blurb": "Around 2600 BCE, Egypt's king Khufu had the Great Pyramid built at Giza. Papyrus logbooks found at a Red Sea harbour, the oldest inscribed papyri found in Egypt, record a work crew ferrying limestone blocks to Giza. Far to the north, woolly mammoths were still alive on Wrangel Island in the Arctic, cut off there since about 10,000 years ago. They died out about 4,000 years ago.",
   "confidence": "established",
   "sources": [
    "tallet-2014",
+   "smithsonian-papyri-2015",
+   "aera-pyramid-dates",
+   "cioffi-2025",
    "dehasque-2024"
   ],
   "links": [
@@ -343,7 +358,9 @@
      "giza"
     ]
    }
-  }
+  },
+  "dateNote": "Historical estimates differ by a few decades. One puts the three Giza pyramids between 2589 and 2504 BCE; a recent account of the papyri has Khufu buried in 2605 BCE. Radiocarbon samples tested in 1995 came out 100 to 200 years older, perhaps because old wood was burned.",
+  "checked": "2026-12-26"
  },
  {
   "id": "kerma",
