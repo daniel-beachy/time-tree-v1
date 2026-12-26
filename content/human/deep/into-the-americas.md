@@ -1,15 +1,25 @@
 ## What happened
 
-People reached the Americas from northeast Asia. Their ancestors lived in and around Beringia, the land that joined Siberia to Alaska when the sea was low. From there they moved south past the North American ice sheets and spread quickly: by about 14,500 years ago there was a camp at Monte Verde in southern Chile, some 15,000 kilometres from Alaska.
+People reached the Americas from northeast Asia. They came by way of Beringia, the land that joined Siberia to Alaska when the sea was low, and moved south past the North American ice sheets.
+
+When they did so is disputed. One set of footprints puts people in New Mexico by about 23,000 years ago. DNA suggests that the ancestors of Native Americans spread and multiplied after about 16,000 years ago. By about 13,000 years ago, people were living widely across both continents.
 
 ## How we know
 
-Three kinds of evidence fit together. Genomes of living and ancient Native Americans show a single founding population that separated from its Asian relatives more than 20,000 years ago. Archaeological sites give minimum dates for when people were present. At Monte Verde, wooden posts, hearths, tools and food remains were preserved under a peat bog. At White Sands in New Mexico, human footprints run through layers of an old lake shore. Seeds in those layers were radiocarbon dated to between 23,000 and 21,000 years ago, and a later study reached similar ages from pollen and from quartz grains, using two other methods.
+Three kinds of evidence are used. The first is DNA: genome studies suggest that Native Americans descend from a single population that separated from East Asians more than 23,000 years ago.
+
+The second is camps. At Monte Verde in southern Chile, the remains of a long tent-like dwelling, hearths, tools and edible plants were preserved under peat.
+
+The third is footprints. At White Sands in New Mexico, human tracks run through layers beside an old lake. Seeds in those layers were radiocarbon dated to between 23,000 and 21,000 years ago. In 2023 a second study reached the same result from pollen, and from the sediment itself by another method. In 2025 a third study found similar ages for mud from the old lake, measured by two other laboratories.
 
 ## What's debated
 
-For most of the twentieth century, the accepted view was "Clovis first": that the earliest Americans were big-game hunters who walked through a gap between the ice sheets about 13,000 years ago. Monte Verde and other sites are older than that, and the gap between the ice sheets probably opened too late, so many researchers now favour a route down the Pacific coast. White Sands pushes the date much further back, to the coldest part of the ice age. Critics questioned the first dates because water plants can take up old carbon and look older than they are. The second study answered that objection for many researchers, but not all, and few other sites of that age have been found.
+Until the 1990s, the usual view was "Clovis first": that the earliest Americans were big-game hunters who arrived about 13,000 years ago. Monte Verde, dated to about 14,500 years ago, did much to overturn it. In 2026 a team that sampled the creek banks nearby argued that older wood had washed into the site, and that the camp is between 8,200 and 4,200 years old. The excavators reject this. They say that the layer of volcanic ash the argument rests on does not lie under the site, and that the layers above the camp run in order of age. Other specialists have criticised the new study too. Several sites in North America are also said to be older than Clovis, and some of those dates are doubted as well.
+
+At White Sands, critics said that water plants can take up old carbon and look older than they are. The later studies used other materials to answer that. But no tools or camps have been found with the footprints, and some archaeologists still doubt their age.
+
+The route is open as well. Some researchers think the gap between the ice sheets opened too late, and favour the Pacific coast. Others find that neither route can be ruled out.
 
 ## Why it matters
 
-The peopling of the Americas completed the spread of our species across the habitable continents. It also began a separation: for more than 15,000 years, people in the Americas and people in Africa, Asia and Europe built farms, cities and states with no knowledge of each other. Chapter 7 tells what happened when the two halves met again.
+The peopling of the Americas completed the spread of our species across the habitable continents. People there later took up farming independently, as chapter 3 tells. Chapter 7 tells what happened when Europeans arrived.
