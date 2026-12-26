@@ -14,7 +14,7 @@ The Sulawesi team used a newer version of the method, in which a laser samples t
 
 ## What's debated
 
-Every one of these dates is a minimum. The paintings could be older than their crusts, and the dated crust cannot say by how much. The makers of the Muna hand are not certain either: other kinds of human lived on Sulawesi, and the finders credit our species because of the hand's reshaped, narrowed fingertip and because the date fits the time our species is thought to have arrived.
+Every one of these dates is a minimum. The paintings could be older than their crusts, and the dated crust cannot say by how much. Who made the Muna hand is not certain either: other kinds of human lived on Sulawesi, and the finders credit our species because of the hand's reshaped, narrowed fingertip and because the date fits the time our species is thought to have arrived.
 
 For music, the evidence is thin because finds are so rare. Some researchers have argued that Neanderthals made music and musical instruments, but the flutes' finders say concrete evidence for that is lacking. Outside the Swabian caves, the earliest secure evidence for music comes from France and Austria and is younger than 30,000 years.
 
