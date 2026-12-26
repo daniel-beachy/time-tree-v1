@@ -1106,13 +1106,6 @@
   "accessed": "2026-11-13"
  },
  {
-  "id": "utah-olorgesailie-2018",
-  "type": "web",
-  "citation": "University of Utah, adapted from a Smithsonian release (2018). Smithsonian scientists discover stone tools, pigments and evidence of trade from 320,000 years ago. EurekAlert!, 15 March 2018.",
-  "url": "https://www.eurekalert.org/news-releases/646884",
-  "accessed": "2026-11-13"
- },
- {
   "id": "ufs-florisbad-2019",
   "type": "web",
   "citation": "University of the Free State News (2019). International scientists bring understanding of human evolution [on the Florisbad site and skull].",
@@ -2594,6 +2587,27 @@
   "type": "paper",
   "citation": "Michalopoulos S. & Papaioannou E. (2016). The long-run effects of the Scramble for Africa. American Economic Review 106, 1802–1848.",
   "url": "https://doi.org/10.1257/aer.20131311",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "kqed-olorgesailie-2018",
+  "type": "web",
+  "citation": "Ritter M., Associated Press (2018). Stone Age tools from Kenya give early glimpse of human behavior. KQED, 16 March 2018.",
+  "url": "https://www.kqed.org/science/1921264/stone-age-tools-from-kenya-give-early-glimpse-of-human-behavior",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "hershkovitz-response-2018",
+  "type": "paper",
+  "citation": "Hershkovitz I. et al. (2018). Response to Comment on \"The earliest modern humans outside Africa\". Science 362, eaat8964.",
+  "url": "https://doi.org/10.1126/science.aat8964",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "uw-pinnacle-point-2007",
+  "type": "web",
+  "citation": "University of Washington (2007). Earliest evidence for modern human behavior found in South African cave. UW News, 17 October 2007.",
+  "url": "https://www.washington.edu/news/2007/10/17/earliest-evidence-for-modern-human-behavior-found-in-south-african-cave/",
   "accessed": "2026-12-26"
  }
 ]
