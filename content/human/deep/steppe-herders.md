@@ -12,7 +12,7 @@ Languages leave no bones, so linking a language to a migration is an inference. 
 
 ## What's debated
 
-Where the Indo-European languages began is hotly disputed. One view holds that they spread with horse-using herders from the steppe about 6,000 years ago; another, that they spread with the first farmers out of Anatolia about 9,000 years ago. A 2023 study of core vocabulary dated the family's root to about 8,100 years ago, too early for the steppe view. Its authors suggest a homeland south of the Caucasus, with a later branch that moved north onto the steppe and then across Europe.
+Where the Indo-European languages began is hotly disputed. One view holds that they spread with horse-using herders from the steppe about 6,000 years ago; another, that they spread with the first farmers out of Anatolia about 9,000 years ago. A 2023 study of core vocabulary dated the family's root to about 8,100 years ago, too early for the steppe view. Its authors favour a mix of the two views: a possible homeland south of the Caucasus, with a later branch that moved north onto the steppe and then across Europe.
 
 The 2025 DNA study proposes instead that the shared ancestor of Hittite and the other Indo-European languages was spoken by the people between the Caucasus and the lower Volga, some time between 4400 and 4000 BCE. Both views accept that the steppe migrations carried at least some Indo-European languages into Europe.
 

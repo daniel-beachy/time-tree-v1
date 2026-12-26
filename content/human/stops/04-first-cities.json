@@ -52,7 +52,8 @@
      "uruk"
     ]
    }
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "writing-begins",
@@ -94,7 +95,7 @@
    "lat": 31.32,
    "lon": 45.64
   },
-  "dateNote": "The oldest tablets from Uruk are usually placed between about 3350 and 3200 BCE. They were found in rubbish used as building fill, so their exact age is uncertain.",
+  "dateNote": "The oldest tablets from Uruk are placed somewhere between about 3350 and 3200 BCE. They were found in rubbish used as building fill, so their exact age is uncertain.",
   "map": {
    "year": -3000,
    "view": {
@@ -115,7 +116,8 @@
      "uruk"
     ]
    }
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "steppe-herders",
@@ -131,7 +133,7 @@
    "movement",
    "exchange"
   ],
-  "blurb": "Around 3300 BCE the Yamnaya herders appeared on the grasslands north of the Black and Caspian Seas, and by 3000 BCE they ranged from Hungary to Kazakhstan. About 4,500 years ago, people in what is now Germany traced roughly three-quarters of their ancestry to them. Ancient DNA suggests these migrations carried at least some of Europe's Indo-European languages, though where that language family first arose is still argued over.",
+  "blurb": "Around 3300 BCE the Yamnaya herders appeared on the grasslands north of the Black and Caspian Seas, and by 3000 BCE they ranged from Hungary to Kazakhstan. About 4,500 years ago, people of the Corded Ware culture in what is now Germany traced roughly three-quarters of their ancestry to them. Ancient DNA suggests these migrations carried at least some of Europe's Indo-European languages, though where that family arose is disputed.",
   "confidence": "debated",
   "debate": "Where and when the Indo-European languages began. Ancient DNA supports a spread from the steppe into Europe; a 2023 study of vocabulary dates the family's root to about 8,100 years ago, earlier than the steppe migrations.",
   "dateNote": "The Yamnaya culture appeared around 3300 BCE. This stop starts at 3000 BCE, when it reached its widest extent.",
@@ -172,7 +174,8 @@
      "text": "Corded Ware"
     }
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "indus-cities",
@@ -239,7 +242,8 @@
      "gulf-trade"
     ]
    }
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "caral",
@@ -253,7 +257,7 @@
   "themes": [
    "settlement"
   ],
-  "blurb": "While pyramids were rising in Egypt, people on the desert coast of Peru were raising their own. Caral, occupied from about 2600 to 2000 BCE, had six large pyramid-shaped mounds, sunken circular plazas and irrigated fields, but no pottery. Archaeologist Ruth Shady, who led the excavations, argues that this civilisation arose in isolation, without the exchange of goods and ideas that linked Egypt, Mesopotamia and India.",
+  "blurb": "While pyramids were rising in Egypt, people on the desert coast of Peru were raising their own. Caral, which flourished from about 2600 to 2000 BCE, had six large pyramid-shaped mounds, sunken circular plazas and irrigated fields, but no pottery. Archaeologist Ruth Shady, who led the excavations, argues that this civilisation arose in isolation, without the exchange of goods and ideas that linked Egypt, Mesopotamia and India.",
   "confidence": "established",
   "sources": [
    "shady-2001",
@@ -293,13 +297,14 @@
     ]
    }
   },
-  "dateNote": "Radiocarbon dates in the first study ran from about 2627 to 1977 BCE. Later work by the site's own project places its development between 3000 and 1800 BCE."
+  "dateNote": "Radiocarbon dates in the first study ran from about 2627 to 1977 BCE. Later work by the site's own project places its development between 3000 and 1800 BCE.",
+  "checked": "2026-12-26"
  },
  {
   "id": "great-pyramid",
   "kind": "event",
   "title": "The Great Pyramid, and the last mammoths",
-  "year": -2560,
+  "year": -2600,
   "precision": "circa",
   "regions": [
    "africa"
@@ -308,7 +313,7 @@
    "power",
    "technology"
   ],
-  "blurb": "Around 2560 BCE, Egypt's king Khufu had the Great Pyramid built at Giza. Papyrus logbooks found at a Red Sea harbour, the oldest inscribed papyri found in Egypt, record a work crew ferrying limestone blocks to the site. Far to the north, woolly mammoths were still alive on Wrangel Island in the Arctic, cut off there since about 10,000 years ago. They died out about 4,000 years ago.",
+  "blurb": "Around 2600 BCE, Egypt's king Khufu had the Great Pyramid built at Giza. Papyrus logbooks found at a Red Sea harbour, the oldest inscribed papyri found in Egypt, record a work crew ferrying limestone blocks to Giza. Far to the north, woolly mammoths were still alive on Wrangel Island in the Arctic, cut off there since about 10,000 years ago. They died out about 4,000 years ago.",
   "confidence": "established",
   "sources": [
    "tallet-2014",
@@ -354,7 +359,8 @@
     ]
    }
   },
-  "dateNote": "Estimates differ by a few decades. One historical reckoning puts the three Giza pyramids between 2589 and 2504 BCE; a recent account of the papyri has Khufu buried in 2605 BCE."
+  "dateNote": "Historical estimates differ by a few decades. One puts the three Giza pyramids between 2589 and 2504 BCE; a recent account of the papyri has Khufu buried in 2605 BCE. Radiocarbon samples tested in 1995 came out 100 to 200 years older, perhaps because old wood was burned.",
+  "checked": "2026-12-26"
  },
  {
   "id": "kerma",
