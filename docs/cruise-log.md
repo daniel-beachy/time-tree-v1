@@ -10,6 +10,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 17:17 UTC | done | D2 | Three stops reworded on sources that open, chapters 3 and 5 complete, 8 unused sources removed, chapter 5 audit passed on 2 stops; Met and Macquarie pages behind unchanged claims not re-read
 2026-12-26 17:17 UTC | lock | D3
 2026-12-26 17:26 UTC | done | D3 | All five flagged stops checked on sources that open, chapter 7 complete; a second reader found eleven overstatements, all fixed. The last small rewording was not looked at on screen
+2026-12-26 17:26 UTC | lock | D4
 
 ## For the owner
 
