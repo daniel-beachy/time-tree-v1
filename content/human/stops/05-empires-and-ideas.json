@@ -265,7 +265,7 @@
  },
  {
   "id": "persian-empire",
-  "checked": "2026-12-07",
+  "checked": "2026-12-26",
   "kind": "map",
   "title": "The Persian Empire",
   "year": -550,
@@ -287,7 +287,7 @@
    "unesco-persepolis",
    "herodotus-royal-road",
    "mq-ephesus-coins",
-   "britannica-babylonian-captivity"
+   "dandamayev-cyrus"
   ],
   "links": [
    {
@@ -719,7 +719,7 @@
  },
  {
   "id": "teotihuacan-maya",
-  "checked": "2026-12-07",
+  "checked": "2026-12-26",
   "kind": "event",
   "title": "Teotihuacan and the Maya",
   "year": -100,
@@ -740,7 +740,9 @@
    "met-teotihuacan",
    "unesco-teotihuacan",
    "unesco-tikal",
-   "rojo-garibaldi-2021"
+   "rojo-garibaldi-2021",
+   "buckley-2023",
+   "arreola-romero-2025"
   ],
   "links": [
    {

@@ -168,15 +168,14 @@
    ]
   },
   "copper-smelting": {
-   "hash": "18f829a66eca",
-   "date": "2026-12-15",
-   "note": "Radivojević et al. 2010 could not be opened (ScienceDirect refuses the browser; the UCL repository copy has been removed). Needs an openable source for the Belovode slag, its date of about 5000 BCE, and the multiple-invention view, or the stop must lean on Roberts alone.",
+   "hash": "a72395d42f86",
+   "date": "2026-12-26",
    "claims": [
-    {"in": "blurb", "text": "Smelting heats ore until metal runs out; developed in SW Asia in the early sixth millennium BCE (Roberts)", "verdict": "supported", "source": "roberts-2009", "evidence": "Abstract: 'In the early sixth millennium BC the techniques of smelting were developed'"},
-    {"in": "blurb", "text": "Roberts and colleagues argue for a single invention", "verdict": "supported", "source": "roberts-2009", "evidence": "Abstract: 'come down firmly on the side of single invention'"},
-    {"in": "blurb", "text": "Slag from Belovode shows copper smelted by about 5000 BCE", "verdict": "unreachable", "source": "radivojevic-2010", "evidence": "Not opened: ScienceDirect refuses the browser and the UCL repository copy has been removed"},
-    {"in": "blurb", "text": "Radivojević sees Belovode as evidence of more than one invention", "verdict": "unreachable", "source": "radivojevic-2010", "evidence": "Not opened (see above)"},
-    {"in": "blurb", "text": "Earlier hammering of native copper into beads; cast tools in the Balkans around 5000 BCE", "verdict": "unreachable", "source": "radivojevic-2010", "evidence": "Not opened; Roberts abstract mentions adornment with naturally occurring metals from the 11th-9th millennium"}
+    {"in": "blurb", "text": "For thousands of years people had adorned themselves with colourful ores and natural metal", "verdict": "supported", "source": "roberts-2009", "evidence": "Abstract: from the eleventh/ninth millennium BC, 'a desire to adorn the human body … using colourful ores and naturally-occurring metals'"},
+    {"in": "blurb", "text": "A few grams of Belovode slag, dated about 5000 BCE, are among the earliest evidence of copper smelting", "verdict": "supported", "source": "radivojevic-2015", "evidence": "Opening: 'c. 5 g of copper slag from the site of Belovode dated to c. 5000 bc … the earliest recorded copper production evidence'"},
+    {"in": "blurb", "text": "Over the next thousand years heavy copper tools spread through the Balkans", "verdict": "supported", "source": "radivojevic-2015", "evidence": "'c. 4.7 tonnes of extant massive copper implements that circulated this area in the fifth millennium bc'"},
+    {"in": "blurb", "text": "Radivojević argues that smelting arose independently in the Balkans", "verdict": "supported", "source": "radivojevic-2015", "evidence": "Abstract: 'an independent technological trajectory of the emergence of metallurgy in the Balkans'"},
+    {"in": "blurb", "text": "Roberts and colleagues argue for a single invention in southwest Asia in the early sixth millennium BCE", "verdict": "supported", "source": "roberts-2009", "evidence": "Abstract: metallurgy began in Southwest Asia; smelting developed 'in the early sixth millennium BC'; 'firmly on the side of single invention'"}
    ]
   },
   "green-sahara-ends": {

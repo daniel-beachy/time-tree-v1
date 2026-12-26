@@ -525,13 +525,6 @@
   "accessed": "2026-11-13"
  },
  {
-  "id": "bar-yosef-1986",
-  "type": "paper",
-  "citation": "Bar-Yosef O. (1986). The walls of Jericho: an alternative interpretation. Current Anthropology 27, 157–162.",
-  "url": "https://doi.org/10.1086/203413",
-  "accessed": "2026-11-13"
- },
- {
   "id": "larsen-2019",
   "type": "paper",
   "citation": "Larsen C. S. et al. (2019). Bioarchaeology of Neolithic Çatalhöyük reveals fundamental transitions in health, mobility, and lifestyle in early farmers. PNAS 116, 12615–12623.",
@@ -735,13 +728,6 @@
   "accessed": "2026-11-13"
  },
  {
-  "id": "radivojevic-2010",
-  "type": "paper",
-  "citation": "Radivojević M. et al. (2010). On the origins of extractive metallurgy: new evidence from Europe. Journal of Archaeological Science 37, 2775–2787.",
-  "url": "https://doi.org/10.1016/j.jas.2010.06.012",
-  "accessed": "2026-11-13"
- },
- {
   "id": "roberts-2009",
   "type": "paper",
   "citation": "Roberts B. W., Thornton C. P. & Pigott V. C. (2009). Development of metallurgy in Eurasia. Antiquity 83, 1012–1022.",
@@ -935,34 +921,6 @@
   "type": "reference",
   "citation": "Library of Alexandria. Encyclopaedia Britannica.",
   "url": "https://www.britannica.com/topic/Library-of-Alexandria",
-  "accessed": "2026-11-13"
- },
- {
-  "id": "met-mauryan",
-  "type": "museum",
-  "citation": "Mauryan Empire (ca. 323–185 B.C.). Heilbrunn Timeline of Art History, The Metropolitan Museum of Art.",
-  "url": "https://www.metmuseum.org/essays/mauryan-empire-ca-323-185-b-c",
-  "accessed": "2026-11-13"
- },
- {
-  "id": "columbia-asoka-edicts",
-  "type": "web",
-  "citation": "The Edicts of Asoka, translated by V. A. Smith. Course reader PDF, Columbia University.",
-  "url": "https://www.columbia.edu/itc/religion/f2001/edit/docs/edicts_asoka.pdf",
-  "accessed": "2026-11-13"
- },
- {
-  "id": "unesco-sanchi",
-  "type": "reference",
-  "citation": "UNESCO World Heritage Centre. Buddhist Monuments at Sanchi.",
-  "url": "https://whc.unesco.org/en/list/524/",
-  "accessed": "2026-11-13"
- },
- {
-  "id": "yelle-2022",
-  "type": "paper",
-  "citation": "Yelle R. A. (2022). Was Aśoka really a secularist avant-la-lettre? Ancient Indian pluralism and toleration in historical perspective. Modern Asian Studies 56, 749–775.",
-  "url": "https://doi.org/10.1017/S0026749X21000160",
   "accessed": "2026-11-13"
  },
  {
@@ -1589,24 +1547,10 @@
   "accessed": "2026-11-13"
  },
  {
-  "id": "met-qing-courtiers",
-  "type": "museum",
-  "citation": "Hearn M. K. (2003). The Qing Dynasty (1644–1911): the courtiers, officials and professional artists. Heilbrunn Timeline of Art History, The Metropolitan Museum of Art.",
-  "url": "https://www.metmuseum.org/en/essays/the-qing-dynasty-1644-1911-the-courtiers-officials-and-professional-artists",
-  "accessed": "2026-11-13"
- },
- {
   "id": "met-manila-galleon",
   "type": "museum",
   "citation": "The Manila Galleon Trade (1565–1815). Heilbrunn Timeline of Art History, The Metropolitan Museum of Art.",
   "url": "https://www.metmuseum.org/en/essays/the-manila-galleon-trade-1565-1815",
-  "accessed": "2026-11-13"
- },
- {
-  "id": "pitt-tokugawa",
-  "type": "web",
-  "citation": "University of Pittsburgh, Japan Information Access Project. Tokugawa Period (1603–1868).",
-  "url": "https://japanpitt.pitt.edu/node/391",
   "accessed": "2026-11-13"
  },
  {
@@ -2336,5 +2280,33 @@
   "citation": "UNESCO World Heritage Centre. Ancient Jericho/Tell es-Sultan.",
   "url": "https://whc.unesco.org/en/list/1687",
   "accessed": "2026-12-14"
+ },
+ {
+  "id": "radivojevic-2015",
+  "type": "paper",
+  "citation": "Radivojević M. (2015). Inventing Metallurgy in Western Eurasia: a Look Through the Microscope Lens. Cambridge Archaeological Journal 25, 321–338.",
+  "url": "https://doi.org/10.1017/S0959774314001097",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "dandamayev-cyrus",
+  "type": "reference",
+  "citation": "Dandamayev M. A. (1993). Cyrus iii. Cyrus II the Great. Encyclopædia Iranica VI/5, 516–521.",
+  "url": "https://www.iranicaonline.org/articles/cyrus-iiI",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "buckley-2023",
+  "type": "paper",
+  "citation": "Buckley G. M. et al. (2023). Refining ceramic chronology and Epiclassic reoccupation at La Ventilla, Teotihuacan using trapezoidal Bayesian modeling. Radiocarbon 65, 617–641.",
+  "url": "https://doi.org/10.1017/RDC.2023.21",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "arreola-romero-2025",
+  "type": "paper",
+  "citation": "Arreola Romero K. et al. (2025). Fire Along the Street of the Dead: New Comprehensive Archaeomagnetic Survey in Teotihuacan (Central Mesoamerica). Quaternary 8, 63.",
+  "url": "https://doi.org/10.3390/quat8040063",
+  "accessed": "2026-12-26"
  }
 ]
