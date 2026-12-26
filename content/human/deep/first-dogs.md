@@ -14,7 +14,7 @@ The other is DNA. One team read the genomes of 27 ancient dogs, up to 10,900 yea
 
 ## What's debated
 
-The Siberian origin is an inference from how lineages divide, not a find: no securely identified dog remains of that age are known from Siberia, and a few possible ones still await genetic study. The oldest confirmed dogs lived far to the west, but by their time eastern and western dogs had already parted, so they don't show where the story began. Where dogs were first domesticated, and how many times it happened, remain unresolved, as do the circumstances in which wolves and people first came together.
+The Siberian origin is an inference from how lineages divide, not a find: no securely identified dog remains of that age are known from Siberia. A few later ones may be dogs, but the 2021 study that proposed Siberia had no genomes from them. The oldest confirmed dogs lived far to the west, but by their time eastern and western dogs had already parted, so they don't show where the story began. Where dogs were first domesticated, and how many times it happened, remain unresolved, as do the circumstances in which wolves and people first came together.
 
 ## Why it matters
 

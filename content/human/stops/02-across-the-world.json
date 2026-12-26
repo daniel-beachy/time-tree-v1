@@ -388,7 +388,8 @@
      "text": "Beringia"
     }
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "into-the-americas",
@@ -403,7 +404,7 @@
   "themes": [
    "movement"
   ],
-  "blurb": "The Americas were the last inhabited continents people reached. Fossil footprints at White Sands in New Mexico have been dated to between 23,000 and 21,000 years ago, during the coldest part of the ice age. A camp at Monte Verde in southern Chile was long dated to about 14,500 years ago. In 2026 a new study argued that it is less than 8,200 years old, which its excavators reject.",
+  "blurb": "The Americas were among the last lands people reached. Fossil footprints at White Sands in New Mexico have been dated to between 23,000 and 21,000 years ago, during the coldest part of the ice age. A camp at Monte Verde in southern Chile was long dated to about 14,500 years ago. In 2026 a new study argued that it is less than 8,200 years old, which its excavators reject.",
   "confidence": "debated",
   "sources": [
    "bennett-2021",
@@ -425,7 +426,7 @@
     "url": "https://en.wikipedia.org/wiki/Peopling_of_the_Americas"
    }
   ],
-  "yearEnd": -12000,
+  "yearEnd": -11000,
   "deep": true,
   "major": true,
   "place": {
@@ -433,7 +434,7 @@
    "lat": 32.8,
    "lon": -106.3
   },
-  "debate": "When people first reached North America turns mostly on the White Sands footprints, and when they reached the far south on Monte Verde. Both dates are disputed, and so is the route: down the Pacific coast, inland between the ice sheets, or both.",
+  "debate": "Whether people were in North America as early as 23,000 years ago turns on the White Sands footprints, and when they reached the far south turns largely on Monte Verde. Both dates are disputed, and so is the route: down the Pacific coast, inland between the ice sheets, or both.",
   "map": {
    "year": -13000,
    "view": {
@@ -456,7 +457,8 @@
      "text": "Monte Verde"
     }
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "first-pottery",
@@ -517,7 +519,8 @@
     }
    ]
   },
-  "dateNote": "Some researchers put the earliest pots in southern China later, at about 18,000 years ago."
+  "dateNote": "The older dates for Xianrendong are now mostly accepted, but a 2015 review puts the earliest pots in southern China at about 18,000 years ago.",
+  "checked": "2026-12-26"
  },
  {
   "id": "ice-age-ends",
@@ -552,7 +555,8 @@
     "land",
     "paleo"
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "natufians",
@@ -568,7 +572,7 @@
    "food",
    "settlement"
   ],
-  "blurb": "The Natufians of southwest Asia were hunter-gatherers. At Shubayqa 1 in northeastern Jordan, used from about 14,600 to 11,600 years ago, they built a half-sunken building with a floor of basalt flagstones. In its fireplaces, archaeologists found charred crumbs of flat, bread-like food about 14,400 years old, made from wild cereals such as einkorn, some with club-rush tubers. That is at least 4,000 years before farming began there.",
+  "blurb": "The Natufians of southwest Asia were hunter-gatherers. At Shubayqa 1 in northeastern Jordan, used from about 14,600 to 11,600 years ago, they built a half-sunken building with a floor of basalt flagstones. In its fireplaces, archaeologists found charred crumbs of flat, bread-like food about 14,400 years old, made from wild cereals such as einkorn, some with club-rush tubers. That is thousands of years before farming began in southwest Asia.",
   "confidence": "established",
   "sources": [
    "arranz-otaegui-2018"
@@ -592,6 +596,7 @@
     "land",
     "paleo"
    ]
-  }
+  },
+  "checked": "2026-12-26"
  }
 ]
