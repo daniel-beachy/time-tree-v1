@@ -21,6 +21,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 20:06 UTC | lock | D6b
 2026-12-26 20:16 UTC | done | D6b | Last six stops of chapter 6 checked with records, chapter 6 complete; about fifteen wordings corrected, three sources added; swahili-and-great-zimbabwe and maya-and-cahokia re-opened and both pass. Burger 2021 and Kennett 2012 read as abstracts only, Kulke 2009 as a summary. Subagents: one second reader (Opus)
 2026-12-26 21:06 UTC | lock | D7a
+2026-12-26 21:14 UTC | done | D7a | First six stops of chapter 2 checked with records; one wrong date and one wrong date range fixed, two stops updated for finds of 2025 and 2026, about ten overstatements softened, six sources added; six papers read as abstracts only. D7b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 
 ## For the owner
 
@@ -41,6 +42,9 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-26, D6b: the Mongol empire is now said to have split by 1260, as its Columbia source has it, not by 1300. To reverse it, cite a source for the later date and check the stop again.
 - 2026-12-26, D6b: the key number "Black Death deaths" on chapter 6 now reads "in the regions it struck" instead of "in the hardest-hit regions", because that is what its sources say. To reverse it, edit `content/human/chapters.json`.
 - 2026-12-26, for H3: in chapter 6, place and state names sit on top of each other: "Tenochtitlan" and "Cusco/Cuzco" are printed twice, and "Karakorum", "Yuan Dynasty" and "Chagatai Khanate" collide, most of all at 375 px.
+- 2026-12-26, D7a: `first-pictures` and `reaching-sahul` now mention the hand stencil on Muna (Nature, 2026), and `meeting-the-relatives` the Harbin skull (Cell, 2025), because the older sources had been overtaken. To reverse it, cut those sentences and check the stops again.
+- 2026-12-26, for D12: cards of debated stops never show their date note (`src/human/Chapter.tsx`, lines 167 and 168): it appears only if there is no "What's in question". Either show both or move what matters into the question.
+- 2026-12-26, for H3: in chapter 2, "Doggerland" sits on top of "Ice" on `ice-age-peak`, most of all at 375 px, and the "60,000–50,000 years ago" route label crosses its own line on `first-pictures`.
 
 ## D1: which sources open from here (2026-12-26)
 
