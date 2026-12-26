@@ -6,6 +6,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 
 2026-12-26 17:06 UTC | lock | D1
 2026-12-26 17:12 UTC | done | D1 | Host table below and per-source routes in `docs/source-access.md`: 192 of 319 cited sources open in full, 79 as an abstract, 18 on and off, 30 not at all; chapter order unchanged
+2026-12-26 17:12 UTC | lock | D2
 
 ## For the owner
 
