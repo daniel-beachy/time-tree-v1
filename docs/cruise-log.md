@@ -24,6 +24,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 21:14 UTC | done | D7a | First six stops of chapter 2 checked with records; one wrong date and one wrong date range fixed, two stops updated for finds of 2025 and 2026, about ten overstatements softened, six sources added; six papers read as abstracts only. D7b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 2026-12-26 22:06 UTC | lock | D7b
 2026-12-26 22:15 UTC | done | D7b | Last five stops of chapter 2 checked with records, chapter 2 complete; Monte Verde's date is now shown as disputed (2026 paper and replies), dogs updated for finds of 2026, the route into the Americas left open, nine sources added; giant-animals-vanish and meeting-the-relatives re-opened and both pass; five papers read as abstracts only. Subagents: one second reader (Opus)
+2026-12-26 23:06 UTC | lock | D8a
 
 ## For the owner
 
