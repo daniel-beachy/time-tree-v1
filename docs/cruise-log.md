@@ -25,6 +25,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 22:06 UTC | lock | D7b
 2026-12-26 22:15 UTC | done | D7b | Last five stops of chapter 2 checked with records, chapter 2 complete; Monte Verde's date is now shown as disputed (2026 paper and replies), dogs updated for finds of 2026, the route into the Americas left open, nine sources added; giant-animals-vanish and meeting-the-relatives re-opened and both pass; five papers read as abstracts only. Subagents: one second reader (Opus)
 2026-12-26 23:06 UTC | lock | D8a
+2026-12-26 23:16 UTC | done | D8a | First six stops of chapter 4 checked with records; the Great Pyramid moved from 2560 to about 2600 BCE, Uruk and early writing now rest on open sources instead of one unopenable book, about ten overstatements fixed, eight sources added; six sources read as abstracts only. D8b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 
 ## For the owner
 
@@ -52,6 +53,10 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-26, D7b: the introduction to chapter 2 now ends "By the end, the Neanderthals were gone", because no listed source says ours was the only human species left. To reverse it, cite one that does and edit `content/human/chapters.json`.
 - 2026-12-26, for H5: the map of `natufians` has no marker or label, so nothing shows where the stop is; adding Shubayqa 1 in northeastern Jordan would fix it.
 - 2026-12-26, for H3: on `first-pottery` the marker sits on top of the "Xianrendong" label at every width.
+- 2026-12-26, D8a: `great-pyramid` is now dated about 2600 BCE instead of 2560, because every source that opens points earlier. To reverse it, cite one that gives 2560, set `year` back and check the stop again.
+- 2026-12-26, D8a: the introduction to chapter 4 now says cities appeared "in several parts of the world" instead of "separately", because no listed source says that of all five places. To reverse it, cite one that does and edit `content/human/chapters.json`.
+- 2026-12-26, D8a: two sources are magazine pieces: a Smithsonian article for what the papyrus logbooks record, and a London Review of Books review for the date of Khufu's burial. Tallet's own article opens only as an abstract.
+- 2026-12-26, for H3: in chapter 4, "Giza" sits on top of "Memphis" at every width, and at 375 px "Harappa" and "Mohenjo-daro" nearly touch, as do "Corded Ware" and "Yamnaya steppe".
 
 ## D1: which sources open from here (2026-12-26)
 
