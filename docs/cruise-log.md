@@ -6,7 +6,9 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 
 2026-12-26 17:06 UTC | lock | D1
 
-### D1: which sources open from here (2026-12-26)
+## For the owner
+
+## D1: which sources open from here (2026-12-26)
 
 "Script" is a plain request, "Chromium" is headless Chromium. Per-source routes: `docs/source-access.md`. Link check: 534 links, 506 fine, 27 blocked, 1 error, no dead links and no DOI that doesn't match its citation.
 
@@ -35,8 +37,8 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 | loc.gov (2), arts.st-andrews.ac.uk, artsci.usu.edu | on and off (server errors) | on and off | try again later |
 | exhibitions.pitts.emory.edu | no (503) | no (502) | another source for 1517 |
 | historians.org, mq.edu.au, japanpitt.pitt.edu | no | no | another source |
-| the other 32 single-page hosts (archives, universities, museums) | yes | yes | |
-| pmc.ncbi.nlm.nih.gov (79 papers) | on and off: a check page after a few pages | check page | `efetch.fcgi?db=pmc&id=<number>` gives the full text of 54 of the 79, never blocked |
+| the other 42 hosts (archives, universities, museums) | yes | yes, except two PDFs that download | |
+| pmc.ncbi.nlm.nih.gov (79 papers) | on and off: a check page after a few pages | check page | `efetch.fcgi?db=pmc&id=<number>` gives the full text of 54 of the 79 and was not blocked |
 | PubMed (E-utilities), OpenAlex, Crossref | yes | not needed | |
 | europepmc.org web pages, jstor.org, worldhistory.org, britishmuseum.org | no | no | archive.org and penn.museum open |
 
@@ -53,5 +55,3 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 | 9 | 48 | 44 | 2 | 2 | 0 |
 
 **Order of the chapters: unchanged.** Of the 21 hosts behind chapters 1 and 6, six don't open (29%, under the one-third line). Chapter 6 is nearly all readable. Chapter 1 leans on journals: 23 of its 42 sources open only as an abstract, so its claims may need cutting back to the abstracts.
-
-## For the owner
