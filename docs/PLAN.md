@@ -887,3 +887,14 @@ All five are `checked`. Chapter 7 is `complete` (14 of 14), and `mansa-musa` is 
 - **`mansa-musa`**: the entourage numbers are now shown as disagreeing: 8,000 and 12,000 in one modern account, 60,000 and 500 in another. Isaac Samuel's survey of the medieval accounts, which quotes them one by one, supports the doubt. It is a history newsletter, not a journal: the weakest source in the stop.
 - **Second reader.** A separate agent, given only the packets and the sources, then checked all five stops and found eleven claims stronger than their sources. All were confirmed and fixed. The main ones: American regrowth alone does not explain half to two-thirds of the CO₂ drop (Koch adds land use elsewhere and carbon feedbacks); the 15 million for central Mexico is one estimate among several, from 2 to 52 million; the potato estimates don't differ for the reason the draft gave; and Inca resistance went on until 1572. Worth doing for every chapter.
 - Koch 2019 opens in full at eprints.whiterose.ac.uk/154711.
+
+### D5a: chapter 1, first six stops (2026-12-26, Opus)
+
+`jebel-irhoud`, `middle-stone-age`, `not-alone`, `across-africa`, `early-ventures` and `by-the-sea` are `checked`; records are in `content/human/checks/becoming-human.json`.
+
+- **Wrong against the source:** `early-ventures` dated the African genes in Neanderthals to 270,000 to 100,000 years ago; Posth gives 460,000 to 219,000.
+- **Stronger than the source, now softened:** teeth "much like ours" at Jebel Irhoud (Hublin calls them very large); *Homo erectus* "lasted until" (now "the last known"); "many researchers" for the Africa-wide view (now "some"); the Florisbad date (Bergström says it needs confirming); shellfish as "the oldest known use" (now the oldest when reported in 2007); early groups that "died out or been absorbed" (Bergström: no detectable ancestry beyond southwest Asia, less clear within it).
+- **Unsourced, cut or replaced:** the account of twentieth-century research in East Africa; obsidian from up to 90 kilometres away (now 25 to 50, from the Brooks abstract); "no DNA has been recovered from the fossils".
+- **Chapter intro:** "most of our species" instead of "everyone", and "nothing" instead of "almost nothing" was written down.
+- **Sources:** `utah-olorgesailie-2018` was dropped because EurekAlert now refuses every request; `kqed-olorgesailie-2018`, `uw-pinnacle-point-2007` and `hershkovitz-response-2018` were added.
+- A second reader, given only the packet and the sources, found seven of these. Eleven of the papers were read as abstracts only.
