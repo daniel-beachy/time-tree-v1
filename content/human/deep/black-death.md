@@ -18,4 +18,4 @@ The timing of the origin is also argued. The historian Monica Green argues that 
 
 ## Why it matters
 
-The Black Death has been called the largest pandemic in human history. It also shows how closely the Old World had been tied together by the 1300s: a disease that probably came from rodents in Central Asia struck cities thousands of kilometres away.
+The Black Death has been called the largest pandemic in human history. It also shows how closely the Old World had been tied together by the 1300s: a disease that probably began in Central Asia, perhaps in its wild rodents, struck cities thousands of kilometres away.

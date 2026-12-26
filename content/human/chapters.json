@@ -176,7 +176,7 @@
   "from": 500,
   "to": 1450,
   "color": "#d96a4a",
-  "status": "draft",
+  "status": "complete",
   "intro": "Africa, Asia and Europe grew into one web of trade, faith and learning. Paper, printing, gunpowder, the compass and the number system we use travelled along it. So did plague. In the Pacific, voyagers settled the last great island groups, and in the Americas great cities rose almost entirely apart from the rest of the world.",
   "map": {
    "year": 500,
@@ -204,7 +204,7 @@
     ]
    },
    {
-    "label": "Black Death deaths in the hardest-hit regions",
+    "label": "Black Death deaths in the regions it struck",
     "value": "up to about half",
     "sources": [
      "green-2020",
