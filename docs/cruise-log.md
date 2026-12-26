@@ -16,6 +16,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 18:19 UTC | done | D5a | First six stops of chapter 1 checked with records; one wrong date range and about ten overstatements fixed, chapter intro corrected; 14 papers read as abstracts only. D5b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 2026-12-26 19:06 UTC | lock | D5b
 2026-12-26 19:16 UTC | done | D5b | Last six stops of chapter 1 checked with records, chapter 1 complete; no wrong dates, about fifteen overstatements fixed and one source replaced; early-ventures and middle-stone-age re-opened and both pass; 14 papers read as abstracts only. Subagents: one second reader (Opus)
+2026-12-26 19:16 UTC | lock | D6a
 
 ## For the owner
 
