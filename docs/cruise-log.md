@@ -15,6 +15,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 18:06 UTC | lock | D5a
 2026-12-26 18:19 UTC | done | D5a | First six stops of chapter 1 checked with records; one wrong date range and about ten overstatements fixed, chapter intro corrected; 14 papers read as abstracts only. D5b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 2026-12-26 19:06 UTC | lock | D5b
+2026-12-26 19:16 UTC | done | D5b | Last six stops of chapter 1 checked with records, chapter 1 complete; no wrong dates, about fifteen overstatements fixed and one source replaced; early-ventures and middle-stone-age re-opened and both pass; 14 papers read as abstracts only. Subagents: one second reader (Opus)
 
 ## For the owner
 
@@ -27,6 +28,8 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-26, for whoever checks chapters 1, 4 and 8: `millek-2023` was read only from the publisher's sample, two views on Barnham come from magazine articles, and `zimmerer-2014` is in German. A second reader given only the packet and the sources found eleven overstatements in D3, so it is worth using one again.
 - 2026-12-26, for D12: with a deep dive open, going to another stop by its address (or by Back) moves the map but leaves the old deep dive on screen. `src/human/Chapter.tsx`, line 67, only ever opens it. Seen in Chromium: open `#/human/becoming-human/early-ventures?d=1`, then change the address to `.../by-the-sea`.
 - 2026-12-26, D5a: the obsidian at Olorgesailie now comes from 25 to 50 kilometres away instead of up to 90, because the page behind the 90 no longer opens. To reverse it, restore the sentence and cite a page that gives it, then check the stop again.
+- 2026-12-26, D5b: the critique of the *Homo naledi* burials now cites a press release on Phys.org, because EurekAlert refuses every request. To reverse it, restore `griffith-naledi-2023` in `sources.json` and check the stop again.
+- 2026-12-26, for D12: dates above a card are rounded to two figures, so they can differ from the text: `language` shows "about 140,000 years ago" beside 135,000, and `green-sahara` "about 130,000" beside 125,000.
 
 ## D1: which sources open from here (2026-12-26)
 
