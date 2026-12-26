@@ -71,7 +71,7 @@
   ],
   "blurb": "As modern humans spread across the world, many of its largest animals disappeared. One study counted 177 species of large mammals that died out, everywhere or on a whole continent, between 132,000 and 1,000 years ago: 62 in South America and 43 in North America alone. It found the losses closely tied to where humans lived and spread, with only a weak link to climate, seen only in Eurasia.",
   "confidence": "debated",
-  "debate": "Climate change and humans both have broad support as causes of the extinctions, and their relative importance is still argued over.",
+  "debate": "Climate change and humans both have broad support as causes of the extinctions, and their relative importance is still argued over. The dates shown are approximate: the losses came at different times on different continents.",
   "dateNote": "The extinctions happened at different times on different continents. The study behind this stop covers 132,000 to 1,000 years ago and counts mammals of 10 kilograms or more.",
   "sources": [
    "sandom-2014"
@@ -241,8 +241,7 @@
    "lat": -12.51,
    "lon": 132.89
   },
-  "debate": "Clarkson and colleagues date the oldest tools at Madjedbebe to about 65,000 years ago. O'Connell and colleagues argue the tools may have moved down through the sand and that no site in Sahul is securely older than about 50,000 years.",
-  "dateNote": "The date shown is the later estimate, about 50,000 years ago. The place marked is the site claimed to be older.",
+  "debate": "Clarkson and colleagues date the oldest tools at Madjedbebe to about 65,000 years ago. O'Connell and colleagues argue the tools may have moved down through the sand and that no site in Sahul is securely older than about 50,000 years. The date shown is the later estimate.",
   "map": {
    "year": -49000,
    "view": {

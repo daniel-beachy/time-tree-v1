@@ -42,7 +42,7 @@
    ]
   },
   "giant-animals-vanish": {
-   "hash": "cc567b9d29d4",
+   "hash": "5c2be38f389a",
    "date": "2026-12-26",
    "claims": [
     {
@@ -82,7 +82,7 @@
     },
     {
      "in": "blurb",
-     "text": "The extinctions came at different times on different continents (date note)",
+     "text": "The extinctions came at different times on different continents (date note and what's in question)",
      "verdict": "supported",
      "source": "sandom-2014",
      "evidence": "Discussion: most Australian extinctions before the Last Glacial Maximum; many South American ones after people arrived about 15,000 years ago and into the Holocene"
@@ -361,7 +361,7 @@
    ]
   },
   "reaching-sahul": {
-   "hash": "f6f9f8f682e4",
+   "hash": "d5dbca312c97",
    "date": "2026-12-26",
    "claims": [
     {
@@ -464,7 +464,7 @@
     },
     {
      "in": "blurb",
-     "text": "The date shown is the later estimate, about 50,000 years ago (date note)",
+     "text": "The date shown is the later estimate, about 50,000 years ago (what's in question)",
      "verdict": "supported",
      "source": "oconnell-2018",
      "evidence": "Genetics section: molecular clocks and archaeology 'suggest the initial colonization of Sahul by AMH occurred around 48–50 ka'"
