@@ -14,6 +14,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 17:34 UTC | done | D4 | Four deep dives written with 34 new sources, blurbs of two stops corrected, none marked checked; key figures spot-checked, the full check is left to D5, D8 and D9. The first D5 run should be one that didn't write D4
 2026-12-26 18:06 UTC | lock | D5a
 2026-12-26 18:19 UTC | done | D5a | First six stops of chapter 1 checked with records; one wrong date range and about ten overstatements fixed, chapter intro corrected; 14 papers read as abstracts only. D5b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
+2026-12-26 19:06 UTC | lock | D5b
 
 ## For the owner
 
