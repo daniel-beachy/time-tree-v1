@@ -897,4 +897,4 @@ All five are `checked`. Chapter 7 is `complete` (14 of 14), and `mansa-musa` is 
 - **Unsourced, cut or replaced:** the account of twentieth-century research in East Africa; obsidian from up to 90 kilometres away (now 25 to 50, from the Brooks abstract); "no DNA has been recovered from the fossils".
 - **Chapter intro:** "most of our species" instead of "everyone", and "nothing" instead of "almost nothing" was written down.
 - **Sources:** `utah-olorgesailie-2018` was dropped because EurekAlert now refuses every request; `kqed-olorgesailie-2018`, `uw-pinnacle-point-2007` and `hershkovitz-response-2018` were added.
-- A second reader, given only the packet and the sources, found seven of these. Eleven of the papers were read as abstracts only.
+- A second reader, given only the packet and the sources, found seven problems left in the corrected text; all were confirmed and fixed. Fourteen of the papers were read as abstracts only.
