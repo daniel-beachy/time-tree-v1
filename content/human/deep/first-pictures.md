@@ -2,9 +2,9 @@
 
 In a limestone cave called Leang Karampuang, on the Indonesian island of Sulawesi, a painted scene shows human-like figures interacting with a pig. It was made at least 51,200 years ago. Its discoverers call it the earliest known surviving example of representational art, meaning a picture of something, and of telling a story in pictures.
 
-It is not alone. A hunting scene in another cave in the same district, Leang Bulu' Sipong 4, is at least 48,000 years old, and other caves there hold paintings in a similar style. An outline of a hand on Muna, an island off Sulawesi, is older than any of them: at least 67,800 years. It was reported in 2026, and its finders call it the oldest rock art yet dated that can be credited to our species.
+It is not alone. A hunting scene in another cave in the same district, Leang Bulu' Sipong 4, is at least 48,000 years old, and other caves there hold paintings in a similar style. An outline of a hand on Muna, an island off Sulawesi, has an older minimum date than any of them: 67,800 years. It was reported in 2026, and its finders call it the oldest rock art yet dated that can be credited to our species.
 
-On the other side of Eurasia, in caves in the Swabian Jura of southwestern Germany, archaeologists found flutes made of bone and of ivory. They date from the time modern humans first settled Europe, more than 35,000 years ago. By then, the finders argue, music was already a well-established tradition.
+On the other side of Eurasia, in caves in the Swabian Jura of southwestern Germany, archaeologists found flutes made of bone and of ivory. They date from around the time modern humans were settling Europe, more than 35,000 years ago. By then, the finders argue, music was already a well-established tradition.
 
 ## How we know
 

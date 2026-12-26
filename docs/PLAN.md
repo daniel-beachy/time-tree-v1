@@ -936,3 +936,15 @@ All five are `checked`. Chapter 7 is `complete` (14 of 14), and `mansa-musa` is 
 - **Audit of D6a:** `swahili-and-great-zimbabwe` and `maya-and-cahokia` were drawn at random and their sources opened again. Both pass.
 - A second reader, given only the packet and the sources, found four overstatements in the corrected text. All were fixed.
 - **Not covered:** Burger 2021 and Kennett 2012 were read only as abstracts, and Kulke 2009 only as the publisher's summary. `mongol-empire` rests partly on other pages of the Columbia site than the three it links to; the records name them.
+
+### D7a: chapter 2, first six stops (2026-12-26, Opus)
+
+`main-dispersal`, `giant-animals-vanish`, `first-pictures`, `meeting-the-relatives`, `reaching-sahul` and `ice-age-peak` are `checked`; records are in `content/human/checks/across-the-world.json`. D7b has the other five.
+
+- **Wrong against the source:** the hunting scene at Leang Bulu' Sipong 4 is at least 48,000 years old, not 50,200 (that is the measured age, not the minimum). The dates shown for `giant-animals-vanish` ended at 10,000 BCE, before the North American losses its text counts; they now run to 8000 BCE.
+- **Overtaken by newer finds:** a hand stencil on Muna, off Sulawesi, was dated in 2026 to at least 67,800 years, so `first-pictures` and `reaching-sahul` now mention it. A nearly complete skull from Harbin was linked to the Denisovans in 2025, so they are no longer known only from fragments.
+- **In no listed source, cut or replaced:** a founding group "only in the thousands" (Bergström says a bottleneck, without a number); that people lived through the ice age on every continent they had reached; the comparison of Sahul with the Americas and the remote Pacific; "mammoth" for the ivory flutes. The 125 metres and the land bridges rested on an abstract that gives neither; they now have a USGS, a National Park Service and a National Geographic page.
+- **Stronger than the source, now softened:** the link to climate is seen only in Eurasia; the 177 species include some lost from one continent only; Neanderthal DNA is 2 to 3%; the excavators of Madjedbebe do accept that some objects sank.
+- **Chapter intro:** one wording changed ("ours was the only human species left"). Taming the wolf and the arrival in the Americas belong to stops in D7b, which should check those lines.
+- A second reader, given only the packet and the sources, found seven problems in the corrected text. All were fixed, and its suggestion of a date note for `reaching-sahul` was taken.
+- **Read as abstracts only:** Higham 2014, Chen 2019, Clarkson 2017, Clark 2009, Conard 2009 and Fu 2025.

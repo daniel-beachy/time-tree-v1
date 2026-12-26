@@ -1,0 +1,544 @@
+{
+ "stops": {
+  "main-dispersal": {
+   "hash": "9c8727fb4ebe",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Some groups left Africa earlier and left no clear trace in the DNA of people today",
+     "verdict": "supported",
+     "source": "bergstrom-2021",
+     "evidence": "Phase 3 section: older records fit best if 'any earlier dispersals' did not contribute 'detectable ancestry to people living after the later, major expansion'"
+    },
+    {
+     "in": "blurb",
+     "text": "The main movement was between about 60,000 and 50,000 years ago (also date note)",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Genetics section: ancestors of living populations 'moved out of Africa into Southwest Asia ca. 50–60 ka'"
+    },
+    {
+     "in": "blurb",
+     "text": "It went through southwest Asia",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Same sentence: 'out of Africa into Southwest Asia'"
+    },
+    {
+     "in": "blurb",
+     "text": "Everyone whose ancestry lies outside Africa descends mainly from this movement",
+     "verdict": "supported",
+     "source": "bergstrom-2021",
+     "evidence": "Phase 3 section: all present-day populations outside Africa 'derive the majority of their ancestry from a worldwide expansion after 50–60 ka'"
+    },
+    {
+     "in": "blurb",
+     "text": "The founders were few and carried only part of Africa's genetic variety",
+     "verdict": "supported",
+     "source": "bergstrom-2021",
+     "evidence": "Phase 3 section: 'a population carrying a subset of African diversity underwent a size bottleneck'. Replaces 'only in the thousands', which no listed source gives"
+    }
+   ]
+  },
+  "giant-animals-vanish": {
+   "hash": "cc567b9d29d4",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "177 species of large mammals died out, everywhere or on a whole continent, 132,000 to 1,000 years ago",
+     "verdict": "supported",
+     "source": "sandom-2014",
+     "evidence": "Results: '177 globally or continentally extinct large mammal species (more than or equal to 10 kg …) for the period 132 000–1000 years BP'"
+    },
+    {
+     "in": "blurb",
+     "text": "62 in South America and 43 in North America",
+     "verdict": "supported",
+     "source": "sandom-2014",
+     "evidence": "Results: 'North America 43 and South America 62'"
+    },
+    {
+     "in": "blurb",
+     "text": "The losses were closely tied to where humans lived and spread",
+     "verdict": "supported",
+     "source": "sandom-2014",
+     "evidence": "Discussion: 'closely tied to the geography of human evolution and expansion'"
+    },
+    {
+     "in": "blurb",
+     "text": "Only a weak link to climate, seen only in Eurasia",
+     "verdict": "supported",
+     "source": "sandom-2014",
+     "evidence": "Abstract: 'at most a weak, Eurasia-specific link to climate change'"
+    },
+    {
+     "in": "blurb",
+     "text": "The study counts mammals of 10 kilograms or more (date note)",
+     "verdict": "supported",
+     "source": "sandom-2014",
+     "evidence": "Methods: 'We defined large mammals as more than or equal to 10 kg (n = 177 spp.)'"
+    },
+    {
+     "in": "blurb",
+     "text": "The extinctions came at different times on different continents (date note)",
+     "verdict": "supported",
+     "source": "sandom-2014",
+     "evidence": "Discussion: most Australian extinctions before the Last Glacial Maximum; many South American ones after people arrived about 15,000 years ago and into the Holocene"
+    },
+    {
+     "in": "blurb",
+     "text": "The dates shown run to about 10,000 years ago",
+     "verdict": "supported",
+     "source": "sandom-2014",
+     "evidence": "Discussion: North American extinctions 'approximately 11 500–10 000 years BP'; the draft's range ended before them"
+    },
+    {
+     "in": "blurb",
+     "text": "Climate and humans both have broad support; their importance is argued over (what's in question)",
+     "verdict": "supported",
+     "source": "sandom-2014",
+     "evidence": "Abstract: both 'have received broad support', 'their absolute and relative importance remains controversial'"
+    }
+   ]
+  },
+  "first-pictures": {
+   "hash": "881d641e3d1c",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "A painting on a cave ceiling shows human-like figures around a pig",
+     "verdict": "supported",
+     "source": "oktaviana-2024",
+     "evidence": "Leang Karampuang section: 'This ceiling panel'; at least three human-like figures 'in close association with the pig', most probably a Sulawesi warty pig"
+    },
+    {
+     "in": "blurb",
+     "text": "Crusts over the paint are at least 51,200 years old",
+     "verdict": "supported",
+     "source": "oktaviana-2024",
+     "evidence": "Leang Karampuang section: sample LK1 gives 'a minimum age of 51.2 ka (53.5 ± 2.3 ka)'"
+    },
+    {
+     "in": "blurb",
+     "text": "The oldest known picture that seems to tell a story",
+     "verdict": "supported",
+     "source": "oktaviana-2024",
+     "evidence": "Abstract: 'the earliest known surviving example of representational art, and visual storytelling, in the world'. The 2026 paper's older finds are hand stencils"
+    },
+    {
+     "in": "blurb",
+     "text": "A hand stencil on another island has an older minimum date, 67,800 years",
+     "verdict": "supported",
+     "source": "oktaviana-2026",
+     "evidence": "Abstract: hand stencil at Liang Metanduno, Muna Island, at least 67.8 ka, 16.6 thousand years older than the Maros-Pangkep minimum"
+    },
+    {
+     "in": "blurb",
+     "text": "More than 35,000 years ago people in Germany made flutes of bird bone and ivory",
+     "verdict": "supported",
+     "source": "tuebingen-flutes-2009",
+     "evidence": "Hohle Fels flute carved from 'the radius of a griffon vulture'; ivory flute fragments; the flutes 'predate 35,000 calendar years ago'"
+    },
+    {
+     "in": "deep",
+     "text": "The discoverers' claim for Leang Karampuang: earliest representational art and storytelling",
+     "verdict": "supported",
+     "source": "oktaviana-2024",
+     "evidence": "Abstract, last but one sentence"
+    },
+    {
+     "in": "deep",
+     "text": "The scene at Leang Bulu' Sipong 4 is at least 48,000 years old",
+     "verdict": "supported",
+     "source": "oktaviana-2024",
+     "evidence": "Main text: 'at least 4,040 years older at 48 ka'; the 50.2 of the abstract is the measured age, not the minimum. The draft had 50,200"
+    },
+    {
+     "in": "deep",
+     "text": "Other caves in the district hold paintings in a similar style",
+     "verdict": "supported",
+     "source": "oktaviana-2024",
+     "evidence": "Abstract: 'stylistically similar motifs at other Maros-Pangkep sites'"
+    },
+    {
+     "in": "deep",
+     "text": "Oldest dated rock art credited to our species, reported in 2026",
+     "verdict": "supported",
+     "source": "oktaviana-2026",
+     "evidence": "Discussion: 'oldest demonstrated minimum-age constraints reported to date worldwide for parietal art that can be attributed to our species'"
+    },
+    {
+     "in": "deep",
+     "text": "Flutes of bone and ivory from the time modern humans settled Europe; a well-established tradition",
+     "verdict": "supported",
+     "source": "conard-2009",
+     "evidence": "Abstract: 'a well-established musical tradition at the time when modern humans colonized Europe, more than 35,000 calendar years ago'"
+    },
+    {
+     "in": "deep",
+     "text": "The flutes come from caves in the Swabian Jura",
+     "verdict": "supported",
+     "source": "tuebingen-flutes-2009",
+     "evidence": "'recovered from the caves of Swabia'; Hohle Fels Cave in the Ach Valley, 20 km west of Ulm"
+    },
+    {
+     "in": "deep",
+     "text": "Uranium in calcite crusts dates them, so the painting beneath is older",
+     "verdict": "supported",
+     "source": "oktaviana-2024",
+     "evidence": "Methods, rationale: dating calcium carbonate on the surface of rock art provides 'a minimum age for the parietal imagery on which it formed'"
+    },
+    {
+     "in": "deep",
+     "text": "A laser maps the crust and can reach the layer closest to the paint",
+     "verdict": "supported",
+     "source": "oktaviana-2024",
+     "evidence": "Main text: the method lets 'the age of the oldest deposit closest to the pigment layer … be precisely defined'"
+    },
+    {
+     "in": "deep",
+     "text": "The hunting scene went from at least 43,900 to at least 4,040 years older",
+     "verdict": "supported",
+     "source": "oktaviana-2024",
+     "evidence": "Abstract and results: 'originally dated … to a minimum of 43,900', now 'at least 4,040 years older'"
+    },
+    {
+     "in": "deep",
+     "text": "The makers of the Muna hand are uncertain; why the finders credit our species",
+     "verdict": "supported",
+     "source": "oktaviana-2026",
+     "evidence": "Discussion: Sulawesi had archaic hominins; attributed to H. sapiens for 'the intentionally modified fingers' and 'the close fit with the known arrival time'"
+    },
+    {
+     "in": "deep",
+     "text": "Neanderthal music is claimed without concrete evidence; next music in France and Austria after 30,000",
+     "verdict": "supported",
+     "source": "conard-2009",
+     "evidence": "Abstract: 'concrete evidence to support these claims is lacking'; sites in France and Austria 'post-date 30,000 years ago'"
+    },
+    {
+     "in": "deep",
+     "text": "A scene carries a story without its maker present",
+     "verdict": "supported",
+     "source": "oktaviana-2024",
+     "evidence": "Implications section: a story told 'in a manner that does not require the producer of the art to be present'"
+    },
+    {
+     "in": "deep",
+     "text": "Such picture-making goes back further than had been recognised",
+     "verdict": "supported",
+     "source": "oktaviana-2024",
+     "evidence": "Abstract: figurative portrayals have 'a deeper origin … than recognized to date, as does their representation in composed scenes'"
+    },
+    {
+     "in": "deep",
+     "text": "Complex instruments are accepted as a sign of fully modern behaviour",
+     "verdict": "supported",
+     "source": "conard-2009",
+     "evidence": "Abstract: researchers 'universally accept the existence of complex musical instruments as an indication of fully modern behaviour'"
+    }
+   ]
+  },
+  "meeting-the-relatives": {
+   "hash": "15f49ba30fab",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Neanderthals lived across Europe and western Asia for hundreds of thousands of years",
+     "verdict": "supported",
+     "source": "sumer-2024",
+     "evidence": "Main text, first sentence: 'lived in Europe and western Asia for hundreds of thousands of years'"
+    },
+    {
+     "in": "blurb",
+     "text": "Denisovans lived further east",
+     "verdict": "supported",
+     "source": "chen-2019",
+     "evidence": "Abstract: Denisova Cave in Siberia and the Tibetan Plateau"
+    },
+    {
+     "in": "blurb",
+     "text": "People with ancestry outside Africa carry about 2 to 3% Neanderthal DNA",
+     "verdict": "supported",
+     "source": "sumer-2024",
+     "evidence": "Main text: '2–3% of the ancestry of present-day non-Africans derives from Neanderthals'"
+    },
+    {
+     "in": "blurb",
+     "text": "The mixing dates to roughly 50,000 to 45,000 years ago",
+     "verdict": "supported",
+     "source": "sumer-2024",
+     "evidence": "Abstract: 'a single admixture event shared with all non-Africans that we date to approximately 45,000–49,000 years ago'"
+    },
+    {
+     "in": "blurb",
+     "text": "The Neanderthals were gone by about 40,000 years ago",
+     "verdict": "supported",
+     "source": "higham-2014",
+     "evidence": "Abstract: 'the Mousterian ended by 41,030–39,260 calibrated years bp … across Europe'"
+    },
+    {
+     "in": "deep",
+     "text": "Modern humans reached Europe more than 45,000 years ago and overlapped with Neanderthals for several thousand years",
+     "verdict": "supported",
+     "source": "sumer-2024",
+     "evidence": "Abstract: 'more than 45,000 years ago, overlapping at least 5,000 years with Neanderthals'"
+    },
+    {
+     "in": "deep",
+     "text": "Genomes from Ranis and Zlatý kůň, about 45,000 years old, carry Neanderthal stretches from the shared mixing",
+     "verdict": "supported",
+     "source": "sumer-2024",
+     "evidence": "Abstract and dating section: Ranis13 radiocarbon-dated to around 45 ka, Zlatý kůň put at about the same age from shared segments"
+    },
+    {
+     "in": "deep",
+     "text": "The ancestors of all people outside Africa were still one population then",
+     "verdict": "supported",
+     "source": "sumer-2024",
+     "evidence": "Abstract: 'ancestors of all non-Africans sequenced so far resided in a common population at this time'"
+    },
+    {
+     "in": "deep",
+     "text": "Denisovan DNA in East Asian populations and Tibetans, with an adaptation to high altitude",
+     "verdict": "supported",
+     "source": "chen-2019",
+     "evidence": "Abstract: gene flow into 'several low-altitude East Asian populations and high-altitude modern Tibetans'; the adaptation 'was inherited from the Denisovans'"
+    },
+    {
+     "in": "deep",
+     "text": "First known only from fragments; genomes from Denisova Cave alone",
+     "verdict": "supported",
+     "source": "chen-2019",
+     "evidence": "Abstract: 'fragmentary fossils, the genomes of which have been studied from a single site, Denisova Cave'"
+    },
+    {
+     "in": "deep",
+     "text": "A Tibetan Plateau jawbone at least 160,000 years old, identified from proteins",
+     "verdict": "supported",
+     "source": "chen-2019",
+     "evidence": "Abstract: 'identified by ancient protein analysis', 'at least 160 thousand years old', occupied long before modern Homo sapiens arrived"
+    },
+    {
+     "in": "deep",
+     "text": "A nearly complete Harbin skull, over 146,000 years old, linked by DNA from dental plaque in 2025",
+     "verdict": "supported",
+     "source": "fu-harbin-2025",
+     "evidence": "Abstract: mtDNA from dental calculus of 'a nearly complete Middle Pleistocene cranium from Harbin (>146 ka)' falls within Denisovan variation. The draft said only fragments are known"
+    },
+    {
+     "in": "deep",
+     "text": "40 sites from Russia to Spain; tool tradition ended 41,000 to 39,000 years ago",
+     "verdict": "supported",
+     "source": "higham-2014",
+     "evidence": "Abstract: '40 key Mousterian and Neanderthal archaeological sites, ranging from Russia to Spain'; 41,030–39,260"
+    },
+    {
+     "in": "deep",
+     "text": "Radiocarbon's limit, different times in different regions, overlap of 2,600 to 5,400 years",
+     "verdict": "supported",
+     "source": "higham-2014",
+     "evidence": "Abstract gives all three: '∼50,000 years ago', 'different times in different regions', '2,600–5,400 years'"
+    },
+    {
+     "in": "deep",
+     "text": "Ranis and Zlatý kůň: one small, isolated population, earliest known split",
+     "verdict": "supported",
+     "source": "sumer-2024",
+     "evidence": "Abstract: 'the same small, isolated population that represents the deepest known split from the Out-of-Africa lineage'"
+    },
+    {
+     "in": "deep",
+     "text": "Remains older than 50,000 years outside Africa seem to be other populations",
+     "verdict": "supported",
+     "source": "sumer-2024",
+     "evidence": "Abstract: such remains 'represent different non-African populations'"
+    }
+   ]
+  },
+  "reaching-sahul": {
+   "hash": "f6f9f8f682e4",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "No land bridge joined Asia to Australia and New Guinea, which formed Sahul",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Setting section: Wallacea 'remained unconnected with either'; dry land joined Australia, New Guinea and Tasmania"
+    },
+    {
+     "in": "blurb",
+     "text": "Island crossings of tens of kilometres that took boats or rafts and planning",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Archaeology section: multiple crossings, 'including one >70 km'; 'rafts or canoes … clearly implied, as are complex planning and organizational skills'"
+    },
+    {
+     "in": "blurb",
+     "text": "Madjedbebe tools dated to 65,000 years ago",
+     "verdict": "supported",
+     "source": "clarkson-2017",
+     "evidence": "Abstract: 'Human occupation began around 65,000 years ago, with a distinctive stone tool assemblage'"
+    },
+    {
+     "in": "blurb",
+     "text": "Other researchers argue for about 50,000",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Genetics section: 'initial colonization of Sahul by AMH occurred around 48–50 ka'"
+    },
+    {
+     "in": "blurb",
+     "text": "Tools may have moved down through the sand; no site securely older (what's in question)",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Madjedbebe section: 'downward movement of rocks, including artifacts, into deeper sand deposits'; Madjedbebe 'the only remaining candidate'"
+    },
+    {
+     "in": "deep",
+     "text": "Low seas joined much of island Southeast Asia to the mainland as Sunda",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Setting section: Sumatra, Borneo and Java joined 'as part of a broad peninsula'"
+    },
+    {
+     "in": "deep",
+     "text": "The gap was 1,000 to 1,500 kilometres with several crossings",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Archaeology section: 'The overall distance between the exposed Sunda and Sahul shelves measured 1,000–1,500 km'"
+    },
+    {
+     "in": "deep",
+     "text": "No large land mammal had settled across it before",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Setting section: 'No large-bodied terrestrial mammal managed a complete, demographically successful transit' before modern humans"
+    },
+    {
+     "in": "deep",
+     "text": "At least 9 or 10 maternal lineages; founders above 72 to 400; a planned settlement",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "End of genetics section: 'at least 9 or 10 separate lineages', '>72–400 individuals but probably many more', 'a deliberate colonization process'"
+    },
+    {
+     "in": "deep",
+     "text": "Dense bands with grinding stones, ground ochre and ground-edge axes, dated by optical dating",
+     "verdict": "supported",
+     "source": "clarkson-2017",
+     "evidence": "Abstract: 'three dense bands', 'grinding stones, ground ochres … ground-edge hatchet heads', 'optical dating'"
+    },
+    {
+     "in": "deep",
+     "text": "An age above 50,000 is unlikely; sand sheet, rain, creep and termites",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Abstract, and Madjedbebe section: 'rain-splash erosion, subsurface eluviation, creep, and, most notably, bioturbation by termites'"
+    },
+    {
+     "in": "deep",
+     "text": "The excavators rely on refitted artefacts, optical dates and sediment tests",
+     "verdict": "supported",
+     "source": "clarkson-2017",
+     "evidence": "Abstract: integrity 'demonstrated by artefact refits and by optical dating and other analyses of the sediments'"
+    },
+    {
+     "in": "deep",
+     "text": "The Muna team accepts the older date and takes the stencil as evidence of a northern route",
+     "verdict": "supported",
+     "source": "oktaviana-2026",
+     "evidence": "Discussion: it 'strongly supports the view that the initial peopling of the Sahul landmass involved maritime journeys through northern Wallacea'; Sahul settled by about 65 ka, citing Madjedbebe"
+    },
+    {
+     "in": "deep",
+     "text": "The excavators accept that some objects sank below the lowest band",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Madjedbebe section: they 'continue to maintain that phase 1 artifacts most likely represent the result of postdepositional displacement'"
+    },
+    {
+     "in": "blurb",
+     "text": "The date shown is the later estimate, about 50,000 years ago (date note)",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Genetics section: molecular clocks and archaeology 'suggest the initial colonization of Sahul by AMH occurred around 48–50 ka'"
+    },
+    {
+     "in": "deep",
+     "text": "If the older date is right it belongs to a group that left no trace in DNA today",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Genetics section: 'a cryptic earlier population movement that has left no identifiable trace in modern Australo-Melanesians'"
+    },
+    {
+     "in": "deep",
+     "text": "No earlier kind of human is known to have reached Sahul",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Introduction: modern humans colonized areas including Sahul 'that no hominin had occupied before'"
+    }
+   ]
+  },
+  "ice-age-peak": {
+   "hash": "6adccb0530e6",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Nearly all ice sheets were at their greatest size about 26,500 to 19,000 years ago",
+     "verdict": "supported",
+     "source": "clark-2009",
+     "evidence": "Abstract: 'Nearly all ice sheets were at their LGM positions from 26.5 ka to 19 to 20 ka'"
+    },
+    {
+     "in": "blurb",
+     "text": "Ice covered large parts of North America and Europe",
+     "verdict": "supported",
+     "source": "nps-beringia",
+     "evidence": "Glaciers 'up to two miles thick covered large parts of North America, Europe, and Asia'"
+    },
+    {
+     "in": "blurb",
+     "text": "The sea stood about 125 metres lower than today",
+     "verdict": "supported",
+     "source": "usgs-sea-level-2000",
+     "evidence": "'about 125 meters below today's sea level at the last glacial maximum about 20,000 years ago'"
+    },
+    {
+     "in": "blurb",
+     "text": "The water was locked up on land as ice",
+     "verdict": "supported",
+     "source": "usgs-sea-level-2000",
+     "evidence": "Water is 'evaporated from the oceans and stored on the continents as large ice sheets'"
+    },
+    {
+     "in": "blurb",
+     "text": "Siberia was joined to Alaska",
+     "verdict": "supported",
+     "source": "nps-beringia",
+     "evidence": "'a land bridge connecting the continents of Asia and North America'"
+    },
+    {
+     "in": "blurb",
+     "text": "Britain was joined to the rest of Europe",
+     "verdict": "supported",
+     "source": "natgeo-doggerland",
+     "evidence": "Eighteen thousand years ago 'Britain was not an island but the uninhabited northwest corner of Europe'"
+    },
+    {
+     "in": "blurb",
+     "text": "New Guinea was joined to Australia",
+     "verdict": "supported",
+     "source": "oconnell-2018",
+     "evidence": "Setting section: 'dry land connections between Australia, New Guinea, and Tasmania'; lowest sea at 20 ka"
+    }
+   ]
+  }
+ }
+}

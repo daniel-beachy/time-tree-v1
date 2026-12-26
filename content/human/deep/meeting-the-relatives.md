@@ -16,7 +16,7 @@ The end of the Neanderthals is dated by radiocarbon. One study re-dated 40 sites
 
 Dating is hard here because radiocarbon reaches its limit at about 50,000 years. The same study found that Neanderthals disappeared at different times in different regions, and that they overlapped with modern humans in Europe for 2,600 to 5,400 years. The dates alone do not say why they disappeared.
 
-The Ranis and Zlatý kůň people belonged to one small, isolated population, the earliest known branch to split from the lineage of all other people outside Africa. Human remains outside Africa older than 50,000 years seem to come from still other populations.
+The Ranis and Zlatý kůň people belonged to one small, isolated population, the earliest known branch to split from the lineage of all other people outside Africa. Modern human remains outside Africa older than 50,000 years seem to come from still other populations.
 
 ## Why it matters
 

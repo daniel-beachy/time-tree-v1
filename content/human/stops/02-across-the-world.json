@@ -53,14 +53,15 @@
      "text": "Arabia"
     }
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "giant-animals-vanish",
   "kind": "map",
   "title": "The giant animals vanish",
   "year": -50000,
-  "yearEnd": -10000,
+  "yearEnd": -8000,
   "precision": "range",
   "regions": [
    "global"
@@ -88,7 +89,8 @@
     "land",
     "paleo"
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "first-pictures",
@@ -103,7 +105,7 @@
   "themes": [
    "art"
   ],
-  "blurb": "On a cave ceiling in Sulawesi, Indonesia, someone painted human-like figures around a wild pig. Mineral crusts over the paint are at least 51,200 years old, which makes it the oldest known picture that seems to tell a story. A hand stencil on a nearby island is older still. More than 35,000 years ago, people in what is now Germany were making flutes from bird bone and ivory.",
+  "blurb": "On a cave ceiling in Sulawesi, Indonesia, someone painted human-like figures around a wild pig. Crusts over the paint are at least 51,200 years old, making it the oldest known picture that seems to tell a story. A hand stencil on another island has an older minimum date, 67,800 years. More than 35,000 years ago, people in what is now Germany were making flutes from bird bone and ivory.",
   "confidence": "established",
   "sources": [
    "oktaviana-2024",
@@ -150,7 +152,8 @@
      "text": "Hohle Fels flutes"
     }
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "meeting-the-relatives",
@@ -203,7 +206,8 @@
     "hominins",
     "dispersal"
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "reaching-sahul",
@@ -238,6 +242,7 @@
    "lon": 132.89
   },
   "debate": "Clarkson and colleagues date the oldest tools at Madjedbebe to about 65,000 years ago. O'Connell and colleagues argue the tools may have moved down through the sand and that no site in Sahul is securely older than about 50,000 years.",
+  "dateNote": "The date shown is the later estimate, about 50,000 years ago. The place marked is the site claimed to be older.",
   "map": {
    "year": -49000,
    "view": {
@@ -265,7 +270,8 @@
      "text": "Sahul"
     }
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "ice-age-peak",
@@ -325,7 +331,8 @@
      "text": "Doggerland"
     }
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "first-dogs",
