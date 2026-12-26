@@ -17,6 +17,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 19:06 UTC | lock | D5b
 2026-12-26 19:16 UTC | done | D5b | Last six stops of chapter 1 checked with records, chapter 1 complete; no wrong dates, about fifteen overstatements fixed and one source replaced; early-ventures and middle-stone-age re-opened and both pass; 14 papers read as abstracts only. Subagents: one second reader (Opus)
 2026-12-26 19:16 UTC | lock | D6a
+2026-12-26 19:24 UTC | done | D6a | Seven stops of chapter 6 checked with records (8 of 14 now); a wrong country removed from the plague stop, a dead source replaced, about fifteen overstatements fixed; Kennett 2012 read as an abstract only. D6b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 
 ## For the owner
 
@@ -31,6 +32,9 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-26, D5a: the obsidian at Olorgesailie now comes from 25 to 50 kilometres away instead of up to 90, because the page behind the 90 no longer opens. To reverse it, restore the sentence and cite a page that gives it, then check the stop again.
 - 2026-12-26, D5b: the critique of the *Homo naledi* burials now cites a press release on Phys.org, because EurekAlert refuses every request. To reverse it, restore `griffith-naledi-2023` in `sources.json` and check the stop again.
 - 2026-12-26, for D12: dates above a card are rounded to two figures, so they can differ from the text: `language` shows "about 140,000 years ago" beside 135,000, and `green-sahara` "about 130,000" beside 125,000.
+- 2026-12-26, D6a: the compass is now dated "by 1095" (the year Shen Kuo died) instead of 1088, because the page behind 1088 is gone and no other source that opens gives the year. To reverse it, cite one that does, set `yearEnd` back to 1088 and check the stop again.
+- 2026-12-26, D6a: `rise-of-islam` and `house-of-wisdom` lean on a university course page (`damen-usu-islam`) whose tone about Islam is flippant in places. The facts hold, but a more neutral page would be better for readers who click through.
+- 2026-12-26, for D12: on `rise-of-islam` the map (year 720) draws Spain apart from the Umayyad Caliphate, though the text says the caliphs ruled as far as Spain. It comes from the border data (Cliopatria).
 
 ## D1: which sources open from here (2026-12-26)
 
