@@ -13,6 +13,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 17:26 UTC | lock | D4
 2026-12-26 17:34 UTC | done | D4 | Four deep dives written with 34 new sources, blurbs of two stops corrected, none marked checked; key figures spot-checked, the full check is left to D5, D8 and D9. The first D5 run should be one that didn't write D4
 2026-12-26 18:06 UTC | lock | D5a
+2026-12-26 18:19 UTC | done | D5a | First six stops of chapter 1 checked with records; one wrong date range and about ten overstatements fixed, chapter intro corrected; 14 papers read as abstracts only. D5b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 
 ## For the owner
 
@@ -23,6 +24,8 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-26, for D12: "What's in question" is only shown on stops marked debated or uncertain (`src/human/Chapter.tsx`, line 167), so the notes on nine stops marked established never appear. Either show them or decide they aren't needed.
 - 2026-12-26, D4: the four deep dives are `fire-and-cooking`, `indus-cities`, `bronze-age-collapse` and `scramble-for-africa`. To drop one, remove `"deep": true` and its file in `content/human/deep/`.
 - 2026-12-26, for whoever checks chapters 1, 4 and 8: `millek-2023` was read only from the publisher's sample, two views on Barnham come from magazine articles, and `zimmerer-2014` is in German. A second reader given only the packet and the sources found eleven overstatements in D3, so it is worth using one again.
+- 2026-12-26, for D12: with a deep dive open, going to another stop by its address (or by Back) moves the map but leaves the old deep dive on screen. `src/human/Chapter.tsx`, line 67, only ever opens it. Seen in Chromium: open `#/human/becoming-human/early-ventures?d=1`, then change the address to `.../by-the-sea`.
+- 2026-12-26, D5a: the obsidian at Olorgesailie now comes from 25 to 50 kilometres away instead of up to 90, because the page behind the 90 no longer opens. To reverse it, restore the sentence and cite a page that gives it, then check the stop again.
 
 ## D1: which sources open from here (2026-12-26)
 
