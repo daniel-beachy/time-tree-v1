@@ -119,7 +119,7 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `kropelin-2008` | abstract | PubMed |
 | `shanahan-2015` | none |  |
 | `dunne-2012` | abstract | PubMed |
-| `radivojevic-2010` | none |  |
+| `radivojevic-2015` | full | PDF on cambridge.org |
 | `roberts-2009` | abstract | OpenAlex |
 | `outram-2009` | abstract | PubMed |
 | `gaunitz-2018` | full | https://avesis.iuc.edu.tr/publication/details/3de3b8ad-0163-4ead-8903-38ca8e9186ea/oai/document.pdf |
@@ -200,6 +200,9 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `unesco-teotihuacan` | full | https://whc.unesco.org/en/list/414/ |
 | `unesco-tikal` | full | https://whc.unesco.org/en/list/64/ |
 | `rojo-garibaldi-2021` | full | PMC8022160 (E-utilities XML) |
+| `dandamayev-cyrus` | full | iranicaonline.org |
+| `buckley-2023` | full | PDF at par.nsf.gov/servlets/purl/10405344 |
+| `arreola-romero-2025` | full | mdpi.com by script |
 | `mactutor-aryabhata` | full | https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/ |
 | `wujastyk-2017` | abstract | OpenAlex |
 | `harper-2016` | full | https://www.cambridge.org/core/services/aop-cambridge-core/content/view/50D27EAD5045D12C1573DFFB5D5C029C/S0022050716000826a.pdf/div-class-title-people-plagues-and-prices-in-the-roman-world-the-evidence-from-egypt-div.pdf |
