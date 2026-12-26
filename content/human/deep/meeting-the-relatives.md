@@ -8,7 +8,7 @@ Further east lived the Denisovans. People met them too: Denisovan DNA survives i
 
 ## How we know
 
-Denisovans are known directly only from fragmentary fossils. Their genomes have been read from a single site, Denisova Cave in Siberia. A jawbone found on the Tibetan Plateau, at least 160,000 years old, was identified as Denisovan from the proteins preserved in it, and showed that they lived far from Siberia and high in the mountains long before modern humans arrived.
+Denisovans were first known only from fragments, and their genomes come from a single site, Denisova Cave in Siberia. A jawbone found on the Tibetan Plateau, at least 160,000 years old, was identified as Denisovan from the proteins preserved in it, and showed that they lived far from Siberia and high in the mountains long before modern humans arrived. In 2025 a nearly complete skull from Harbin in northeastern China, more than 146,000 years old, was linked to them by DNA from the hardened plaque on its teeth.
 
 The end of the Neanderthals is dated by radiocarbon. One study re-dated 40 sites from Russia to Spain with improved methods and found that the stone-tool tradition linked to Neanderthals ended between about 41,000 and 39,000 years ago.
 

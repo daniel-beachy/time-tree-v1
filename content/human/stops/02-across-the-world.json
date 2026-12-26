@@ -12,10 +12,11 @@
   "themes": [
    "movement"
   ],
-  "blurb": "Small groups had left Africa before, but their lines mostly died out. Then, between about 60,000 and 50,000 years ago, one population moved out through southwest Asia and kept going. Genetic studies show that everyone alive today whose ancestry lies outside Africa descends mainly from this one movement, by a group that probably numbered only in the thousands.",
+  "blurb": "Some groups had left Africa before, but they left no clear trace in the DNA of people today. Then, between about 60,000 and 50,000 years ago, one population moved out through southwest Asia and kept going. Genetic studies show that everyone whose ancestry lies outside Africa descends mainly from this one movement. The founders were few, so their descendants carry only part of Africa's genetic variety.",
   "confidence": "established",
   "sources": [
-   "bergstrom-2021"
+   "bergstrom-2021",
+   "oconnell-2018"
   ],
   "links": [
    {
@@ -25,7 +26,7 @@
   ],
   "yearEnd": -48000,
   "major": true,
-  "dateNote": "Genetic and fossil evidence put the main dispersal between about 60,000 and 50,000 years ago.",
+  "dateNote": "Genetic evidence puts the main dispersal between about 60,000 and 50,000 years ago.",
   "map": {
    "year": -58000,
    "view": {
@@ -67,10 +68,10 @@
   "themes": [
    "environment"
   ],
-  "blurb": "As modern humans spread across the world, many of its largest animals disappeared. One study counted 177 species of large mammals, of 10 kilograms or more, that died out between 132,000 and 1,000 years ago: 62 in South America and 43 in North America alone. It found the losses closely tied to where humans lived and spread, with at most a weak link to climate.",
+  "blurb": "As modern humans spread across the world, many of its largest animals disappeared. One study counted 177 species of large mammals that died out, everywhere or on a whole continent, between 132,000 and 1,000 years ago: 62 in South America and 43 in North America alone. It found the losses closely tied to where humans lived and spread, with only a weak link to climate, seen only in Eurasia.",
   "confidence": "debated",
   "debate": "Climate change and humans both have broad support as causes of the extinctions, and their relative importance is still argued over.",
-  "dateNote": "The extinctions happened at different times on different continents. The study behind this stop covers 132,000 to 1,000 years ago.",
+  "dateNote": "The extinctions happened at different times on different continents. The study behind this stop covers 132,000 to 1,000 years ago and counts mammals of 10 kilograms or more.",
   "sources": [
    "sandom-2014"
   ],
@@ -102,11 +103,13 @@
   "themes": [
    "art"
   ],
-  "blurb": "On a cave ceiling in Sulawesi, Indonesia, someone painted three human-like figures around a wild pig. Mineral crusts that grew over the paint are at least 51,200 years old, which makes it the oldest known picture that tells a story. More than 35,000 years ago, people in what is now Germany were playing flutes carved from bird bone and mammoth ivory.",
+  "blurb": "On a cave ceiling in Sulawesi, Indonesia, someone painted human-like figures around a wild pig. Mineral crusts over the paint are at least 51,200 years old, which makes it the oldest known picture that seems to tell a story. A hand stencil on a nearby island is older still. More than 35,000 years ago, people in what is now Germany were making flutes from bird bone and ivory.",
   "confidence": "established",
   "sources": [
    "oktaviana-2024",
-   "conard-2009"
+   "oktaviana-2026",
+   "conard-2009",
+   "tuebingen-flutes-2009"
   ],
   "deep": true,
   "links": [
@@ -164,12 +167,13 @@
    "movement",
    "health"
   ],
-  "blurb": "The newcomers were not alone. Neanderthals had lived across Europe and western Asia for hundreds of thousands of years, and Denisovans further east. The groups met and had children together: people with ancestry outside Africa still carry about 2% Neanderthal DNA, from mixing dated to roughly 50,000 to 45,000 years ago. By about 40,000 years ago the Neanderthals were gone.",
+  "blurb": "The newcomers were not alone. Neanderthals had lived across Europe and western Asia for hundreds of thousands of years, and Denisovans further east. The groups met and had children together: people with ancestry outside Africa still carry about 2 to 3% Neanderthal DNA, from mixing dated to roughly 50,000 to 45,000 years ago. By about 40,000 years ago the Neanderthals were gone.",
   "confidence": "established",
   "sources": [
    "sumer-2024",
    "higham-2014",
-   "chen-2019"
+   "chen-2019",
+   "fu-harbin-2025"
   ],
   "deep": true,
   "links": [
@@ -218,7 +222,8 @@
   "confidence": "debated",
   "sources": [
    "clarkson-2017",
-   "oconnell-2018"
+   "oconnell-2018",
+   "oktaviana-2026"
   ],
   "deep": true,
   "links": [
@@ -274,10 +279,14 @@
   "themes": [
    "environment"
   ],
-  "blurb": "Between about 26,500 and 19,000 years ago the ice sheets reached their greatest size. Ice covered Canada and northern Europe. So much water was locked up in it that the sea stood about 125 metres lower than today. Britain was joined to Europe, Siberia to Alaska, and New Guinea to Australia. People lived through it on every continent they had reached.",
+  "blurb": "Between about 26,500 and 19,000 years ago, nearly all the world's ice sheets stood at their greatest size. Ice covered large parts of North America and Europe. So much water was locked up on land that the sea stood about 125 metres lower than today. Britain was joined to the rest of Europe, Siberia to Alaska, and New Guinea to Australia.",
   "confidence": "established",
   "sources": [
-   "clark-2009"
+   "clark-2009",
+   "usgs-sea-level-2000",
+   "nps-beringia",
+   "natgeo-doggerland",
+   "oconnell-2018"
   ],
   "links": [
    {

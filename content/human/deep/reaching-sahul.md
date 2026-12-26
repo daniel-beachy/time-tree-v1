@@ -14,10 +14,12 @@ Genetic clocks, which estimate dates from differences in the DNA of living peopl
 
 The date. A second team argues that an age above 50,000 years for Madjedbebe is unlikely to be valid. The site lies in a sand sheet, and in tropical sand, rain, slow creep and above all termites can move objects downward, so that a tool ends up in sand older than itself. They point out that after decades of searching, Madjedbebe is the only site in Australia still claimed to be older than 50,000 years, and that genetic clocks and other sites put the first settlement of Sahul at about 48,000 to 50,000 years ago.
 
-The excavators considered disturbance and rejected it, citing broken artefacts whose pieces fit back together within the same layer.
+The excavators considered disturbance and rejected it, citing broken artefacts whose pieces fit back together, along with the optical dates and other tests of the sediment.
 
-If the older date is right, people left Africa earlier than most evidence suggests, or an earlier group reached Australia and left no trace in the DNA of people living today.
+A hand stencil on Muna, an island off Sulawesi, has since been dated to at least 67,800 years ago. The team behind it, reporting in 2026, takes it as support for the older date.
+
+If the older date is right, the second team argues, it belongs to an earlier group that left no trace in the DNA of people living today.
 
 ## Why it matters
 
-People reached Sahul by sea tens of thousands of years before anyone settled the Americas or the remote Pacific islands. It took boats, planning and enough people to found a lasting population.
+Sahul was a continent no earlier kind of human is known to have reached. Settling it took boats, planning and enough people to found a lasting population.
