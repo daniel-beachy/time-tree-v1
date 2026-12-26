@@ -11,14 +11,16 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 
 | Source | Opens | Where |
 |---|---|---|
-| `bergstrom-2021` | abstract | PubMed |
+| `bergstrom-2021` | full | a course copy at si.biostat.washington.edu (search the title) |
 | `higham-2014` | abstract | PubMed |
 | `chen-2019` | abstract | PubMed |
-| `hublin-2017` | full | https://kar.kent.ac.uk/62267/1/Submission_288356_1_art_file_2637492_j96j1b.pdf |
+| `hublin-2017` | full | https://scholarlypublications.universiteitleiden.nl/download/1887/74734/1?col=81522199700002711 (the Kent copy timed out later on Dec 26) |
 | `richter-2017` | abstract | PubMed |
 | `brooks-2018` | abstract | PubMed |
 | `potts-2018` | abstract | PubMed |
-| `utah-olorgesailie-2018` | full | https://www.eurekalert.org/news-releases/646884 |
+| `kqed-olorgesailie-2018` | full | its own page |
+| `uw-pinnacle-point-2007` | full | its own page |
+| `hershkovitz-response-2018` | abstract | PubMed |
 | `ufs-florisbad-2019` | full | https://www.ufs.ac.za/templates/news-archive/research/2019/july/international-scientists-bring-understanding-of-human-evolution |
 | `vidal-2022` | full | PMC8791829 (E-utilities XML) |
 | `scerri-2018` | full | PMC6092560 (E-utilities XML) |
