@@ -2,7 +2,7 @@
 
 In 550 BCE Cyrus, a ruler from Persia in southwestern Iran, defeated the king of the Medes. He then took Lydia and its capital, Sardis, in western Anatolia, and in 539 BCE he entered Babylon. His son Cambyses conquered Egypt in 525 BCE. Darius I, who ruled from 522 to 486 BCE, pushed the frontier into northwestern India. The result was the largest empire the world had yet seen.
 
-Darius divided the empire into provinces, each run by a governor called a satrap. He built a network of roads with relay stations so that officials and messages could travel fast. Around 518 BCE he began a great terrace at Persepolis, where he and his successors Xerxes I and Artaxerxes I built palaces and halls. Persian rule also changed life for subject peoples. When Cyrus took Babylon, he ended the exile of the Judeans whom the Babylonians had carried off decades before, and many returned to Jerusalem.
+Darius divided the empire into provinces, each run by a governor called a satrap. He built a network of roads with relay stations so that officials and messages could travel fast. Around 518 BCE he began a great terrace at Persepolis, where he and his successors Xerxes I and Artaxerxes I built palaces and halls. Persian rule also changed life for subject peoples. After Cyrus took Babylon, he allowed the Judeans held captive there to go home and to rebuild their temple in Jerusalem.
 
 The empire fought long wars with Greek cities, losing at Marathon in 490 BCE, and again at Salamis and Plataea after Xerxes invaded Greece in 480 BCE. In the 330s BCE Alexander of Macedon conquered it province by province.
 

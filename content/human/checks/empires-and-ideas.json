@@ -59,14 +59,14 @@
    ]
   },
   "persian-empire": {
-   "hash": "cfc3c169989f",
-   "date": "2026-12-07",
+   "hash": "02e58df1d3df",
+   "date": "2026-12-26",
    "claims": [
     {"in": "blurb", "text": "From 550 BCE Cyrus and his heirs built an empire from Egypt to northwestern India", "verdict": "supported", "source": "met-achaemenid", "evidence": "Formation began in 550 B.C. when Cyrus defeated Astyages; empire extended from Egypt to northern India; Darius added northwestern India"},
     {"in": "blurb", "text": "Darius I set up provinces under governors and built roads", "verdict": "supported", "source": "met-achaemenid", "evidence": "'roads for communication and a system of governors (satraps) established'"},
     {"in": "blurb", "text": "The road had relay stations", "verdict": "supported", "source": "herodotus-royal-road", "evidence": "5.52: 'All along it are the king's road stations and very good resting places'"},
     {"in": "blurb", "text": "The first coins were made about a century earlier, probably by Lydian kings", "verdict": "supported", "source": "mq-ephesus-coins", "evidence": "Earliest coins at Ephesus, pot dated 650–625; 'it was probably a Lydian ruler who issued them'"},
-    {"in": "blurb", "text": "Cyrus let the Judeans held in Babylon return home", "verdict": "supported", "source": "britannica-babylonian-captivity", "evidence": "'formally ended in 538 BCE when … Cyrus the Great, gave the Jews permission to return'"},
+    {"in": "blurb", "text": "Cyrus let the Judeans held in Babylon return home", "verdict": "supported", "source": "dandamayev-cyrus", "evidence": "'he permitted foreigners who had been forcibly settled in Babylonia to return to their own lands, including the Jews of the Babylonian captivity'"},
     {"in": "blurb", "text": "Alexander conquered the empire by 330 BCE", "verdict": "supported", "source": "met-achaemenid", "evidence": "Darius III (r. 336–330) faced Alexander, who claimed the empire, 'taking every province by force'"},
     {"in": "deep", "text": "Cyrus defeated the Medes in 550, took Lydia and Sardis, entered Babylon in 539; Cambyses took Egypt in 525", "verdict": "supported", "source": "met-achaemenid", "evidence": "Paragraphs 1–2: Astyages defeated 550; Sardis fell after a siege; Babylon entered 539; Cambyses routed Egypt 525"},
     {"in": "deep", "text": "Darius ruled 522–486, added northwestern India; the largest empire yet seen", "verdict": "supported", "source": "met-achaemenid", "evidence": "'Darius I (\"the Great\") emerged as king (r. 522–486 B.C.)'; added northwestern India; 'the largest that the ancient world had seen'"},
@@ -76,7 +76,7 @@
     {"in": "deep", "text": "Herodotus counts 111 stages from Sardis to Susa and about 90 days of travel", "verdict": "supported", "source": "herodotus-royal-road", "evidence": "5.53 (next page of the cited passage): 'the sum total of stages is one hundred and eleven'; 'the sum of days spent is ninety'"},
     {"in": "deep", "text": "The earliest coins, of electrum, were found at the temple of Artemis at Ephesus; a group buried in a pot about 650–625", "verdict": "supported", "source": "mq-ephesus-coins", "evidence": "Electrum lumps 'represent the earliest coins'; 19 coins in a pitcher dated to the third quarter of the seventh century"},
     {"in": "deep", "text": "Croesus later issued separate gold and silver coins", "verdict": "supported", "source": "mq-ephesus-coins", "evidence": "A gold fraction from Sardis 'confirms that Croesus did issue a bi-metalic coinage'"},
-    {"in": "deep", "text": "Cyrus ended the Judeans' exile and many returned to Jerusalem", "verdict": "supported", "source": "britannica-babylonian-captivity", "evidence": "Captivity ended 538 BCE with Cyrus's permission; returning Jews left Babylonia at various times; biblical books cover the return to Jerusalem"},
+    {"in": "deep", "text": "After taking Babylon, Cyrus allowed the captive Judeans to go home and rebuild their temple", "verdict": "supported", "source": "dandamayev-cyrus", "evidence": "After Babylon fell in 539: the Jews of the captivity could return and 'were also permitted to rebuild their temple in Jerusalem'"},
     {"in": "deep", "text": "Much evidence is Greek and shows Persians as luxurious and decadent; Alexander had to take every province", "verdict": "supported", "source": "met-achaemenid", "evidence": "Evidence 'dependent on contemporary Greek sources'; tales of 'moral decadence, and unrestrained luxury'; Alexander fought for every province, empire 'not in a state of decay'"}
    ]
   },
@@ -164,8 +164,8 @@
    ]
   },
   "teotihuacan-maya": {
-   "hash": "a8c6aad1481a",
-   "date": "2026-12-07",
+   "hash": "fa4e53e9b411",
+   "date": "2026-12-26",
    "claims": [
     {"in": "blurb", "text": "Teotihuacan was the largest city in the ancient Americas, with huge pyramids and apartment compounds", "verdict": "supported", "source": "met-teotihuacan", "evidence": "Opening: 'the largest city of the ancient Americas'; monumental architecture; 'apartment compounds between around 250–550 CE'"},
     {"in": "blurb", "text": "Tikal raised carved stone monuments that record their kings", "verdict": "supported", "source": "unesco-tikal", "evidence": "Criterion (iii): records 'register the lives of 33 rulers'; earliest stone sculpture Stela 29"},
@@ -174,11 +174,15 @@
     {"in": "blurb", "text": "Population estimates range from at least 25,000", "verdict": "supported", "source": "unesco-teotihuacan", "evidence": "Brief synthesis: 'one of the largest ancient cities in the Americas, with at least 25,000 inhabitants'"},
     {"in": "deep", "text": "The Sun Pyramid measures 225 by 222 m at the base and 75 m high", "verdict": "supported", "source": "unesco-teotihuacan", "evidence": "Criterion (i): Pyramid of the Sun 'measures 225 x 222 meters at the base, and is 75 meters high'"},
     {"in": "deep", "text": "Monuments built about 100–250 CE; streets laid out in a grid along an avenue; by 400 CE the city covered about 20 sq km", "verdict": "supported", "source": "met-teotihuacan", "evidence": "Opening: monuments 'built ca. 100–250 CE'; 'eight square miles' at ca. 400 CE; layout: 'gridded street system' off the Street of the Dead"},
-    {"in": "deep", "text": "Population fell after the fire; only about thirty of 2,000 or more compounds have been excavated", "verdict": "supported", "source": "met-teotihuacan", "evidence": "'After 600 CE … population dropped markedly'; 2,000–2,300 compounds; 'Only around thirty … have been partially or fully excavated'"},
+    {"in": "deep", "text": "Only about thirty of 2,000 or more compounds have been excavated", "verdict": "supported", "source": "met-teotihuacan", "evidence": "2,000–2,300 compounds; 'Only around thirty … have been partially or fully excavated'"},
     {"in": "deep", "text": "Teotihuacan dealt with Tikal, Copán and Monte Albán", "verdict": "supported", "source": "met-teotihuacan", "evidence": "Opening: 'interacted with … Tikal, Guatemala and Copán, Honduras and also developed relations with the Zapotec of Monte Albán'"},
     {"in": "deep", "text": "Tikal settled from about 600 BCE; inscriptions describe ties with Teotihuacan", "verdict": "supported", "source": "unesco-tikal", "evidence": "Description: remains 'from the Preclassic Period (600 BC)'; inscriptions show relationships with 'centres as far away as Teotihuacan'"},
     {"in": "deep", "text": "The Long Count came from earlier peoples such as the epi-Olmec; no zero before 162 CE; zero first a placeholder", "verdict": "supported", "source": "rojo-garibaldi-2021", "evidence": "Section 2: epi-Olmec and proto-Maya produced the Long Count; 'Neither 0 nor 20 appears … from 36 BCE to 162 CE'; zero 'at first as a placeholder'"},
-    {"in": "deep", "text": "The Met cites 125,000 to 200,000 around 400 CE", "verdict": "supported", "source": "met-teotihuacan", "evidence": "Opening: 'At its height in ca. 400 CE … an estimated population of 125,000–200,000 residents'"}
+    {"in": "deep", "text": "The Met cites 125,000 to 200,000 around 400 CE", "verdict": "supported", "source": "met-teotihuacan", "evidence": "Opening: 'At its height in ca. 400 CE … an estimated population of 125,000–200,000 residents'"},
+    {"in": "deep", "text": "The city lies about 50 km northeast of Mexico City", "verdict": "supported", "source": "unesco-teotihuacan", "evidence": "Description: 'situated some 50 km north-east of Mexico City'"},
+    {"in": "deep", "text": "Around 550 CE buildings in the ceremonial centre were burned and dozens of sculptures smashed", "verdict": "supported", "source": "buckley-2023", "evidence": "'Around AD 550 ± 25 … dozens of sculptures were smashed and structures in the civic-ceremonial core of the city were burned'"},
+    {"in": "deep", "text": "People went on living in the city in much smaller numbers", "verdict": "supported", "source": "buckley-2023", "evidence": "'the population decreased dramatically'; no 'full or permanent abandonment'; an estimated 40,000 people stayed after the collapse"},
+    {"in": "deep", "text": "A 2025 study of six burned buildings puts their last fires at about 400 to 500 CE", "verdict": "supported", "source": "arreola-romero-2025", "evidence": "Abstract: 'six burned structures distributed along the Street of the Dead'; last heating events 'between ~400 and 500 AD'"}
    ]
   },
   "roman-empire": {

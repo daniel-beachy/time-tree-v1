@@ -595,6 +595,7 @@
  },
  {
   "id": "copper-smelting",
+  "checked": "2026-12-26",
   "kind": "artifact",
   "title": "Fire that makes metal",
   "year": -5000,
@@ -612,11 +613,11 @@
    "technology",
    "exchange"
   ],
-  "blurb": "For thousands of years people had hammered lumps of natural copper into beads. Smelting is a different skill: heating ore until the metal runs out of the rock. Slag from Belovode in Serbia shows copper was being smelted there by about 5000 BCE, around the time cast copper tools appear in the Balkans. Metal objects became prized goods that travelled far.",
+  "blurb": "For thousands of years people had adorned themselves with colourful ores and natural lumps of metal. Smelting is a different skill: heating ore to draw the metal out of it. A few grams of slag from Belovode in Serbia, dated to about 5000 BCE, are among the earliest evidence of copper made this way. Over the next thousand years, heavy copper tools spread through the Balkans.",
   "confidence": "debated",
-  "debate": "Radivojević and colleagues see Belovode as evidence that smelting was invented in more than one place; Roberts and colleagues argue for a single invention in southwest Asia in the early sixth millennium BCE.",
+  "debate": "Radivojević argues that smelting arose independently in the Balkans; Roberts and colleagues argue for a single invention in southwest Asia in the early sixth millennium BCE.",
   "sources": [
-   "radivojevic-2010",
+   "radivojevic-2015",
    "roberts-2009"
   ],
   "links": [
