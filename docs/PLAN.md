@@ -911,3 +911,15 @@ All five are `checked`. Chapter 7 is `complete` (14 of 14), and `mansa-musa` is 
 - **Chapter intro:** "these 230,000 years" instead of "two hundred thousand".
 - **Audit of D5a:** `early-ventures` and `middle-stone-age` were drawn at random and their sources opened again, except `grun-2005`, read for this item anyway. Both pass.
 - A second reader, given only the packet and the sources, found ten problems in the corrected text; nine were fixed. The tenth, the intro's "that is where most of our species lived", has no source of its own and was left as D5a settled it. Fourteen papers were read as abstracts only.
+
+### D6a: chapter 6, first seven stops (2026-12-26, Opus)
+
+`plague-of-justinian`, `rise-of-islam`, `maya-and-cahokia`, `house-of-wisdom`, `chinese-inventions`, `swahili-and-great-zimbabwe` and `norse-in-newfoundland` are `checked`. With `mansa-musa`, 8 of 14 stops of chapter 6 are done; D6b has the other six.
+
+- **Wrong against the source:** `plague-of-justinian` listed Austria among the countries with plague DNA. Keller's one Austrian site was tested and came back negative (Table 1: 0 of 3).
+- **A source has gone:** the AAAS page on Shen Kuo answers 404 at every address tried. A preprint by Sparavigna (Politecnico di Torino) and MacTutor's page on Shen Kua replace it. Neither gives 1088 for his book, so the stop now says "by 1095", the year he died, and its shown dates end in 1095. That Bi Sheng's type is described in Shen Kuo's book, and that the type was set in a frame, were cut. The Gutenberg sentence is now the BnF's "78 years before".
+- **Stronger than the source, now softened:** the caliphs ruling from Persia to Spain "within eighty years" (now about a century); the Maya and Cahokia links to climate ("may have"); how long the Norse stayed ("perhaps"); the three-to-thirteen-year range, which is really one estimate from each saga; the Persian share, which is of the Asian ancestry only.
+- **`chinese-inventions`** now mentions the older lodestone spoon and the floating pointers of 1044, because its new source describes them.
+- **Great Zimbabwe:** "a few thousand at any one time" is now "about 2,000 at most at its busiest" (Chirikure's table: 1,148 to 2,009).
+- A second reader found twelve points in the corrected text. Eleven were fixed. The twelfth, that the Maya abstract doesn't name Mexico, was left as a gloss of where a place is.
+- **Not covered:** Kennett 2012 was read only as an abstract. The chapter intro's lines about the last empty islands and the American cities belong to stops in D6b, which should check them.
