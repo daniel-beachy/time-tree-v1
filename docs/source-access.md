@@ -45,18 +45,19 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `larrasoana-2013` | full | PMC3797788 (E-utilities XML) |
 | `drake-2011` | maybe | PMC3021035 (web page; showed a check page) |
 | `berna-2012` | maybe | PMC3356665 (web page; showed a check page) |
+| `toronto-wonderwerk-2012` | full | its own page |
 | `davis-2025` | full | https://discovery.ucl.ac.uk/id/eprint/10219125/1/Davis%20et%20al%202025%20Earliest%20evidence%20of%20making%20fire%20Nature%20AAM.pdf |
 | `larbey-2019` | abstract | PubMed |
 | `martinon-torres-2021` | abstract | PubMed |
 | `berger-2025` | full | PMC12401548 (E-utilities XML) |
 | `martinon-torres-2024` | none |  |
-| `griffith-naledi-2023` | full | https://www.eurekalert.org/news-releases/1007760 |
+| `phys-naledi-2023` | full | its own address (PDF); replaces the EurekAlert copy, which now answers 403 |
 | `ambrose-1998` | abstract | PubMed |
-| `lane-2013` | maybe | PMC3657767 (web page; showed a check page) |
+| `lane-2013` | full | PMC3657767 (web page) |
 | `petraglia-2007` | abstract | PubMed |
 | `smith-2018` | abstract | PubMed |
 | `marin-monfort-2026` | full | https://doi.org/10.1371/journal.pone.0347480 |
-| `macdonald-2021` | full | https://doi.org/10.1073/pnas.2101108118 |
+| `macdonald-2021` | full | PMC8346817 (E-utilities XML); the DOI page answered 403 later on Dec 26 |
 | `zohar-2022` | abstract | https://doi.org/10.1038/s41559-022-01910-z |
 | `tuebingen-klasies-2019` | full | https://uni-tuebingen.de/en/university/news-and-publications/news/oldest-evidence-for-cooking-starchy-plants/ |
 | `natgeo-barnham-2025` | full | https://www.nationalgeographic.com/science/article/oldest-fire-making-neanderthals-ancient-humans |

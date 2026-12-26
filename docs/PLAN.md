@@ -898,3 +898,16 @@ All five are `checked`. Chapter 7 is `complete` (14 of 14), and `mansa-musa` is 
 - **Chapter intro:** "most of our species" instead of "everyone", and "nothing" instead of "almost nothing" was written down.
 - **Sources:** `utah-olorgesailie-2018` was dropped because EurekAlert now refuses every request; `kqed-olorgesailie-2018`, `uw-pinnacle-point-2007` and `hershkovitz-response-2018` were added.
 - A second reader, given only the packet and the sources, found seven problems left in the corrected text; all were confirmed and fixed. Fourteen of the papers were read as abstracts only.
+
+### D5b: chapter 1, last six stops (2026-12-26, Opus)
+
+`beads-and-ochre`, `language`, `green-sahara`, `fire-and-cooking`, `panga-ya-saidi` and `toba` are `checked`, so chapter 1 is `complete` (12 of 12). No date or measurement was contradicted by its source, but many sentences were stronger than theirs.
+
+- **`beads-and-ochre`**: the Bizmoune holes are "partly natural", so the shells are no longer all "pierced". The deep dive now says the 142,000 years come from uranium dating and that a second method gave younger, unexplained dates. Engraved ochre: two pieces plus thirteen more, not thirteen. The "burst after 50,000 years ago" was in no source that opened; it is now "after about 40,000 years ago" and only about patterns (Henshilwood 2009).
+- **`language`**: the 135,000 years is the middle of fifteen widely spread estimates, give or take 20,000. Cut: "late twentieth century", "that much is certain", and the date of the first writing (not in any listed source).
+- **`fire-and-cooking`**: the sentences on bat droppings and on sharp-edged bone were cut, because the full text of Berna 2012 is behind a check page; a University of Toronto page (`toronto-wonderwerk-2012`) and Marin-Monfort 2026 carry the rest. The unheated stone tools compare with the million-year-old layer, not the deeper one. The Barnham pyrite came from other parts of the site than the reddened patch. Wrangham's view is now as MacDonald 2021 gives it.
+- **`panga-ya-saidi`**: *Homo naledi* remains are 241,000 to 335,000 years old (the note had "more than 236,000"). `griffith-naledi-2023` was replaced by `phys-naledi-2023`, the same critique on Phys.org, because EurekAlert refuses requests. Of the critique itself only the title could be read.
+- **`toba`**: "nearly wiped out our species" and "people went on living … in India" were softened. Petraglia shows continuity of stone tools, not who made them.
+- **Chapter intro:** "these 230,000 years" instead of "two hundred thousand".
+- **Audit of D5a:** `early-ventures` and `middle-stone-age` were drawn at random and their sources opened again, except `grun-2005`, read for this item anyway. Both pass.
+- A second reader, given only the packet and the sources, found ten problems in the corrected text; nine were fixed. The tenth, the intro's "that is where most of our species lived", has no source of its own and was left as D5a settled it. Fourteen papers were read as abstracts only.

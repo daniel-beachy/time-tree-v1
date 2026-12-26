@@ -352,7 +352,7 @@
   "year": -140000,
   "yearEnd": -71000,
   "precision": "range",
-  "dateNote": "The Bizmoune beads are at least 142,000 years old; the Blombos finds range from about 100,000 to 73,000 years ago.",
+  "dateNote": "Many of the Bizmoune beads are at least 142,000 years old by uranium dating, though a second method gave younger dates; the Blombos finds range from about 100,000 to 73,000 years ago.",
   "place": {
    "name": "Blombos Cave, South Africa",
    "lat": -34.41,
@@ -365,7 +365,7 @@
    "art",
    "belief"
   ],
-  "blurb": "Some of the oldest known ornaments are small sea-snail shells, pierced and worn as beads. At Bizmoune Cave in Morocco they are at least 142,000 years old. At Blombos Cave in South Africa, people mixed a red ochre paste in abalone shells 100,000 years ago, engraved lines on lumps of ochre, and about 73,000 years ago drew crossed lines on a stone flake.",
+  "blurb": "Some of the oldest known ornaments are small sea-snail shells with holes in them, worn as beads. At Bizmoune Cave in Morocco, many are at least 142,000 years old. At Blombos Cave in South Africa, people mixed a red ochre paste in abalone shells 100,000 years ago, engraved lines on lumps of ochre, and about 73,000 years ago drew crossed lines on a stone flake.",
   "confidence": "established",
   "sources": [
    "sehasseh-2021",
@@ -397,7 +397,8 @@
      "blombos"
     ]
    }
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "language",
@@ -405,16 +406,16 @@
   "title": "When did language begin?",
   "year": -133000,
   "precision": "circa",
-  "dateNote": "No date can be fixed. 135,000 years ago is one recent estimate of the latest time by which the capacity for language existed; others put it far earlier.",
+  "dateNote": "No date can be fixed. 135,000 years ago is one recent estimate of the latest time by which the capacity for language existed; other researchers put its origin far earlier.",
   "regions": [
    "africa"
   ],
   "themes": [
    "knowledge"
   ],
-  "blurb": "Speech leaves no fossils, so nobody knows when language began. Every human population today has full language, so the capacity probably existed before the oldest splits between living populations, which genetic studies place about 135,000 years ago. Some researchers argue that Neanderthals could speak too, which would push language back half a million years or more. The evidence does not yet decide it.",
+  "blurb": "Speech leaves no fossils, so nobody knows when language began. Every human population today has full language, so the capacity probably existed before living populations first split apart, which one review of genetic studies places about 135,000 years ago. Some researchers argue that Neanderthals could speak too, which would push language back about half a million years. The evidence does not yet decide it.",
   "confidence": "uncertain",
-  "debate": "Miyagawa and colleagues argue the capacity for language existed by 135,000 years ago at the latest; Dediu and Levinson argue that it goes back to the common ancestor of Neanderthals and modern humans, more than half a million years ago.",
+  "debate": "Miyagawa and colleagues argue the capacity for language existed by 135,000 years ago at the latest; Dediu and Levinson argue that it goes back to the common ancestor of Neanderthals and modern humans, about half a million years ago.",
   "sources": [
    "miyagawa-2025",
    "dediu-2013",
@@ -435,7 +436,8 @@
     "hominins",
     "cities"
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "green-sahara",
@@ -492,7 +494,8 @@
      "text": "Nile"
     }
    ]
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "fire-and-cooking",
@@ -519,6 +522,7 @@
   "sources": [
    "davis-2025",
    "berna-2012",
+   "toronto-wonderwerk-2012",
    "marin-monfort-2026",
    "macdonald-2021",
    "brown-2009",
@@ -556,7 +560,8 @@
      "klasies-river"
     ]
    }
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "panga-ya-saidi",
@@ -577,15 +582,15 @@
   "themes": [
    "belief"
   ],
-  "blurb": "About 78,000 years ago, in the cave of Panga ya Saidi near the coast of Kenya, a child of two and a half to three years was laid in a dug pit with legs drawn up, and covered with earth. The bones were still joined, so the body decayed where it was placed. It is the oldest known human burial in Africa, though burials at Skhul and Qafzeh are older.",
+  "blurb": "About 78,000 years ago, in the cave of Panga ya Saidi near the coast of Kenya, a child of two and a half to three was laid in a pit, legs drawn up, and covered with earth. The bones were still joined, so the body decayed where it was placed. It is the oldest known human burial in Africa, though older ones come from Skhul and Qafzeh in southwest Asia.",
   "confidence": "established",
-  "debate": "Berger and colleagues argue that Homo naledi buried its dead in Rising Star Cave more than 236,000 years ago; Martinón-Torres and colleagues reply that natural causes have not been ruled out.",
+  "debate": "Berger and colleagues argue that Homo naledi buried its dead in Rising Star Cave in South Africa, where its remains are 241,000 to 335,000 years old; Martinón-Torres and colleagues, answering the first version of that study in 2023, said natural causes had not been ruled out.",
   "sources": [
    "martinon-torres-2021",
    "grun-2005",
    "berger-2025",
    "martinon-torres-2024",
-   "griffith-naledi-2023"
+   "phys-naledi-2023"
   ],
   "links": [
    {
@@ -611,7 +616,8 @@
      "panga-ya-saidi"
     ]
    }
-  }
+  },
+  "checked": "2026-12-26"
  },
  {
   "id": "toba",
@@ -633,9 +639,9 @@
   "themes": [
    "environment"
   ],
-  "blurb": "About 74,000 years ago the Toba volcano on Sumatra erupted, the most explosive eruption of the last 2.6 million years. Its ash fell across the Indian Ocean and as far as South Africa. One theory held that the cold that followed nearly wiped out our species. Yet at sites in India and South Africa, people went on living and making tools above and below the ash.",
+  "blurb": "About 74,000 years ago the Toba volcano on Sumatra erupted, the most explosive eruption of the last 2.6 million years. Its ash fell across the Indian Ocean and as far as South Africa. One theory held that a severe cold spell cut our species to small numbers. Yet stone tools below and above the ash in India are much alike, and people on South Africa's south coast thrived through it.",
   "confidence": "debated",
-  "debate": "Ambrose proposed that Toba's volcanic winter caused a human population bottleneck; ash in Lake Malawi shows no major cooling in East Africa, and sites in India and South Africa show people living through it.",
+  "debate": "Ambrose proposed that Toba's volcanic winter caused a human population bottleneck; mud from Lake Malawi shows no major cooling in East Africa when the ash fell, and finds in India and South Africa suggest that people there lived through it.",
   "sources": [
    "ambrose-1998",
    "lane-2013",
@@ -674,6 +680,7 @@
      "pinnacle-point"
     ]
    }
-  }
+  },
+  "checked": "2026-12-26"
  }
 ]

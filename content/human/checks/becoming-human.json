@@ -427,6 +427,518 @@
      "evidence": "Abstract: heat treatment 'to improve their flaking properties … as early as 164 ka at Pinnacle Point'"
     }
    ]
+  },
+  "beads-and-ochre": {
+   "hash": "2f3dc13036fb",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Small sea-snail shells are among the oldest known ornaments, worn as beads",
+     "verdict": "supported",
+     "source": "sehasseh-2021",
+     "evidence": "Abstract: 'the oldest shell beads yet recovered'; Results: polish and striations around the holes"
+    },
+    {
+     "in": "blurb",
+     "text": "Many of the Bizmoune beads are at least 142,000 years old",
+     "verdict": "supported",
+     "source": "sehasseh-2021",
+     "evidence": "Abstract: 'Many of the beads come as deposits dating to ≥142 thousand years'"
+    },
+    {
+     "in": "blurb",
+     "text": "Ochre mixture stored in two abalone shells at Blombos 100,000 years ago",
+     "verdict": "supported",
+     "source": "henshilwood-2011",
+     "evidence": "Abstract: 'liquefied ochre-rich mixture … stored in two Haliotis midae (abalone) shells 100,000 years ago'"
+    },
+    {
+     "in": "blurb",
+     "text": "Lines engraved on lumps of ochre at Blombos",
+     "verdict": "supported",
+     "source": "henshilwood-2009",
+     "evidence": "Abstract: two engraved pieces and 'thirteen additional pieces of incised ochre'"
+    },
+    {
+     "in": "blurb",
+     "text": "Crossed lines drawn on a stone flake about 73,000 years ago",
+     "verdict": "supported",
+     "source": "henshilwood-2018",
+     "evidence": "Abstract: 'cross-hatched pattern drawn with an ochre crayon on a ground silcrete flake'"
+    },
+    {
+     "in": "deep",
+     "text": "Beads had no practical use",
+     "verdict": "supported",
+     "source": "bouzouggar-2007",
+     "evidence": "Conclusions: 'deliberate, shared, and transmitted nonutilitarian behavior'"
+    },
+    {
+     "in": "deep",
+     "text": "Some shells already had holes, others were pierced by people",
+     "verdict": "supported",
+     "source": "sehasseh-2021",
+     "evidence": "Results: 'Most perforations are partly natural, but many show traces of additional human modification'"
+    },
+    {
+     "in": "deep",
+     "text": "The same kind of shell was used at Taforalt about 82,000 years ago",
+     "verdict": "supported",
+     "source": "bouzouggar-2007",
+     "evidence": "Abstract: Nassarius gibbosulus beads dated 'to ≈82,000 years ago'; Sehasseh lists the same species (Tritia gibbosula) at both sites"
+    },
+    {
+     "in": "deep",
+     "text": "Shells were carried to the caves from the shore",
+     "verdict": "supported",
+     "source": "bouzouggar-2007",
+     "evidence": "Discussion: the coast was at least 40 km away, 'too far for natural processes known to carry marine shells inland'"
+    },
+    {
+     "in": "deep",
+     "text": "Blombos holes were made through the shell wall, not by natural processes, and show wear from stringing; groups of beads match in shade and wear",
+     "verdict": "supported",
+     "source": "derrico-2005",
+     "evidence": "Abstract: 'cannot be due to natural processes'; 'strung and worn'; groups with 'similar shade, use-wear pattern'"
+    },
+    {
+     "in": "deep",
+     "text": "Some Taforalt shells were covered in red ochre",
+     "verdict": "supported",
+     "source": "bouzouggar-2007",
+     "evidence": "Abstract: 'covered in red ochre'"
+    },
+    {
+     "in": "deep",
+     "text": "Bone, charcoal, grindstones and hammerstones made up the ochre toolkit; its use is unknown, decoration and skin protection are possible",
+     "verdict": "supported",
+     "source": "henshilwood-2011",
+     "evidence": "Abstract, last two sentences"
+    },
+    {
+     "in": "deep",
+     "text": "Two engraved ochre pieces, and later thirteen more",
+     "verdict": "supported",
+     "source": "henshilwood-2009",
+     "evidence": "Abstract: 'two deliberately engraved ochre pieces'; 'thirteen additional pieces'"
+    },
+    {
+     "in": "deep",
+     "text": "The Bizmoune researchers suggest beads signalled identity",
+     "verdict": "supported",
+     "source": "sehasseh-2021",
+     "evidence": "Abstract: 'signals of identity'; Discussion: 'a means of communicating aspects of identity'"
+    },
+    {
+     "in": "deep",
+     "text": "The age is from uranium dating of a mineral deposit; a second method gave younger, unexplained dates",
+     "verdict": "supported",
+     "source": "sehasseh-2021",
+     "evidence": "Layer 4c′ speleothem 'dates to ~142 ka'; OSL dates from layer 4c 'uniformly younger'; 'a topic for future research'"
+    },
+    {
+     "in": "deep",
+     "text": "Engraved and drawn patterns are well documented in much of the Old World only after about 40,000 years ago, seen as typical of modern human culture",
+     "verdict": "supported",
+     "source": "henshilwood-2009",
+     "evidence": "Abstract: 'After 40,000 years ago such evidence is well documented in much of the Old World and is widely considered as typifying modern human culture'"
+    },
+    {
+     "in": "deep",
+     "text": "Bead-wearing was widespread in Africa tens of thousands of years before Europe",
+     "verdict": "supported",
+     "source": "bouzouggar-2007",
+     "evidence": "Abstract: 'at least 40 millennia before' Europe; Conclusions: 'geographically widespread', regions '>5,000 km apart'"
+    }
+   ]
+  },
+  "language": {
+   "hash": "53bfdcc2ff35",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Language does not fossilise",
+     "verdict": "supported",
+     "source": "dediu-2013",
+     "evidence": "'most symbolic activity, like language, simply does not fossilize'"
+    },
+    {
+     "in": "blurb",
+     "text": "Every human population has full language",
+     "verdict": "supported",
+     "source": "miyagawa-2025",
+     "evidence": "Abstract and Introduction: populations without language or with a different mode, 'Neither is the case'"
+    },
+    {
+     "in": "blurb",
+     "text": "One review of genetic studies puts the first split about 135,000 years ago, so the capacity was probably there before",
+     "verdict": "supported",
+     "source": "miyagawa-2025",
+     "evidence": "Abstract: 'present at the latest by around 135 thousand years ago, before the first division occurred'"
+    },
+    {
+     "in": "blurb",
+     "text": "Some argue Neanderthals could speak, pushing language back about half a million years",
+     "verdict": "supported",
+     "source": "dediu-2013",
+     "evidence": "Abstract: common ancestor 'about half a million years ago'; 'Neandertals shared with us something like modern speech and language'"
+    },
+    {
+     "in": "deep",
+     "text": "Fifteen studies, with widely varying dates; middle estimate about 135,000 years, give or take 20,000",
+     "verdict": "supported",
+     "source": "miyagawa-2025",
+     "evidence": "Section 2.1.2: 'about 135kya (± 20kya)'; Table 1 lists 15 studies, estimates from 53 to 210 thousand years"
+    },
+    {
+     "in": "deep",
+     "text": "Dediu and Levinson used skeletons, genes and archaeology",
+     "verdict": "supported",
+     "source": "dediu-2013",
+     "evidence": "Abstract: 'evidence from linguistics, genetics, paleontology, and archaeology'"
+    },
+    {
+     "in": "deep",
+     "text": "Some researchers think symbolic behaviour requires language",
+     "verdict": "supported",
+     "source": "miyagawa-2025",
+     "evidence": "Section 3: 'Some have suggested that language is a prerequisite for symbolically-mediated behavior'"
+    },
+    {
+     "in": "deep",
+     "text": "Bizmoune beads, at least 142,000 years old",
+     "verdict": "supported",
+     "source": "sehasseh-2021",
+     "evidence": "Abstract: '≥142 thousand years'; beads 'among the earliest signs of symbolic behavior'"
+    },
+    {
+     "in": "deep",
+     "text": "Usually quoted dates were 100,000 to 50,000 years ago, often with a single sudden mutation",
+     "verdict": "supported",
+     "source": "dediu-2013",
+     "evidence": "Abstract: 'usually quoted 50,000–100,000 years'; 'Many assume … a single, sudden mutation'"
+    },
+    {
+     "in": "deep",
+     "text": "They argue language is about half a million years old or more, and evolved gradually",
+     "verdict": "supported",
+     "source": "dediu-2013",
+     "evidence": "Abstract: 'pre-dating at least the common ancestor'; 'a gradual process of culture-gene co-evolution'"
+    },
+    {
+     "in": "deep",
+     "text": "Language may have triggered widespread symbolic behaviour about 100,000 years ago",
+     "verdict": "supported",
+     "source": "miyagawa-2025",
+     "evidence": "Abstract, last sentence"
+    },
+    {
+     "in": "deep",
+     "text": "The most complex communication tool to have evolved, with an enormous effect on all sides of life",
+     "verdict": "supported",
+     "source": "miyagawa-2025",
+     "evidence": "Section 3: 'the most complex communication tool yet devised in nature … enormous impact on all facets of human life'"
+    }
+   ]
+  },
+  "green-sahara": {
+   "hash": "8121cdba6b1a",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Changes in Earth's orbit strengthen the monsoon and turned the Sahara green",
+     "verdict": "supported",
+     "source": "larrasoana-2013",
+     "evidence": "Abstract: 'Astronomically forced insolation changes have driven monsoon dynamics … green Sahara Periods'"
+    },
+    {
+     "in": "blurb",
+     "text": "More than 230 green phases in the last eight million years",
+     "verdict": "supported",
+     "source": "larrasoana-2013",
+     "evidence": "Abstract: 'over 230 GSPs within the last 8 million years'"
+    },
+    {
+     "in": "blurb",
+     "text": "Each lasted several thousand years",
+     "verdict": "supported",
+     "source": "larrasoana-2013",
+     "evidence": "Discussion: 'peak green Sahara conditions of 4–8 millennia'"
+    },
+    {
+     "in": "blurb",
+     "text": "About 125,000 years ago green corridors crossed it, possible routes for animals and people",
+     "verdict": "supported",
+     "source": "drake-2011",
+     "evidence": "Abstract: 'last interglacial (∼125 ka) and provided green corridors that could have formed dispersal routes'"
+    }
+   ]
+  },
+  "fire-and-cooking": {
+   "hash": "f9c2645b8aa6",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Burnt bone and plant ash in Wonderwerk Cave about a million years ago",
+     "verdict": "supported",
+     "source": "berna-2012",
+     "evidence": "Abstract: 'burned bone and ashed plant remains … approximately 1.0 Ma'"
+    },
+    {
+     "in": "blurb",
+     "text": "Pyrite with burnt flint at Barnham suggests fire-making 400,000 years ago",
+     "verdict": "supported",
+     "source": "davis-2025",
+     "evidence": "Abstract: 'evidence of fire-making on a 400,000-year-old buried landsurface at Barnham'"
+    },
+    {
+     "in": "blurb",
+     "text": "Early Homo sapiens heated stone to improve flaking",
+     "verdict": "supported",
+     "source": "brown-2009",
+     "evidence": "Abstract: 'manipulated with fire to improve their flaking properties', as early as 164 ka"
+    },
+    {
+     "in": "blurb",
+     "text": "Starchy plants in Klasies River hearths about 120,000 years ago",
+     "verdict": "supported",
+     "source": "larbey-2019",
+     "evidence": "Title and abstract: 'Cooked starchy food in hearths ca. 120 kya and 65 kya'"
+    },
+    {
+     "in": "deep",
+     "text": "From harvesting natural fire, to keeping it, to making it; lightning fires are unpredictable",
+     "verdict": "supported",
+     "source": "davis-2025",
+     "evidence": "Introduction: 'progressing from harvesting natural fire to maintaining and ultimately making fire'"
+    },
+    {
+     "in": "deep",
+     "text": "Before 400,000 years ago traces are scattered and disputed; afterwards sites with several kinds of burnt remains multiply across a wide area",
+     "verdict": "supported",
+     "source": "macdonald-2021",
+     "evidence": "'isolated and problematic nature of the early fire record'; from 400 ka 'an increasing number of sites with multiple fire proxies'"
+    },
+    {
+     "in": "deep",
+     "text": "Roots and tubers roasted in hearths about 30 cm across, still about 65,000 years ago",
+     "verdict": "supported",
+     "source": "tuebingen-klasies-2019",
+     "evidence": "'small (c. 30cm in diameter) hearths'; 'around 120,000 years ago through to 65,000 years ago'"
+    },
+    {
+     "in": "deep",
+     "text": "The burnt remains lay about 30 metres from the entrance of the time, too deep for a wildfire",
+     "verdict": "supported",
+     "source": "marin-monfort-2026",
+     "evidence": "Discussion: 'situated at least 30 m from the cave entrance at the time'; excludes natural wildfire"
+    },
+    {
+     "in": "deep",
+     "text": "They burned on the spot, not carried in by wind or water",
+     "verdict": "supported",
+     "source": "toronto-wonderwerk-2012",
+     "evidence": "'burned locally rather than carried into the cave by wind or water'"
+    },
+    {
+     "in": "deep",
+     "text": "Barnham: a 55 by 30 cm reddened patch near heat-shattered handaxes, over 750 °C, repeated short fires, residues like hearths",
+     "verdict": "supported",
+     "source": "davis-2025",
+     "evidence": "Results: 'around 55 × 30 cm'; 'more than 750 °C'; 'short-duration heating events'; PAHs resemble hearths"
+    },
+    {
+     "in": "deep",
+     "text": "Two pyrite fragments from other parts of the site; none among over 121,000 stones from 26 sites",
+     "verdict": "supported",
+     "source": "davis-2025",
+     "evidence": "Fragments from Areas VI and IV(6), the patch in Area I; 'over 121,000 individual clasts from 26 sites … None of the samples contained pyrite'"
+    },
+    {
+     "in": "deep",
+     "text": "Roebroeks: the authors 'seem to be stretching the evidence'",
+     "verdict": "supported",
+     "source": "natgeo-barnham-2025",
+     "evidence": "Section 'Cautious criticism', direct quotation"
+    },
+    {
+     "in": "deep",
+     "text": "No striking scars and no human remains at Barnham; Sandgathe accepts it but thinks the skill was found and lost many times",
+     "verdict": "supported",
+     "source": "sciam-barnham-2025",
+     "evidence": "'No hominin remains have been found'; 'convinced'; 'discovered and forgotten … many times'"
+    },
+    {
+     "in": "deep",
+     "text": "French Neanderthal handaxes of about 50,000 years ago were the earlier direct evidence",
+     "verdict": "supported",
+     "source": "davis-2025",
+     "evidence": "Introduction: 'French Neanderthal sites, dating to around 50 ka, that exhibit use-wear traces'"
+    },
+    {
+     "in": "deep",
+     "text": "Burnt small-mammal bones put fire at Wonderwerk between 1.79 and 1.07 million years ago; no evidence of cooking",
+     "verdict": "supported",
+     "source": "marin-monfort-2026",
+     "evidence": "Conclusion gives 1.07 to 1.79 Ma; 'Wonderwerk has not yielded any evidence for cooking'"
+    },
+    {
+     "in": "deep",
+     "text": "Millions of stone tools about as old as the million-year-old layer, on the western slopes, not one heated",
+     "verdict": "supported",
+     "source": "macdonald-2021",
+     "evidence": "'millions of roughly contemporary stone tools … not a single heated lithic has been found'"
+    },
+    {
+     "in": "deep",
+     "text": "Wrangham and Carmody: Homo erectus first used fire 1.8 million years ago",
+     "verdict": "supported",
+     "source": "macdonald-2021",
+     "evidence": "'based on paleoanthropological evidence for anatomic changes, Wrangham and Carmody … Homo erectus 1.8 Ma ago'"
+    },
+    {
+     "in": "deep",
+     "text": "Fish cooked about 780,000 years ago at Gesher Benot Ya'aqov",
+     "verdict": "supported",
+     "source": "zohar-2022",
+     "evidence": "Abstract: '~0.78 million years ago'; fish 'had been cooked and consumed on site'"
+    },
+    {
+     "in": "deep",
+     "text": "Warmth, light, protection, wider diet, perhaps larger brains; tending fire needed cooperation",
+     "verdict": "supported",
+     "source": "davis-2025",
+     "evidence": "Abstract on benefits and brain evolution; Introduction: 'improved social coordination'"
+    },
+    {
+     "in": "deep",
+     "text": "Heat was later used for ceramics and metals",
+     "verdict": "supported",
+     "source": "brown-2009",
+     "evidence": "Abstract: 'manipulated for the production of ceramics and metals'"
+    }
+   ]
+  },
+  "panga-ya-saidi": {
+   "hash": "a5ea6d11c44f",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "A child of 2.5 to 3 years, about 78,000 years ago, in a cave in the coastal uplands of Kenya",
+     "verdict": "supported",
+     "source": "martinon-torres-2021",
+     "evidence": "Abstract: 'roughly 2.5- to 3.0-year-old child dating to 78.3 ± 4.1 thousand years ago'; 'tropical upland coast'"
+    },
+    {
+     "in": "blurb",
+     "text": "Laid in a dug pit with legs drawn up, covered with earth",
+     "verdict": "supported",
+     "source": "martinon-torres-2021",
+     "evidence": "Abstract: 'flexed position'; 'the pit was deliberately excavated'; 'filled space (grave earth)'"
+    },
+    {
+     "in": "blurb",
+     "text": "Bones still joined, so the body decayed where it lay",
+     "verdict": "supported",
+     "source": "martinon-torres-2021",
+     "evidence": "Abstract: 'strict articulation or good anatomical association … in-place decomposition'"
+    },
+    {
+     "in": "blurb",
+     "text": "The oldest known human burial in Africa",
+     "verdict": "supported",
+     "source": "martinon-torres-2021",
+     "evidence": "Title and abstract: 'oldest known human burial in Africa'"
+    },
+    {
+     "in": "blurb",
+     "text": "Older burials at Skhul and Qafzeh",
+     "verdict": "supported",
+     "source": "grun-2005",
+     "evidence": "Abstract: 'oldest known symbolic burials … at Skhul and Qafzeh', 'prior to 100 ka'"
+    },
+    {
+     "in": "blurb",
+     "text": "Berger and colleagues argue for burial by Homo naledi; remains 241,000 to 335,000 years old (what's in question)",
+     "verdict": "supported",
+     "source": "berger-2025",
+     "evidence": "Abstract: 'mortuary behavior, including cultural burial'; text: 'between 335,000 and 241,000 years ago'"
+    },
+    {
+     "in": "blurb",
+     "text": "Martinón-Torres and colleagues published a reply",
+     "verdict": "supported",
+     "source": "martinon-torres-2024",
+     "evidence": "Title: 'No scientific evidence that Homo naledi buried their dead'. The abstract page has no more text"
+    },
+    {
+     "in": "blurb",
+     "text": "In 2023 they said natural causes had not been ruled out",
+     "verdict": "supported",
+     "source": "phys-naledi-2023",
+     "evidence": "Martinón-Torres: more analyses needed 'before we can rule out that natural agents … were responsible'"
+    }
+   ]
+  },
+  "toba": {
+   "hash": "49c49ef16f0c",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Toba erupted on Sumatra about 74,000 years ago",
+     "verdict": "supported",
+     "source": "smith-2018",
+     "evidence": "Abstract: 'Approximately 74 thousand years ago (ka), the Toba caldera erupted in Sumatra'"
+    },
+    {
+     "in": "blurb",
+     "text": "The most explosive eruption of the last 2.6 million years; ash across the Indian Ocean",
+     "verdict": "supported",
+     "source": "lane-2013",
+     "evidence": "Abstract: 'most explosive volcanic event of the Quaternary'; ash 'across much of the Indian Ocean'. The Quaternary is the last 2.6 million years"
+    },
+    {
+     "in": "blurb",
+     "text": "Ash as far as South Africa",
+     "verdict": "supported",
+     "source": "smith-2018",
+     "evidence": "Abstract: glass shards 'in two archaeological sites on the south coast of South Africa'"
+    },
+    {
+     "in": "blurb",
+     "text": "Theory that the volcanic winter cut human numbers sharply",
+     "verdict": "supported",
+     "source": "ambrose-1998",
+     "evidence": "Abstract: 'Toba's volcanic winter could have decimated most modern human populations'"
+    },
+    {
+     "in": "blurb",
+     "text": "Stone tools below and above the ash in India are much alike",
+     "verdict": "supported",
+     "source": "petraglia-2007",
+     "evidence": "Abstract: 'Broad continuity of Middle Paleolithic technology across the YTT event', Jwalapuram, southern India"
+    },
+    {
+     "in": "blurb",
+     "text": "People on South Africa's south coast thrived through it",
+     "verdict": "supported",
+     "source": "smith-2018",
+     "evidence": "Abstract: 'Humans in this region thrived through the Toba event'"
+    },
+    {
+     "in": "blurb",
+     "text": "No major cooling in East Africa in Lake Malawi mud",
+     "verdict": "supported",
+     "source": "lane-2013",
+     "evidence": "Abstract: no 'evidence for substantial temperature change'; about 1.5 °C in the text, less than at other times"
+    }
+   ]
   }
  }
 }
