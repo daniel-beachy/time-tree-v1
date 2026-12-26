@@ -258,7 +258,8 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `afe-song-compass` | full | https://afe.easia.columbia.edu/songdynasty-module/tech-compass.html |
 | `afe-song-gunpowder` | full | https://afe.easia.columbia.edu/songdynasty-module/tech-gunpowder.html |
 | `afe-song-money` | full | https://afe.easia.columbia.edu/songdynasty-module/econ-rev-money.html |
-| `aaas-shen-kuo` | full | https://www.aaas.org/shen-kuo-first-renaissance-man |
+| `sparavigna-2017` | full | arXiv PDF; with `mactutor-shen-kua` it replaces the AAAS page on Shen Kuo, which is gone (404) |
+| `mactutor-shen-kua` | full | its own page |
 | `bnf-jikji` | full | https://www.bnf.fr/en/jikji-treasure-world-printing |
 | `wilmshurst-2011` | maybe | PMC3033267 (web page; showed a check page) |
 | `ioannidis-2021` | full | PMC9710236 (E-utilities XML) |
@@ -268,8 +269,8 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `parks-canada-saga` | full | https://parks.canada.ca/lhn-nhs/nl/meadows/culture/saga |
 | `kulke-2009` | full | https://www.cambridge.org/core/books/nagapattinam-to-suvarnadwipa/naval-expeditions-of-the-cholas-in-the-context-of-asian-history/0D28FFD296A5575E375ACB928E294977 |
 | `evans-2013` | maybe | PMC3732978 (web page; showed a check page) |
-| `kennett-2012` | full | https://escholarship.org/content/qt105561mh/qt105561mh.pdf?t=o07urz |
-| `white-2019` | maybe | PMC6431169 (web page; showed a check page) |
+| `kennett-2012` | abstract | PubMed (the eScholarship PDF answered 403 later on Dec 26) |
+| `white-2019` | full | PMC6431169 (web page) |
 | `brielle-2023` | full | PMC10060156 (E-utilities XML) |
 | `chirikure-2017` | full | PMC5470674 (E-utilities XML) |
 | `northwestern-caravans` | full | https://magazine.northwestern.edu/features/caravans-of-gold-fragments-in-time |

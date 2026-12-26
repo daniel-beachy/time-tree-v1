@@ -294,11 +294,18 @@
   "accessed": "2026-11-13"
  },
  {
-  "id": "aaas-shen-kuo",
-  "type": "web",
-  "citation": "Edwards S. A. (2012). Shen Kuo, first Renaissance man. AAAS.",
-  "url": "https://www.aaas.org/shen-kuo-first-renaissance-man",
-  "accessed": "2026-11-13"
+  "id": "sparavigna-2017",
+  "type": "paper",
+  "citation": "Sparavigna A. C. (2017). Magnetic Compasses and Chinese Architectures. Preprint, arXiv:1709.07056.",
+  "url": "https://arxiv.org/abs/1709.07056",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "mactutor-shen-kua",
+  "type": "reference",
+  "citation": "O'Connor J. J. and Robertson E. F. Shen Kua. MacTutor History of Mathematics, University of St Andrews.",
+  "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Shen_Kua/",
+  "accessed": "2026-12-26"
  },
  {
   "id": "bnf-jikji",

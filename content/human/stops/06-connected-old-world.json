@@ -19,9 +19,9 @@
   "themes": [
    "health"
   ],
-  "blurb": "In 541 a deadly epidemic broke out in the Eastern Roman Empire, in the reign of the emperor Justinian. Outbreaks kept returning for two centuries, until about 750. DNA from graves in Britain, France, Spain, Germany and Austria shows the disease was plague, caused by the bacterium Yersinia pestis, the same germ behind the later Black Death. How many people it killed is still argued over.",
+  "blurb": "In 541 a deadly epidemic broke out in the Eastern Roman Empire, in the reign of the emperor Justinian. Outbreaks kept returning for two centuries, until about 750. DNA from graves in Britain, France, Spain and Germany shows the disease was plague, caused by the bacterium Yersinia pestis, the same germ behind the later Black Death. How many people it killed is still argued over.",
   "confidence": "debated",
-  "debate": "Older estimates put the deaths in the tens of millions. Mordechai and colleagues argue that coins, laws, papyri, pollen and graves show no sign of a collapse on that scale.",
+  "debate": "Many estimates put the deaths in the tens of millions. Mordechai and colleagues argue that coins, laws, papyri, pollen and graves show no sign of a collapse on that scale.",
   "sources": [
    "keller-2019",
    "mordechai-2019"
@@ -79,7 +79,7 @@
    "belief",
    "power"
   ],
-  "blurb": "In the early 600s Muhammad, a man of Mecca in Arabia, began preaching a new faith, Islam, based on revelations Muslims believe he received from God. In 622 he and his followers moved to Medina, the year the Muslim calendar counts from. Within eighty years of his death in 632, the caliphs, his successors as leaders of the community, ruled from Persia to Spain.",
+  "blurb": "In the early 600s Muhammad, a man of Mecca in Arabia, began preaching a new faith, Islam, based on revelations Muslims believe he received from God. In 622 he and his followers moved to Medina, the year the Muslim calendar counts from. Within about a century of his death in 632, the caliphs, his successors as leaders of the community, ruled from Persia to Spain.",
   "confidence": "established",
   "sources": [
    "damen-usu-islam",
@@ -143,7 +143,7 @@
    "settlement",
    "power"
   ],
-  "blurb": "In the Maya lowlands of Mexico and Central America, wet centuries helped kingdoms multiply. A drying trend from about 660 brought more warfare, and the kingdoms broke up one by one; a long drought from 1020 to 1100 followed. Far to the north, by the Mississippi, Cahokia became the largest town in what is now the United States, until floods and droughts around 1150 put it under strain.",
+  "blurb": "In the Maya lowlands of Mexico and Central America, wet centuries helped kingdoms multiply. A drying trend from about 660 brought more warfare, and the kingdoms broke up one by one; a long drought from 1020 to 1100 followed. Far to the north, by the Mississippi, Cahokia became the largest town in what is now the United States, until floods and droughts around 1150 may have put it under strain.",
   "confidence": "debated",
   "debate": "Kennett and colleagues tie the Maya breakup to drought, a view still contested. At Cahokia, climate is one of several proposed causes of decline, alongside environmental damage and political change.",
   "sources": [
@@ -204,7 +204,7 @@
   "themes": [
    "knowledge"
   ],
-  "blurb": "The Abbasid caliphs founded a new capital, Baghdad, in 762. Under the caliph al-Mamun, who ruled from 813, scholars at its House of Wisdom translated Greek science and philosophy into Arabic and built observatories. One of them, al-Khwarizmi, wrote the book whose title gave us the word algebra, and another explaining the Indian way of writing numbers with nine digits and zero.",
+  "blurb": "The Abbasid caliphs founded a new capital, Baghdad, in 762. Under the caliph al-Mamun, who ruled from 813, scholars at its House of Wisdom translated Greek science and philosophy into Arabic, and observatories were built. One of them, al-Khwarizmi, wrote the book whose title gave us the word algebra, and another explaining the Indian way of writing numbers with nine digits and zero.",
   "confidence": "established",
   "dateNote": "Al-Khwarizmi lived from about 780 to about 850; exact dates for his books are not known.",
   "sources": [
@@ -251,7 +251,7 @@
   "kind": "artifact",
   "title": "Printing, paper money, gunpowder and the compass",
   "year": 868,
-  "yearEnd": 1088,
+  "yearEnd": 1095,
   "precision": "range",
   "place": {
    "name": "Dunhuang and Kaifeng, China",
@@ -266,7 +266,7 @@
    "knowledge",
    "exchange"
   ],
-  "blurb": "In 868 a Buddhist scripture, the Diamond Sutra, was printed in China from carved wooden blocks; it is the oldest printed book that carries a date. Under the Song dynasty (960 to 1279) came movable type made of clay, the first government paper money in the 1020s, a written gunpowder recipe in 1044, and the first description of a magnetic compass, in 1088.",
+  "blurb": "In 868 a Buddhist scripture, the Diamond Sutra, was printed in China from carved wooden blocks; it is the oldest printed book that carries a date. Under the Song dynasty (960 to 1279) came movable type made of clay, the first government paper money in the 1020s, a written gunpowder recipe in 1044, and, by 1095, the first known account of a magnetic compass needle.",
   "confidence": "established",
   "sources": [
    "lindahall-diamond-sutra",
@@ -274,7 +274,8 @@
    "afe-song-money",
    "afe-song-gunpowder",
    "afe-song-compass",
-   "aaas-shen-kuo",
+   "sparavigna-2017",
+   "mactutor-shen-kua",
    "bnf-jikji"
   ],
   "links": [
@@ -342,9 +343,9 @@
    "settlement",
    "belief"
   ],
-  "blurb": "The Swahili towns of the East African coast traded across eastern Africa and the Indian Ocean, and their people were among the first south of the Sahara to practise Islam. Ancient DNA shows African and Persian ancestry mixing there from about 1000. Inland, the stone-walled town of Great Zimbabwe held Chinese porcelain, Islamic glass and glass beads brought by long-distance trade.",
+  "blurb": "The Swahili towns of the East African coast traded across eastern Africa and the Indian Ocean, and their people were among the first south of the Sahara to practise Islam. Ancient DNA shows people of African and Asian ancestry, most of it Persian, mixing there by about 1000. Inland, the stone-walled town of Great Zimbabwe held Chinese porcelain, Islamic glass and glass beads brought by long-distance trade.",
   "confidence": "established",
-  "debate": "Great Zimbabwe is often said to have held 18,000 to 20,000 people. Chirikure and colleagues estimate a few thousand at any one time.",
+  "debate": "Great Zimbabwe is often said to have held 18,000 to 20,000 people. Chirikure and colleagues estimate about 2,000 at most at its busiest, and no more than 10,000 in all over nearly 800 years.",
   "sources": [
    "brielle-2023",
    "chirikure-2017"
@@ -404,7 +405,7 @@
   "themes": [
    "movement"
   ],
-  "blurb": "Around the year 1000, Norse sailors from Greenland built a small camp at L'Anse aux Meadows, on the northern tip of Newfoundland. Wood they cut there with metal tools comes from trees felled in 1021, a date fixed by a burst of cosmic rays in 993 that left a mark in tree rings. They stayed only a few years. It is the oldest known European site in the Americas.",
+  "blurb": "Around the year 1000, Norse sailors from Greenland built a small camp at L'Anse aux Meadows, on the northern tip of Newfoundland. Wood they cut there with metal tools comes from trees felled in 1021, a date fixed by a burst of cosmic rays in 993 that left a mark in tree rings. They probably stayed only a few years. It is the oldest known European site in the Americas.",
   "confidence": "established",
   "dateNote": "1021 is the year the cut trees were felled. The Norse presence may have begun a few years earlier.",
   "sources": [
@@ -575,7 +576,14 @@
   "major": true,
   "map": {
    "year": 1200,
-   "centerLon": -160, "view": { "center": [-160, -8], "zoom": 1.7 },
+   "centerLon": -160,
+   "view": {
+    "center": [
+     -160,
+     -8
+    ],
+    "zoom": 1.7
+   },
    "layers": [
     "land",
     "routes"
