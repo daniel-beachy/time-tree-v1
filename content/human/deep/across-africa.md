@@ -4,7 +4,7 @@ Until recently, the oldest fossil assigned to a modern form of Homo sapiens came
 
 ## How we know
 
-The dates come from several methods. At Jebel Irhoud, flint tools burnt in ancient fires were dated by thermoluminescence, which tells how long ago the stone was last heated. At Omo, the fossil lies beneath a layer of volcanic ash. In 2022 a team matched that ash to a large eruption of the Shala volcano in the Ethiopian Rift and dated the eruption, which gave a minimum age for the fossil. The fossils do not all look alike. The Jebel Irhoud people had faces like ours but long braincases. A rounder braincase seems to have come later. Genetic studies of living Africans also show divisions between populations that go back a very long way: estimates for the oldest run from 150,000 to 300,000 years.
+The dates come from several methods. At Jebel Irhoud, flint tools burnt in ancient fires were dated by thermoluminescence, which tells how long ago the stone was last heated. At Omo, the fossil lies beneath a layer of volcanic ash. In 2022 a team matched that ash to a large eruption of the Shala volcano in the Ethiopian Rift and dated the eruption, which gave a minimum age for the fossil. The fossils do not all look alike. The Jebel Irhoud people had faces like ours but long braincases. A rounder braincase seems to have come later. Genetic studies of living Africans also show divisions between populations that go back a very long way: a 2018 review put estimates for the oldest at 150,000 to 300,000 years, and they vary with the method.
 
 ## What's debated
 

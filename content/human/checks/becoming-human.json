@@ -1,0 +1,432 @@
+{
+ "stops": {
+  "jebel-irhoud": {
+   "hash": "28f38822be3a",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Excavators found skulls, jaws and teeth lying with stone tools",
+     "verdict": "supported",
+     "source": "hublin-2017",
+     "evidence": "Main text: new remains include a skull, a nearly complete mandible, a maxilla and abundant dental material, from one bone bed with Middle Stone Age tools"
+    },
+    {
+     "in": "blurb",
+     "text": "Fire-heated flint tools date them to about 315,000 years ago",
+     "verdict": "supported",
+     "source": "richter-2017",
+     "evidence": "Abstract: 'weighted average age places these Middle Stone Age artefacts and fossils at 315 ± 34 thousand years ago'"
+    },
+    {
+     "in": "blurb",
+     "text": "A tooth gave 286,000, give or take 32,000 (date note)",
+     "verdict": "supported",
+     "source": "richter-2017",
+     "evidence": "Abstract: '286 ± 32 thousand years ago for a tooth from the Irhoud 3 hominin mandible'"
+    },
+    {
+     "in": "blurb",
+     "text": "Faces much like ours; the braincase keeps an older, longer shape",
+     "verdict": "supported",
+     "source": "hublin-2017",
+     "evidence": "Main text: facial morphology 'almost indistinguishable' from recent humans, crania 'elongated and not globular'. The draft also said the teeth look like ours; the paper calls them very large, so cut"
+    },
+    {
+     "in": "blurb",
+     "text": "The oldest fossils yet assigned to Homo sapiens",
+     "verdict": "supported",
+     "source": "richter-2017",
+     "evidence": "Abstract: 'its associated human remains are the oldest reported for H. sapiens'"
+    }
+   ]
+  },
+  "middle-stone-age": {
+   "hash": "f185bd3f694a",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Early humans made large hand axes in the basin for hundreds of thousands of years",
+     "verdict": "supported",
+     "source": "kqed-olorgesailie-2018",
+     "evidence": "'older stone tools are from 1.2 million to about 500,000 years ago'; new tools 'much smaller' than the older teardrop-shaped ones"
+    },
+    {
+     "in": "blurb",
+     "text": "The hand axes are Acheulean, earlier than the Middle Stone Age in the same basin",
+     "verdict": "supported",
+     "source": "potts-2018",
+     "evidence": "Abstract contrasts the Middle Stone Age sites with 'the Acheulean archeological record in the same basin', as early as 615,000 years ago"
+    },
+    {
+     "in": "blurb",
+     "text": "By about 320,000 years ago smaller, more carefully made tools had replaced them",
+     "verdict": "supported",
+     "source": "kqed-olorgesailie-2018",
+     "evidence": "Potts: nothing is preserved until 320,000 years ago, when 'we have a total replacement' of the old style"
+    },
+    {
+     "in": "blurb",
+     "text": "They included points, in the Middle Stone Age style",
+     "verdict": "supported",
+     "source": "brooks-2018",
+     "evidence": "Abstract: hominins at these Middle Stone Age sites 'made prepared cores and points'"
+    },
+    {
+     "in": "blurb",
+     "text": "Some were obsidian, which doesn't occur in the area",
+     "verdict": "supported",
+     "source": "kqed-olorgesailie-2018",
+     "evidence": "'Some were made of a volcanic rock, obsidian, that didn't come from the area'"
+    },
+    {
+     "in": "blurb",
+     "text": "Much of it came from 25 to 50 kilometres away",
+     "verdict": "supported",
+     "source": "brooks-2018",
+     "evidence": "Abstract: stone from '≥25- to 50-kilometer distances'; the AP story gives 15 to 30 miles for much of the obsidian. The draft's 90 km rested on a page that no longer opens"
+    },
+    {
+     "in": "blurb",
+     "text": "Dated between about 320,000 and 295,000 years ago by argon and uranium-series methods (date note)",
+     "verdict": "supported",
+     "source": "brooks-2018",
+     "evidence": "Abstract: '≥295,000 to ~320,000 years ago by argon-40/argon-39 and uranium-series methods'"
+    }
+   ]
+  },
+  "not-alone": {
+   "hash": "4fdde516d8af",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Neanderthals lived in Europe",
+     "verdict": "supported",
+     "source": "higham-2014",
+     "evidence": "Abstract: 40 key Mousterian and Neanderthal sites 'ranging from Russia to Spain'"
+    },
+    {
+     "in": "blurb",
+     "text": "Neanderthals also lived in western Asia",
+     "verdict": "supported",
+     "source": "grun-2005",
+     "evidence": "Abstract: 'early modern humans and Neanderthals in the Levant during Marine Isotope Stage 5'"
+    },
+    {
+     "in": "blurb",
+     "text": "Denisovans lived further east",
+     "verdict": "supported",
+     "source": "chen-2019",
+     "evidence": "Abstract: known from Denisova Cave in Siberia and a mandible from the Tibetan Plateau at least 160,000 years old"
+    },
+    {
+     "in": "blurb",
+     "text": "Homo naledi, some time between 335,000 and 236,000 years ago, in South Africa",
+     "verdict": "supported",
+     "source": "dirks-2017",
+     "evidence": "Abstract: deposition 'constrained … to a period between 236 ka and 335 ka', Rising Star Cave"
+    },
+    {
+     "in": "blurb",
+     "text": "Homo naledi had a small brain",
+     "verdict": "supported",
+     "source": "dirks-2017",
+     "evidence": "eLife digest: shared traits with our most primitive relatives, 'including its small brain'"
+    },
+    {
+     "in": "blurb",
+     "text": "The Broken Hill skull from Zambia, another lineage, is about 299,000 years old",
+     "verdict": "supported",
+     "source": "grun-2020",
+     "evidence": "Abstract: 'best age estimate of 299 ± 25 thousand years'; H. sapiens, H. heidelbergensis/rhodesiensis and H. naledi named as separate lineages"
+    },
+    {
+     "in": "blurb",
+     "text": "The last known Homo erectus on Java lived between 117,000 and 108,000 years ago",
+     "verdict": "supported",
+     "source": "rizal-2020",
+     "evidence": "Abstract: 'modelled ages of 117 to 108 thousand years' for the bone bed, 'the last known occurrence'"
+    }
+   ]
+  },
+  "across-africa": {
+   "hash": "31ac5d02ac19",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "The Florisbad skull is about 260,000 years old",
+     "verdict": "supported",
+     "source": "ufs-florisbad-2019",
+     "evidence": "'an archaic modern human skull of c. 260 000 years old'"
+    },
+    {
+     "in": "blurb",
+     "text": "Early fossils with some features like ours come from the south and east",
+     "verdict": "supported",
+     "source": "scerri-2018",
+     "evidence": "Section on morphological diversity: early H. sapiens fossils from Florisbad, Omo Kibish and Herto"
+    },
+    {
+     "in": "blurb",
+     "text": "The Omo I fossil is probably at least 233,000 years old, give or take 22,000",
+     "verdict": "supported",
+     "source": "vidal-2022",
+     "evidence": "The 233 ± 22 ka Shala eruption 'provides a more robust minimum age for Omo I H. sapiens'"
+    },
+    {
+     "in": "blurb",
+     "text": "Some researchers argue that groups across the continent split, met and mixed",
+     "verdict": "supported",
+     "source": "scerri-2018",
+     "evidence": "Conclusion of the morphology section: 'a set of interlinked groups whose connectivity changed through time'"
+    },
+    {
+     "in": "deep",
+     "text": "The oldest modern fossil used to be an East African one of about 195,000 years; our species was put at about 200,000",
+     "verdict": "supported",
+     "source": "richter-2017",
+     "evidence": "Abstract, second sentence. Replaces an unsourced account of twentieth-century research"
+    },
+    {
+     "in": "deep",
+     "text": "A long-held view traced ancestry mainly to one African region",
+     "verdict": "supported",
+     "source": "scerri-2018",
+     "evidence": "'the long-held view that human ancestry is derived predominantly from a single African region'"
+    },
+    {
+     "in": "deep",
+     "text": "Jebel Irhoud, about 315,000 years ago, has the oldest fossils of our species",
+     "verdict": "supported",
+     "source": "hublin-2017",
+     "evidence": "Abstract: '315 ± 34 thousand years', 'the oldest and richest African Middle Stone Age hominin site' of the H. sapiens clade"
+    },
+    {
+     "in": "deep",
+     "text": "The Florisbad date needs confirming and its relationship to us is uncertain",
+     "verdict": "supported",
+     "source": "bergstrom-2021",
+     "evidence": "Fossil record section: 'this date requires confirmation … its relationship to modern humans is uncertain'"
+    },
+    {
+     "in": "deep",
+     "text": "Omo I was once dated to about 197,000 years ago",
+     "verdict": "supported",
+     "source": "vidal-2022",
+     "evidence": "Abstract: 'around 197 thousand years (kyr) for the Kibish Omo I'"
+    },
+    {
+     "in": "deep",
+     "text": "The ash above Omo I was matched to an eruption of Shala in the Ethiopian Rift",
+     "verdict": "supported",
+     "source": "vidal-2022",
+     "evidence": "Results: KHS tuff glass matches the Qi2 eruption of Shala; KHS overlies the member holding Omo I"
+    },
+    {
+     "in": "deep",
+     "text": "Faces like ours, long braincases, and a rounder braincase later",
+     "verdict": "supported",
+     "source": "scerri-2018",
+     "evidence": "Jebel Irhoud faces 'very similar to extant H. sapiens', braincases 'elongated rather than globular'; Figure 1 shows the change"
+    },
+    {
+     "in": "deep",
+     "text": "A 2018 review put estimates of the oldest divisions at 150,000 to 300,000 years; they vary with the method",
+     "verdict": "supported",
+     "source": "scerri-2018",
+     "evidence": "Genetics section: 'the deepest divergence inferred, at 150–300 ka'; variation 'reflects a variety of different methodologies'"
+    },
+    {
+     "in": "deep",
+     "text": "Scerri pointed to fossils, regional tool styles and climate",
+     "verdict": "supported",
+     "source": "scerri-2018",
+     "evidence": "Sections on morphology, the 'cultural patchwork' and climate-driven habitat fragmentation"
+    },
+    {
+     "in": "deep",
+     "text": "No point in time can yet be identified when our ancestors were confined to one birthplace; a range of histories fits",
+     "verdict": "supported",
+     "source": "bergstrom-2021",
+     "evidence": "Abstract, last sentence"
+    },
+    {
+     "in": "deep",
+     "text": "Others have read living people's genetics as pointing to southern Africa",
+     "verdict": "supported",
+     "source": "scerri-2018",
+     "evidence": "'favoring a single-origin model for modern humans with a locus in southern Africa'"
+    },
+    {
+     "in": "deep",
+     "text": "Only eight African sites have possible early modern fossils from about 350,000 to 130,000 years ago",
+     "verdict": "supported",
+     "source": "vidal-2022",
+     "evidence": "Main text, first sentence"
+    }
+   ]
+  },
+  "early-ventures": {
+   "hash": "92da2eda2a3e",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "A jaw with teeth from Misliya is dated to 194,000 to 177,000 years ago",
+     "verdict": "supported",
+     "source": "hershkovitz-2018",
+     "evidence": "Abstract: 'A maxilla and associated dentition … dated to 177,000 to 194,000 years ago'"
+    },
+    {
+     "in": "blurb",
+     "text": "Skhul and Qafzeh date to roughly 130,000 to 90,000 years ago",
+     "verdict": "supported",
+     "source": "bergstrom-2021",
+     "evidence": "Phase 3 section: 'Skhul and Qafzeh (dated to 90–130 ka)'"
+    },
+    {
+     "in": "blurb",
+     "text": "The dead were buried at Skhul and Qafzeh",
+     "verdict": "supported",
+     "source": "grun-2005",
+     "evidence": "Abstract: 'the oldest known symbolic burials are those of early modern humans at Skhul and Qafzeh'"
+    },
+    {
+     "in": "blurb",
+     "text": "These came long before the migration behind most people outside Africa",
+     "verdict": "supported",
+     "source": "bergstrom-2021",
+     "evidence": "Phase 3 section: populations outside Africa derive most ancestry 'from a worldwide expansion after 50–60 ka'"
+    },
+    {
+     "in": "blurb",
+     "text": "Ancient DNA suggests an early African group mixed with Neanderthals",
+     "verdict": "supported",
+     "source": "posth-2017",
+     "evidence": "Abstract: 'gene flow from an African source into Neanderthals'"
+    },
+    {
+     "in": "deep",
+     "text": "The Apidima skull is damaged and incomplete, over 210,000 years old, and mixes modern and primitive features",
+     "verdict": "supported",
+     "source": "harvati-2019",
+     "evidence": "Abstract: 'incomplete nature, taphonomic distortion'; Apidima 1 'more than 210 thousand years ago'"
+    },
+    {
+     "in": "deep",
+     "text": "The Misliya jaw belongs to the Homo sapiens line and was found with Levallois tools",
+     "verdict": "supported",
+     "source": "hershkovitz-2018",
+     "evidence": "Abstract: 'members of the Homo sapiens clade'; 'associated with full-fledged Levallois technology'"
+    },
+    {
+     "in": "deep",
+     "text": "At Skhul, several dating methods agree on about 135,000 to 100,000 years ago",
+     "verdict": "supported",
+     "source": "grun-2005",
+     "evidence": "Abstract: 'between 100 and 135 ka', which 'agrees very well with TL ages obtained from burnt flint'"
+    },
+    {
+     "in": "deep",
+     "text": "Neanderthals lived in the region around the same time, at Tabun",
+     "verdict": "supported",
+     "source": "grun-2005",
+     "evidence": "Abstract: Skhul, Qafzeh and Tabun 'broadly contemporaneous'; Neanderthals in the Levant"
+    },
+    {
+     "in": "deep",
+     "text": "Neanderthals received African genes some time between about 460,000 and 219,000 years ago",
+     "verdict": "supported",
+     "source": "posth-2017",
+     "evidence": "Discussion: 'temporal corridor for this introgression event between 460 ka and 219 ka'. The draft had 270,000 to 100,000, which contradicts the paper"
+    },
+    {
+     "in": "deep",
+     "text": "Sharp and Paces: misread data, minimum age no more than about 60,000 to 70,000 years",
+     "verdict": "supported",
+     "source": "sharp-paces-2018",
+     "evidence": "Abstract: 'flawed interpretations … minimum age of no more than ~60,000 to 70,000 years'"
+    },
+    {
+     "in": "deep",
+     "text": "The excavators cited three independent methods and kept about 185,000 years",
+     "verdict": "supported",
+     "source": "hershkovitz-response-2018",
+     "evidence": "Abstract: 'three independent numerical dating methods, of an age of ~185,000 years'"
+    },
+    {
+     "in": "deep",
+     "text": "Beyond southwest Asia, groups before about 60,000 years ago left no detectable ancestry; southwest Asia is less clear",
+     "verdict": "supported",
+     "source": "bergstrom-2021",
+     "evidence": "Phase 3 section: 'earlier dispersals not contributing detectable ancestry'; basal Eurasian ancestry centred on southwest Asia and North Africa"
+    },
+    {
+     "in": "deep",
+     "text": "Neanderthal mitochondrial DNA is closer to ours, the rest closer to the Denisovans",
+     "verdict": "supported",
+     "source": "posth-2017",
+     "evidence": "Abstract, second and third sentences"
+    }
+   ]
+  },
+  "by-the-sea": {
+   "hash": "64fae9f90ef7",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "People at Pinnacle Point were eating shellfish by about 164,000 years ago, give or take 12,000",
+     "verdict": "supported",
+     "source": "marean-2007",
+     "evidence": "Abstract: 'by approximately 164 kyr ago (+/-12 kyr) at Pinnacle Point'"
+    },
+    {
+     "in": "blurb",
+     "text": "The finds come from a cave",
+     "verdict": "supported",
+     "source": "uw-pinnacle-point-2007",
+     "evidence": "'The material found in one of the caves at Pinnacle Point'"
+    },
+    {
+     "in": "blurb",
+     "text": "When reported in 2007 it was the oldest dated use of food from the sea by some 40,000 years",
+     "verdict": "supported",
+     "source": "uw-pinnacle-point-2007",
+     "evidence": "Marean: 'the earliest dated observation of this behavior', 'at least 40,000 years earlier'. The draft said oldest known, with no date"
+    },
+    {
+     "in": "blurb",
+     "text": "Much of Africa was cooler and drier",
+     "verdict": "supported",
+     "source": "marean-2007",
+     "evidence": "Abstract: 'much of Africa was cooler and drier' from 195 to 130 thousand years ago"
+    },
+    {
+     "in": "blurb",
+     "text": "They worked red pigment",
+     "verdict": "supported",
+     "source": "uw-pinnacle-point-2007",
+     "evidence": "'using pigments, especially red ochre'; 'modified pigments'"
+    },
+    {
+     "in": "blurb",
+     "text": "They made tiny blade tools",
+     "verdict": "supported",
+     "source": "marean-2007",
+     "evidence": "Abstract: 'production of bladelet stone tool technology'"
+    },
+    {
+     "in": "blurb",
+     "text": "They heated stone so that it flaked better",
+     "verdict": "supported",
+     "source": "brown-2009",
+     "evidence": "Abstract: heat treatment 'to improve their flaking properties … as early as 164 ka at Pinnacle Point'"
+    }
+   ]
+  }
+ }
+}
