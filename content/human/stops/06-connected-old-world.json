@@ -686,6 +686,7 @@
  },
  {
   "id": "mansa-musa",
+  "checked": "2026-12-26",
   "kind": "event",
   "title": "Mansa Musa and the gold of Mali",
   "year": 1324,
@@ -710,6 +711,8 @@
    "northwestern-caravans",
    "northwestern-mansa-musa",
    "bu-al-umari",
+   "ebsco-mansa-musa",
+   "samuel-mansa-musa",
    "cliopatria-2025"
   ],
   "links": [

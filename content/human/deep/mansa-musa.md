@@ -12,7 +12,7 @@ Archaeology fills in the trade itself. Excavations at Sijilmasa, Gao and Tadmekk
 
 ## What's debated
 
-The most famous details are the hardest to check. Modern accounts often repeat that Musa travelled with 8,000 courtiers, 12,000 servants and a hundred camel loads of gold, and he is often called the richest person who ever lived. Numbers like these are repeated widely but are hard to verify, and wealth across seven centuries cannot be compared in any exact way. Al-Umari's report of the gold price is more specific, but it describes one market, in Cairo, over a decade.
+The most famous details are the hardest to check. Modern accounts disagree about who travelled with Musa: one gives 8,000 courtiers and 12,000 servants, another 60,000 porters and 500 slaves. A survey of the sources by the writer Isaac Samuel finds that the earliest Egyptian accounts mention only his companions, and that the totals appear in later writers and grow over time. He is also often called the richest person who ever lived. Al-Umari's report of the gold price is more specific, but it describes one market, in Cairo, over a decade.
 
 ## Why it matters
 

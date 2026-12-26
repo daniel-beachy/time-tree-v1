@@ -290,6 +290,7 @@
  },
  {
   "id": "columbian-exchange",
+  "checked": "2026-12-26",
   "kind": "map",
   "title": "The Columbian Exchange",
   "year": 1492,
@@ -308,11 +309,12 @@
    "health",
    "exchange"
   ],
-  "blurb": "After 1492, crops, germs, ideas and people crossed the oceans between the Americas and the rest of the world. Maize, potatoes, sweet potatoes and cassava became staple foods in Africa, Asia and Europe, and chili peppers changed cooking from Hungary to Thailand. Wheat, sugar cane, coffee and bananas went the other way. So did smallpox, measles and other diseases new to the Americas.",
+  "blurb": "After 1492, crops, germs, ideas and people crossed the oceans between the Americas and the rest of the world. Maize, potatoes, sweet potatoes and cassava became staple foods in Africa, Asia and Europe, and chili peppers changed cooking from Hungary to Thailand. Sugar cane, coffee, oranges and bananas went the other way. So did smallpox, measles and other diseases new to the Americas.",
   "confidence": "established",
-  "debate": "How much the new crops raised Old World populations is still being measured. Nunn and Qian estimate the potato alone explains about an eighth of the population increase where it could be grown.",
+  "debate": "How much the new crops raised Old World populations is still being measured. For the potato alone, Nunn and Qian have published estimates of about an eighth and about a quarter of the growth, depending on the method.",
   "sources": [
    "nunn-qian-2010",
+   "nunn-qian-2011",
    "flynn-giraldez-2002"
   ],
   "links": [
@@ -355,6 +357,7 @@
  },
  {
   "id": "great-dying",
+  "checked": "2026-12-26",
   "kind": "event",
   "title": "The Great Dying in the Americas",
   "year": 1492,
@@ -372,14 +375,15 @@
   "themes": [
    "health"
   ],
-  "blurb": "Smallpox, measles, typhus and other diseases from Afro-Eurasia reached peoples in the Americas who had never met them. Epidemics came in waves, alongside conquest and war. A 2019 review estimates that about 90 percent of the Indigenous population died within a century of 1492. Central Mexico, home to just under 15 million people in 1519, had about 1.5 million a century later.",
+  "blurb": "Smallpox, measles, typhus and other diseases from Afro-Eurasia reached peoples in the Americas who had never met them. Epidemics came in waves, in the wake of conquest. A 2019 review estimates that about 90 percent of the Indigenous population died within a century of 1492. Central Mexico, home to just under 15 million people in 1519, had about 1.5 million a century later.",
   "confidence": "debated",
   "debate": "Published estimates of the population in 1492 range from about 8 million to over 110 million. Koch and colleagues combine them into a middle estimate of about 60 million.",
   "sources": [
    "koch-2019",
    "nunn-qian-2010",
    "vagene-2018",
-   "fitch-aha-conquest"
+   "acuna-soto-2002",
+   "ebsco-cortes"
   ],
   "links": [
    {
@@ -519,6 +523,7 @@
  },
  {
   "id": "printing-and-reformation",
+  "checked": "2026-12-26",
   "kind": "event",
   "title": "Printing and the Reformation",
   "year": 1517,
@@ -536,13 +541,14 @@
    "belief",
    "technology"
   ],
-  "blurb": "Printing with movable metal type spread across Europe from Mainz in the late 1400s. Between 1500 and 1600, cities that had a press in the 1400s grew about 60 percent faster than similar cities without one. On 31 October 1517 Martin Luther published 95 theses challenging the sale of indulgences, generally seen as the start of the Protestant Reformation. Towns with early presses were more likely to turn Protestant.",
+  "blurb": "Printing with movable metal type spread across Europe from Mainz in the late 1400s. Between 1500 and 1600, cities that had a press in the 1400s grew about 60 percent faster than similar cities without one. On 31 October 1517 Martin Luther put forward 95 theses attacking the way indulgences were being sold, which launched the Protestant Reformation. Towns with early presses were more likely to turn Protestant.",
   "confidence": "established",
   "debate": "How much printing caused the Reformation is argued. Rubin estimates that cities with a press by 1500 were at least 29 percentage points more likely to be Protestant by 1600.",
   "sources": [
    "dittmar-2011",
    "rubin-2014",
-   "pitts-95-theses"
+   "unesco-luther",
+   "luther-95-theses"
   ],
   "links": [
    {
@@ -590,6 +596,7 @@
  },
  {
   "id": "fall-of-aztec-and-inca",
+  "checked": "2026-12-26",
   "kind": "event",
   "title": "The fall of the Aztec and Inca empires",
   "year": 1519,
@@ -607,12 +614,14 @@
    "power",
    "health"
   ],
-  "blurb": "In 1519 Hernán Cortés landed in Mexico. He gained many Indigenous allies, above all Tlaxcala, a long-time enemy of the Mexica. Smallpox weakened Tenochtitlan's defenders, and the city fell after a siege in 1521. Between 1532 and 1533 Francisco Pizarro's small force, arriving during an Inca civil war, captured and executed the ruler Atahualpa despite a huge ransom, then took Cusco.",
+  "blurb": "In 1519 Hernán Cortés landed in Mexico. He gained Indigenous allies, the Tlaxcaltec among them, who far outnumbered his own soldiers. Smallpox weakened Tenochtitlan's defenders, and the city fell after a siege in 1521. In November 1532 Francisco Pizarro's small force, arriving as an Inca civil war ended, seized the ruler Atahualpa. In 1533 they executed him despite a huge ransom, then took Cusco.",
   "confidence": "established",
-  "debate": "Why so few Spaniards won is still argued: accounts variously stress steel and horses, Indigenous allies, disease, and divisions within the two empires.",
+  "debate": "Why so few Spaniards won is still argued. Many accounts stress steel, horses and disease. The Inca scholar R. Alan Covey calls Atahualpa's capture an ambush during talks, not a battle won by superior arms.",
   "sources": [
-   "fitch-aha-conquest",
-   "mariners-pizarro"
+   "natgeo-cortes",
+   "ebsco-cortes",
+   "covey-cajamarca",
+   "ebsco-pizarro"
   ],
   "links": [
    {

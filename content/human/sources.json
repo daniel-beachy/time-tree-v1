@@ -1491,27 +1491,6 @@
   "accessed": "2026-11-13"
  },
  {
-  "id": "fitch-aha-conquest",
-  "type": "web",
-  "citation": "Fitch N. (2004). The Conquest of Mexico: what the textbooks have to say. American Historical Association.",
-  "url": "https://www.historians.org/resource/what-the-textbooks-have-to-say-some-suggestions-for-questions-to-ask-of-the-evidence/",
-  "accessed": "2026-11-13"
- },
- {
-  "id": "mariners-pizarro",
-  "type": "museum",
-  "citation": "The Mariners' Museum and Park. Francisco Pizarro (Exploration through the Ages).",
-  "url": "https://exploration.marinersmuseum.org/subject/francisco-pizarro/",
-  "accessed": "2026-11-13"
- },
- {
-  "id": "pitts-95-theses",
-  "type": "museum",
-  "citation": "Pitts Theology Library, Emory University (2017). The Image of a Fractured Church: Martin Luther and the 95 Theses.",
-  "url": "https://exhibitions.pitts.emory.edu/exhibitions/image-of-fractured-church/",
-  "accessed": "2026-11-13"
- },
- {
   "id": "met-ottomans",
   "type": "museum",
   "citation": "Yalman S. The Art of the Ottomans before 1600. Heilbrunn Timeline of Art History, The Metropolitan Museum of Art.",
@@ -2307,6 +2286,76 @@
   "type": "paper",
   "citation": "Arreola Romero K. et al. (2025). Fire Along the Street of the Dead: New Comprehensive Archaeomagnetic Survey in Teotihuacan (Central Mesoamerica). Quaternary 8, 63.",
   "url": "https://doi.org/10.3390/quat8040063",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "nunn-qian-2011",
+  "type": "paper",
+  "citation": "Nunn N. & Qian N. (2011). The potato's contribution to population and urbanization: evidence from a historical experiment. Quarterly Journal of Economics 126(2), 593–650.",
+  "url": "https://doi.org/10.1093/qje/qjr009",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "acuna-soto-2002",
+  "type": "paper",
+  "citation": "Acuña-Soto R. et al. (2002). Megadrought and megadeath in 16th century Mexico. Emerging Infectious Diseases 8(4), 360–362.",
+  "url": "https://doi.org/10.3201/eid0804.010175",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "ebsco-cortes",
+  "type": "reference",
+  "citation": "Baer J. A. (2022). Cortés Conquers Aztecs in Mexico. EBSCO Research Starters.",
+  "url": "https://www.ebsco.com/research-starters/history/cortes-conquers-aztecs-mexico",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "ebsco-pizarro",
+  "type": "reference",
+  "citation": "Brown K. W. (2022). Pizarro Conquers the Incas in Peru. EBSCO Research Starters.",
+  "url": "https://www.ebsco.com/research-starters/history/pizarro-conquers-incas-peru",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "covey-cajamarca",
+  "type": "web",
+  "citation": "Covey R. A. (2019). Reading between the Lines at Cajamarca. Portal, LLILAS Benson Latin American Studies and Collections, University of Texas at Austin.",
+  "url": "https://sites.utexas.edu/llilas-benson-magazine/2019/08/20/reading-between-the-lines-at-cajamarca/",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "natgeo-cortes",
+  "type": "web",
+  "citation": "Hernández B. (2018). Guns, germs, and horses brought Cortés victory over the mighty Aztec empire. National Geographic History.",
+  "url": "https://www.nationalgeographic.com/history/history-magazine/article/cortes-tenochtitlan",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "unesco-luther",
+  "type": "reference",
+  "citation": "UNESCO World Heritage Centre. Luther Memorials in Eisleben and Wittenberg.",
+  "url": "https://whc.unesco.org/en/list/783/",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "luther-95-theses",
+  "type": "reference",
+  "citation": "Luther M. (1517). Disputation on the Power and Efficacy of Indulgences, in Works of Martin Luther, vol. 1 (1915), 29–38. Project Wittenberg.",
+  "url": "https://www.projectwittenberg.org/pub/resources/text/wittenberg/luther/web/ninetyfive.html",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "ebsco-mansa-musa",
+  "type": "reference",
+  "citation": "Sishagne S. (2022). Mansa Mūsā's Pilgrimage to Mecca. EBSCO Research Starters.",
+  "url": "https://www.ebsco.com/research-starters/history/mansa-musas-pilgrimage-mecca",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "samuel-mansa-musa",
+  "type": "web",
+  "citation": "Samuel I. (2023). The myth of Mansa Musa's enslaved entourage. African History Extra.",
+  "url": "https://www.africanhistoryextra.com/p/the-myth-of-mansa-musas-enslaved",
   "accessed": "2026-12-26"
  }
 ]
