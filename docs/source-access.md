@@ -248,6 +248,8 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `northwestern-caravans` | full | https://magazine.northwestern.edu/features/caravans-of-gold-fragments-in-time |
 | `northwestern-mansa-musa` | full | https://magazine.northwestern.edu/features/caravans-of-gold-fragments-in-time/a-golden-age-king-mansa-musas-reign |
 | `bu-al-umari` | full | https://www.bu.edu/africa/outreach/teachingresources/history/k_o_mali/ |
+| `ebsco-mansa-musa` | full | ebsco.com |
+| `samuel-mansa-musa` | full | africanhistoryextra.com |
 | `pederson-2014` | full | PMC3970536 (web page) |
 | `afe-mongols` | full | https://afe.easia.columbia.edu/mongols/history/history.htm |
 | `afe-mongol-conquests` | full | https://afe.easia.columbia.edu/mongols/conquests/conquests.htm |
@@ -264,8 +266,8 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | Source | Opens | Where |
 |---|---|---|
 | `cliopatria-2025` | full | PMC11822181 (E-utilities XML) |
-| `koch-2019` | abstract | OpenAlex |
-| `nunn-qian-2010` | abstract | OpenAlex |
+| `koch-2019` | full | PDF at eprints.whiterose.ac.uk/154711 |
+| `nunn-qian-2010` | full | PDF on dash.harvard.edu (link in docs/PLAN.md, D3) |
 | `vagene-2018` | abstract | PubMed |
 | `dittmar-2011` | abstract | OpenAlex |
 | `rubin-2014` | abstract | OpenAlex |
@@ -284,9 +286,14 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `museogalileo-africa` | full | https://mostre.museogalileo.it/framauro/en/historical-context/the-sea-and-trade/the-circumnavigation-of-africa.html |
 | `loc-columbus-taino` | full | https://loc.gov/exhibits/exploring-the-early-americas/columbus-and-the-taino.html |
 | `princeton-magellan` | full | https://static-prod.lib.princeton.edu/visual_materials/maps/websites/pacific/magellan/magellan.html |
-| `fitch-aha-conquest` | none |  |
-| `mariners-pizarro` | full | https://exploration.marinersmuseum.org/subject/francisco-pizarro/ |
-| `pitts-95-theses` | none |  |
+| `natgeo-cortes` | full | nationalgeographic.com |
+| `covey-cajamarca` | full | sites.utexas.edu |
+| `ebsco-cortes` | full | ebsco.com |
+| `ebsco-pizarro` | full | ebsco.com |
+| `unesco-luther` | full | whc.unesco.org by script |
+| `luther-95-theses` | full | projectwittenberg.org |
+| `nunn-qian-2011` | abstract | OpenAlex |
+| `acuna-soto-2002` | full | wwwnc.cdc.gov |
 | `met-ottomans` | none |  |
 | `met-safavids` | none |  |
 | `met-mughals` | none |  |
