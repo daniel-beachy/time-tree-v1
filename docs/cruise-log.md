@@ -19,6 +19,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 19:16 UTC | lock | D6a
 2026-12-26 19:24 UTC | done | D6a | Seven stops of chapter 6 checked with records (8 of 14 now); a wrong country removed from the plague stop, a dead source replaced, about fifteen overstatements fixed; Kennett 2012 read as an abstract only. D6b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 2026-12-26 20:06 UTC | lock | D6b
+2026-12-26 20:16 UTC | done | D6b | Last six stops of chapter 6 checked with records, chapter 6 complete; about fifteen wordings corrected, three sources added; swahili-and-great-zimbabwe and maya-and-cahokia re-opened and both pass. Burger 2021 and Kennett 2012 read as abstracts only, Kulke 2009 as a summary. Subagents: one second reader (Opus)
 
 ## For the owner
 
@@ -36,6 +37,9 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-26, D6a: the compass is now dated "by 1095" (the year Shen Kuo died) instead of 1088, because the page behind 1088 is gone and no other source that opens gives the year. To reverse it, cite one that does, set `yearEnd` back to 1088 and check the stop again.
 - 2026-12-26, D6a: `rise-of-islam` and `house-of-wisdom` lean on a university course page (`damen-usu-islam`) whose tone about Islam is flippant in places. The facts hold, but a more neutral page would be better for readers who click through.
 - 2026-12-26, for D12: on `rise-of-islam` the map (year 720) draws Spain apart from the Umayyad Caliphate, though the text says the caliphs ruled as far as Spain. It comes from the border data (Cliopatria).
+- 2026-12-26, D6b: the Mongol empire is now said to have split by 1260, as its Columbia source has it, not by 1300. To reverse it, cite a source for the later date and check the stop again.
+- 2026-12-26, D6b: the key number "Black Death deaths" on chapter 6 now reads "in the regions it struck" instead of "in the hardest-hit regions", because that is what its sources say. To reverse it, edit `content/human/chapters.json`.
+- 2026-12-26, for H3: in chapter 6, place and state names sit on top of each other: "Tenochtitlan" and "Cusco/Cuzco" are printed twice, and "Karakorum", "Yuan Dynasty" and "Chagatai Khanate" collide, most of all at 375 px.
 
 ## D1: which sources open from here (2026-12-26)
 
