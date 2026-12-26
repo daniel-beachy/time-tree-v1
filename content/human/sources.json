@@ -1274,6 +1274,13 @@
   "accessed": "2026-11-13"
  },
  {
+  "id": "toronto-wonderwerk-2012",
+  "type": "web",
+  "citation": "University of Toronto (2012). Humans used fire a million years ago. U of T News, 2 April 2012.",
+  "url": "https://utoronto.ca/news/humans-used-fire-million-years-ago",
+  "accessed": "2026-12-26"
+ },
+ {
   "id": "davis-2025",
   "type": "paper",
   "citation": "Davis R. et al. (2025). Earliest evidence of making fire. Nature 649, 631–637.",
@@ -1309,11 +1316,11 @@
   "accessed": "2026-11-13"
  },
  {
-  "id": "griffith-naledi-2023",
+  "id": "phys-naledi-2023",
   "type": "web",
-  "citation": "Griffith University, via EurekAlert! (2023). No scientific evidence for cognitively advanced behaviours and symbolism by Homo naledi.",
-  "url": "https://www.eurekalert.org/news-releases/1007760",
-  "accessed": "2026-11-13"
+  "citation": "La Trobe University, via Phys.org (2023). No scientific evidence that Homo naledi was advanced, new study argues. 13 November 2023.",
+  "url": "https://phys.org/news/2023-11-scientific-evidence-homo-naledi-advanced.pdf",
+  "accessed": "2026-12-26"
  },
  {
   "id": "ambrose-1998",
