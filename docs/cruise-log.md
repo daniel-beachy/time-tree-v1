@@ -8,6 +8,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 17:12 UTC | done | D1 | Host table below and per-source routes in `docs/source-access.md`: 192 of 319 cited sources open in full, 79 as an abstract, 18 on and off, 30 not at all; chapter order unchanged
 2026-12-26 17:12 UTC | lock | D2
 2026-12-26 17:17 UTC | done | D2 | Three stops reworded on sources that open, chapters 3 and 5 complete, 8 unused sources removed, chapter 5 audit passed on 2 stops; Met and Macquarie pages behind unchanged claims not re-read
+2026-12-26 17:17 UTC | lock | D3
 
 ## For the owner
 
