@@ -261,14 +261,14 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `sparavigna-2017` | full | arXiv PDF; with `mactutor-shen-kua` it replaces the AAAS page on Shen Kuo, which is gone (404) |
 | `mactutor-shen-kua` | full | its own page |
 | `bnf-jikji` | full | https://www.bnf.fr/en/jikji-treasure-world-printing |
-| `wilmshurst-2011` | maybe | PMC3033267 (web page; showed a check page) |
+| `wilmshurst-2011` | full | PMC3033267 (web page; opened later on Dec 26) |
 | `ioannidis-2021` | full | PMC9710236 (E-utilities XML) |
 | `ioannidis-2020` | full | PMC8939867 (E-utilities XML) |
 | `kuitems-2021` | full | PMC8770119 (E-utilities XML) |
 | `parks-canada-lam` | full | https://parks.canada.ca/lhn-nhs/nl/meadows/culture |
 | `parks-canada-saga` | full | https://parks.canada.ca/lhn-nhs/nl/meadows/culture/saga |
 | `kulke-2009` | full | https://www.cambridge.org/core/books/nagapattinam-to-suvarnadwipa/naval-expeditions-of-the-cholas-in-the-context-of-asian-history/0D28FFD296A5575E375ACB928E294977 |
-| `evans-2013` | maybe | PMC3732978 (web page; showed a check page) |
+| `evans-2013` | full | PMC3732978 (web page; opened later on Dec 26) |
 | `kennett-2012` | abstract | PubMed (the eScholarship PDF answered 403 later on Dec 26) |
 | `white-2019` | full | PMC6431169 (web page) |
 | `brielle-2023` | full | PMC10060156 (E-utilities XML) |
@@ -283,10 +283,13 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `afe-mongol-conquests` | full | https://afe.easia.columbia.edu/mongols/conquests/conquests.htm |
 | `spyrou-2022` | full | PMC9217749 (E-utilities XML) |
 | `izdebski-2022` | full | PMC8913360 (E-utilities XML) |
-| `green-2020` | abstract | OpenAlex |
+| `green-2020` | full | https://voices.uchicago.edu/lexiconproject/files/2021/09/green_four_deaths.pdf |
 | `afe-ming-voyages` | full | https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm |
 | `natgeo-tenochtitlan` | full | https://education.nationalgeographic.org/resource/tenochtitlan/ |
 | `burger-2021` | abstract | OpenAlex |
+| `yale-machu-picchu-2021` | full | its own page |
+| `nasa-chinampas` | full | its own page |
+| `ebsco-srivijaya` | full | its own page |
 | `afe-mongols-chinggis` | full | https://afe.easia.columbia.edu/mongols/figures/figu_geng_unity.htm |
 
 ## Chapter 7

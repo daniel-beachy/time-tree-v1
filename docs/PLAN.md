@@ -923,3 +923,16 @@ All five are `checked`. Chapter 7 is `complete` (14 of 14), and `mansa-musa` is 
 - **Great Zimbabwe:** "a few thousand at any one time" is now "about 2,000 at most at its busiest" (Chirikure's table: 1,148 to 2,009).
 - A second reader found twelve points in the corrected text. Eleven were fixed. The twelfth, that the Maya abstract doesn't name Mexico, was left as a gloss of where a place is.
 - **Not covered:** Kennett 2012 was read only as an abstract. The chapter intro's lines about the last empty islands and the American cities belong to stops in D6b, which should check them.
+
+### D6b: chapter 6, last six stops (2026-12-26, Opus)
+
+`chola-srivijaya-angkor`, `polynesian-voyagers`, `mongol-empire`, `tenochtitlan-and-cusco`, `black-death` and `zheng-he` are `checked`, so chapter 6 is `complete` (14 of 14). No date or number was contradicted by its source, except that the Mongol empire had split by 1260, not 1300 (the map still shows 1300, when the four parts were in place).
+
+- **In no listed source, now fixed:** that the kingdoms around the Bay of Bengal "grew rich" on the trade (now only Srivijaya, from an EBSCO article); that chinampas were farmland (a NASA page); the start of Inca expansion (Yale's own report on the Machu Picchu dates). "Chinese records" about Srivijaya is one book, written two centuries after the raid, and the stop says so.
+- **`polynesian-voyagers`**: the genetic dates don't match the radiocarbon ones everywhere. They put Rarotonga at about 830 and the Marquesas earlier too, and the stop now says so.
+- **`black-death`**: plague DNA came from three of the seven people tested. The nearest living strains are mostly from marmots. Green dates the burst of lineages to the thirteenth century, not "around 1200", and blames armies, not trade. Her full article opens as a course copy (`docs/source-access.md`), so it is no longer read as an abstract.
+- **`zheng-he`**: court factions had objected all along; the draft had them turn against the voyages at the end.
+- **Chapter intro:** the American cities no longer rose "with no knowledge of the other half of the world", since the chapter itself has the Norse and the Polynesians reaching the Americas. The key number on the Black Death is now for the regions it struck, not the hardest-hit ones.
+- **Audit of D6a:** `swahili-and-great-zimbabwe` and `maya-and-cahokia` were drawn at random and their sources opened again. Both pass.
+- A second reader, given only the packet and the sources, found four overstatements in the corrected text. All were fixed.
+- **Not covered:** Burger 2021 and Kennett 2012 were read only as abstracts, and Kulke 2009 only as the publisher's summary. `mongol-empire` rests partly on other pages of the Columbia site than the three it links to; the records name them.

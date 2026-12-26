@@ -558,6 +558,350 @@
      "evidence": "Abstract: 'the first known point at which humans encircled the globe'"
     }
    ]
+  },
+  "chola-srivijaya-angkor": {
+   "hash": "54e7e8f5186e",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Srivijaya, centred on Sumatra, grew powerful as a trading hub between China, India and the Middle East",
+     "verdict": "supported",
+     "source": "ebsco-srivijaya",
+     "evidence": "Abstract: 'primarily centered on the island of Sumatra … a crucial hub for trade … connections with China, India, and the Middle East'; later, 'the seagoing trade that had earlier brought it to power'"
+    },
+    {
+     "in": "blurb",
+     "text": "A Chinese book of 1225 says it forced passing ships into its ports",
+     "verdict": "supported",
+     "source": "kulke-2009",
+     "evidence": "Summary quotes the Zhufan zhi (AD 1225): Srivijayans 'forcing foreign ships to stop at their sea ports'"
+    },
+    {
+     "in": "blurb",
+     "text": "In 1025 Rajendra sent a fleet that raided Srivijaya and other ports",
+     "verdict": "supported",
+     "source": "kulke-2009",
+     "evidence": "Summary: inscription on ships sent in 1025; it names 'twelve other port cities … raided by the South Indian navy'"
+    },
+    {
+     "in": "blurb",
+     "text": "Angkor, the Khmer capital, was the largest settlement complex of the preindustrial world",
+     "verdict": "supported",
+     "source": "evans-2013",
+     "evidence": "Abstract: 'successive medieval capitals of the Khmer Empire'; 'the largest settlement complex of the preindustrial world'; Angkor Wat among its temples"
+    },
+    {
+     "in": "blurb",
+     "text": "The reason for the fleet is not recorded; trade war, plunder or conquest for its own sake proposed",
+     "verdict": "supported",
+     "source": "kulke-2009",
+     "evidence": "Summary: 'the sources are silent about its exact causes', then the views of Sastri, Spencer and Sen"
+    }
+   ]
+  },
+  "polynesian-voyagers": {
+   "hash": "a3ad2887e9da",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "The ocean covers a third of the Earth",
+     "verdict": "supported",
+     "source": "ioannidis-2021",
+     "evidence": "Abstract: 'an ocean spanning one third of the planet'"
+    },
+    {
+     "in": "blurb",
+     "text": "The last large habitable lands; Society Islands about 1025 to 1120, then one burst to the rest about 1190 to 1290",
+     "verdict": "supported",
+     "source": "wilmshurst-2011",
+     "evidence": "Abstract: 'the last habitable places on earth colonized by prehistoric humans'; both date ranges; 'one major pulse'"
+    },
+    {
+     "in": "blurb",
+     "text": "Contact with people from South America around 1200",
+     "verdict": "supported",
+     "source": "ioannidis-2020",
+     "evidence": "Abstract: 'conclusive evidence for prehistoric contact of Polynesians with Native Americans (ca. 1200 CE)'"
+    },
+    {
+     "in": "blurb",
+     "text": "A genetic study supports the short dates for most islands but puts the Cook Islands and the Marquesas earlier",
+     "verdict": "supported",
+     "source": "ioannidis-2021",
+     "evidence": "Dates section: supports the 'short chronology'; 'only' in the Marquesas and Southern Cooks 'do we find different (earlier) dates'"
+    },
+    {
+     "in": "deep",
+     "text": "Fifteen island groups; settlers from around Samoa; speed explains shared culture, biology and language",
+     "verdict": "supported",
+     "source": "wilmshurst-2011",
+     "evidence": "Abstract: '15 archipelagos'; 'robust explanation for the remarkable uniformity'; Introduction: 'Polynesians from the Samoa-Tonga area'"
+    },
+    {
+     "in": "deep",
+     "text": "1,434 dates; only small-error dates on twigs, leaves and seeds kept; second phase 70 to 265 years later",
+     "verdict": "supported",
+     "source": "wilmshurst-2011",
+     "evidence": "Abstract, and Results: Class 1 dates 'dominated by short-lived plant materials (such as small twigs, leaves, and seeds)'"
+    },
+    {
+     "in": "deep",
+     "text": "430 people from 21 populations; variety lost at each step; the path and its dates; statue-building islands related",
+     "verdict": "supported",
+     "source": "ioannidis-2021",
+     "evidence": "Abstract gives numbers, path, 11th and 12th centuries and 1200 for Rapa Nui; Discussion gives 830 for Rarotonga"
+    },
+    {
+     "in": "deep",
+     "text": "Chronologies differed by over 1,000 years; the older ones used samples with large errors",
+     "verdict": "supported",
+     "source": "wilmshurst-2011",
+     "evidence": "Abstract: 'varying by >1000 y'; longer chronologies relied on 'materials with large sources of error'"
+    },
+    {
+     "in": "deep",
+     "text": "Archaeological surveys still differ by centuries and the order of settlement was unknown",
+     "verdict": "supported",
+     "source": "ioannidis-2021",
+     "evidence": "Abstract: 'several centuries separate the dates'; 'the sequences of islands settled remain unknown'"
+    },
+    {
+     "in": "deep",
+     "text": "Sweet potato and bottle gourd; 807 people; one contact, nearest to Indigenous people of Colombia, before Rapa Nui; who sailed is unknown",
+     "verdict": "supported",
+     "source": "ioannidis-2020",
+     "evidence": "Abstract for the crops, number, single event and Colombia; Discussion sets out both directions of travel"
+    }
+   ]
+  },
+  "mongol-empire": {
+   "hash": "5aac192f9ffa",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "In 1206 an assembly of nobles gave Temujin the title Chinggis Khan",
+     "verdict": "supported",
+     "source": "afe-mongols-chinggis",
+     "evidence": "Second paragraph: 'in 1206 … Khuriltai (an assemblage of the Mongol nobility)'; birth name Temujin"
+    },
+    {
+     "in": "blurb",
+     "text": "The largest contiguous land empire in history",
+     "verdict": "supported",
+     "source": "afe-mongol-conquests",
+     "evidence": "'creating the largest contiguous land empire in world history'"
+    },
+    {
+     "in": "blurb",
+     "text": "By 1260 it had split into four: China, Central Asia, Persia and Russia",
+     "verdict": "supported",
+     "source": "afe-mongol-conquests",
+     "evidence": "Same section, page 'The Collapse of the Empire' (conquests_4.htm): 'by 1260 … split into four discrete sectors'"
+    },
+    {
+     "in": "blurb",
+     "text": "Merchants, missionaries and envoys crossed in relative safety during the Mongol peace",
+     "verdict": "supported",
+     "source": "afe-mongols",
+     "evidence": "Same section, 'Pax Mongolica' (history5.htm): 'traders were generally not in danger'; missionaries and their diplomatic missions on history3.htm"
+    },
+    {
+     "in": "blurb",
+     "text": "The dates shown end in 1368",
+     "verdict": "supported",
+     "source": "afe-mongols",
+     "evidence": "Same site, 'Public Works Failures' (china4_b.htm): the Ming 'took back control of China in 1368'"
+    },
+    {
+     "in": "blurb",
+     "text": "Fifteen unusually wet years as Chinggis rose probably fed grass and horses",
+     "verdict": "supported",
+     "source": "pederson-2014",
+     "evidence": "Abstract: '15 consecutive years of above-average moisture … coinciding with the rise of Chinggis Khan'; text on grassland productivity and horses"
+    },
+    {
+     "in": "blurb",
+     "text": "Other accounts stress a cold spell and cuts in trade with northern China; no agreement",
+     "verdict": "supported",
+     "source": "afe-mongol-conquests",
+     "evidence": "'no scholarly consensus'; 'Ecology': shorter growing season, 1180-1220; 'Trade Disruptions': the Jin and Xia dynasties"
+    },
+    {
+     "in": "map",
+     "text": "The map shows the Yuan Dynasty, Golden Horde, Ilkhanate and Chagatai Khanate in 1300",
+     "verdict": "supported",
+     "source": "cliopatria-2025",
+     "evidence": "The 1300 slice built from the dataset names all four; its table of largest polities lists three of them for 1300"
+    }
+   ]
+  },
+  "tenochtitlan-and-cusco": {
+   "hash": "740030a82d76",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "The Mexica founded Tenochtitlan around 1325 on an island in Lake Texcoco",
+     "verdict": "supported",
+     "source": "natgeo-tenochtitlan",
+     "evidence": "First paragraph: 'founded by the Aztec or Mexica people around 1325 C.E.'; the island in Lake Texcoco"
+    },
+    {
+     "in": "blurb",
+     "text": "Chinampas extended it, causeways linked it to the shore and doubled as dikes, and it covered over 13 square kilometres",
+     "verdict": "supported",
+     "source": "natgeo-tenochtitlan",
+     "evidence": "Second paragraph: 'extended using chinampas—small, artificial islands'; 'more than 13 square kilometers'; 'Causeways that doubled as dikes connected the island to the mainland'"
+    },
+    {
+     "in": "blurb",
+     "text": "Chinampas could be farmed",
+     "verdict": "supported",
+     "source": "nasa-chinampas",
+     "evidence": "'chinampa agriculture'; crops from Xochimilco's chinampas were 'shipped to the nearby Aztec capital of Tenochtitlan'"
+    },
+    {
+     "in": "blurb",
+     "text": "Pachacuti began conquests that led to a vast empire; Machu Picchu was his estate",
+     "verdict": "supported",
+     "source": "yale-machu-picchu-2021",
+     "evidence": "'onetime country estate of Inca Emperor Pachacuti'; his reign 'set the Inca on the path' to 'largest and most powerful empire'"
+    },
+    {
+     "in": "blurb",
+     "text": "Machu Picchu was in use by about 1420, two decades before the written sources allow; they put Pachacuti's rise in 1438",
+     "verdict": "supported",
+     "source": "burger-2021",
+     "evidence": "Abstract: occupied 'from c. AD 1420–1532', 'two decades earlier than suggested by the textual sources'; 'AD 1438'"
+    },
+    {
+     "in": "blurb",
+     "text": "The dates suggest the conquests began about two decades earlier",
+     "verdict": "supported",
+     "source": "yale-machu-picchu-2021",
+     "evidence": "'gained power and began his conquests decades earlier than textual sources indicate'; site 'at least 20 years older'"
+    }
+   ]
+  },
+  "black-death": {
+   "hash": "fc03a328ec7b",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "1346 to 1353, around the Black Sea and the Mediterranean and beyond",
+     "verdict": "supported",
+     "source": "green-2020",
+     "evidence": "First sentence: 'the Black Sea, the Mediterranean, and adjacent land masses between 1346 and 1353'"
+    },
+    {
+     "in": "blurb",
+     "text": "Graves near Lake Issyk-Kul, with tombstones of 1338 and 1339 naming pestilence, point to a source in Central Asia",
+     "verdict": "supported",
+     "source": "spyrou-2022",
+     "evidence": "Main text on Kara-Djigach and Burana: 'some inscriptions stating that the cause of death was due to an unspecified pestilence'; 'emergence in central Eurasia'"
+    },
+    {
+     "in": "blurb",
+     "text": "Perhaps half or more died in the worst-hit places; some regions escaped lightly; farming collapsed in some and not in others",
+     "verdict": "supported",
+     "source": "izdebski-2022",
+     "evidence": "Case studies argue for '50% or more'; Discussion: 'immensely destructive in some areas, but in others it had a far lighter touch'"
+    },
+    {
+     "in": "deep",
+     "text": "The 1346 outbreak in the Golden Horde, north of the Black and Caspian Seas",
+     "verdict": "supported",
+     "source": "green-2020",
+     "evidence": "p. 1602: 'the outbreak that started in 1346 in the Ulus of Jochi (the Golden Horde …)'"
+    },
+    {
+     "in": "deep",
+     "text": "It reached Europe, the Middle East and North Africa; called the largest pandemic in human history",
+     "verdict": "supported",
+     "source": "green-2020",
+     "evidence": "Abstract names the regions; first paragraph: 'It has been called the largest pandemic in human history'"
+    },
+    {
+     "in": "deep",
+     "text": "First wave of a pandemic of nearly 500 years; the European record is the most studied",
+     "verdict": "supported",
+     "source": "spyrou-2022",
+     "evidence": "'the initial wave of a nearly 500-year-long pandemic'; 'the European historical record being the most extensively studied resource'"
+    },
+    {
+     "in": "deep",
+     "text": "Yersinia pestis lives in wild rodents and was confirmed as the cause",
+     "verdict": "supported",
+     "source": "izdebski-2022",
+     "evidence": "'maintained by sylvatic rodents and their fleas'; 'palaeogeneticists have confirmed the pandemic's Y. pestis identity'"
+    },
+    {
+     "in": "deep",
+     "text": "Plague DNA from three of seven people; common ancestor of the burst; nearest living strains around the Tian Shan, mostly in marmots; first half of the 1300s",
+     "verdict": "supported",
+     "source": "spyrou-2022",
+     "evidence": "Screening section: seven individuals, three positive; 'common ancestor of branches 1–4'; section on Tian Shan reservoirs; 'first half of the fourteenth century'"
+    },
+    {
+     "in": "deep",
+     "text": "The burst is called the Big Bang",
+     "verdict": "supported",
+     "source": "green-2020",
+     "evidence": "p. 1603: 'four new branches, a polytomy geneticists have called the \"Big Bang\"'"
+    },
+    {
+     "in": "deep",
+     "text": "261 cores, 19 countries; crop pollen falls and shrubs and trees return where many died; results differ by region",
+     "verdict": "supported",
+     "source": "izdebski-2022",
+     "evidence": "Dataset paragraph gives both numbers; Methods explain the cereal and forest indicators; Discussion gives the regional contrast"
+    },
+    {
+     "in": "deep",
+     "text": "Green: a thirteenth-century burst, spread by Mongol armies, with parallel outbreaks in China, Central Eurasia and the Black Sea and Mediterranean",
+     "verdict": "supported",
+     "source": "green-2020",
+     "evidence": "p. 1603: 'parallel, not sequential, pandemic outbreaks'; 'started in the thirteenth century, not the fourteenth'; Abstract on military campaigns"
+    }
+   ]
+  },
+  "zheng-he": {
+   "hash": "9bfcee83ef87",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Seven expeditions between 1405 and 1433 under Zheng He",
+     "verdict": "supported",
+     "source": "afe-ming-voyages",
+     "evidence": "Introduction: 'From 1405 until 1433, the Chinese imperial eunuch Zheng He led seven ocean expeditions for the Ming emperor'"
+    },
+    {
+     "in": "blurb",
+     "text": "The first had 317 ships and nearly 28,000 men",
+     "verdict": "supported",
+     "source": "afe-ming-voyages",
+     "evidence": "'The Seven Voyages', first paragraph: '317 ships … and nearly 28,000 men'"
+    },
+    {
+     "in": "blurb",
+     "text": "They called at Malacca, Calicut, Hormuz, Aden and East Africa and brought envoys back",
+     "verdict": "supported",
+     "source": "afe-ming-voyages",
+     "evidence": "Third, fourth and fifth voyages name the ports; 'Many ambassadors from the countries visited came back to China with him'"
+    },
+    {
+     "in": "blurb",
+     "text": "Factions at court had long objected to the emperor's costly projects, and the voyages ended",
+     "verdict": "supported",
+     "source": "afe-ming-voyages",
+     "evidence": "'The Fateful Decision': 'Factions at court had long been critical of the Yongle emperor's extravagant ways'; 'the voyages were over'"
+    }
+   ]
   }
  }
 }
