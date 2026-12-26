@@ -11,6 +11,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 17:17 UTC | lock | D3
 2026-12-26 17:26 UTC | done | D3 | All five flagged stops checked on sources that open, chapter 7 complete; a second reader found eleven overstatements, all fixed. The last small rewording was not looked at on screen
 2026-12-26 17:26 UTC | lock | D4
+2026-12-26 17:34 UTC | done | D4 | Four deep dives written with 34 new sources, blurbs of two stops corrected, none marked checked; key figures spot-checked, the full check is left to D5, D8 and D9. The first D5 run should be one that didn't write D4
 
 ## For the owner
 
@@ -19,6 +20,8 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-26, D2: the Teotihuacan deep dive got one new sentence about a 2025 study that dates the fires earlier. To reverse it, cut the sentence and check the stop again.
 - 2026-12-26, D3: `mansa-musa` cites a history newsletter (African History Extra) for the doubt about the size of the caravan, because no journal article on it opens from here. To reverse it, cut the two sentences on the numbers and check the stop again.
 - 2026-12-26, for D12: "What's in question" is only shown on stops marked debated or uncertain (`src/human/Chapter.tsx`, line 167), so the notes on nine stops marked established never appear. Either show them or decide they aren't needed.
+- 2026-12-26, D4: the four deep dives are `fire-and-cooking`, `indus-cities`, `bronze-age-collapse` and `scramble-for-africa`. To drop one, remove `"deep": true` and its file in `content/human/deep/`.
+- 2026-12-26, for whoever checks chapters 1, 4 and 8: `millek-2023` was read only from the publisher's sample, two views on Barnham come from magazine articles, and `zimmerer-2014` is in German. A second reader given only the packet and the sources found eleven overstatements in D3, so it is worth using one again.
 
 ## D1: which sources open from here (2026-12-26)
 
