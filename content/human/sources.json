@@ -2623,5 +2623,26 @@
   "citation": "University of Washington (2007). Earliest evidence for modern human behavior found in South African cave. UW News, 17 October 2007.",
   "url": "https://www.washington.edu/news/2007/10/17/earliest-evidence-for-modern-human-behavior-found-in-south-african-cave/",
   "accessed": "2026-12-26"
+ },
+ {
+  "id": "ebsco-srivijaya",
+  "type": "reference",
+  "citation": "EBSCO Research Starters. Śrivijaya.",
+  "url": "https://www.ebsco.com/research-starters/history/srivijaya",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "nasa-chinampas",
+  "type": "web",
+  "citation": "NASA Earth Observatory (2022). Relic Chinampas in Mexico City.",
+  "url": "https://science.nasa.gov/earth/earth-observatory/relic-chinampas-in-mexico-city-150719/",
+  "accessed": "2026-12-26"
+ },
+ {
+  "id": "yale-machu-picchu-2021",
+  "type": "web",
+  "citation": "Cummings M. (2021). Machu Picchu older than expected, study reveals. Yale News, 4 August 2021.",
+  "url": "https://news.yale.edu/2021/08/04/machu-picchu-older-expected-study-reveals",
+  "accessed": "2026-12-26"
  }
 ]

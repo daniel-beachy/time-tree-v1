@@ -493,10 +493,11 @@
    "exchange",
    "settlement"
   ],
-  "blurb": "Kingdoms around the Bay of Bengal grew rich on sea trade between India and China. Chinese records describe Srivijaya, on Sumatra, forcing passing ships to call at its ports. In 1025 the Chola king Rajendra of south India sent a fleet that raided them. Inland, the Khmer capital of Angkor, home of Angkor Wat, grew into the largest settlement complex of the preindustrial world.",
+  "blurb": "Srivijaya, centred on Sumatra, grew powerful as a hub of sea trade between China, India and the Middle East. A Chinese book of 1225 says it forced passing ships into its ports. In 1025 the Chola king Rajendra of south India sent a fleet that raided Srivijaya and other ports. On the mainland, the Khmer capital of Angkor, home of Angkor Wat, became the largest settlement complex of the preindustrial world.",
   "confidence": "established",
   "debate": "Why Rajendra sent the fleet is not recorded. Historians have proposed a trade war, plunder, or conquest for its own sake.",
   "sources": [
+   "ebsco-srivijaya",
    "kulke-2009",
    "evans-2013"
   ],
@@ -563,7 +564,7 @@
   ],
   "blurb": "Across an ocean covering a third of the Earth, Polynesian voyagers settled the last large habitable lands. Radiocarbon dates suggest people reached the Society Islands around 1025 to 1120, then spread in one burst to Hawaii, Rapa Nui (Easter Island) and Aotearoa (New Zealand) between about 1190 and 1290. Their genes show they also met people from South America around 1200.",
   "confidence": "debated",
-  "debate": "Older studies put the first settlement centuries earlier. Wilmshurst and colleagues argue those dates came from unreliable samples; genetic studies give a broadly similar sequence.",
+  "debate": "Older studies put the first settlement centuries earlier. Wilmshurst and colleagues argue those dates came from unreliable samples; a genetic study supports their dates for most islands, but puts the Cook Islands and the Marquesas earlier.",
   "sources": [
    "wilmshurst-2011",
    "ioannidis-2021",
@@ -651,9 +652,9 @@
    "exchange",
    "environment"
   ],
-  "blurb": "In 1206 an assembly of Mongol nobles gave the leader Temujin the title Chinggis Khan. He and his successors conquered the largest contiguous land empire in history. By 1300 it had split into four khanates, from China to Persia and the Russian steppe. Under this Mongol peace, merchants, missionaries and envoys crossed Eurasia more easily than before.",
+  "blurb": "In 1206 an assembly of Mongol nobles gave the leader Temujin the title Chinggis Khan. He and his successors conquered the largest contiguous land empire in history. By 1260 it had split into four parts, from China to Persia and Russia. Even so, during what is called the Mongol peace, merchants, missionaries and envoys could cross Eurasia in relative safety.",
   "confidence": "established",
-  "debate": "Why the Mongols expanded is not agreed. Tree rings show fifteen unusually wet years as Chinggis rose, which fed grass and horses; other accounts stress a cold spell that stressed pastures, and broken trade with China.",
+  "debate": "Why the Mongols expanded is not agreed. Tree rings show fifteen unusually wet years as Chinggis rose, which fed grass and horses; other accounts stress a cold spell that shortened the growing season for grass, and cuts in trade with northern China.",
   "sources": [
    "afe-mongols",
    "afe-mongols-chinggis",
@@ -793,11 +794,13 @@
    "settlement",
    "power"
   ],
-  "blurb": "Around 1325 the Mexica founded Tenochtitlan on an island in Lake Texcoco, in the Valley of Mexico. They added farmland on raised beds called chinampas, and causeways that doubled as dikes, until the city covered more than 13 square kilometres. In the Andes, the Inca of Cusco began a rapid expansion in the 1400s; their estate at Machu Picchu was in use by about 1420.",
+  "blurb": "Around 1325 the Mexica founded Tenochtitlan on an island in Lake Texcoco, in the Valley of Mexico. They extended it with chinampas, artificial islands that could be farmed, and causeways that doubled as dikes. In time it covered more than 13 square kilometres. In the Andes, in the 1400s, the Inca ruler Pachacuti began conquests that led to a vast empire; his estate at Machu Picchu was in use by about 1420.",
   "confidence": "debated",
-  "debate": "Spanish-era accounts date the start of Inca expansion to the ruler Pachacuti in 1438. Radiocarbon dates from Machu Picchu suggest it began about two decades earlier.",
+  "debate": "Spanish-era accounts say Pachacuti took power in 1438. Radiocarbon dates from Machu Picchu suggest his conquests began about two decades earlier.",
   "sources": [
    "natgeo-tenochtitlan",
+   "nasa-chinampas",
+   "yale-machu-picchu-2021",
    "burger-2021"
   ],
   "links": [
@@ -857,7 +860,7 @@
   "themes": [
    "health"
   ],
-  "blurb": "Between 1346 and 1353, plague swept around the Black Sea and the Mediterranean and into the lands beyond. DNA from graves near Lake Issyk-Kul in Kyrgyzstan, where tombstones dated 1338 and 1339 name pestilence as the cause of death, points to a source in Central Asia. In the worst-hit places perhaps half the people died, while some regions escaped lightly.",
+  "blurb": "Between 1346 and 1353, plague swept around the Black Sea and the Mediterranean and into the lands beyond. DNA from graves near Lake Issyk-Kul in Kyrgyzstan, where some tombstones of 1338 and 1339 name pestilence as the cause of death, points to a source in Central Asia. In the worst-hit places perhaps half the people died, while some regions escaped lightly.",
   "confidence": "debated",
   "debate": "The often-quoted figure of half the population is uncertain. Pollen records show farming collapsing in some regions and carrying on almost unchanged in others.",
   "sources": [
@@ -933,7 +936,7 @@
    "power",
    "technology"
   ],
-  "blurb": "Between 1405 and 1433, the Ming court sent seven great fleets into the Indian Ocean under the admiral Zheng He. The first carried nearly 28,000 men in 317 ships. They called at Malacca, Calicut, Hormuz, Aden and the East African coast, bringing envoys back to China. Then officials at court turned against the cost, and the voyages stopped.",
+  "blurb": "Between 1405 and 1433, the Ming court sent seven great fleets into the Indian Ocean under the admiral Zheng He. The first carried nearly 28,000 men in 317 ships. They called at Malacca, Calicut, Hormuz, Aden and the East African coast, bringing envoys back to China. Factions at court had long objected to the emperor's costly projects, and after 1433 the voyages stopped.",
   "confidence": "established",
   "sources": [
    "afe-ming-voyages"
