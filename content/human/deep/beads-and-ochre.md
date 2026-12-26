@@ -1,6 +1,6 @@
 ## What happened
 
-Long before cave paintings in Europe, people in Africa were making objects that seem to have had no practical use. They wore small sea-snail shells as beads, using shells that already had holes or making the holes themselves. They ground red ochre, an iron-rich earth, into powder and paste. They scratched patterns into lumps of ochre and onto stone. The oldest shell beads yet found come from Bizmoune Cave near Essaouira in Morocco, many of them at least 142,000 years old. Similar beads, made from the same kind of shell, appear at Taforalt in eastern Morocco about 82,000 years ago. At Blombos Cave, on the south coast of South Africa, the finds span from about 100,000 to 73,000 years ago.
+Long before cave paintings in Europe, people in Africa were making objects that seem to have had no practical use. They wore small sea-snail shells as beads, using shells that already had holes or making the holes themselves. They ground red ochre, an iron-rich earth, into powder and paste. They scratched patterns into lumps of ochre and drew on stone. The oldest shell beads yet found come from Bizmoune Cave near Essaouira in Morocco, many of them at least 142,000 years old. That age comes from uranium dating of a mineral deposit in the same layer; a second method gave younger dates, a mismatch the team has not yet explained. Similar beads, made from the same kind of shell, appear at Taforalt in eastern Morocco about 82,000 years ago. At Blombos Cave, on the south coast of South Africa, the finds span from about 100,000 to 73,000 years ago.
 
 ## How we know
 
@@ -8,7 +8,7 @@ The beads are shells of tiny sea snails, carried to the caves from the shore. Mi
 
 ## What's debated
 
-Archaeologists often treat beads and patterns as signs of symbolic thinking, the ability to let one thing stand for another, such as a person's group or status. The researchers at Bizmoune suggest the beads were signals of identity. But what the objects meant to the people who made them cannot be recovered, and the use of the Blombos ochre paste is unknown: decoration and protecting the skin are both possible. There is also an older argument about timing. Such objects become common across much of the Old World only after about 40,000 years ago, and that was widely seen as the mark of "modern" human culture. The African finds show that beads and engraving appeared much earlier.
+Archaeologists often treat beads and patterns as signs of symbolic thinking, the ability to let one thing stand for another, such as a person's group or status. The researchers at Bizmoune suggest the beads were signals of identity. But what the objects meant to the people who made them cannot be recovered, and the use of the Blombos ochre paste is unknown: decoration and protecting the skin are both possible. There is also an older argument about timing. Engraved and drawn patterns are well documented across much of the Old World only after about 40,000 years ago, and they were widely seen as the mark of "modern" human culture. The African finds show that beads and engraving appeared much earlier.
 
 ## Why it matters
 
