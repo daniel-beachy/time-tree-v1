@@ -266,8 +266,8 @@
   "from": 1750,
   "to": 1914,
   "color": "#8f72d2",
-  "status": "draft",
-  "intro": "For most of history, almost all the energy people used for heat and work came from each year's plant growth. Then, in England, people turned to coal, plant energy stored up over geological ages, and energy use and output soared. Steamships cut the cost and time of crossing oceans. The number of people passed one billion, and more of them learned to read. The gains were shared very unevenly, and industrial powers took control of much of the world.",
+  "status": "complete",
+  "intro": "For most of history, almost all the energy people used for heat and work came from each year's plant growth. Then, in England, people turned to coal, plant energy stored up over geological ages, and energy use and output soared. Steamships cut the cost and time of crossing oceans. The number of people passed one billion, and more of them learned to read. The gains were shared unevenly, and European powers took control of India and almost all of Africa.",
   "map": {
    "year": 1750,
    "view": "world",

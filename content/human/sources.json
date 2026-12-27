@@ -2882,5 +2882,33 @@
   "citation": "Asia for Educators, Columbia University. Taiping Rebellion (1850–1864).",
   "url": "https://afe.easia.columbia.edu/special/china_1750_taiping.htm",
   "accessed": "2026-12-27"
+ },
+ {
+  "id": "archives-chinese-exclusion",
+  "type": "reference",
+  "citation": "U.S. National Archives. Chinese Exclusion Act (1882). Milestone Documents.",
+  "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "afe-meiji",
+  "type": "web",
+  "citation": "Asia for Educators, Columbia University. The Meiji Restoration and modernization.",
+  "url": "https://afe.easia.columbia.edu/special/japan_1750_meiji.htm",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "freeman-tendency",
+  "type": "reference",
+  "citation": "Freeman R. B. Introduction to On the Tendency of Species to form Varieties. Darwin Online, ed. J. van Wyhe.",
+  "url": "https://darwin-online.org.uk/EditorialIntroductions/Freeman_TendencyofVarieties.html",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "nhm-wallace",
+  "type": "museum",
+  "citation": "Natural History Museum, London. Who was Alfred Russel Wallace?",
+  "url": "https://www.nhm.ac.uk/discover/who-was-alfred-russel-wallace.html",
+  "accessed": "2026-12-27"
  }
 ]

@@ -996,3 +996,16 @@ Seven of 13 stops checked: `buried-sunshine`, `atlantic-revolutions`, `haitian-r
 - **Added because leaving it out misled:** the abolition of slavery in Saint-Domingue in 1793 and by France in 1794, the violence before 1804, and that neither declaration of rights ended slavery.
 - **Chapter intro:** rewritten without railways, factories, telegraphs and life expectancy, which no stop covers. D9b should check its lines on steamships, uneven gains and industrial powers against the second half.
 - A second reader, given only the packet and the sources, found eleven points; nearly all led to a change. `wrigley-2013` and `blevins-2010` were read as abstracts only.
+
+### D9b: chapter 8, last six stops (2026-12-27, Opus)
+
+`mass-migration`, `meiji-japan`, `darwin-origin`, `steamships`, `scramble-for-africa` and `first-flight` are `checked`, so the chapter is `complete`.
+
+- **Wrong in the source itself:** the Smithsonian page gives Wilbur's 852 feet as 255.6 metres; it is 260. The stop now gives feet first, with our own conversion. Its title says "successful aeroplane flight", as the page does.
+- **Misleading:** Darwin and Wallace did not "make a joint announcement". Darwin's friends arranged it, and neither was there (Wallace was in the Malay Archipelago). The "nearly open border" was not open to Chinese labourers, barred from 1882. The Meiji emperor did not rule directly, and only the richest one percent could vote for the parliament.
+- **`scramble-for-africa`:** the order to shoot the Herero was withdrawn for strategic reasons, after the Nama had joined the war, not before. The two British death tolls count different groups, so they are no longer presented as a gap; the larger one is said to be thought exaggerated. The events are "often called" the first genocide of the 20th century (two sources), not one historian's conclusion. European powers had "claimed" the continent by 1914 rather than "ruled" it.
+- **Chapter intro:** "industrial powers took control of much of the world" is now "European powers took control of India and almost all of Africa", which the last stop supports.
+- **Map:** `first-flight` had none, so it kept the map of Africa from the stop before. It now shows the United States.
+- A second reader, given only the packet and the sources, found ten points; eight led to a change. One was about lines of the intro that rest on D9a's stops, and one was optional.
+- **Audit of D9a:** `haitian-revolution` and `first-billion` were picked at random and their sources re-opened. Both pass.
+- **Read as abstracts only:** Pascali 2017 and Michalopoulos and Papaioannou 2016.
