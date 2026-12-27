@@ -412,7 +412,8 @@
      "thebes"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "sargon-and-enheduanna",
@@ -429,11 +430,11 @@
    "knowledge",
    "belief"
   ],
-  "blurb": "Around 2340 BCE Sargon of Akkad conquered the city-states of Sumer and joined peoples of different languages and gods under one ruler: the first empire. He made his daughter Enheduanna high priestess of the moon god at Ur. She wrote hymns in Sumerian and named herself in them, \"I, Enheduanna\", which makes her the earliest author we know by name.",
-  "confidence": "established",
+  "blurb": "Sargon of Akkad, who came to power around 2340 BCE, conquered the city-states of Sumer and joined peoples of different languages and gods under one ruler: the first empire. He made his daughter Enheduanna high priestess of the moon god at Ur. Hymns in Sumerian are credited to her, and in two she names herself: \"I, Enheduanna\". If they are hers, she is the earliest author we know by name.",
+  "confidence": "debated",
   "sources": [
    "archaeology-enheduanna-2022",
-   "etcsl-inana-b"
+   "natgeo-enheduanna-2026"
   ],
   "links": [
    {
@@ -472,7 +473,9 @@
      "uruk"
     ]
    }
-  }
+  },
+  "debate": "Whether Enheduanna wrote the poems as we have them. The surviving copies date from centuries after her death. Some scholars think later writers shaped them under her famous name; others treat them as her own work.",
+  "checked": "2026-12-27"
  },
  {
   "id": "hammurabi-laws",
@@ -488,7 +491,7 @@
    "power",
    "knowledge"
   ],
-  "blurb": "Hammurabi, king of Babylon from 1792 to 1750 BCE, had his laws carved on a basalt pillar more than two metres tall, topped by a relief of the king before the sun god Shamash. He wrote that they were meant so \"the strong should not harm the weak\". Punishments depended on rank: putting out a man's eye cost an eye, but a slave's eye cost half the slave's value.",
+  "blurb": "Hammurabi, king of Babylon from 1792 to 1750 BCE, had his laws carved on a basalt pillar more than two metres tall, topped by a relief of the king before the sun god Shamash. He wrote that he set them up so \"the strong might not injure the weak\". Punishments depended on rank: putting out a man's eye cost an eye, but a slave's eye cost half the slave's value.",
   "confidence": "established",
   "sources": [
    "louvre-hammurabi",
@@ -527,7 +530,8 @@
      "Babylonia"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "lapita-voyagers",
@@ -542,7 +546,7 @@
   "themes": [
    "movement"
   ],
-  "blurb": "Between about 1500 and 1300 BCE a new style of pottery, called Lapita, appeared in the Bismarck Archipelago off New Guinea. Within two or three centuries its makers sailed east into the open Pacific, reaching Vanuatu, then Fiji, then Tonga around 890 BCE, islands where no one had lived before. Ancient DNA shows that the first settlers of Vanuatu had little or no Papuan ancestry.",
+  "blurb": "Between about 1500 and 1300 BCE a new style of pottery, called Lapita, appeared in the Bismarck Archipelago off New Guinea. One to three centuries later its makers began sailing east into the open Pacific, to islands where no one had lived before: first Vanuatu, then Fiji, then, around 890 BCE, Tonga. Ancient DNA from four early islanders of Vanuatu and Tonga shows little or no Papuan ancestry.",
   "confidence": "established",
   "sources": [
    "denham-2012",
@@ -590,7 +594,8 @@
      "text": "Tonga"
     }
    ]
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "uluburun",
@@ -606,10 +611,11 @@
    "exchange",
    "technology"
   ],
-  "blurb": "Around 1320 BCE a merchant ship sank off Uluburun on the coast of Turkey. It carried 10 tonnes of copper ingots from Cyprus and a tonne of tin, the two metals that make bronze. Tin is far rarer than copper. Chemical tests show that a third of the ship's tin came from ores in today's Uzbekistan and Tajikistan, and the rest from Turkey's Taurus Mountains.",
-  "confidence": "established",
+  "blurb": "Around 1320 BCE a merchant ship sank off Uluburun on the coast of Turkey. It carried 10 tonnes of copper ingots from Cyprus and a tonne of tin, the two metals that make bronze. Tin is far rarer than copper, and most of its ores lay far from the great cities of the time. Where this ship's tin was mined is disputed.",
+  "confidence": "debated",
   "sources": [
-   "powell-2022"
+   "powell-2022",
+   "berger-2023-uluburun"
   ],
   "links": [
    {
@@ -626,8 +632,8 @@
    "year": -1300,
    "view": {
     "center": [
-     45,
-     37
+     32,
+     42
     ],
     "zoom": 2.4
    },
@@ -651,15 +657,22 @@
     {
      "lat": 37.2,
      "lon": 34.5,
-     "text": "Taurus tin"
+     "text": "Taurus: tin?"
     },
     {
      "lat": 39.5,
      "lon": 68.5,
-     "text": "Central Asian tin"
+     "text": "Central Asia: tin?"
+    },
+    {
+     "lat": 50.4,
+     "lon": -4.7,
+     "text": "South-west England: tin?"
     }
    ]
-  }
+  },
+  "debate": "Where the tin came from. A 2022 study traced about two-thirds of the ingots to Turkey's Taurus Mountains and a third to today's Uzbekistan and Tajikistan. In 2023 another team ruled out the Tajik mine that study named, said the data cannot settle the source, and called south-west England very likely for part of the cargo.",
+  "checked": "2026-12-27"
  },
  {
   "id": "shang-oracle-bones",
@@ -676,12 +689,12 @@
    "belief",
    "power"
   ],
-  "blurb": "The oldest Chinese writing known is carved on oracle bones: ox shoulder blades and turtle shells used for divination by the kings of the late Shang dynasty. Over 150,000 have been found, most at Yinxu near Anyang, the late Shang capital. Until 1899 farmers sold them as \"dragon bones\" for medicine. Radiocarbon dates put King Wu Ding's reign at about 1254 to 1197 BCE.",
+  "blurb": "The oldest Chinese writing known is carved on oracle bones: ox shoulder blades and turtle shells used for divination, mostly by the royal family of the late Shang. Over 150,000 have been found, most at Yinxu, their capital, near Anyang. Farmers dug them up as \"dragon bones\" for medicine before a scholar noticed the writing in 1899. Radiocarbon dates put King Wu Ding's reign at about 1254 to 1197 BCE.",
   "confidence": "established",
   "sources": [
    "liu-2020"
   ],
-  "dateNote": "The dates span the late Shang, from Wu Ding's reign to the dynasty's end around 1041 BCE, as estimated from radiocarbon dates on the bones.",
+  "dateNote": "Nearly all the known bones date from Wu Ding's reign or later. The dates run from his reign to the dynasty's end around 1041 BCE, as estimated from radiocarbon dates on the bones. Estimates of the end vary; another study gives 1046 BCE.",
   "links": [
    {
     "label": "Oracle bone",
@@ -716,7 +729,8 @@
      "Shang Dynasty"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "bronze-age-collapse",
@@ -734,7 +748,7 @@
    "exchange",
    "environment"
   ],
-  "blurb": "Within about fifty years of 1200 BCE, the connected world of the eastern Mediterranean came apart. The Hittite empire vanished, the Mycenaean palaces were destroyed, the trading city of Ugarit was destroyed and abandoned, and Egypt began to lose its lands abroad. Historians point to drought, earthquakes, migration and war, and to how much these states had come to depend on one another.",
+  "blurb": "Between about 1225 and 1150 BCE, the connected world of the eastern Mediterranean came apart. The Hittite empire vanished, the Mycenaean palaces were destroyed, the trading city of Ugarit was destroyed and abandoned, and Egypt began to lose its lands abroad. Historians point to drought, earthquakes, migration and war, and to how much these states had come to depend on one another.",
   "confidence": "debated",
   "sources": [
    "knapp-2016",
@@ -783,6 +797,7 @@
      "east-med-trade"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  }
 ]

@@ -974,3 +974,15 @@ All five are `checked`. Chapter 7 is `complete` (14 of 14), and `mansa-musa` is 
 - **Chapter intro:** cities no longer "appeared separately" in five places, since Shady contrasts Peru with regions that were in touch with each other. The rest of the intro (law, mathematics, taxes, bronze, the collapse) belongs to stops in D8b, which should check it.
 - A second reader, given only the packet and the sources, found seven problems in the corrected text. All were fixed.
 - **Read as abstracts only:** Algaze 2008, Tallet 2014, Dehasque 2024, Shady 2001, Heggarty 2023 and Green 2021.
+
+### D8b: chapter 4, last seven stops (2026-12-27, Opus)
+
+`kerma`, `sargon-and-enheduanna`, `hammurabi-laws`, `lapita-voyagers`, `uluburun`, `shang-oracle-bones` and `bronze-age-collapse` are `checked`, so the chapter is `complete`.
+
+- **Shown as settled, but disputed:** where the Uluburun tin came from. The stop gave one 2022 study's answer (Turkey, Uzbekistan, Tajikistan) as fact. A 2023 reply (Berger and colleagues) says the data cannot settle it and points to south-west England. The stop is now `debated`, and the map marks all three places with a question mark.
+- **Same problem:** Enheduanna as the certain author of her poems. All copies are centuries later, and some scholars think later writers shaped them. The stop is now `debated` and says "if they are hers".
+- **Smaller fixes:** Lapita's makers left the Bismarck Archipelago one to three centuries later (not "two or three"), and the DNA comes from four people; oracle bones were mostly the royal family's, and farmers are not said to have sold them until 1899.
+- **Chapter intro:** mathematics and taxes as inventions of the first cities, and "the first international system", were in none of the stops' sources. Both were reworded.
+- A second reader, given only the packet and the sources, found six problems in the corrected text, among them a quote of Hammurabi's taken from the wrong passage. All were fixed.
+- **Audit of D8a:** `steppe-herders` and `caral` were picked at random and their sources re-opened. Both pass.
+- **Read as abstracts only:** Denham 2012, Knapp and Manning 2016, Hinzen 2018. Millek 2023 only as the publisher's sample.

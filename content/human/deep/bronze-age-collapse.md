@@ -4,7 +4,7 @@ Ugarit, a port on the coast of Syria, handled tin from Afghanistan, pottery from
 
 The Hittite capital, Hattusa, was long thought to have fallen to attackers. Excavations now indicate that the royal administration abandoned it, and that it burned only later. No Hittite ruler is recorded after Suppiluliuma II, whose reign began around 1207 BCE. In Greece, fire destroyed the palace at Thebes around 1200 BCE. Other palaces fell around that time, though not all at once.
 
-Egypt survived. Ramesses III claimed to have defeated invaders now called the Sea Peoples in about 1188 or 1177 BCE, depending on the chronology used. Egyptian rule in Canaan, to the north-east, crumbled gradually. The Egyptian garrison at Jaffa burned around 1125 BCE.
+Egypt survived. Ramesses III claimed to have defeated invaders now called the Sea Peoples in about 1188 or 1177 BCE, depending on the chronology used. Egyptian rule in Canaan, to the north-east, crumbled gradually. The Egyptian garrison at Jaffa burned for the second time in ten years around 1125 BCE.
 
 ## How we know
 
