@@ -4,7 +4,7 @@ Adolf Hitler and the Nazi Party came to power in Germany in January 1933. Hatred
 
 Germany invaded Poland on 1 September 1939, and Britain and France declared war two days later. By 1942 Germany and its allies controlled most of Europe. In June 1941 they invaded the Soviet Union. German units began mass shootings of Jewish men, and soon of whole communities, on the outskirts of towns and villages across eastern Europe, often with local helpers. As many as two million Jews were murdered in shootings or in vans that used poison gas.
 
-From late 1941 Nazi Germany built five killing centres in occupied Poland for the sole purpose of murdering Jews with poison gas: Chełmno, Belzec, Sobibor, Treblinka and Auschwitz-Birkenau. Jews from across Europe were deported to them by train. About 2.7 million Jews were murdered there, about a million of them at Auschwitz.
+From late 1941 Nazi Germany built five killing centres in occupied Poland for the sole purpose of murdering Jews with poison gas: Chełmno, Belzec, Sobibor, Treblinka and Auschwitz-Birkenau. Jews from across Europe were deported to them by train. About 2.7 million Jews were murdered there. Nearly 1.1 million were deported to Auschwitz alone, and about a million of them were murdered.
 
 At Stalingrad a German army surrendered to Soviet forces in February 1943, and over the next two years Germany was pushed back. It surrendered in May 1945. In August atomic bombs devastated Hiroshima and Nagasaki, and the Soviet Union declared war on Japan, which formally surrendered on 2 September.
 
@@ -24,6 +24,6 @@ Totals for all deaths in the war are rougher still. The museums cited here give 
 
 ## Why it matters
 
-No war has killed more people, and most of the dead were civilians. The Holocaust was an attempt by a modern state to murder an entire people, carried out with railways, record-keeping and purpose-built killing centres.
+No war has killed more people, and most of the dead were civilians. The Holocaust was an attempt by a modern state to murder an entire people, carried out with mass shootings, starvation, railways and purpose-built killing centres.
 
 What came next was shaped by it. The United Nations was formed in 1945 to prevent another such war, and political and military leaders of the defeated powers were put on trial for war crimes.

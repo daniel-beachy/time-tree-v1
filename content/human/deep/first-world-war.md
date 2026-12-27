@@ -1,6 +1,6 @@
 ## What happened
 
-At first there was confidence on all sides of a quick victory. Instead the war in western Europe settled into trenches: a line of ditches and fortifications that at its longest ran some 475 miles (about 760 kilometres), roughly from the North Sea to the Swiss border. Long-range artillery, poison gas, tanks and aircraft killed on a new scale, and commanders were slow to change their tactics. On 1 July 1916, the first day of the battle of the Somme, the British Army alone suffered over 57,000 casualties.
+At first there was confidence on all sides of a quick victory. Instead the war in western Europe settled into trenches: a line of ditches and fortifications that at its longest ran some 475 miles (about 760 kilometres), roughly from the North Sea to the Swiss border. Long-range artillery, poison gas, tanks and aircraft killed on a new scale, and commanders were slow to change their tactics. On a single day, 1 July 1916, the British Army on the Somme suffered over 57,000 casualties (killed, wounded or missing).
 
 In April 1917 the United States joined the war. Russia had two revolutions that year, and its new Bolshevik rulers made a separate peace in March 1918. Germany asked for an armistice, an agreement to stop fighting, and the guns on the western front fell silent at 11 a.m. on 11 November 1918.
 
@@ -16,10 +16,10 @@ The toll of the influenza has to be rebuilt from death records. In many places d
 
 The number of influenza deaths is still argued over. A calculation in the 1920s put it near 21.5 million. A 1991 study raised that to between 24.7 and 39.3 million, and a 2002 study to about 50 million, adding that the true figure might be twice as high. In 2018 another team, using death records from 13 countries and British India, estimated 17.4 million and judged totals above 25 million unrealistic.
 
-Where the pandemic began is not known: the records are too thin to say. Nor is it settled why this influenza, unlike any other on record, killed so many healthy adults between about 20 and 40 years old.
+Where the pandemic began is not known: the records are too thin to say. Nor is it settled why this influenza, unlike any other on record, killed so many healthy young adults, from about 20 to 40 years old.
 
 ## Why it matters
 
-The war brought down the German emperor and the Russian tsar, and the harsh peace terms that followed fed the German resentment on which the Nazi movement later grew.
+Before the war was over, the Russian tsar and the German emperor had both fallen, and the harsh peace terms that followed fed the German resentment on which the Nazi movement later grew.
 
-By every estimate above, the pandemic killed more people in about a year than died as soldiers in four years of war. Descendants of the 1918 virus still circulate, and it remains a warning for public health.
+By every estimate above, the pandemic killed more people in about two years than died as soldiers in four years of war. Descendants of the 1918 virus still circulate, and it remains a warning for public health.

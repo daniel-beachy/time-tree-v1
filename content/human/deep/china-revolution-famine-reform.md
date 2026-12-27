@@ -8,7 +8,7 @@ The government took nearly three years to act, and went on exporting food. The f
 
 ## How we know
 
-The true extent of the famine was not known to the world for two decades. It became clear after the census of 1982, the country's first highly reliable one. It gave the number of people of each single year of age, and the missing people in the famine years could be counted from it.
+The true extent of the famine was not known to the world for two decades. It became clear after the census of 1982, the country's first highly reliable one. It gave the number of people of each single year of age, and the missing people in the famine years could be estimated from it.
 
 ## What's debated
 

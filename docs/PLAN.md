@@ -1009,3 +1009,16 @@ Seven of 13 stops checked: `buried-sunshine`, `atlantic-revolutions`, `haitian-r
 - A second reader, given only the packet and the sources, found ten points; eight led to a change. One was about lines of the intro that rest on D9a's stops, and one was optional.
 - **Audit of D9a:** `haitian-revolution` and `first-billion` were picked at random and their sources re-opened. Both pass.
 - **Read as abstracts only:** Pascali 2017 and Michalopoulos and Papaioannou 2016.
+
+### D10a: chapter 9, first seven stops (2026-12-27, Opus)
+
+`first-world-war`, `revolution-and-depression`, `two-to-eight-billion`, `second-world-war`, `bomb-and-cold-war`, `empires-end` and `china-revolution-famine-reform` are `checked`; records are in `content/human/checks/modern-world.json`. D10b has the other seven, must be another run, and re-opens two of these.
+
+- **Against its source:** the First World War's military losses are not "known fairly well": the museum page calls them estimates. The armistice ended the fighting on the western front, not everywhere.
+- **Too weak a source:** "great loss of life" at the Partition of India rested on the abstract of a paper on the Punjab. It is now "between 200,000 and two million people", from a historian's overview (`ansari-2017`); the Punjab paper stays in the date note.
+- **Out of date:** Yad Vashem has the names of five million victims (November 2025), not 4.7 million. Its own FAQ page still gives the old number, so the new one is cited to NBC News.
+- **Stronger than the source, now softened:** farmers "for all of history" and fertiliser "on sale from 1910"; the Green Revolution itself blamed for harm its source puts down to subsidies; communes "dissolved" in 1979 (that is when it began); three dozen new states "independent" by 1960 (some were self-governing). Most of the chapter's people did not "move to cities": more than half now live there.
+- **Added because leaving it out misled:** Serb victims of the Nazis' allies, shootings and starvation in the line on how the Holocaust was carried out, the Soviet entry into the war against Japan, and a note that the population figures before 1950 are smooth and cannot show the wars.
+- **Chapter intro:** "electricity and computers" and "told mostly in charts" (it is 6 of 14 stops) were cut. D10b should check its words on vaccines, the internet and cities against the second half.
+- A second reader, given only the packet and the sources, found 17 points: six to fix and eleven optional. All but one were used in some form. The exception was "healthy" young adults, which is the source's own word.
+- **Read as abstracts only:** Johnson and Mueller 2002, and Hill 2008.

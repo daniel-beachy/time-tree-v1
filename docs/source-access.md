@@ -429,7 +429,7 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `ushmm-ww1-aftermath` | full | https://encyclopedia.ushmm.org/content/en/article/world-war-i-aftermath |
 | `taubenberger-2006` | full | PMC3291398 (E-utilities XML) |
 | `johnson-mueller-2002` | abstract | PubMed |
-| `spreeuwenberg-2018` | maybe | PMC7314216 (web page; showed a check page) |
+| `spreeuwenberg-2018` | full | PMC7314216 (web page) |
 | `fedhist-great-depression` | full | https://www.federalreservehistory.org/essays/great-depression |
 | `state-great-depression` | full | https://history.state.gov/milestones/1921-1936/great-depression |
 | `ushmm-ww2` | full | https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-europe |
@@ -450,8 +450,10 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `un-decolonization` | full | https://www.un.org/en/global-issues/decolonization |
 | `state-decolonization` | full | https://history.state.gov/milestones/1945-1952/asia-and-africa |
 | `hill-2008` | abstract | PubMed |
+| `ansari-2017` | full | its own page |
+| `nbc-names-2025` | full | its own page |
 | `state-chinese-revolution` | full | https://history.state.gov/milestones/1945-1952/chinese-rev |
-| `smil-1999` | maybe | PMC1127087 (web page; showed a check page) |
+| `smil-1999` | full | PMC1127087 (web page) |
 | `owid-famines` | full | https://ourworldindata.org/famines |
 | `nasa-sputnik` | full | https://www.nasa.gov/history/sputnik/index.html |
 | `nasa-gagarin` | full | https://www.nasa.gov/image-article/april-1961-first-human-entered-space/ |
