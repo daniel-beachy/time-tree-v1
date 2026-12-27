@@ -51,6 +51,8 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 07:06 UTC | lock | H4
 2026-12-27 07:13 UTC | done | H4 | A page of 30 screens, one for every 10,000 years, opened from the landing page, with 54 checked stops at their true place, a marker and a skip to farming; `npm run check:scale` measures it. Also fixed: Back from a chapter could be overwritten by the chapter's own address. Looked at 1440, 1024 and 375 px; 60 frames a second at 4x slowdown in headless Chromium, not tried on a real phone. Subagents: none
 2026-12-27 07:13 UTC | lock | H5
+2026-12-27 07:19 UTC | done | H5 | All 111 maps looked at in contact sheets at 1440 and 375 px (1024 px by script only); hidden places, rings without a name, a missing route and highlights outside their dates fixed, and all of these but the route are now checked by script. Notes in `docs/qa/2026-12-27-maps.md`. Two state names still don't fit at 375 px. Subagents: none
+2026-12-27 07:19 UTC | lock | B1
 
 ## For the owner
 
@@ -120,6 +122,8 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-27, for H5: "Beringia" on `first-dogs` never shows, because its point (170 degrees west) is at the far left of the world, not beside Siberia. Moving the label to about 178 degrees east would fix it.
 - 2026-12-27, for H5: the world map fills only about half the height of the panel at 1440 px, with empty sea above and below it.
 - 2026-12-27, H4: the long scroll is its own page (`#/human/to-scale`) with a button under the strip on the landing page, because 30 screens in the middle of the landing page would bury the chapters. To reverse it, put `LongScroll` in `src/human/Landing.tsx` in place of the button.
+- 2026-12-27, H5: thirteen ancient cities without an end date (Carthage, Tyre, Chang'an and others) now leave the map after 1450, so they no longer look large in 1800. To reverse it, remove `"to": 1450` from them in `content/human/map/cities.geojson`.
+- 2026-12-27, H5: the map of `second-world-war` is centred on Asia, so the Atlantic and most of the Americas are out of view. To reverse it, set its `view` to `"world"` and remove `centerLon`.
 
 ## D1: which sources open from here (2026-12-26)
 
