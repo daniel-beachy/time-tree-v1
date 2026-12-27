@@ -53,7 +53,17 @@
     ]
    }
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/uruk.webp",
+   "width": 1280,
+   "height": 923,
+   "alt": "A small pale stone bull lying down, with round black eyes.",
+   "caption": "A seal in the shape of a bull, from Iraq, about 3250 BCE. Two running animals are cut into its underside; pressed into something soft, they left a print.",
+   "credit": "Cleveland Museum of Art",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1981.7"
+  }
  },
  {
   "id": "writing-begins",
@@ -117,7 +127,17 @@
     ]
    }
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/writing-begins.webp",
+   "width": 723,
+   "height": 1126,
+   "alt": "A clay tablet covered in rows and columns of wedge-shaped signs.",
+   "caption": "A clay tablet in cuneiform, the wedge-shaped writing of Mesopotamia. This one is about medicine. The collection gives no date for it.",
+   "credit": "Wellcome Collection (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://wellcomecollection.org/works/g5amdhuc"
+  }
  },
  {
   "id": "steppe-herders",
@@ -243,7 +263,17 @@
     ]
    }
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/indus-cities.webp",
+   "width": 1280,
+   "height": 1231,
+   "alt": "A square stone seal with a one-horned animal facing a stand, under a row of signs.",
+   "caption": "A stone seal from an Indus city, about 2000 BCE. The signs along the top are the script nobody has deciphered.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1973.161"
+  }
  },
  {
   "id": "caral",
@@ -360,7 +390,17 @@
    }
   },
   "dateNote": "Historical estimates differ by a few decades. One puts the three Giza pyramids between 2589 and 2504 BCE; a recent account of the papyri has Khufu buried in 2605 BCE. Radiocarbon samples tested in 1995 came out 100 to 200 years older, perhaps because old wood was burned.",
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/great-pyramid.webp",
+   "width": 805,
+   "height": 561,
+   "alt": "An old brown photograph of a huge pyramid, with the Sphinx half buried in sand in front of it.",
+   "caption": "The Great Pyramid and the Sphinx, photographed in 1857.",
+   "credit": "Francis Frith, Art Institute of Chicago (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.artic.edu/artworks/38025"
+  }
  },
  {
   "id": "kerma",
@@ -730,7 +770,17 @@
     ]
    }
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/shang-oracle-bones.webp",
+   "width": 855,
+   "height": 1280,
+   "alt": "Seven pieces of old bone on a black cloth. Most have small signs carved down their length; one has rows of round hollows.",
+   "caption": "Oracle bones of the Shang dynasty, polished, burned and carved. Look closely to see the writing.",
+   "credit": "Art Institute of Chicago (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.artic.edu/artworks/192727"
+  }
  },
  {
   "id": "bronze-age-collapse",
@@ -798,6 +848,16 @@
     ]
    }
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/bronze-age-collapse.webp",
+   "width": 1277,
+   "height": 1280,
+   "alt": "A pear-shaped clay jar with three small handles, painted with red-brown bands and crossed lines.",
+   "caption": "A Mycenaean storage jar, about 1400 to 1300 BCE, before the palaces fell. Jars of this shape were exported and imitated all over the Mediterranean.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1978.60"
+  }
  }
 ]

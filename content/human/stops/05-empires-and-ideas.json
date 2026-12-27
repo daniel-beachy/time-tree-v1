@@ -130,6 +130,16 @@
      "Phoenicia"
     ]
    }
+  },
+  "image": {
+   "src": "img/human/phoenician-alphabet.webp",
+   "width": 1246,
+   "height": 1280,
+   "alt": "A round silver dish with rings of raised figures around a small centre.",
+   "caption": "A Phoenician silver dish, partly gilded, made about 700 to 600 BCE. Tambourine players stand around it.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1947.491"
   }
  },
  {
@@ -334,6 +344,16 @@
      "Achaemenid Empire"
     ]
    }
+  },
+  "image": {
+   "src": "img/human/persian-empire.webp",
+   "width": 991,
+   "height": 1280,
+   "alt": "A stone relief of a bearded man in profile, wearing a tall ribbed headdress.",
+   "caption": "A guardsman carved for the palace of Xerxes, son of Darius I, at Persepolis, 486 to 465 BCE.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1943.279"
   }
  },
  {
@@ -567,6 +587,16 @@
      "india-southeast-asia-sea"
     ]
    }
+  },
+  "image": {
+   "src": "img/human/faiths-cross-borders.webp",
+   "width": 1114,
+   "height": 1280,
+   "alt": "A grey stone statue of the Buddha in a draped robe, with one hand raised and a disc behind his head.",
+   "caption": "A Buddha from Gandhara, in today's Pakistan, carved about 150 to 200 CE. His robe hangs like a Roman toga.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1972.43"
   }
  },
  {
@@ -631,6 +661,16 @@
      "Han Dynasty"
     ]
    }
+  },
+  "image": {
+   "src": "img/human/qin-han.webp",
+   "width": 576,
+   "height": 504,
+   "alt": "The hilt end of a bronze sword, its blade still shiny, with a green guard across it.",
+   "caption": "A bronze sword found with the clay soldiers, close up. The green bar is the guard above the grip.",
+   "credit": "Martinón-Torres and others 2019, Scientific Reports (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1038/s41598-019-40613-7"
   }
  },
  {
@@ -789,6 +829,16 @@
      "Mayan City-States"
     ]
    }
+  },
+  "image": {
+   "src": "img/human/teotihuacan-maya.webp",
+   "width": 876,
+   "height": 1280,
+   "alt": "A tall limestone slab carved with a richly dressed figure in a huge feathered headdress, with blocks of signs beside it.",
+   "caption": "Lady K'abel, a Maya queen of El Perú-Waka' in Guatemala, on a stone monument of 692 CE.",
+   "credit": "Cleveland Museum of Art",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1967.29"
   }
  },
  {
@@ -858,6 +908,16 @@
      "Roman Empire"
     ]
    }
+  },
+  "image": {
+   "src": "img/human/roman-empire.webp",
+   "width": 1280,
+   "height": 634,
+   "alt": "Both sides of a gold coin: a man's head in profile, and an arch with a rider on top.",
+   "caption": "A gold coin of the emperor Claudius, minted in Rome in 47 or 48 CE. The arch on the back celebrates his campaign in Britain.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1969.158"
   }
  },
  {
@@ -986,6 +1046,16 @@
      "Gupta Empire"
     ]
    }
+  },
+  "image": {
+   "src": "img/human/gupta-mathematics.webp",
+   "width": 1280,
+   "height": 578,
+   "alt": "Both sides of a gold coin: a standing archer, and a goddess seated on a lotus.",
+   "caption": "A gold coin of the Gupta king Chandragupta II, about 400 CE, with an archer on the front and the goddess Shri on the back.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1977.62"
   }
  }
 ]
