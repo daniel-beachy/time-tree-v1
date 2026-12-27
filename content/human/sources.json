@@ -1577,7 +1577,7 @@
  {
   "id": "owid-life-expectancy",
   "type": "dataset",
-  "citation": "Human Mortality Database (2025); UN World Population Prospects (2024), with major processing by Our World in Data. Life expectancy.",
+  "citation": "Riley (2005); Zijdeman et al. (2015); Human Mortality Database (2025); UN World Population Prospects (2024), with major processing by Our World in Data. Life expectancy.",
   "url": "https://ourworldindata.org/grapher/life-expectancy",
   "accessed": "2026-11-13"
  },
@@ -2923,6 +2923,27 @@
   "type": "web",
   "citation": "Ansari S. (2017). How the Partition of India happened – and why its effects are still felt today. The Conversation.",
   "url": "https://theconversation.com/how-the-partition-of-india-happened-and-why-its-effects-are-still-felt-today-81766",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "noaa-co2-2025",
+  "type": "reference",
+  "citation": "Lindsey R. (2025). Climate change: atmospheric carbon dioxide. NOAA Climate.gov.",
+  "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "berners-lee-1989",
+  "type": "reference",
+  "citation": "Berners-Lee T. (1989). Information management: a proposal. CERN. Copy at the World Wide Web Consortium.",
+  "url": "https://www.w3.org/History/1989/proposal.html",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "who-antibacterials-2024",
+  "type": "reference",
+  "citation": "World Health Organization (2024). WHO releases report on state of development of antibacterials.",
+  "url": "https://www.who.int/news/item/14-06-2024-who-releases-report-on-state-of-development-of-antibacterials",
   "accessed": "2026-12-27"
  }
 ]

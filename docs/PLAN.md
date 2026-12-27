@@ -1022,3 +1022,16 @@ Seven of 13 stops checked: `buried-sunshine`, `atlantic-revolutions`, `haitian-r
 - **Chapter intro:** "electricity and computers" and "told mostly in charts" (it is 6 of 14 stops) were cut. D10b should check its words on vaccines, the internet and cities against the second half.
 - A second reader, given only the packet and the sources, found 17 points: six to fix and eleven optional. All but one were used in some form. The exception was "healthy" young adults, which is the source's own word.
 - **Read as abstracts only:** Johnson and Mueller 2002, and Hill 2008.
+
+### D10b: chapter 9, last seven stops (2026-12-27, Opus)
+
+`living-longer`, `carbon-dioxide`, `into-space`, `the-web-and-the-internet`, `less-poverty-more-reading`, `world-of-cities` and `eight-billion` are `checked`, so the chapter is `complete`, and with it all 119 stops in nine chapters. No number, date or name in the seven blurbs was wrong; every figure was recomputed from the current Our World in Data files.
+
+- **Out of date:** "no new class of antibiotic has been discovered since the 1970s" came from a 2010 review. It is now dated, with the WHO's 2024 count beside it (13 new antibiotics since mid-2017, two of a new chemical class).
+- **Stronger than the source, now softened:** "most kinds of antibiotic in use today" date from the 1950s to 1970s; fewer child deaths as "much of the rise" and "a large part" of longer lives (the source stresses gains at every age); smallpox killing people "for at least 3,000 years" (it is believed to be that old). Salvarsan was found in 1909, by Ehrlich's laboratory and not by him alone.
+- **Misleading by omission:** vaccination's 40 percent share of the fall in infant deaths is the largest single contribution, which the text now says. The carbon dioxide figures now say they cover fossil fuels and industry. The 2024 poverty figure is called an estimate. "Our species is about 300,000 years old" is now about the oldest known fossils.
+- **Claims with no source in the stop:** that carbon dioxide traps heat (`noaa-co2-2025` added) and what the 1989 proposal said (`berners-lee-1989` added).
+- **Citation:** `owid-life-expectancy` now names all four of its sources.
+- **Chapter intro:** its lines on cities, vaccines, fertiliser and the internet hold.
+- A second reader, given only the packet and the sources, found nine points; six led to a change. Not used: moving the carbon dioxide figures to 2025 (our series stops at 2024), and two notes the chart already prints below itself.
+- **Audit of D10a:** `second-world-war` and `china-revolution-famine-reform` were picked at random and their sources re-opened. Both pass.

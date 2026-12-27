@@ -457,6 +457,7 @@
   "sources": [
    "owid-life-expectancy",
    "aminov-2010",
+   "who-antibacterials-2024",
    "who-smallpox",
    "shattock-2024",
    "un-8-billion"
@@ -483,8 +484,9 @@
      "label": "COVID-19"
     }
    ],
-   "note": "Life expectancy at birth is an average. Much of the rise comes from fewer children dying young, not only from adults living longer."
-  }
+   "note": "Life expectancy at birth is an average. Part of the rise comes from fewer children dying young, but people of every age now live longer."
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "carbon-dioxide",
@@ -500,10 +502,11 @@
    "environment",
    "technology"
   ],
-  "blurb": "Burning coal, oil and gas releases carbon dioxide, which traps heat in the air. In 1850 the world released about 0.2 billion tonnes a year. By 1950 it was about 6 billion, and in 2024 about 39 billion. Nearly nine-tenths of everything released since 1750 has come since 1950, and more than half since 1990.",
+  "blurb": "Burning coal, oil and gas releases carbon dioxide, which traps heat in the air. In 1850 the world released about 0.2 billion tonnes a year from fossil fuels and industry. By 1950 it was about 6 billion, and in 2024 about 39 billion. Nearly nine-tenths of all these emissions since 1750 have come since 1950, and more than half since 1990.",
   "confidence": "established",
   "sources": [
-   "owid-co2"
+   "owid-co2",
+   "noaa-co2-2025"
   ],
   "links": [
    {
@@ -527,7 +530,8 @@
      "label": "COVID-19"
     }
    ]
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "into-space",
@@ -575,7 +579,8 @@
      "United States of America"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "the-web-and-the-internet",
@@ -597,6 +602,7 @@
   "confidence": "established",
   "sources": [
    "w3c-history",
+   "berners-lee-1989",
    "owid-internet-data"
   ],
   "links": [
@@ -626,7 +632,8 @@
     }
    ],
    "note": "World totals begin in 2005. A user is anyone who went online in the last three months."
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "less-poverty-more-reading",
@@ -643,7 +650,7 @@
    "knowledge",
    "exchange"
   ],
-  "blurb": "In 1990, 43 percent of the world's people lived in extreme poverty, which the World Bank defines as less than 3 dollars a day. By 2024 it was about 10 percent, though the pandemic year of 2020 pushed the share up. Reading spread too. About 12 percent of people could read and write in 1820; today more than four in five can.",
+  "blurb": "In 1990, 43 percent of the world's people lived in extreme poverty, which the World Bank defines as less than 3 dollars a day. By 2024 it was an estimated 10 percent, though the pandemic year of 2020 pushed the share up. Reading spread too. By the best estimate, 12 percent of people could read and write in 1820; today nearly nine in ten of those over 15 can.",
   "confidence": "established",
   "sources": [
    "owid-poverty-data",
@@ -674,7 +681,8 @@
     }
    ],
    "note": "Extreme poverty here means living on less than $3 a day, in 2021 prices adjusted for the cost of living in each country."
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "world-of-cities",
@@ -715,7 +723,8 @@
     }
    ],
    "note": "United Nations figures, using each country's own definition of an urban area."
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "eight-billion",
@@ -730,14 +739,14 @@
    "health",
    "settlement"
   ],
-  "blurb": "The United Nations marked 15 November 2022 as the day the world's population reached eight billion. It had taken 12 years to grow from seven billion, and the next billion is expected to take about 15, because growth is slowing. Our species is about 300,000 years old. On the time strip on this story's first page, nearly all of that growth sits in the last thin sliver.",
+  "blurb": "The United Nations marked 15 November 2022 as the day the world's population reached eight billion. Growing from seven billion took 12 years, and the next billion is expected to take about 15, because growth is slowing. The oldest known fossils of our species are about 300,000 years old. On the time strip on this story's first page, nearly all of that growth sits in the last thin sliver.",
   "confidence": "established",
   "sources": [
    "un-8-billion",
    "owid-population",
    "hublin-2017"
   ],
-  "dateNote": "The date is a projection: no one can count the world's people to the day.",
+  "dateNote": "The date is a projection: no one can count the world's people to the day. The UN's later estimates put the total for 2022 at about 8.02 billion.",
   "links": [
    {
     "label": "Population growth, Our World in Data",
@@ -752,6 +761,7 @@
     "land",
     "polities"
    ]
-  }
+  },
+  "checked": "2026-12-27"
  }
 ]
