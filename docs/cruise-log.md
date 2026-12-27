@@ -42,6 +42,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 05:21 UTC | done | D11b | Pictures on 20 stops (six in chapter 4, seven each in 5 and 6), CC0 from the Cleveland Museum of Art and the Art Institute of Chicago or CC BY; each looked at on its card at 1440 and 375 px, six also at 1024. No picture for Hammurabi's pillar, Kerma, Lapita or Caral. Subagents: none
 2026-12-27 05:21 UTC | lock | D11c
 2026-12-27 05:26 UTC | done | D11c | Pictures on 18 stops (six in chapter 7, seven in 8, five in 9), public domain, CC0 or CC BY, so 56 of 119 stops now have one; each looked at on its card at 1440 and 375 px, six also at 1024. Three Nature links and two Art Institute pages did not answer the last link test (503 and a redirect); their records were read earlier. Subagents: none
+2026-12-27 06:06 UTC | lock | H1
 
 ## For the owner
 
