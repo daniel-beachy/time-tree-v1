@@ -34,6 +34,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 02:15 UTC | done | D9b | Last six stops of chapter 8 checked with records, chapter 8 complete; the Darwin and Wallace announcement, the ban on Chinese labourers, who could vote in Meiji Japan, a wrong metric figure for the first flight and the order of events in the Herero genocide corrected, a map added to the first flight, four sources added; haitian-revolution and first-billion re-opened and both pass; two papers read as abstracts only. Subagents: one second reader (Opus)
 2026-12-27 03:06 UTC | lock | D10a
 2026-12-27 03:17 UTC | done | D10a | First seven stops of chapter 9 checked with records; military losses of 1914 to 1918 shown as estimates, a death toll given for the Partition of India, the number of named Holocaust victims updated, fertiliser dates and the blame for the Green Revolution's harm corrected, chapter intro reworded, two sources added; two papers read as abstracts only. D10b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
+2026-12-27 04:06 UTC | lock | D10b
 
 ## For the owner
 
