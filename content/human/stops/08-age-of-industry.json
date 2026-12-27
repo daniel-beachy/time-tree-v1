@@ -369,7 +369,8 @@
      "United States of America"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "meiji-japan",
@@ -385,7 +386,7 @@
    "power",
    "exchange"
   ],
-  "blurb": "In 1853 Commodore Perry's American \"Black Ships\" anchored in Edo (Tokyo) Bay, and the next year Japan agreed to open two ports. In 1867 political authority was formally restored to the emperor, though he did not rule directly. In 1868 the new Meiji government promised deliberative assemblies, with affairs of state decided by public opinion. Japan adopted a constitution in 1889, and its parliament, the Imperial Diet, opened in 1890.",
+  "blurb": "In 1853 Commodore Perry's American \"Black Ships\" anchored in Edo Bay, and in 1854 Japan agreed to open two ports. In 1867 power was formally restored to the emperor, though he did not rule directly. In 1868 the Meiji government promised that public opinion would decide affairs of state. A constitution followed in 1889 and a parliament, the Imperial Diet, in 1890, but only the richest one percent could vote.",
   "confidence": "established",
   "sources": [
    "ndl-meiji-1",
@@ -425,7 +426,8 @@
      "Empire of Japan"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "darwin-origin",
@@ -483,7 +485,8 @@
      "london"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "steamships",
@@ -517,7 +520,8 @@
     "land",
     "polities"
    ]
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "scramble-for-africa",
@@ -576,12 +580,13 @@
      "British Raj"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "first-flight",
   "kind": "event",
-  "title": "The first powered aeroplane flight",
+  "title": "The first successful aeroplane flight",
   "year": 1903,
   "precision": "exact",
   "regions": [
@@ -624,6 +629,7 @@
      "United States of America"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  }
 ]

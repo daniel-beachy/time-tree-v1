@@ -396,7 +396,7 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `ndl-meiji-1` | full | https://www.ndl.go.jp/modern/e/cha1/index.html |
 | `ndl-meiji-2` | full | https://www.ndl.go.jp/modern/e/cha2/index.html |
 | `freeman-origin` | full | https://darwin-online.org.uk/EditorialIntroductions/Freeman_OntheOriginofSpecies.html |
-| `pascali-2017` | abstract | OpenAlex |
+| `pascali-2017` | abstract | OpenAlex; the 2014 working paper opens in full at https://econ-papers.upf.edu/papers/1428.pdf, but its abstract is worded differently |
 | `nasm-wright-flyer` | full | https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000 |
 | `owid-literacy` | full | https://ourworldindata.org/literacy |
 | `state-haitian-revolution` | full | https://history.state.gov/milestones/1784-1800/haitian-rev |
@@ -406,11 +406,15 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `ebsco-adowa` | full | https://www.ebsco.com/research-starters/military-history-and-science/battle-adowa |
 | `ebsco-samory-toure` | full | https://www.ebsco.com/research-starters/history/samory-toure |
 | `zimmerer-2014` | full | https://www.bpb.de/shop/zeitschriften/apuz/186874/widerstand-und-genozid-der-krieg-des-deutschen-reiches-gegen-die-herero-1904-1908/?p=all |
-| `roes-2010` | full | https://doi.org/10.1080/02582473.2010.519937 |
+| `roes-2010` | full | https://eprints.whiterose.ac.uk/74340/2/roesAW2.pdf (the DOI page answered 403 on Dec 27) |
 | `gaddy-gargiulo-2025` | full | https://doi.org/10.4054/DemRes.2025.52.23 |
 | `ghdi-herero` | full | https://germanhistorydocs.org/wilhelmine-germany-and-the-first-world-war-1890-1918/herero-tribesmen-captured-during-the-herero-war-in-german-southwest-africa-1904 |
-| `bomholt-nielsen-2017` | full | https://doi.org/10.1080/03057070.2017.1286843 |
+| `bomholt-nielsen-2017` | full | https://kclpure.kcl.ac.uk/ws/files/72972372/Selective_Memory_JSAS_43.2.pdf (the DOI page answered 403 on Dec 27) |
 | `michalopoulos-papaioannou-2016` | abstract | https://doi.org/10.1257/aer.20131311 |
+| `archives-chinese-exclusion` | full | its own page |
+| `afe-meiji` | full | its own page |
+| `freeman-tendency` | full | its own page |
+| `nhm-wallace` | full | its own page |
 
 ## Chapter 9
 
