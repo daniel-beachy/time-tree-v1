@@ -1,0 +1,536 @@
+{
+ "stops": {
+  "buried-sunshine": {
+   "hash": "7085776d0d7b",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Before industry, energy for heat and work came from each year's plant growth",
+     "verdict": "supported",
+     "source": "wrigley-2013",
+     "evidence": "Abstract: societies before it 'were dependent on the annual cycle of plant photosynthesis for both heat and mechanical energy'"
+    },
+    {
+     "in": "blurb",
+     "text": "That set a hard limit on what an economy could make",
+     "verdict": "supported",
+     "source": "wrigley-2013",
+     "evidence": "Abstract: energy each year 'was therefore limited, and economic growth was necessarily constrained'"
+    },
+    {
+     "in": "blurb",
+     "text": "In England people turned to coal, plant energy stored over geological ages",
+     "verdict": "supported",
+     "source": "wrigley-2013",
+     "evidence": "Title (English Industrial Revolution) and abstract: photosynthesis 'accumulated over a geological age in the form of coal'"
+    },
+    {
+     "in": "blurb",
+     "text": "Energy use rose massively, and output with it",
+     "verdict": "supported",
+     "source": "wrigley-2013",
+     "evidence": "Abstract: 'energy usage increased massively and output rose accordingly'"
+    },
+    {
+     "in": "blurb",
+     "text": "Fossil fuels and industry released about 9 million tonnes of CO₂ in 1750 and 3.5 billion in 1913",
+     "verdict": "supported",
+     "source": "owid-co2",
+     "evidence": "Chart data, World: 9,305,937 tonnes in 1750 and 3,532,941,600 in 1913"
+    },
+    {
+     "in": "chart",
+     "text": "All figures are estimates; fossil fuels and industry only",
+     "verdict": "supported",
+     "source": "owid-co2",
+     "evidence": "Chart subtitle: 'from fossil fuels and industry. Land-use change emissions are not included'; the data's origin note calls them estimates"
+    }
+   ]
+  },
+  "atlantic-revolutions": {
+   "hash": "60a71d7ddd14",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "On 4 July 1776 thirteen British colonies declared their independence",
+     "verdict": "supported",
+     "source": "archives-declaration-1776",
+     "evidence": "Heading and first line: 'In Congress, July 4, 1776', 'the thirteen united States of America'; the close ends allegiance to the British Crown"
+    },
+    {
+     "in": "blurb",
+     "text": "Quotations: \"self-evident, that all men are created equal\" and \"their just powers from the consent of the governed\"",
+     "verdict": "supported",
+     "source": "archives-declaration-1776",
+     "evidence": "Second paragraph, both phrases word for word"
+    },
+    {
+     "in": "blurb",
+     "text": "In August 1789 the National Assembly declared that \"men are born and remain free and equal in rights\"",
+     "verdict": "supported",
+     "source": "conseil-declaration-1789",
+     "evidence": "Title (26 August 1789), preamble (National Assembly) and Article 1, word for word"
+    },
+    {
+     "in": "blurb",
+     "text": "Both held that government exists to protect people's rights",
+     "verdict": "supported",
+     "source": "conseil-declaration-1789",
+     "evidence": "Article 2: 'The aim of every political association is the preservation' of rights; the American text: 'to secure these rights, Governments are instituted'"
+    },
+    {
+     "in": "blurb",
+     "text": "Neither ended slavery",
+     "verdict": "supported",
+     "source": "chnm-haiti",
+     "evidence": "France abolished it in its colonies only on 4 February 1794; it also notes 'the U.S. refusal to give up slavery'"
+    }
+   ]
+  },
+  "haitian-revolution": {
+   "hash": "8e69037d8345",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "In 1791 enslaved Africans in Saint-Domingue rose in the first and only successful revolt of its kind",
+     "verdict": "supported",
+     "source": "age-of-revolution-haiti",
+     "evidence": "'the first – and only – successful uprising of enslaved Africans in St Domingue'"
+    },
+    {
+     "in": "blurb",
+     "text": "Louverture became their leading general",
+     "verdict": "supported",
+     "source": "chnm-haiti",
+     "evidence": "He 'in the uprising rose to become the leading general of the slave rebels'"
+    },
+    {
+     "in": "blurb",
+     "text": "He controlled the colony by 1801; Napoleon had him arrested; he died in a French prison in 1803",
+     "verdict": "supported",
+     "source": "age-of-revolution-haiti",
+     "evidence": "Main text: 'complete control' in 1801; 'arrested and shipped to France, where he died in prison in 1803'"
+    },
+    {
+     "in": "blurb",
+     "text": "Dessalines fought on, the French were defeated, and in 1804 he declared independence",
+     "verdict": "supported",
+     "source": "age-of-revolution-haiti",
+     "evidence": "Main text: Dessalines 'continued the bloody fight'; he declared the republic in 1804 after French forces surrendered"
+    },
+    {
+     "in": "blurb",
+     "text": "Haiti became the first independent Black republic",
+     "verdict": "supported",
+     "source": "age-of-revolution-haiti",
+     "evidence": "Main text: 'the first independent ‘black’ republic'"
+    },
+    {
+     "in": "deep",
+     "text": "Most profitable colony in the Americas by the 1760s; enslaved people were the overwhelming majority",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Third paragraph, both statements"
+    },
+    {
+     "in": "deep",
+     "text": "Whites split into royalists and revolutionaries, people of mixed race campaigned for rights; the rebellion began on 22 August 1791",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Fourth paragraph: 'organized and planned a massive rebellion which began on August 22, 1791'"
+    },
+    {
+     "in": "deep",
+     "text": "Spanish and British forces intervened; French envoys convinced Louverture that France would end slavery",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Fifth paragraph: civil commissioners 'convinced one of the slave revolt leaders'; 'Spanish and British forces also intervened'"
+    },
+    {
+     "in": "deep",
+     "text": "French envoys abolished slavery there in 1793; France voted to abolish it in all its colonies in 1794",
+     "verdict": "supported",
+     "source": "chnm-haiti",
+     "evidence": "'abolished slavery in the colony (August–October 1793)'; the Convention voted to abolish it on 4 February 1794"
+    },
+    {
+     "in": "deep",
+     "text": "By 1801 the colony had its own constitution",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Caption: Louverture holds 'the Haitian Constitution of 1801'"
+    },
+    {
+     "in": "deep",
+     "text": "Napoleon sent an army to retake the colony and bring slavery back",
+     "verdict": "supported",
+     "source": "chnm-haiti",
+     "evidence": "In 1802 he 'reestablished slavery' in colonies still French and 'sent a major expeditionary force'"
+    },
+    {
+     "in": "deep",
+     "text": "American leaders first sent aid against the revolt; Adams then supported Louverture against British-backed rivals",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Introduction and the paragraph on Adams: 'aid to L’Ouverture against his British-supported rivals'"
+    },
+    {
+     "in": "deep",
+     "text": "Refugees of 1793 reached Norfolk, Baltimore, Philadelphia and New York; most were white and many brought enslaved people",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Refugee paragraph: 'predominantly white, though many had brought their slaves with them'"
+    },
+    {
+     "in": "deep",
+     "text": "The sources differ: Louverture led the 1791 rising, was one of its leaders, or rose during it",
+     "verdict": "supported",
+     "source": "age-of-revolution-haiti",
+     "evidence": "This page: 'Toussaint Louverture led' it; the State Department page: 'one of the slave revolt leaders'; CHNM: he 'rose' in it"
+    },
+    {
+     "in": "deep",
+     "text": "He insisted the colony was French, ran his own foreign policy and made himself ruler for life",
+     "verdict": "supported",
+     "source": "age-of-revolution-haiti",
+     "evidence": "'proclaimed himself ruler for life'; the foreign policy is in the State Department page's paragraph on Adams"
+    },
+    {
+     "in": "deep",
+     "text": "Harsh punishments in colonial law; rebels burned plantations and killed slaveholders",
+     "verdict": "supported",
+     "source": "chnm-haiti",
+     "evidence": "The Code noir set 'a harsh regime of penalties'; slaves 'burned down plantations, murdered their white masters'"
+    },
+    {
+     "in": "deep",
+     "text": "Dessalines ordered the killing of remaining whites; Haiti's leaders cared more for survival than exporting revolution",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Jefferson paragraph: 'ordered the execution of whites remaining'; 'more concerned with its own survival'"
+    },
+    {
+     "in": "deep",
+     "text": "Second independent country in the Americas; French defeat helped lead to the Louisiana sale; recognised in 1825 and 1862",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Introduction, '(French defeat led to the Louisiana Purchase.)' and the last paragraph"
+    }
+   ]
+  },
+  "vaccines-and-germs": {
+   "hash": "adf0046672a0",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "In 1796 Jenner inoculated a boy of about 8 with matter from a dairymaid's cowpox sore, then smallpox; no disease followed",
+     "verdict": "supported",
+     "source": "jenner-1798",
+     "evidence": "Case XVII: 14 May 1796, then 1 July 'with variolous matter'; 'no disease followed'"
+    },
+    {
+     "in": "blurb",
+     "text": "The method came to be called vaccination, from vacca, Latin for cow (also deep dive: coined by Dunning)",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "'‘vacca’, is Latin for cow'; 'Richard Dunning, a surgeon in Plymouth, coined the term vaccination in 1803'"
+    },
+    {
+     "in": "blurb",
+     "text": "In 1854 John Snow linked a London cholera outbreak to one pump",
+     "verdict": "supported",
+     "source": "avdulla-2024",
+     "evidence": "Section on the 1854 Broad Street outbreak: evidence linking it to the pump's contaminated water"
+    },
+    {
+     "in": "blurb",
+     "text": "In 1876 Koch's proof that a particular bacterium causes anthrax was published",
+     "verdict": "supported",
+     "source": "nobel-koch",
+     "evidence": "He set out 'to prove scientifically that this bacillus is, in fact, the cause'; Cohn published the work in 1876"
+    },
+    {
+     "in": "deep",
+     "text": "It killed roughly a quarter to a third of those infected, and left many scarred or blind",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "Variola major: 'mean case fatality rate of 25–30%'; blindness and pock marks. WHO: 'at least 1 in 3'"
+    },
+    {
+     "in": "deep",
+     "text": "Variolation was long practised in Asia and parts of Africa",
+     "verdict": "supported",
+     "source": "who-smallpox-vaccination",
+     "evidence": "'widely used in Asia and some parts of Africa', giving milder illness and much lower mortality"
+    },
+    {
+     "in": "deep",
+     "text": "Montagu saw it in Turkey, had her son inoculated there and her daughter in England in 1721",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "'had her son inoculated there in 1717 and her daughter in England during the 1721 epidemic'"
+    },
+    {
+     "in": "deep",
+     "text": "About 2 percent of those inoculated died, later fewer",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "'about 2% of those inoculated developed severe smallpox and died', reduced with refinement to about 0.3%"
+    },
+    {
+     "in": "deep",
+     "text": "The dairymaid was Sarah Nelmes",
+     "verdict": "supported",
+     "source": "jenner-1798",
+     "evidence": "Case XVI names her; the note to Case XVII says the matter came from her hand"
+    },
+    {
+     "in": "deep",
+     "text": "The boy was James Phipps",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "'an eight year old boy named James Phipps'"
+    },
+    {
+     "in": "deep",
+     "text": "The Royal Society turned the paper down; he added cases and published it himself in 1798",
+     "verdict": "supported",
+     "source": "smith-2011-jenner",
+     "evidence": "'Rebuffed by the Royal Society, Jenner extended the manuscript' and published it 'at his own expense' (1798)"
+    },
+    {
+     "in": "deep",
+     "text": "Miasma theory was still widely believed; Snow mapped cases, asked about water, and the pump handle was removed",
+     "verdict": "supported",
+     "source": "avdulla-2024",
+     "evidence": "Section on Broad Street: miasma theory predominant; mapping, interviews on water sources, removal of the handle"
+    },
+    {
+     "in": "deep",
+     "text": "Others had seen the anthrax bacterium before Koch showed it causes the disease",
+     "verdict": "supported",
+     "source": "nobel-koch",
+     "evidence": "'Earlier the anthrax bacillus had been discovered by Pollender, Rayer and Davaine'"
+    },
+    {
+     "in": "deep",
+     "text": "His results launched medical bacteriology and a \"golden age\"",
+     "verdict": "supported",
+     "source": "blevins-2010",
+     "evidence": "Abstract: it 'launched the field of medical bacteriology. A ‘golden age’ of scientific discovery ensued'"
+    },
+    {
+     "in": "deep",
+     "text": "Cowpox's protection was widely known in the west of England; Jesty used it 22 years earlier, without a test",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "Box 4: 'widely appreciated in the west of England'; Jesty in Dorset 'inoculated his wife and two sons'"
+    },
+    {
+     "in": "deep",
+     "text": "Doctors were divided, and variolation went on in Britain until banned in 1840",
+     "verdict": "supported",
+     "source": "smith-2011-jenner",
+     "evidence": "'It was not until 1840 that Parliament outlawed the practice of variolation'"
+    },
+    {
+     "in": "deep",
+     "text": "Jenner suspected a horse disease; vaccinia is not cowpox and some strains may come from horsepox",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "The vaccine virus 'remains a puzzle to this day'; 'some strains of vaccinia may be derived from horsepox'"
+    },
+    {
+     "in": "deep",
+     "text": "In 1801 he predicted \"the annihilation of the Small Pox\"; last natural case in Somalia in 1977",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "Quoted from his 1801 text; the campaign began in 1967 and the last natural case came 'only 10 years later'"
+    },
+    {
+     "in": "deep",
+     "text": "In 1980 the WHO declared smallpox eradicated",
+     "verdict": "supported",
+     "source": "who-smallpox-vaccination",
+     "evidence": "'In 1980, WHO declared smallpox officially eradicated'"
+    }
+   ]
+  },
+  "first-billion": {
+   "hash": "6ac654004d69",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "For almost all of history the number of people grew very slowly",
+     "verdict": "supported",
+     "source": "owid-population-growth",
+     "evidence": "'grew very slowly from 10,000 BCE to 1700 (by 0.04% annually)'"
+    },
+    {
+     "in": "blurb",
+     "text": "By one estimate the world passed one billion around 1805",
+     "verdict": "supported",
+     "source": "owid-population-growth",
+     "evidence": "'It wasn’t until 1805 that the world reached a population of 1 billion'"
+    },
+    {
+     "in": "blurb",
+     "text": "About 750 million in 1750 and 1.8 billion in 1914",
+     "verdict": "supported",
+     "source": "owid-population",
+     "evidence": "Chart data, World: 753,279,296 in 1750 and 1,816,884,694 in 1914"
+    },
+    {
+     "in": "blurb",
+     "text": "The second billion took about 120 years",
+     "verdict": "supported",
+     "source": "owid-population-growth",
+     "evidence": "'it then took another 121 years to reach two billion'"
+    },
+    {
+     "in": "blurb",
+     "text": "Estimates run from about 630 to 960 million in 1750 and 810 million to 1.1 billion in 1800 (date note)",
+     "verdict": "supported",
+     "source": "census-historical-population",
+     "evidence": "Summary columns: 629 to 961 for 1750 and 813 to 1,125 for 1800 (millions)"
+    },
+    {
+     "in": "blurb",
+     "text": "The first billion may have come before 1800 or decades after 1805 (date note)",
+     "verdict": "supported",
+     "source": "census-historical-population",
+     "evidence": "Follows from the ranges: 813 to 1,125 million in 1800, and at least 1,128 million in 1850"
+    },
+    {
+     "in": "chart",
+     "text": "Figures before 1950 are historical estimates",
+     "verdict": "supported",
+     "source": "owid-population",
+     "evidence": "Data notes: 'historical estimates' by HYDE and Gapminder to 1949, UN records from 1950"
+    }
+   ]
+  },
+  "learning-to-read": {
+   "hash": "2984469ebff8",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "A small elite could read and write two centuries ago; the best estimate is 12 percent in 1820",
+     "verdict": "supported",
+     "source": "owid-literacy",
+     "evidence": "'the best estimate is that 12% of the world population was literate'"
+    },
+    {
+     "in": "blurb",
+     "text": "In 1870 one person in four worldwide attended school",
+     "verdict": "supported",
+     "source": "owid-literacy",
+     "evidence": "'in 1870, only one in four people in the world attended school'"
+    },
+    {
+     "in": "blurb",
+     "text": "By 1900 about 21 percent could read and write",
+     "verdict": "supported",
+     "source": "owid-literacy",
+     "evidence": "Chart 'Literate and illiterate world population', 1900: 21.4%. The page's text says 'more than doubled', which its chart does not bear out"
+    },
+    {
+     "in": "blurb",
+     "text": "In England two-thirds of men and about half of women were literate by 1840",
+     "verdict": "supported",
+     "source": "owid-literacy",
+     "evidence": "Section on Europe: 'By 1840, two-thirds of men and about half of women were literate in England'"
+    },
+    {
+     "in": "blurb",
+     "text": "The gap had almost closed by 1900",
+     "verdict": "supported",
+     "source": "owid-literacy",
+     "evidence": "Section on the US: 'England virtually closed literacy gender gaps by 1900'"
+    },
+    {
+     "in": "blurb",
+     "text": "England's rates come from signing documents, a very basic test (date note)",
+     "verdict": "supported",
+     "source": "owid-literacy",
+     "evidence": "'the percentage of men and women who could sign documents, a very basic definition of literacy'"
+    }
+   ]
+  },
+  "opium-and-taiping": {
+   "hash": "d3fba4ed6193",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Western traders wanted silk and tea, but China wanted few of their goods, so they sold smuggled opium",
+     "verdict": "supported",
+     "source": "state-first-opium-war",
+     "evidence": "They 'found there were few products that China wanted from the West'; 'a great market in southern China for smuggled opium'"
+    },
+    {
+     "in": "blurb",
+     "text": "Despite repeated bans",
+     "verdict": "supported",
+     "source": "afe-opium-war",
+     "evidence": "'in spite of repeated prohibitions by the Chinese government and officials'"
+    },
+    {
+     "in": "blurb",
+     "text": "First Opium War 1839 to 1842, won by Britain",
+     "verdict": "supported",
+     "source": "state-first-opium-war",
+     "evidence": "'the First Opium War between Great Britain and China, from 1839 to 1842'; naval defeats, then the Treaty of Nanjing"
+    },
+    {
+     "in": "blurb",
+     "text": "Second Opium War 1856 to 1860, lost by the Qing",
+     "verdict": "supported",
+     "source": "orlandi-2023",
+     "evidence": "Section on external wars: 'the Second Opium War (1856–60)'; 'China’s loss in the two Opium Wars'"
+    },
+    {
+     "in": "blurb",
+     "text": "Western powers forced concessions from the Qing",
+     "verdict": "supported",
+     "source": "state-first-opium-war",
+     "evidence": "The 'unequal treaties' 'gave foreigners privileged status and extracted concessions from the Chinese'"
+    },
+    {
+     "in": "blurb",
+     "text": "Hong Xiuquan, who had failed the examinations, led the Taiping Rebellion",
+     "verdict": "supported",
+     "source": "orlandi-2023",
+     "evidence": "'commanded by Hong Xiuquan, an ethnic Hakka who failed the civil examinations four times'"
+    },
+    {
+     "in": "blurb",
+     "text": "It cost an estimated 20 million lives or more; crushed in 1864 (blurb and date note)",
+     "verdict": "supported",
+     "source": "afe-taiping",
+     "evidence": "'It is estimated that the entire rebellion cost more than twenty million lives'; 'Not until 1864' was it put down"
+    },
+    {
+     "in": "blurb",
+     "text": "Start given as 1850 or 1851 (date note)",
+     "verdict": "supported",
+     "source": "orlandi-2023",
+     "evidence": "Gives both 'Taiping Rebellion (1851–64)' and '(1850–64)'"
+    },
+    {
+     "in": "blurb",
+     "text": "The second war is also dated 1857 to 1858 or 1858 to 1860 (date note)",
+     "verdict": "supported",
+     "source": "afe-opium-war",
+     "evidence": "This page: 'a second war with China from 1858-1860'; the State Department page: 'Second Opium War (1857–1858)'"
+    }
+   ]
+  }
+ }
+}

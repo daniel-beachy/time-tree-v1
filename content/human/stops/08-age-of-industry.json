@@ -14,7 +14,7 @@
    "technology",
    "environment"
   ],
-  "blurb": "Before industry, almost all the energy people used for heat and work came from each year's plant growth, which set a hard limit on what an economy could make. In England people turned to coal: the energy of plants, stored over geological ages. Energy use rose massively, and output with it. Worldwide, burning it released about 9 million tonnes of carbon dioxide in 1750, and 3.5 billion in 1913.",
+  "blurb": "Before industry, almost all the energy people used for heat and work came from each year's plant growth, which set a hard limit on what an economy could make. In England people turned to coal: plant energy stored over geological ages. Energy use rose massively, and output with it. Worldwide, fossil fuels and industry released about 9 million tonnes of carbon dioxide in 1750, and 3.5 billion in 1913.",
   "confidence": "established",
   "sources": [
    "wrigley-2013",
@@ -34,8 +34,9 @@
    "from": 1750,
    "to": 1914,
    "title": "Carbon dioxide released each year, 1750 to 1914",
-   "note": "Figures for the 1700s are estimates. Fossil fuels and industry only."
-  }
+   "note": "All figures are estimates. Fossil fuels and industry only."
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "atlantic-revolutions",
@@ -52,11 +53,12 @@
    "power",
    "knowledge"
   ],
-  "blurb": "On 4 July 1776, thirteen British colonies in North America declared their independence, holding it \"self-evident, that all men are created equal\" and that governments get their powers from \"the consent of the governed\". In August 1789, France's National Assembly declared that \"men are born and remain free and equal in rights\". Both set out the idea that government exists to protect the rights of the people.",
+  "blurb": "On 4 July 1776, thirteen British colonies in North America declared their independence, holding it \"self-evident, that all men are created equal\" and that governments get \"their just powers from the consent of the governed\". In August 1789, France's National Assembly declared that \"men are born and remain free and equal in rights\". Both held that government exists to protect people's rights. Neither ended slavery.",
   "confidence": "established",
   "sources": [
    "archives-declaration-1776",
-   "conseil-declaration-1789"
+   "conseil-declaration-1789",
+   "chnm-haiti"
   ],
   "links": [
    {
@@ -82,7 +84,8 @@
      "United States of America"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "haitian-revolution",
@@ -98,11 +101,12 @@
    "power",
    "movement"
   ],
-  "blurb": "In 1791, in the French colony of Saint-Domingue, enslaved Africans rose up in the first and only successful revolt of its kind. Their leader, Toussaint Louverture, controlled the colony by 1801, but Napoleon had him arrested; he died in a French prison in 1803. In 1804 the French surrendered and Jean-Jacques Dessalines declared independence. Haiti became the first independent Black republic.",
+  "blurb": "In 1791, in the French colony of Saint-Domingue, enslaved Africans rose up in the first and only successful revolt of its kind. Toussaint Louverture, who became their leading general, controlled the colony by 1801, but Napoleon had him arrested; he died in a French prison in 1803. Jean-Jacques Dessalines fought on, the French were defeated, and in 1804 he declared independence. Haiti became the first independent Black republic.",
   "confidence": "established",
   "sources": [
    "age-of-revolution-haiti",
-   "state-haitian-revolution"
+   "state-haitian-revolution",
+   "chnm-haiti"
   ],
   "deep": true,
   "links": [
@@ -114,7 +118,7 @@
   "major": true,
   "place": {
    "name": "Saint-Domingue (Haiti)",
-   "lat": 19.0,
+   "lat": 19,
    "lon": -72.4
   },
   "map": {
@@ -130,7 +134,8 @@
     "land",
     "polities"
    ]
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "vaccines-and-germs",
@@ -146,11 +151,15 @@
    "health",
    "knowledge"
   ],
-  "blurb": "In 1796 the English doctor Edward Jenner inoculated an 8-year-old boy with matter from a dairymaid's cowpox sores, then with smallpox; the boy did not fall ill. Jenner named the method vaccination, from vacca, Latin for cow. In 1854 John Snow linked a London cholera outbreak to a single water pump, and in 1876 Robert Koch identified the bacterium that causes anthrax.",
+  "blurb": "In 1796 the English doctor Edward Jenner inoculated an 8-year-old boy with matter from a dairymaid's cowpox sore, and later with smallpox; no disease followed. The method came to be called vaccination, from vacca, Latin for cow. In 1854 John Snow linked a London cholera outbreak to a single water pump, and in 1876 Robert Koch's proof that a particular bacterium causes anthrax was published.",
   "confidence": "established",
   "sources": [
-   "riedel-2005",
+   "jenner-1798",
+   "weiss-esparza-2015",
+   "who-smallpox-vaccination",
+   "smith-2011-jenner",
    "avdulla-2024",
+   "nobel-koch",
    "blevins-2010"
   ],
   "links": [
@@ -179,7 +188,8 @@
      "london"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "first-billion",
@@ -194,12 +204,14 @@
   "themes": [
    "health"
   ],
-  "blurb": "For almost all of history the number of people grew very slowly. By the best estimates, the world passed one billion people for the first time around 1805. In 1750 there had been about 750 million; by 1914 there were about 1.8 billion. The second billion took little more than a century, where the first had taken the whole of human history.",
+  "blurb": "For almost all of history the number of people grew very slowly. By one estimate, the world passed one billion people for the first time around 1805. In 1750 there had been about 750 million; by 1914 there were about 1.8 billion. The second billion took only about 120 years, where the first had taken the whole of human history.",
   "confidence": "established",
   "sources": [
-   "owid-population"
+   "owid-population",
+   "owid-population-growth",
+   "census-historical-population"
   ],
-  "dateNote": "Population figures before 1950 are estimates; the year the world passed one billion is uncertain by several years.",
+  "dateNote": "Population figures this far back are estimates, and they differ: from about 630 to 960 million people in 1750, and from about 810 million to 1.1 billion in 1800. The first billion may have come before 1800, or some decades after 1805.",
   "links": [
    {
     "label": "World population",
@@ -213,8 +225,9 @@
    "from": 1700,
    "to": 1914,
    "title": "People alive, 1700 to 1914",
-   "note": "Estimates before 1950 come from historical and archaeological evidence."
-  }
+   "note": "Figures before 1950 are historical estimates."
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "learning-to-read",
@@ -230,12 +243,12 @@
   "themes": [
    "knowledge"
   ],
-  "blurb": "Two centuries ago only a small elite could read and write: the best estimate is 12 percent of the world's people in 1820. Over the 19th century the share more than doubled. In England, two-thirds of men and about half of women were literate by 1840, and the gap between them had almost closed by 1900. Yet in 1870 only one person in four worldwide attended school.",
+  "blurb": "Two centuries ago only a small elite could read and write: the best estimate is 12 percent of the world's people in 1820. In 1870 only one person in four worldwide attended school, and by 1900 about 21 percent could read and write. England was ahead: two-thirds of men and about half of women were literate by 1840, and the gap between them had almost closed by 1900.",
   "confidence": "established",
   "sources": [
    "owid-literacy"
   ],
-  "dateNote": "Literacy rates before 1900 are estimates from signatures, censuses and school records.",
+  "dateNote": "Early literacy rates are estimates. England's come from the share of people who could sign documents, a very basic test.",
   "links": [
    {
     "label": "Literacy",
@@ -249,13 +262,14 @@
     "land",
     "polities"
    ]
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "opium-and-taiping",
   "kind": "event",
   "title": "The Opium Wars and the Taiping war",
-  "year": 1840,
+  "year": 1839,
   "yearEnd": 1864,
   "precision": "range",
   "regions": [
@@ -265,12 +279,15 @@
    "power",
    "exchange"
   ],
-  "blurb": "European merchants wanted Chinese goods and wanted to sell their own in China, opium among them. The Opium Wars with Britain, fought between the 1840s and 1860s, forced concessions from the Qing. Inside China, a failed examination candidate, Hong Xiuquan, led the Taiping Rebellion from 1851 to 1864. Over 20 million people died in it, the bloodiest civil war in recorded history.",
+  "blurb": "Western traders wanted Chinese silk and tea, but China wanted few of their goods, so they sold it smuggled opium despite repeated bans. Britain won two Opium Wars, in 1839 to 1842 and 1856 to 1860, and Western powers forced concessions from the Qing. Inside China, Hong Xiuquan, who had failed the civil service examinations, led the Taiping Rebellion. It cost an estimated 20 million lives or more.",
   "confidence": "established",
   "sources": [
-   "orlandi-2023"
+   "orlandi-2023",
+   "state-first-opium-war",
+   "afe-opium-war",
+   "afe-taiping"
   ],
-  "dateNote": "Sources give the Taiping Rebellion's start as 1850 or 1851. Death tolls are estimates, since there was no census.",
+  "dateNote": "Sources give the Taiping Rebellion's start as 1850 or 1851; it was crushed in 1864. Its death toll is an estimate. The second Opium War is also dated 1857 to 1858 or 1858 to 1860.",
   "links": [
    {
     "label": "Taiping Rebellion",
@@ -305,7 +322,8 @@
      "Qing Dynasty"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "mass-migration",

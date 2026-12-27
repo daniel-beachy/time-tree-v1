@@ -374,13 +374,23 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `cliopatria-2025` | full | PMC11822181 (E-utilities XML) |
 | `owid-population` | full | https://ourworldindata.org/grapher/population |
 | `owid-co2` | full | https://ourworldindata.org/grapher/annual-co2-emissions |
-| `wrigley-2013` | abstract | PubMed |
+| `wrigley-2013` | abstract | OpenAlex (PubMed refused the search by DOI on Dec 27) |
 | `archives-declaration-1776` | full | https://www.archives.gov/founding-docs/declaration-transcript |
 | `conseil-declaration-1789` | full | https://www.conseil-constitutionnel.fr/en/declaration-of-human-and-civic-rights-of-26-august-1789 |
 | `age-of-revolution-haiti` | full | https://ageofrevolution.org/?p=6967 |
-| `riedel-2005` | maybe | PMC1200696 (web page; showed a check page) |
+| `jenner-1798` | full | https://www.gutenberg.org/cache/epub/29414/pg29414.txt; replaces `riedel-2005`, which no copy of opens |
+| `weiss-esparza-2015` | full | PMC4360126 (E-utilities XML) |
+| `smith-2011-jenner` | full | PMC3342363 (E-utilities XML) |
+| `who-smallpox-vaccination` | full | its own page |
+| `nobel-koch` | full | its own page |
+| `chnm-haiti` | full | its own page |
+| `owid-population-growth` | full | its own page |
+| `census-historical-population` | full | its own page (script) |
+| `state-first-opium-war` | full | its own page |
+| `afe-opium-war` | full | its own page |
+| `afe-taiping` | full | its own page |
 | `avdulla-2024` | full | PMC11416802 (E-utilities XML) |
-| `blevins-2010` | abstract | PubMed |
+| `blevins-2010` | abstract | OpenAlex |
 | `orlandi-2023` | full | PMC10437944 (E-utilities XML) |
 | `abramitzky-2012` | full | PMC4651453 (E-utilities XML) |
 | `ndl-meiji-1` | full | https://www.ndl.go.jp/modern/e/cha1/index.html |
