@@ -47,6 +47,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 06:13 UTC | lock | H2
 2026-12-27 06:22 UTC | done | H2 | Rivers and lakes appear with zoom, 20 stops name the rivers they are about, the coast has a soft edge, Antarctica is out of the world view and ice-age maps show no rivers. Looked at 13 stops at 1440 and 375 px and four of them at three zooms; 1024 px was only shot, not looked at closely. Panning at 4x slowdown keeps a median of 60 fps, but close up at 2x pixels one frame in ten still takes over 100 ms without a graphics card. Subagents: none
 2026-12-27 06:22 UTC | lock | H3
+2026-12-27 06:33 UTC | done | H3 | Labels are placed by importance and never touch: 42 pairs touched at 1440 px and 133 at 375 px, now none, and none sits on a highlighted place (also 0 at 1024 px). `npm run check:labels` checks all 111 map stops. State names stay on their state or get a thin line to it. Looked at every map at 375 px and most at 1440 px, small; five names don't fit at 375 px. Label movement while panning was timed (6 ms a frame at 4x slowdown), not watched. Subagents: none
 
 ## For the owner
 
@@ -111,6 +112,10 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-27, H2: lakes made by dams, and canals, are left off every map, including the modern ones, so Lake Volta and the Suez Canal don't show in chapter 9. To reverse it, empty `MAN_MADE` in `scripts/human/build-human.mjs`.
 - 2026-12-27, H2: the Aral Sea is drawn as it is today, a few remnants, also on old maps, because no free outline of the old lake is in the repo. Rivers also have today's courses.
 - 2026-12-27, for D12: the sources page should credit Natural Earth for the terrain, rivers and lakes, and say that rivers follow today's courses.
+- 2026-12-27, H3: a state's name that doesn't fit on it stands beside it with a thin line, instead of curving. To reverse it, remove the last `tries.push` for highlighted states in `src/human/map/engine.ts`.
+- 2026-12-27, for H5: names that find no room: "Nazi Germany" on `second-world-war` at 1024 and 375 px (the "Auschwitz-Birkenau" label covers it at that zoom), "Kingdom of the Franks" on `plagues-and-falls` at the same widths, and at 375 px "Sri Lanka" on `empires-end` and "Viking settlements" on `norse-in-newfoundland`. A closer view on those stops would help.
+- 2026-12-27, for H5: "Beringia" on `first-dogs` never shows, because its point (170 degrees west) is at the far left of the world, not beside Siberia. Moving the label to about 178 degrees east would fix it.
+- 2026-12-27, for H5: the world map fills only about half the height of the panel at 1440 px, with empty sea above and below it.
 
 ## D1: which sources open from here (2026-12-26)
 
