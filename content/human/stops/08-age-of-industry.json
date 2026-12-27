@@ -36,7 +36,17 @@
    "title": "Carbon dioxide released each year, 1750 to 1914",
    "note": "All figures are estimates. Fossil fuels and industry only."
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/buried-sunshine.webp",
+   "width": 788,
+   "height": 602,
+   "alt": "Boys in caps and coats sit bent over chutes in a dim, dusty hall, while a man with a stick stands beside them.",
+   "caption": "Boys at work in a coal company's breaker, where coal was broken up and sorted, in Pennsylvania in 1911.",
+   "credit": "Lewis Hine, Art Institute of Chicago (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.artic.edu/artworks/23334"
+  }
  },
  {
   "id": "atlantic-revolutions",
@@ -189,7 +199,17 @@
     ]
    }
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/vaccines-and-germs.webp",
+   "width": 1056,
+   "height": 1013,
+   "alt": "A street map with small black bars stacked along the streets, thickest near the centre.",
+   "caption": "Part of the cholera map in John Snow's book of 1855. The black bars mark deaths. They cluster around the pump in Broad Street.",
+   "credit": "Wellcome Collection (cropped)",
+   "licence": "Public domain",
+   "sourceUrl": "https://wellcomecollection.org/works/uqa27qrt"
+  }
  },
  {
   "id": "first-billion",
@@ -370,7 +390,17 @@
     ]
    }
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/mass-migration.webp",
+   "width": 792,
+   "height": 1128,
+   "alt": "A woman holding a baby stands with a boy carrying a large sack and a small girl, in front of piled-up luggage.",
+   "caption": "An Italian family looking for lost baggage at Ellis Island, New York, in 1905.",
+   "credit": "Lewis Hine, Art Institute of Chicago (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.artic.edu/artworks/23347"
+  }
  },
  {
   "id": "meiji-japan",
@@ -427,7 +457,17 @@
     ]
    }
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/meiji-japan.webp",
+   "width": 826,
+   "height": 1135,
+   "alt": "A Japanese print of a heavy-faced man in a decorated uniform, with writing and drawings of hats above him.",
+   "caption": "Commodore Perry as a Japanese printmaker showed him, about 1853 or 1854.",
+   "credit": "Art Institute of Chicago (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.artic.edu/artworks/14856"
+  }
  },
  {
   "id": "darwin-origin",
@@ -486,7 +526,17 @@
     ]
    }
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/darwin-origin.webp",
+   "width": 722,
+   "height": 1280,
+   "alt": "The title page of On the Origin of Species, with an owner's signature at the top.",
+   "caption": "The title page of the first edition, printed by John Murray in 1859.",
+   "credit": "Wellcome Collection",
+   "licence": "Public domain",
+   "sourceUrl": "https://wellcomecollection.org/works/ts33w2rk"
+  }
  },
  {
   "id": "steamships",
@@ -521,7 +571,17 @@
     "polities"
    ]
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/steamships.webp",
+   "width": 1280,
+   "height": 1013,
+   "alt": "A long wooden ship's deck under construction, with funnels, loose pipes and a group of men standing in the middle.",
+   "caption": "The deck of the Great Eastern, for over forty years the largest steamship ever built, photographed in 1857.",
+   "credit": "Robert Howlett, Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1996.355"
+  }
  },
  {
   "id": "scramble-for-africa",
@@ -630,6 +690,16 @@
     ]
    }
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/first-flight.webp",
+   "width": 1280,
+   "height": 661,
+   "alt": "A biplane just above the sand with a man lying on its lower wing, and another man standing to the right.",
+   "caption": "The first flight, 17 December 1903. Orville is at the controls; Wilbur looks on.",
+   "credit": "NASA (cropped)",
+   "licence": "Public domain",
+   "sourceUrl": "https://images.nasa.gov/details/9248164"
+  }
  }
 ]

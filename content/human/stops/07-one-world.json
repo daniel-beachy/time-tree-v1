@@ -131,6 +131,16 @@
      "Mughal Empire"
     ]
    }
+  },
+  "image": {
+   "src": "img/human/ottomans-safavids-mughals.webp",
+   "width": 957,
+   "height": 1280,
+   "alt": "A finely drawn, pale painting of riders chasing elephants below hills and trees.",
+   "caption": "The Mughal emperor Akbar, on horseback at upper left, directs the capture of wild elephants in 1564. Painted about 1602 for a book on his life.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/2013.309.a"
   }
  },
  {
@@ -207,6 +217,16 @@
      "trans-saharan"
     ]
    }
+  },
+  "image": {
+   "src": "img/human/songhai-benin-kongo.webp",
+   "width": 1058,
+   "height": 1280,
+   "alt": "A metal plaque with three standing figures in tall headdresses, the largest in the middle held up by the hands of the other two.",
+   "caption": "A plaque cast by Benin's royal brasscasters in the 1500s or 1600s. Two attendants support the Oba, the king. Nearly 900 plaques once decorated his palace.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1999.1"
   }
  },
  {
@@ -592,6 +612,16 @@
      "text": "Mainz"
     }
    ]
+  },
+  "image": {
+   "src": "img/human/printing-and-reformation.webp",
+   "width": 990,
+   "height": 951,
+   "alt": "A printed page with two dense columns of black letters and a few capitals added by hand in red and blue.",
+   "caption": "A page of a Bible printed by Gutenberg in Germany in the early 1450s. The coloured letters were added by hand.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1968.261"
   }
  },
  {
@@ -732,6 +762,16 @@
      "text": "Nuremberg"
     }
    ]
+  },
+  "image": {
+   "src": "img/human/new-science.webp",
+   "width": 990,
+   "height": 1280,
+   "alt": "The first page of an old printed book in Latin, headed Philosophiae Naturalis Principia Mathematica.",
+   "caption": "Page 1 of Newton's Principia, printed in 1687.",
+   "credit": "Wellcome Collection (cropped)",
+   "licence": "Public domain",
+   "sourceUrl": "https://wellcomecollection.org/works/n93hjug9"
   }
  },
  {
@@ -873,6 +913,16 @@
      "Qing Dynasty"
     ]
    }
+  },
+  "image": {
+   "src": "img/human/tokugawa-and-qing.webp",
+   "width": 1280,
+   "height": 824,
+   "alt": "A painted screen with gold clouds: a ship's boat on dark waves, and a crowd on a quay with buildings behind.",
+   "caption": "European merchants, almost certainly Portuguese, arriving in Japan with their priests. Part of a Japanese folding screen of about 1600, before they were shut out.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1960.193"
   }
  },
  {
@@ -938,6 +988,16 @@
      "Dutch Republic"
     ]
    }
+  },
+  "image": {
+   "src": "img/human/dutch-east-india-company.webp",
+   "width": 1280,
+   "height": 1093,
+   "alt": "Two white porcelain jugs with blue coats of arms and silver lids.",
+   "caption": "Jugs made in Japan about 1662 to 1676, with the arms of the Valckeniers, a Dutch family active in the company.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1970.46"
   }
  },
  {
