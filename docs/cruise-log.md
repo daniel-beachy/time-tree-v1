@@ -26,6 +26,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 22:15 UTC | done | D7b | Last five stops of chapter 2 checked with records, chapter 2 complete; Monte Verde's date is now shown as disputed (2026 paper and replies), dogs updated for finds of 2026, the route into the Americas left open, nine sources added; giant-animals-vanish and meeting-the-relatives re-opened and both pass; five papers read as abstracts only. Subagents: one second reader (Opus)
 2026-12-26 23:06 UTC | lock | D8a
 2026-12-26 23:16 UTC | done | D8a | First six stops of chapter 4 checked with records; the Great Pyramid moved from 2560 to about 2600 BCE, Uruk and early writing now rest on open sources instead of one unopenable book, about ten overstatements fixed, eight sources added; six sources read as abstracts only. D8b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
+2026-12-27 00:06 UTC | lock | D8b
 
 ## For the owner
 
