@@ -8,7 +8,8 @@
     "build": "node scripts/human/build-human.mjs && tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "check:human": "node scripts/human/build-human.mjs --check"
+    "check:human": "node scripts/human/build-human.mjs --check",
+    "test:map": "node scripts/human/test-relief.mjs"
   },
   "dependencies": {
     "d3": "^7.9.0",

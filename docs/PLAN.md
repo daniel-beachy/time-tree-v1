@@ -1065,3 +1065,12 @@ Eighteen more stops have a picture: six in chapter 7, seven in chapter 8 and fiv
 - **Pictures by people of the time**, called what they are: Akbar's elephant hunt was painted for him some 40 years later, the screen in `tokugawa-and-qing` shows Portuguese merchants before they were shut out, and `meiji-japan` has a Japanese print of Perry.
 - **`first-world-war`** shows wounded soldiers being treated, from a page printed at the time. Nothing graphic can be seen.
 - **Tried and left out:** a 1750 engraving of a Potosí mine and lithographs of an opium factory (artists' impressions), and Wedgwood's anti-slavery medallion (the stop doesn't cover abolition). No good free picture turned up for the Great Dying, Haiti, the Scramble for Africa, the Second World War, the end of empires, China or the web.
+
+### H1: terrain (2026-12-27, Opus)
+
+- **What draws it:** `src/human/map/relief.ts` asks `relief.worker.ts` for the shading, which turns Natural Earth's grey relief (longitude and latitude) into Equal Earth and into see-through light and shadow. The sums are in `reliefMath.ts`; `npm run test:map` checks them against d3.
+- **Where it sits:** over the land fill and under everything else, because the shading is transparent wherever the ground is flat. State fills are see-through, so mountains still show inside an empire.
+- **Sizes:** the 2048 file (75 KB) loads after the land. The 4096 file (338 KB) loads only on a map at least 600 px wide, once zoomed in far enough to need it. Each comes with halved copies, so a zoomed-out map doesn't sparkle. Results are kept for the visit, one per size and middle longitude.
+- **Without it:** a browser that can't draw off the main thread, or a failed download, leaves the flat map as it was.
+- **Land** is now cut into separate pieces, and pieces off screen are skipped.
+- **Tuning the look:** the two ceilings and curves in `tint()`, and the gain in the worker.

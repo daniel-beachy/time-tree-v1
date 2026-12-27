@@ -16,7 +16,7 @@ import { loadRelief, type Relief, type ReliefSize } from './relief';
 
 type Props = Record<string, unknown> & { id?: string; name?: string; from?: number; to?: number; date?: number; kind?: string; label?: string };
 type Feat = Feature<Geometry, Props>;
-interface Drawn { f: Feat; path: Path2D | null; xy: [number, number] | null; pts?: [number, number][]; /** Rough width in degrees, for deciding which shapes earn a label. */ size?: number }
+interface Drawn { f: Feat; path: Path2D | null; xy: [number, number] | null; pts?: [number, number][]; /** Rough width in degrees, for deciding which shapes earn a label. */ size?: number; /** Land only: [x0, y0, x1, y1] in map units, so pieces off screen can be skipped. */ box?: [number, number, number, number] }
 interface View { k: number; x: number; y: number }
 
 /** Region views as [west, south, east, north]. */
@@ -119,7 +119,7 @@ export class MapEngine {
     this.sphere = new Path2D(geoPath(this.projection)({ type: 'Sphere' }) ?? '');
     const [[x0, y0], [x1, y1]] = geoPath(this.projection).bounds({ type: 'Sphere' });
     this.globe = [x0, y0, x1 - x0, y1 - y0];
-    for (const [key, feats] of this.raw) this.layers.set(key, this.project(feats));
+    for (const [key, feats] of this.raw) this.layers.set(key, this.project(feats, key));
   }
 
   /** Move to a stop's map state. */
@@ -188,9 +188,9 @@ export class MapEngine {
       this.loading.add(key);
       loadJson<unknown>(`map/${key}.json`).then((data) => {
         if (this.destroyed) return;
-        const feats = toFeatures(data, key).map(rewind);
+        const feats = (key.startsWith('land') ? toFeatures(data, key).flatMap(pieces) : toFeatures(data, key)).map(rewind);
         this.raw.set(key, feats);
-        if (this.w) this.layers.set(key, this.project(feats));
+        if (this.w) this.layers.set(key, this.project(feats, key));
         this.requestDraw();
       }).catch(() => { /* a missing layer just does not draw */ }).finally(() => this.loading.delete(key));
     }
@@ -230,8 +230,12 @@ export class MapEngine {
     ctx.drawImage(img, (x0 - gx) * sx, (y0 - gy) * sy, (x1 - x0) * sx, (y1 - y0) * sy, x0, y0, x1 - x0, y1 - y0);
     ctx.globalAlpha = 1;
   }
-  private project(feats: Feat[]): Drawn[] {
+  private project(feats: Feat[], key: string): Drawn[] {
     const path = geoPath(this.projection);
+    if (key.startsWith('land')) return feats.map((f) => {
+      const d = path(f as GeoPermissibleObjects), [[x0, y0], [x1, y1]] = path.bounds(f as GeoPermissibleObjects);
+      return { f, path: d ? new Path2D(d) : null, xy: null, box: [x0, y0, x1, y1] };
+    });
     return feats.map((f) => {
       if (f.geometry.type === 'Point') return { f, path: null, xy: this.projection(f.geometry.coordinates as [number, number]) };
       const d = path(f as GeoPermissibleObjects);
@@ -306,7 +310,8 @@ export class MapEngine {
     const land = (!moving && this.layers.get('land-50m')) || this.layers.get('land-110m') || this.layers.get('land-50m');
     if (land) {
       ctx.fillStyle = COLORS.land; ctx.strokeStyle = COLORS.coast; ctx.lineWidth = 0.6 * px;
-      for (const d of land) if (d.path) { ctx.fill(d.path); ctx.stroke(d.path); }
+      const x0 = -x / k - px, y0 = -y / k - px, x1 = (w - x) / k + px, y1 = (h - y) / k + px;
+      for (const { path, box: b } of land) if (path && (!b || (b[0] < x1 && b[2] > x0 && b[1] < y1 && b[3] > y0))) { ctx.fill(path); ctx.stroke(path); }
       this.drawRelief();
       this.wantRelief();
     }
@@ -486,6 +491,12 @@ function toFeatures(data: unknown, key: string): Feat[] {
     return fc.type === 'FeatureCollection' ? fc.features : [fc];
   }
   return d.features ?? [];
+}
+
+/** One feature for each separate piece of land. */
+function pieces(f: Feat): Feat[] {
+  const g = f.geometry;
+  return g.type === 'MultiPolygon' ? g.coordinates.map((coordinates) => ({ ...f, geometry: { type: 'Polygon', coordinates } })) : [f];
 }
 
 /**
