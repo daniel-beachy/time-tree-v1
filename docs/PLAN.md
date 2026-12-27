@@ -1035,3 +1035,14 @@ Seven of 13 stops checked: `buried-sunshine`, `atlantic-revolutions`, `haitian-r
 - **Chapter intro:** its lines on cities, vaccines, fertiliser and the internet hold.
 - A second reader, given only the packet and the sources, found nine points; six led to a change. Not used: moving the carbon dioxide figures to 2025 (our series stops at 2024), and two notes the chart already prints below itself.
 - **Audit of D10a:** `second-world-war` and `china-revolution-famine-reform` were picked at random and their sources re-opened. Both pass.
+
+### D11a: pictures for chapters 1 to 3 (2026-12-27, Opus)
+
+Eighteen stops now have a picture, six in each chapter. Each shows the actual object, site or bones: figures cut from open-access papers (CC BY 4.0, 14), National Park Service photos (2), an ice core from the U.S. National Ice Core Laboratory and an 1880 photograph from the Wellcome Collection (public domain, 4 in all). The licence was read in each paper's own licence statement or on the picture's page.
+
+- **Hash:** `stopHash` in `lib-check.mjs` doesn't include the image, so adding one doesn't void a check.
+- **New `caption` field.** The card had only a credit line, and a picture of seven stones means nothing without a word on what they are. Captions say only what the picture's own source says. `width` and `height` are stored too, so the cards don't jump while pictures load and links to a stop land where they should.
+- **The build now fails** if a picture has no caption, is not a lossy WebP, is over 200 KB or 1,600 px wide, or has the wrong size written down.
+- **Height limit:** 380 px, 250 px on phones, so the text stays in view.
+- **Ice core:** NASA's page credits the laboratory but names no licence. The laboratory's staff were U.S. Geological Survey employees, and Wikimedia Commons lists the neighbouring section of the same core (GISP2, 1,837 metres) as public domain for that reason.
+- **Tried and left out:** Jericho's tower, Lake Toba and a Mehrgarh figurine (the files are on Wikimedia Commons, which refuses downloads from here), the *Homo sapiens* skull from Jebel Irhoud and the Olorgesailie hand axes (share-alike licences), and the Jōmon pots (only drawings). How to find pictures from the cloud is at the end of `docs/source-access.md`.

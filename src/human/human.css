@@ -90,7 +90,8 @@
 .hs-badge { font-family: var(--sans); font-size: 11px; color: var(--glow2); border: 1px solid var(--glow2); border-radius: 99px; padding: 1px 8px; }
 .hs-place { font-size: 13px; color: var(--muted); }
 .hs-card figure { margin: 4px 0; }
-.hs-card img { width: 100%; height: auto; border-radius: 10px; display: block; margin: 0 auto; }
+.hs-card { --pic-h: 380px; }
+.hs-card img { width: 100%; max-width: calc(var(--pic-h) * var(--ratio)); height: auto; aspect-ratio: var(--ratio); border-radius: 10px; display: block; margin: 0 auto; }
 .hs-card figcaption { margin-top: 6px; }
 .hs-debate { border-left: 2px solid var(--glow2); padding-left: 10px; color: var(--muted) !important; }
 .hs-actions { display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin-top: 4px; }
@@ -153,6 +154,7 @@
   [data-area='human'] { --hs-top: 0px; }
   [data-area='human'] .topbar { position: static; }
   .hs-chapter { display: block; }
+  .hs-card { --pic-h: 250px; }
   .hs-mapcol { height: 44svh; padding: 8px 8px 10px; gap: 8px; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--border); }
   .hs-readout { left: 14px; top: 14px; max-width: calc(100% - 28px); padding: 6px 10px; }
   .hs-chartpanel { padding: 66px 10px 8px; gap: 6px; }

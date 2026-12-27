@@ -154,9 +154,9 @@ export function Chapter({ index, chapter, stopId, deepOpen }: { index: HumanInde
             {s.place && <div className="hs-place">📍 {s.place.name}</div>}
             {s.image && (
               <figure>
-                {/* The size is set before the file loads, so the cards below don't jump. Tall pictures stop at 380 px. */}
+                {/* The size is set before the file loads, so the cards below don't jump. human.css limits how tall it gets. */}
                 <img src={s.image.src} alt={s.image.alt} width={s.image.width} height={s.image.height} loading="lazy"
-                  style={{ aspectRatio: `${s.image.width} / ${s.image.height}`, maxWidth: Math.round((380 * s.image.width) / s.image.height) }} />
+                  style={{ ['--ratio' as string]: s.image.width / s.image.height }} />
                 <figcaption className="tiny muted">{s.image.caption} Photo: <a href={s.image.sourceUrl} target="_blank" rel="noreferrer">{s.image.credit}</a> · {s.image.licence}</figcaption>
               </figure>
             )}
