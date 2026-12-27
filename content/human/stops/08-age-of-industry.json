@@ -14,7 +14,7 @@
    "technology",
    "environment"
   ],
-  "blurb": "Before industry, almost all the energy people used for heat and work came from each year's plant growth, which set a hard limit on what an economy could make. In England people turned to coal: plant energy stored over geological ages. Energy use rose massively, and output with it. Worldwide, fossil fuels and industry released about 9 million tonnes of carbon dioxide in 1750, 3.5 billion in 1913.",
+  "blurb": "Before industry, almost all the energy people used for heat and work came from each year's plant growth, which set a hard limit on what an economy could make. In England people turned to coal: plant energy stored over geological ages. Energy use rose massively, and output with it. Worldwide, fossil fuels and industry released about 9 million tonnes of carbon dioxide in 1750, and 3.5 billion in 1913.",
   "confidence": "established",
   "sources": [
    "wrigley-2013",
@@ -35,7 +35,8 @@
    "to": 1914,
    "title": "Carbon dioxide released each year, 1750 to 1914",
    "note": "All figures are estimates. Fossil fuels and industry only."
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "atlantic-revolutions",
@@ -52,11 +53,12 @@
    "power",
    "knowledge"
   ],
-  "blurb": "On 4 July 1776, thirteen British colonies in North America declared their independence, holding it \"self-evident, that all men are created equal\" and that governments get their powers from \"the consent of the governed\". In August 1789, France's National Assembly declared that \"men are born and remain free and equal in rights\". Both set out the idea that government exists to protect the rights of the people.",
+  "blurb": "On 4 July 1776, thirteen British colonies in North America declared their independence, holding it \"self-evident, that all men are created equal\" and that governments get \"their just powers from the consent of the governed\". In August 1789, France's National Assembly declared that \"men are born and remain free and equal in rights\". Both held that government exists to protect people's rights. Neither ended slavery.",
   "confidence": "established",
   "sources": [
    "archives-declaration-1776",
-   "conseil-declaration-1789"
+   "conseil-declaration-1789",
+   "chnm-haiti"
   ],
   "links": [
    {
@@ -82,7 +84,8 @@
      "United States of America"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "haitian-revolution",
@@ -115,7 +118,7 @@
   "major": true,
   "place": {
    "name": "Saint-Domingue (Haiti)",
-   "lat": 19.0,
+   "lat": 19,
    "lon": -72.4
   },
   "map": {
@@ -131,7 +134,8 @@
     "land",
     "polities"
    ]
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "vaccines-and-germs",
@@ -184,7 +188,8 @@
      "london"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "first-billion",
@@ -199,14 +204,14 @@
   "themes": [
    "health"
   ],
-  "blurb": "For almost all of history the number of people grew very slowly. By one widely used estimate, the world passed one billion people for the first time around 1805. In 1750 there had been about 750 million; by 1914 there were about 1.8 billion. The second billion took only about 120 years, where the first had taken the whole of human history.",
+  "blurb": "For almost all of history the number of people grew very slowly. By one estimate, the world passed one billion people for the first time around 1805. In 1750 there had been about 750 million; by 1914 there were about 1.8 billion. The second billion took only about 120 years, where the first had taken the whole of human history.",
   "confidence": "established",
   "sources": [
    "owid-population",
    "owid-population-growth",
    "census-historical-population"
   ],
-  "dateNote": "Population figures this far back are estimates, and they differ. Those for 1800 run from about 813 million to 1.1 billion people, so the first billion may have come before 1800, or some decades after 1805.",
+  "dateNote": "Population figures this far back are estimates, and they differ: from about 630 to 960 million people in 1750, and from about 810 million to 1.1 billion in 1800. The first billion may have come before 1800, or some decades after 1805.",
   "links": [
    {
     "label": "World population",
@@ -221,7 +226,8 @@
    "to": 1914,
    "title": "People alive, 1700 to 1914",
    "note": "Figures before 1950 are historical estimates."
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "learning-to-read",
@@ -237,7 +243,7 @@
   "themes": [
    "knowledge"
   ],
-  "blurb": "Two centuries ago only a small elite could read and write: the best estimate is 12 percent of the world's people in 1820. By 1900 it was about 21 percent. In England, two-thirds of men and about half of women were literate by 1840, and the gap between them had almost closed by 1900. Yet in 1870 only one person in four worldwide attended school.",
+  "blurb": "Two centuries ago only a small elite could read and write: the best estimate is 12 percent of the world's people in 1820. In 1870 only one person in four worldwide attended school, and by 1900 about 21 percent could read and write. England was ahead: two-thirds of men and about half of women were literate by 1840, and the gap between them had almost closed by 1900.",
   "confidence": "established",
   "sources": [
    "owid-literacy"
@@ -256,7 +262,8 @@
     "land",
     "polities"
    ]
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "opium-and-taiping",
@@ -272,7 +279,7 @@
    "power",
    "exchange"
   ],
-  "blurb": "Western traders wanted Chinese silk and tea, but China wanted few of their goods, so they sold it opium, smuggled in despite repeated bans. Britain won two Opium Wars, in 1839 to 1842 and 1856 to 1860, and forced concessions from the Qing. Inside China, a failed examination candidate, Hong Xiuquan, led the Taiping Rebellion. It cost an estimated 20 million lives or more, and has been called history's bloodiest civil war.",
+  "blurb": "Western traders wanted Chinese silk and tea, but China wanted few of their goods, so they sold it smuggled opium despite repeated bans. Britain won two Opium Wars, in 1839 to 1842 and 1856 to 1860, and Western powers forced concessions from the Qing. Inside China, Hong Xiuquan, who had failed the civil service examinations, led the Taiping Rebellion. It cost an estimated 20 million lives or more.",
   "confidence": "established",
   "sources": [
    "orlandi-2023",
@@ -280,7 +287,7 @@
    "afe-opium-war",
    "afe-taiping"
   ],
-  "dateNote": "Sources give the Taiping Rebellion's start as 1850 or 1851; it was crushed in 1864. Its death toll is an estimate.",
+  "dateNote": "Sources give the Taiping Rebellion's start as 1850 or 1851; it was crushed in 1864. Its death toll is an estimate. The second Opium War is also dated 1857 to 1858 or 1858 to 1860.",
   "links": [
    {
     "label": "Taiping Rebellion",
@@ -315,7 +322,8 @@
      "Qing Dynasty"
     ]
    }
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "mass-migration",

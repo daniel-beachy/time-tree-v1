@@ -1,6 +1,6 @@
 ## What happened
 
-Smallpox was one of the deadliest diseases in history. It killed roughly three in ten of the people it infected, and many survivors were left scarred or blind. In Asia and parts of Africa, people had long practised variolation: infecting a healthy person on purpose with matter from a smallpox sore, so that they caught a milder case and were protected afterwards. In England it was championed by Lady Mary Wortley Montagu, who had seen it done in Turkey. She had her son inoculated there, and her daughter in England in 1721. It was risky: about 2 percent of those inoculated died, though later refinements lowered that.
+Smallpox was one of the deadliest diseases in history. It killed roughly a quarter to a third of the people it infected, and many survivors were left scarred or blind. In Asia and parts of Africa, people had long practised variolation: infecting a healthy person on purpose with matter from a smallpox sore, so that they caught a milder case and were protected afterwards. In England it was championed by Lady Mary Wortley Montagu, who had seen it done in Turkey. She had her son inoculated there, and her daughter in England in 1721. It was risky: about 2 percent of those inoculated died, though later refinements lowered that.
 
 In May 1796 Edward Jenner took matter from a cowpox sore on the hand of a dairymaid, Sarah Nelmes, and inoculated an 8-year-old boy, James Phipps. In July he inoculated the boy again, this time with matter from a smallpox sore. No disease followed.
 
