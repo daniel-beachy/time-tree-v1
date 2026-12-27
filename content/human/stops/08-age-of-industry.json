@@ -605,6 +605,25 @@
    "name": "Kitty Hawk, North Carolina",
    "lat": 36.02,
    "lon": -75.67
+  },
+  "map": {
+   "year": 1900,
+   "view": {
+    "center": [
+     -84,
+     37
+    ],
+    "zoom": 3.4
+   },
+   "layers": [
+    "land",
+    "polities"
+   ],
+   "highlight": {
+    "polities": [
+     "United States of America"
+    ]
+   }
   }
  }
 ]
