@@ -983,5 +983,6 @@ All five are `checked`. Chapter 7 is `complete` (14 of 14), and `mansa-musa` is 
 - **Same problem:** Enheduanna as the certain author of her poems. All copies are centuries later, and some scholars think later writers shaped them. The stop is now `debated` and says "if they are hers".
 - **Smaller fixes:** Lapita's makers left the Bismarck Archipelago one to three centuries later (not "two or three"), and the DNA comes from four people; oracle bones were mostly the royal family's, and farmers are not said to have sold them until 1899.
 - **Chapter intro:** mathematics and taxes as inventions of the first cities, and "the first international system", were in none of the stops' sources. Both were reworded.
+- A second reader, given only the packet and the sources, found six problems in the corrected text, among them a quote of Hammurabi's taken from the wrong passage. All were fixed.
 - **Audit of D8a:** `steppe-herders` and `caral` were picked at random and their sources re-opened. Both pass.
 - **Read as abstracts only:** Denham 2012, Knapp and Manning 2016, Hinzen 2018. Millek 2023 only as the publisher's sample.
