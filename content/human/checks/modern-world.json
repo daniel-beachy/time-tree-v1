@@ -1,0 +1,613 @@
+{
+ "stops": {
+  "first-world-war": {
+   "hash": "76c4f496f235",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "The heir to the Austro-Hungarian throne was assassinated in Sarajevo on 28 June 1914; the powers named were at war by August",
+     "verdict": "supported",
+     "source": "ushmm-ww1",
+     "evidence": "'Outbreak of World War I': 'in Sarajevo on June 28, 1914, sparked the hostilities. Fighting began in August 1914'; next section lists both sides"
+    },
+    {
+     "in": "blurb",
+     "text": "Fighting spread to Africa, Asia and the Pacific",
+     "verdict": "supported",
+     "source": "ushmm-ww1",
+     "evidence": "'The Scope of Fighting': 'Combat also took place in Africa, Asia, the Middle East, and the Pacific Islands'"
+    },
+    {
+     "in": "blurb",
+     "text": "An armistice silenced the western front on 11 November 1918",
+     "verdict": "supported",
+     "source": "ushmm-ww1",
+     "evidence": "'Armistice': 'At 11:00 a.m. on November 11 (11/11), 1918, fighting on the western front ceased'"
+    },
+    {
+     "in": "blurb",
+     "text": "More than 8.5 million soldiers died, and as many as 13 million civilians; no careful count of civilians was kept",
+     "verdict": "supported",
+     "source": "ushmm-ww1",
+     "evidence": "'Military Losses' and 'Civilian Losses': 'as many as 13,000,000 non-combatants', 'mostly from starvation, disease, military action, and massacres'"
+    },
+    {
+     "in": "deep",
+     "text": "Confidence of a quick victory gave way to trenches at longest some 475 miles, from the North Sea to the Swiss border; new weapons, slow-changing tactics",
+     "verdict": "supported",
+     "source": "ushmm-ww1",
+     "evidence": "'The Scope of Fighting' gives the 475 miles; 'Military Losses' lists the weapons and says leaders 'failed to adjust their tactics'"
+    },
+    {
+     "in": "deep",
+     "text": "Over 57,000 British casualties on the Somme on 1 July 1916",
+     "verdict": "supported",
+     "source": "ushmm-ww1",
+     "evidence": "'Military Losses': 'the British Army on the Somme alone suffered over 57,000 casualties'"
+    },
+    {
+     "in": "deep",
+     "text": "The United States joined in April 1917; Russia had two revolutions and made peace in March 1918; Germany asked for an armistice",
+     "verdict": "supported",
+     "source": "ushmm-ww1",
+     "evidence": "Sections on US entry and the Russian Revolution (treaty 'signed on March 3, 1918') and 'Central Powers Surrender'"
+    },
+    {
+     "in": "deep",
+     "text": "Influenza came in three waves within about a year; the second was highly fatal; an estimated third of humanity, about 500 million, fell ill",
+     "verdict": "supported",
+     "source": "taubenberger-2006",
+     "evidence": "First paragraph ('one third of the world's population'); 'Were the 3 Waves': spring, September to November 1918, and early 1919 'in many nations'"
+    },
+    {
+     "in": "deep",
+     "text": "Germany lost about 1.77 million soldiers and Russia 1.7 million, the highest numbers",
+     "verdict": "supported",
+     "source": "ushmm-ww1",
+     "evidence": "'Military Losses': 'an estimated 1,773,700 and 1,700,000, respectively'"
+    },
+    {
+     "in": "deep",
+     "text": "Influenza deaths went unregistered, records were lost or causes misdiagnosed",
+     "verdict": "supported",
+     "source": "johnson-mueller-2002",
+     "evidence": "Abstract: 'nonregistration, missing records, misdiagnosis, and nonmedical certification'"
+    },
+    {
+     "in": "deep",
+     "text": "The virus was unknown in 1918; sequencing from autopsy tissue began in 1995 and confirmed it as the likely ancestor of later viruses",
+     "verdict": "supported",
+     "source": "taubenberger-2006",
+     "evidence": "Second and third paragraphs, and 'Trying To Understand What Happened': 'the likely ancestor of all 4 of the human and swine' lineages"
+    },
+    {
+     "in": "deep",
+     "text": "Estimates of 21.5 million, 24.7 to 39.3 million, and about 50 million, perhaps twice that",
+     "verdict": "supported",
+     "source": "johnson-mueller-2002",
+     "evidence": "Abstract, all figures; 'perhaps as much as 100 percent understated'"
+    },
+    {
+     "in": "deep",
+     "text": "A 2018 study: 13 countries and British India, 17.4 million, totals above 25 million not realistic",
+     "verdict": "supported",
+     "source": "spreeuwenberg-2018",
+     "evidence": "Abstract, all figures"
+    },
+    {
+     "in": "deep",
+     "text": "Where it began is unknown, as is why it killed so many healthy young adults",
+     "verdict": "supported",
+     "source": "taubenberger-2006",
+     "evidence": "'When and Where': data 'inadequate to identify the geographic origin'; age section: a pattern 'not been documented before or since'"
+    },
+    {
+     "in": "deep",
+     "text": "The tsar and the German emperor had both fallen before the war was over",
+     "verdict": "supported",
+     "source": "ushmm-ww1",
+     "evidence": "The first Russian revolution 'overthrew the imperial government'; 'the Kaiser’s abdication was announced' on 9 November 1918"
+    },
+    {
+     "in": "deep",
+     "text": "Harsh peace terms fed the resentment on which the Nazi movement grew",
+     "verdict": "supported",
+     "source": "ushmm-ww1-aftermath",
+     "evidence": "'The Rise of Extremism' and 'Undermining Democracy': 'severe peace terms' and voters' turn to Hitler"
+    }
+   ]
+  },
+  "revolution-and-depression": {
+   "hash": "02721104b280",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Two revolutions in Russia in 1917 overthrew the tsar's government and brought the Bolsheviks to power; civil war followed until 1922",
+     "verdict": "supported",
+     "source": "ushmm-ww1",
+     "evidence": "'Impact of US Entry into the War and the Russian Revolution': both revolutions and 'civil war in formerly Russian-ruled lands (1917–1922)'"
+    },
+    {
+     "in": "blurb",
+     "text": "In August 1929 a slump began in the United States and spread around the globe",
+     "verdict": "supported",
+     "source": "fedhist-great-depression",
+     "evidence": "'began in August 1929'; 'The contraction began in the United States and spread around the globe'"
+    },
+    {
+     "in": "blurb",
+     "text": "The Depression was worldwide (title)",
+     "verdict": "supported",
+     "source": "state-great-depression",
+     "evidence": "First paragraph: 'The Great Depression of the 1930s was a global event'"
+    },
+    {
+     "in": "blurb",
+     "text": "In Germany it brought mass unemployment and weakened the young republic",
+     "verdict": "supported",
+     "source": "ushmm-ww1-aftermath",
+     "evidence": "'Economic Collapse and Political Destabilization': 'spurring massive unemployment'; chaos 'destabilized the fragile Weimar Republic'"
+    },
+    {
+     "in": "blurb",
+     "text": "In January 1933 Hitler and the Nazi Party came to power",
+     "verdict": "supported",
+     "source": "ushmm-intro",
+     "evidence": "'began in January 1933 when Adolf Hitler and the Nazi Party came to power in Germany'"
+    },
+    {
+     "in": "blurb",
+     "text": "Date note: the bottom in March 1933, full recovery only during the Second World War",
+     "verdict": "supported",
+     "source": "fedhist-great-depression",
+     "evidence": "'The downturn hit bottom in March 1933'; 'Return to full output and employment occurred during the Second World War'"
+    }
+   ]
+  },
+  "two-to-eight-billion": {
+   "hash": "b7db37902898",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Two billion around 1927, about four billion by 1974, eight billion passed in 2022",
+     "verdict": "supported",
+     "source": "owid-population",
+     "evidence": "Chart data, World: 2.01 billion in 1927, 4.00 in 1974, 8.02 in 2022"
+    },
+    {
+     "in": "blurb",
+     "text": "The two world wars barely show on the curve",
+     "verdict": "supported",
+     "source": "owid-population",
+     "evidence": "Chart data: the yearly total rises in every year of both wars"
+    },
+    {
+     "in": "blurb",
+     "text": "Growth was fastest in the 1960s, over 2 percent a year, and is under 1 percent today",
+     "verdict": "supported",
+     "source": "owid-population",
+     "evidence": "Worked out from the chart data: 2.2 percent in 1963 and 1964, 0.9 percent in 2023"
+    },
+    {
+     "in": "deep",
+     "text": "For thousands of years most farmers' nitrogen came from soils, recycled manure and wastes, and legumes; it often limits harvests",
+     "verdict": "supported",
+     "source": "owid-fertilizer",
+     "evidence": "Paragraphs on nitrogen ('often the nutrient that is limiting') and on organic wastes and legumes before Haber-Bosch"
+    },
+    {
+     "in": "deep",
+     "text": "Haber found the process in 1908, Bosch scaled it up, and nitrogen fertiliser became available after 1910",
+     "verdict": "supported",
+     "source": "owid-fertilizer",
+     "evidence": "'until 1908 when the German chemist Fritz Haber'; 'commercialization of the Haber-Bosch process from 1910 onwards'"
+    },
+    {
+     "in": "deep",
+     "text": "The Green Revolution: publicly funded breeding of wheat, rice and maize for developing countries; yields up 208, 109 and 157 percent from 1960 to 2000",
+     "verdict": "supported",
+     "source": "pingali-2012",
+     "evidence": "Introduction: 'Large public investment in crop genetic improvement'; the section on yields gives all three figures"
+    },
+    {
+     "in": "deep",
+     "text": "The developing world's population more than doubled and cereal output tripled, from 30 percent more land",
+     "verdict": "supported",
+     "source": "pingali-2012",
+     "evidence": "First paragraph: 'only a 30% increase in land area cultivated'"
+    },
+    {
+     "in": "deep",
+     "text": "Fertiliser supported 42 percent of births in its first century and fed 44 percent of people in 2000; another study says about half in 2019",
+     "verdict": "supported",
+     "source": "owid-fertilizer",
+     "evidence": "Paragraphs on Erisman et al. (2008) and Rosa & Gabrielli (2023); the nitrogen-budget method is described under Smil"
+    },
+    {
+     "in": "deep",
+     "text": "Without the new varieties, food production in developing countries would have been almost 20 percent lower",
+     "verdict": "supported",
+     "source": "pingali-2012",
+     "evidence": "'food production in developing countries would have been almost 20% lower'"
+    },
+    {
+     "in": "deep",
+     "text": "Estimates converge on 40 to 50 percent; separating fertiliser from seed, irrigation and machines is hard",
+     "verdict": "supported",
+     "source": "owid-fertilizer",
+     "evidence": "'range of 40-50 percent of the population'; 'untangling the individual role of nitrogen fertilizers alone is challenging'"
+    },
+    {
+     "in": "deep",
+     "text": "Subsidies led to overuse of water, fertiliser and pesticide, with harm to soils and beyond the fields; marginal areas left behind; varieties unsuitable for Africa until the 1980s",
+     "verdict": "supported",
+     "source": "pingali-2012",
+     "evidence": "'policy environment that promoted injudicious and overuse of inputs'; 'chemical runoff'; 'marginal environments were left behind'; 'unsuitable varieties from Asia and Latin America'"
+    },
+    {
+     "in": "deep",
+     "text": "Malthus and Ehrlich predicted shortage; more than 8 billion people now, about half fed by nitrogen fertiliser",
+     "verdict": "supported",
+     "source": "owid-fertilizer",
+     "evidence": "First five paragraphs: 'supports approximately half of the global population'"
+    },
+    {
+     "in": "chart",
+     "text": "Before 1950 the yearly figures rise smoothly, with no dip for the wars or 1918",
+     "verdict": "supported",
+     "source": "owid-population",
+     "evidence": "Chart data: growth stays between 0.65 and 0.75 percent a year from 1914 to 1918, and 0.75 to 1.0 percent from 1939 to 1945"
+    },
+    {
+     "in": "deep",
+     "text": "About 1.6 billion people in 1900",
+     "verdict": "supported",
+     "source": "owid-population",
+     "evidence": "Chart data, World, 1900: 1,627,273,655"
+    }
+   ]
+  },
+  "second-world-war": {
+   "hash": "a7b45ce18ca9",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Japan had been at war with China since 1937",
+     "verdict": "supported",
+     "source": "ushmm-pacific",
+     "evidence": "'The Second Sino-Japanese War began in July 1937'"
+    },
+    {
+     "in": "blurb",
+     "text": "Germany invaded Poland on 1 September 1939 and surrendered in May 1945; Japan attacked Pearl Harbor in December 1941 and formally surrendered on 2 September",
+     "verdict": "supported",
+     "source": "ushmm-ww2",
+     "evidence": "Account of the war: all four dates; 'Japan formally surrendered on September 2'"
+    },
+    {
+     "in": "blurb",
+     "text": "Over 65 million people died, most of them civilians",
+     "verdict": "supported",
+     "source": "nam-ww2",
+     "evidence": "'Over 65 million people died during the Second World War. The majority were civilians'"
+    },
+    {
+     "in": "blurb",
+     "text": "The lower estimate is 55 million",
+     "verdict": "supported",
+     "source": "ushmm-ww2",
+     "evidence": "'World War II resulted in an estimated 55 million deaths worldwide'"
+    },
+    {
+     "in": "blurb",
+     "text": "Six million Jews were murdered by Nazi Germany and its collaborators",
+     "verdict": "supported",
+     "source": "ushmm-intro",
+     "evidence": "First sentence of the article"
+    },
+    {
+     "in": "deep",
+     "text": "Hitler came to power in January 1933; antisemitism was a basic part of Nazi belief; persecution began almost at once",
+     "verdict": "supported",
+     "source": "ushmm-intro",
+     "evidence": "'Almost immediately' Jews were excluded from German life; the numbers page calls antisemitism 'a basic tenet of Nazi ideology'"
+    },
+    {
+     "in": "deep",
+     "text": "Britain and France declared war on 3 September; Germany controlled most of Europe by 1942; the Soviet Union was invaded in June 1941",
+     "verdict": "supported",
+     "source": "ushmm-ww2",
+     "evidence": "'declaring war on Germany on September 3'; 'incorporated, seized, or occupied most of the continent'; June 22, 1941"
+    },
+    {
+     "in": "deep",
+     "text": "Mass shootings of Jewish men, then whole communities, on the outskirts of towns, with local helpers; as many as two million shot or gassed in vans",
+     "verdict": "supported",
+     "source": "ushmm-intro",
+     "evidence": "Section on mass shootings: by August 1941 'entire Jewish communities'; 'As many as 2 million Jews were murdered in mass shootings or gas vans'"
+    },
+    {
+     "in": "deep",
+     "text": "Five killing centres in occupied Poland built for the sole purpose of murdering Jews with gas; deported there mostly by train; about 2.7 million murdered",
+     "verdict": "supported",
+     "source": "ushmm-killing-centers",
+     "evidence": "'five killing centers for the sole purpose of murdering Jewish people'; paragraphs on transports and on the 2.7 million"
+    },
+    {
+     "in": "deep",
+     "text": "Nearly 1.1 million Jews were deported to Auschwitz",
+     "verdict": "supported",
+     "source": "auschwitz-victims",
+     "evidence": "'for a total of almost 1.1 million'"
+    },
+    {
+     "in": "deep",
+     "text": "About a million Jews were murdered at Auschwitz",
+     "verdict": "supported",
+     "source": "ushmm-numbers",
+     "evidence": "Table 2: Auschwitz camp complex 'approximately 1,000,000'"
+    },
+    {
+     "in": "deep",
+     "text": "The German army surrendered at Stalingrad in February 1943",
+     "verdict": "supported",
+     "source": "ushmm-ww2",
+     "evidence": "'on February 2, 1943, the German 6th Army surrendered to the Soviets'"
+    },
+    {
+     "in": "deep",
+     "text": "The Soviet Union declared war on Japan in August 1945, between the atomic bombs and the surrender",
+     "verdict": "supported",
+     "source": "ushmm-pacific",
+     "evidence": "Key dates: August 6 (Hiroshima), August 8 (Soviet declaration), September 2 (formal surrender)"
+    },
+    {
+     "in": "deep",
+     "text": "The Nazis dug up mass graves and tried to burn their records; documents and witnesses survived and were used in the trials",
+     "verdict": "supported",
+     "source": "ushmm-numbers",
+     "evidence": "'Documenting Nazi Crimes', first three paragraphs"
+    },
+    {
+     "in": "deep",
+     "text": "The six million comes from German records and from census comparisons; serious studies give 5 to 6 million, with the ranges quoted",
+     "verdict": "supported",
+     "source": "yadvashem-faq",
+     "evidence": "Answer on how many Jews were murdered: 5.1 to 5.95 million early, 5.29 to six million later; 'comparisons of prewar censuses with postwar censuses'"
+    },
+    {
+     "in": "deep",
+     "text": "Yad Vashem said in 2025 that it had recovered five million names",
+     "verdict": "supported",
+     "source": "nbc-names-2025",
+     "evidence": "3 November 2025: it 'has recovered the names of 5 million of the estimated 6 million Jews murdered'"
+    },
+    {
+     "in": "deep",
+     "text": "Other victims: Soviet prisoners of war, Poles, Serbs, Roma and people with disabilities, with the figures given",
+     "verdict": "supported",
+     "source": "ushmm-numbers",
+     "evidence": "Table 3: 3.3 million, 1.8 million, more than 310,000, 250,000 to 500,000, and 250,000 to 300,000"
+    },
+    {
+     "in": "deep",
+     "text": "The deadliest war; the United Nations was formed in 1945; defeated leaders were tried for war crimes",
+     "verdict": "supported",
+     "source": "nam-ww2",
+     "evidence": "'the bloodiest conflict in human history'; last section: 'put on trial and convicted of war crimes'"
+    },
+    {
+     "in": "deep",
+     "text": "The Holocaust was also carried out by mass shootings and starvation",
+     "verdict": "supported",
+     "source": "ushmm-numbers",
+     "evidence": "Table 1: about 2 million in shootings, 800,000 to 1,000,000 in ghettos and camps, through 'deliberate privation, disease'"
+    }
+   ]
+  },
+  "bomb-and-cold-war": {
+   "hash": "3bb854ffabb0",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Date note: another estimate of 110,000 to 210,000",
+     "verdict": "supported",
+     "source": "owid-nuclear",
+     "evidence": "'Nuclear weapons killed between 110,000 and 210,000 people'"
+    },
+    {
+     "in": "blurb",
+     "text": "The first atomic bomb was exploded on 16 July 1945 in the New Mexico desert",
+     "verdict": "supported",
+     "source": "osti-trinity",
+     "evidence": "'At precisely 5:30 a.m. on Monday, July 16, 1945, the nuclear age began'; 'exploded over the New Mexico desert'"
+    },
+    {
+     "in": "blurb",
+     "text": "90,000 to 166,000 died in Hiroshima and 60,000 to 80,000 in Nagasaki within four months",
+     "verdict": "supported",
+     "source": "rerf-faq",
+     "evidence": "Table of acute deaths, 'within two to four months'"
+    },
+    {
+     "in": "blurb",
+     "text": "Date note: records destroyed, whole families died, unknown numbers of forced labourers",
+     "verdict": "supported",
+     "source": "rerf-faq",
+     "evidence": "Same answer: 'military personnel records in each city were destroyed; entire families perished'; 'unknown numbers of forced laborers'"
+    },
+    {
+     "in": "blurb",
+     "text": "The Soviet Union tested its own bomb in 1949; the two were rivals in the Cold War",
+     "verdict": "supported",
+     "source": "state-atomic-diplomacy",
+     "evidence": "'the Soviet Union successfully exploded its first atomic bomb in 1949'; paragraph on the first two decades of the Cold War"
+    },
+    {
+     "in": "blurb",
+     "text": "The world's stockpile passed 60,000 warheads by 1986",
+     "verdict": "supported",
+     "source": "owid-nuclear",
+     "evidence": "'nuclear arsenals reached over 60,000 warheads in 1986', after which they fell"
+    },
+    {
+     "in": "blurb",
+     "text": "The Soviet Union dissolved in December 1991",
+     "verdict": "supported",
+     "source": "state-soviet-collapse",
+     "evidence": "'On December 25, 1991, the Soviet hammer and sickle flag lowered for the last time over the Kremlin'"
+    }
+   ]
+  },
+  "empires-end": {
+   "hash": "fa75d63e1616",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "The United Nations began on 24 October 1945",
+     "verdict": "supported",
+     "source": "un-history",
+     "evidence": "'the United Nations officially began, on 24 October 1945'"
+    },
+    {
+     "in": "blurb",
+     "text": "It had 51 members in 1945; date note: 193 now",
+     "verdict": "supported",
+     "source": "un-membership",
+     "evidence": "'Original 51 Members (1945)'; '193 Members (2011)', the last entry"
+    },
+    {
+     "in": "blurb",
+     "text": "750 million people, nearly a third of humanity, lived in territories dependent on colonial powers",
+     "verdict": "supported",
+     "source": "un-decolonization",
+     "evidence": "First sentence"
+    },
+    {
+     "in": "blurb",
+     "text": "In 1947 British India was split; millions fled; between 200,000 and two million people died",
+     "verdict": "supported",
+     "source": "ansari-2017",
+     "evidence": "'Millions of people moved'; 'Estimates of the death toll post-Partition range from 200,000 to two million'"
+    },
+    {
+     "in": "blurb",
+     "text": "By 1960 three dozen new states in Asia and Africa had gained self-rule or independence",
+     "verdict": "supported",
+     "source": "state-decolonization",
+     "evidence": "First sentence: 'achieved autonomy or outright independence'"
+    },
+    {
+     "in": "blurb",
+     "text": "Date note: losses in the Punjab of 2.3 to 3.2 million, counting unrecorded migrants",
+     "verdict": "supported",
+     "source": "hill-2008",
+     "evidence": "Abstract: losses 'either from deaths or unrecorded migration, were in the range 2.3-3.2 million'"
+    },
+    {
+     "in": "blurb",
+     "text": "Date note: 80 former colonies independent since 1945",
+     "verdict": "supported",
+     "source": "un-decolonization",
+     "evidence": "'Since the creation of the United Nations, 80 former colonies have gained their independence'"
+    }
+   ]
+  },
+  "china-revolution-famine-reform": {
+   "hash": "3d5644ad28de",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "On 1 October 1949 Mao declared the People's Republic, ending a long civil war",
+     "verdict": "supported",
+     "source": "state-chinese-revolution",
+     "evidence": "First two sentences"
+    },
+    {
+     "in": "blurb",
+     "text": "The Great Leap Forward forced peasants into communes and steelmaking; harvests collapsed while grain was taken; some 30 million starved to death from 1959 to 1961",
+     "verdict": "supported",
+     "source": "smil-1999",
+     "evidence": "First paragraph, and the paragraphs on the origins of the famine and on harvests"
+    },
+    {
+     "in": "blurb",
+     "text": "From 1979 reformers began to dissolve the communes and free farm prices",
+     "verdict": "supported",
+     "source": "smil-1999",
+     "evidence": "'The first major change initiated by the reformist faction of the communist party in 1979'"
+    },
+    {
+     "in": "blurb",
+     "text": "Debate note: estimates from 16.5 million",
+     "verdict": "supported",
+     "source": "smil-1999",
+     "evidence": "'between 16.5 and 23 million'; 'the best demographic reconstructions indicate about 30 million dead'"
+    },
+    {
+     "in": "blurb",
+     "text": "Debate note: estimates up to 45 million",
+     "verdict": "supported",
+     "source": "owid-famines",
+     "evidence": "'Frank Dikötter suggests that the death toll was 45 million'"
+    },
+    {
+     "in": "deep",
+     "text": "The party was founded in Shanghai in 1921; on-and-off conflict, then full civil war after the Second World War",
+     "verdict": "supported",
+     "source": "state-chinese-revolution",
+     "evidence": "First paragraph ('on and off conflict') and the paragraph on the founding"
+    },
+    {
+     "in": "deep",
+     "text": "Steel as centrepiece, brittle iron, no private food growing, less grain planted, false harvest reports used to take grain, famine in a third of provinces by spring 1959",
+     "verdict": "supported",
+     "source": "smil-1999",
+     "evidence": "The two paragraphs on the origins of the famine"
+    },
+    {
+     "in": "deep",
+     "text": "The government took nearly three years to act and kept exporting food; the famine ended after 1961 with new policies and grain imports",
+     "verdict": "supported",
+     "source": "smil-1999",
+     "evidence": "Paragraphs on omission and commission, and on the weather"
+    },
+    {
+     "in": "deep",
+     "text": "The toll became clear only with the 1982 census; estimates of 16.5 to 23 and 23 to 30 million; as many births lost or postponed",
+     "verdict": "supported",
+     "source": "smil-1999",
+     "evidence": "Paragraph on the 1982 census; births in the first paragraph"
+    },
+    {
+     "in": "deep",
+     "text": "36 million for 1958 to 1962 in the dataset used by Our World in Data; Dikötter argues for 45 million",
+     "verdict": "supported",
+     "source": "owid-famines",
+     "evidence": "Paragraphs on China's famine and on the World Peace Foundation data"
+    },
+    {
+     "in": "deep",
+     "text": "Drought played a part, but the famine was largely man-made and Mao most responsible; never openly discussed in China as of 1999",
+     "verdict": "supported",
+     "source": "smil-1999",
+     "evidence": "Summary points: 'Mao Zedong bears the greatest responsibility'; 'never been openly discussed in the afflicted nation'"
+    },
+    {
+     "in": "deep",
+     "text": "The largest famine in history; 13 fertiliser plants after 1972; city rationing over by 1984; food supply within 5 percent of Japan's",
+     "verdict": "supported",
+     "source": "smil-1999",
+     "evidence": "Paragraphs on opening up and on 'by far the largest famine in human history'"
+    }
+   ]
+  }
+ }
+}
