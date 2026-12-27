@@ -152,7 +152,7 @@ export const DatedTree = forwardRef<SVGSVGElement, Props>(function DatedTree({ s
         <div className="dtr-tip" style={{ left: Math.min(x(hover.age) + 14, W - 250), top: yOf(hover) + 12 }}>
           <b>{tree.nodes[hover.i].n ? friendly(tree.nodes[hover.i].n) ?? tree.nodes[hover.i].n : 'Common ancestor'}</b>
           <div className="mono small" style={{ color: 'var(--glow)' }}>{fmtAge(hover.age)}</div>
-          {!tree.nodes[hover.i].u && <div className="tiny muted">95% CI {fmtShort(tree.nodes[hover.i].lo)}–{fmtShort(tree.nodes[hover.i].hi)}</div>}
+          {!tree.nodes[hover.i].u && tree.nodes[hover.i].hi > 0 && <div className="tiny muted">95% CI {fmtShort(tree.nodes[hover.i].lo)}–{fmtShort(tree.nodes[hover.i].hi)}</div>}
           <div className="tiny muted">{hover.leaves} species below</div>
         </div>
       )}

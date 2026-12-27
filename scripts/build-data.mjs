@@ -11,6 +11,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { inatFields, inatUrl, matchTaxon } from './inat-match.mjs';
 import { SPECIES, GROUPS } from './species.mjs';
 import { mergeTimelines } from '../src/lib/merge.ts';
 
@@ -72,18 +73,9 @@ const fetched = await pool(SPECIES, 4, async ([sci]) => {
 
 console.log('Fetching iNaturalist photos…');
 const inat = await pool(SPECIES, 3, async ([sci]) => {
-  const j = await cachedJson('inat', sci, `https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(sci)}&per_page=5`);
-  const results = j.results || [];
-  const t = results.find((r) => r.name.toLowerCase() === sci.toLowerCase()) || results[0];
-  if (!t) return null;
-  const p = t.default_photo;
-  return {
-    inatId: t.id,
-    commonName: t.preferred_common_name || null,
-    wiki: t.wikipedia_url || null,
-    photo: p ? { url: p.medium_url, square: p.square_url, credit: p.attribution } : null,
-    extinct: !!t.extinct,
-  };
+  const j = await cachedJson('inat-exact', sci, inatUrl(sci));
+  const t = matchTaxon(sci, j.results || []);
+  return t && inatFields(t);
 });
 
 const failures = [];
@@ -123,6 +115,9 @@ const species = uniq.map((e) => ({
   extinct: e.inat?.extinct || undefined,
   note: e.note || undefined,
 }));
+
+const bare = species.filter((s) => !s.photo);
+if (bare.length) console.warn(`⚠ ${bare.length} species without a photo: ${bare.map((s) => s.name).join(', ')}`);
 
 const meta = {
   built: new Date().toISOString(),

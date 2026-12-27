@@ -1106,3 +1106,10 @@ Eighteen more stops have a picture: six in chapter 7, seven in chapter 8 and fiv
 ### H5: every map looked at (2026-12-27, Opus)
 
 What was found and fixed is in `docs/qa/2026-12-27-maps.md`. New rules in the engine: a view moves until no panel covers a highlighted place, and the ring always has a name. New rule in the validator: a highlighted place must exist in the map's year. A map's `year` may differ from the stop's `year`, and should be the moment that shows what the text is about.
+
+### B1 to B4: bugs in the Tree of Life part (2026-12-27, Opus)
+
+- **B1:** `scripts/inat-match.mjs` takes an iNaturalist entry only if its name is the species' own or stands in the short list `OTHER_NAMES`. No match means no photo, and the build prints those species. `npm run check:photos` compares all of `species.json` with iNaturalist (needs the network); `--fix` repairs what differs without rebuilding the tree.
+- **B2 and B3:** `_` in an address means "nothing picked" (`NONE` in `Relate.tsx`), on Relate and on Build a Tree.
+- **B4:** a split without a published range has `hi` 0. The quiz and the pop-up now leave the range out, as Relate and Explore did.
+- **The check:** `npm run build && npm run check:tree` clicks through B2 to B4 at 1440 and 375 px. It found all three on the build from before the fixes.
