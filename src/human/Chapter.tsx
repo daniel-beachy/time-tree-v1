@@ -72,7 +72,9 @@ export function Chapter({ index, chapter, stopId, deepOpen }: { index: HumanInde
   useEffect(() => {
     if (!data) return;
     const h = href('human', stop ? [chapter.id, stop.id] : [chapter.id], deep ? { d: 1 } : undefined);
-    if (h !== window.location.hash) history.replaceState(null, '', h);
+    // On Back the address changes before this page is gone, and a late scroll must not write the chapter over it.
+    const mine = window.location.hash.split(/[/?]/)[2] === chapter.id;
+    if (mine && h !== window.location.hash) history.replaceState(null, '', h);
   }, [data, stop, deep, chapter.id]);
 
   // A stop without its own map keeps the map of the stop before it.

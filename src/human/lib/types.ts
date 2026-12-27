@@ -68,7 +68,7 @@ export interface DeepSection { h: string; p: string[] }
 
 export interface HumanIndex {
   chapters: Chapter[];
-  stops: { id: string; chapter: string; year: Year; title: string; major?: boolean }[];
+  stops: { id: string; chapter: string; year: Year; yearEnd?: Year; precision: Stop['precision']; title: string; major?: boolean; checked?: boolean }[];
   population: [Year, number][];
   polityYears: number[];
 }
