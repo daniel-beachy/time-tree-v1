@@ -41,6 +41,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 05:06 UTC | lock | D11b
 2026-12-27 05:21 UTC | done | D11b | Pictures on 20 stops (six in chapter 4, seven each in 5 and 6), CC0 from the Cleveland Museum of Art and the Art Institute of Chicago or CC BY; each looked at on its card at 1440 and 375 px, six also at 1024. No picture for Hammurabi's pillar, Kerma, Lapita or Caral. Subagents: none
 2026-12-27 05:21 UTC | lock | D11c
+2026-12-27 05:26 UTC | done | D11c | Pictures on 18 stops (six in chapter 7, seven in 8, five in 9), public domain, CC0 or CC BY, so 56 of 119 stops now have one; each looked at on its card at 1440 and 375 px, six also at 1024. Three Nature links and two Art Institute pages did not answer the last link test (503 and a redirect); their records were read earlier. Subagents: none
 
 ## For the owner
 
@@ -98,6 +99,10 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-27, D11a: picture cards got a caption line saying what the picture shows, which the plan didn't ask for. To reverse it, remove `{s.image.caption}` in `src/human/Chapter.tsx`.
 - 2026-12-27, D11a: `early-ventures` shows the real skull of a child from Qafzeh, and `not-alone` the bones of *Homo naledi*, because the stops are about those finds. To drop one, remove `image` from the stop; its check still holds.
 - 2026-12-27, for D11b and D11c: where pictures can be fetched from the cloud is at the end of `docs/source-access.md`. Wikimedia Commons can't be used from here.
+- 2026-12-27, D11b: `writing-begins` shows a later, undated medical tablet and `uruk` a bull-shaped seal not known to be from Uruk, because no free picture of the first tablets or of the site opens from here. To drop one, remove `image` from the stop; its check still holds.
+- 2026-12-27, D11c: three pictures are works made at the time rather than photographs or finds: Akbar's elephant hunt, a Japanese screen of Portuguese merchants and a Japanese print of Commodore Perry. The captions say so. To drop one, remove `image` from the stop.
+- 2026-12-27, D11c: `buried-sunshine` shows boys working in a Pennsylvania coal breaker in 1911, though the text is about England, and `eight-billion` shows city lights of 2012. To drop one, remove `image` from the stop.
+- 2026-12-27, for D12: the pictures come to 7.0 MB in all, loaded one by one as the reader scrolls.
 
 ## D1: which sources open from here (2026-12-26)
 
