@@ -31,6 +31,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 01:06 UTC | lock | D9a
 2026-12-27 01:17 UTC | done | D9a | First seven stops of chapter 8 checked with records; a wrong literacy claim, the uncertainty of the first billion, the start of the first Opium War and who coined "vaccination" fixed, the vaccines deep dive moved to sources that open, the end of slavery added to the Haiti stop, chapter intro rewritten, eleven sources added; two papers read as abstracts only. D9b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 2026-12-27 02:06 UTC | lock | D9b
+2026-12-27 02:15 UTC | done | D9b | Last six stops of chapter 8 checked with records, chapter 8 complete; the Darwin and Wallace announcement, the ban on Chinese labourers, who could vote in Meiji Japan, a wrong metric figure for the first flight and the order of events in the Herero genocide corrected, a map added to the first flight, four sources added; haitian-revolution and first-billion re-opened and both pass; two papers read as abstracts only. Subagents: one second reader (Opus)
 
 ## For the owner
 
@@ -72,6 +73,10 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-27, D9a: the introduction to chapter 8 no longer mentions factories, railways, telegraphs or life expectancy, because no stop or source in the chapter covers them. To reverse it, cite a source that does and edit `content/human/chapters.json`.
 - 2026-12-27, for H3: in chapter 8, "London" and "Amsterdam" sit on top of each other on `vaccines-and-germs` at every width, as do "Qing Dynasty" and "Qufu" on `opium-and-taiping` at 375 px.
 - 2026-12-27, for D12: the maps of 1800 and 1850 still mark ancient cities such as Carthage, Tyre and Sardis as if they were large then.
+- 2026-12-27, D9b: the last sentence of the introduction to chapter 8 now names India and Africa instead of "much of the world", because that is what the chapter's stops support. To reverse it, edit `content/human/chapters.json`.
+- 2026-12-27, D9b: `first-flight` is now titled "The first successful aeroplane flight" and shows feet before metres, because the Smithsonian page's own metric figure is wrong (852 feet is 260 metres, not 255.6). To reverse it, edit the stop and check it again.
+- 2026-12-27, D9b: `first-flight` had no map and showed Africa from the stop before, so it got one of the United States in 1900. To reverse it, remove `map` from the stop.
+- 2026-12-27, for H3: in chapter 8, "Empire of Japan" sits on top of "Edo (Tokyo)" on `meiji-japan` at every width, and "London" on "Amsterdam" on `darwin-origin` at 1024 and 375 px.
 
 ## D1: which sources open from here (2026-12-26)
 
