@@ -102,6 +102,7 @@ function checkMap(where, m) {
 // ── chapters and stops ───────────────────────────────────────────────────────────────────────────
 const stopIds = new Set();
 const compiled = [];
+let claims = 0; // statements with a fact-check record, over all checked stops
 chapters.forEach((c, i) => {
   const where = `chapter ${c.id}`;
   for (const k of ['id', 'title', 'subtitle', 'intro', 'color', 'map']) if (!c[k]) err(where, `missing ${k}`);
@@ -176,6 +177,7 @@ chapters.forEach((c, i) => {
       }
     }
     if (s.checked && !/^\d{4}-\d{2}-\d{2}$/.test(s.checked)) err(w, 'checked must be a YYYY-MM-DD date');
+    if (s.checked) claims += records[s.id]?.claims?.length ?? 0;
     if (s.checked) for (const p of recordProblems(s, deepText(SRC, s), records[s.id])) err(w, p);
 
     const deepFile = join(SRC, 'deep', `${s.id}.md`);
@@ -237,7 +239,14 @@ writeFileSync(join(OUT, 'index.json'), JSON.stringify({
 }));
 for (const c of compiled) writeFileSync(join(OUT, 'chapters', `${c.id}.json`), JSON.stringify(c));
 writeFileSync(join(OUT, 'series.json'), JSON.stringify(series));
-writeFileSync(join(OUT, 'sources.json'), JSON.stringify(sources));
+// For the sources page: every source with the chapters it stands behind, what the maps rest on, picture credits, and how much was checked.
+const layerSources = new Set(handLayers.flatMap((f) => readJson(join(SRC, 'map', f)).features.flatMap((x) => x.properties.sources ?? [])));
+const chapterSources = compiled.map((c) => new Set(c.sources.map((s) => s.id)));
+writeFileSync(join(OUT, 'sources.json'), JSON.stringify({
+  sources: sources.map(({ id, citation, url }) => ({ id, citation, url, chapters: chapters.filter((_, i) => chapterSources[i].has(id)).map((c) => c.n), map: layerSources.has(id) || undefined })),
+  pictures: compiled.flatMap((c) => c.stops.filter((s) => s.image).map((s) => ({ stop: s.id, chapter: c.id, title: s.title, credit: s.image.credit, licence: s.image.licence, url: s.image.sourceUrl }))),
+  claims,
+}));
 for (const f of handLayers) writeFileSync(join(OUT, 'map', f.replace('.geojson', '.json')), JSON.stringify(readJson(join(SRC, 'map', f))));
 // Base map from Natural Earth via world-atlas (public domain): coarse for animation, fine at rest.
 for (const [from, to] of [['land-110m.json', 'land-110m.json'], ['land-50m.json', 'land-50m.json'], ['countries-110m.json', 'borders.json']]) {

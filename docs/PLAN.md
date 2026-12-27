@@ -1113,3 +1113,12 @@ What was found and fixed is in `docs/qa/2026-12-27-maps.md`. New rules in the en
 - **B2 and B3:** `_` in an address means "nothing picked" (`NONE` in `Relate.tsx`), on Relate and on Build a Tree.
 - **B4:** a split without a published range has `hi` 0. The quiz and the pop-up now leave the range out, as Relate and Explore did.
 - **The check:** `npm run build && npm run check:tree` clicks through B2 to B4 at 1440 and 375 px. It found all three on the build from before the fixes.
+
+### D12: release, part 1 (2026-12-27, Opus)
+
+- **Sources and method** is `#/human/sources` (`src/human/Sources.tsx`), linked from the landing page and the footer. Its lists come from `sources.json`, which the build now writes with the chapters each source stands behind, the sources of the hand-drawn map layers, the picture credits and the number of checked statements. A new source, picture or layer shows up there by itself.
+- **City dots** are our own list, without the populations of Reba and others that section 6 planned, so that data set isn't credited.
+- **Dates** have three figures, not the two planned in section 4, so a card never disagrees with its text. Years BCE have no comma below 10,000.
+- **Addresses:** scrolling writes the address without telling the router, so `Chapter` also gets `visit`, which changes with every real change of address.
+- **The species tree** loads only outside Human Story (`App.tsx`).
+- **The check:** `npm run build && npm run check:chapters`. What it covers and found is in `docs/qa/2026-12-27-release.md`.

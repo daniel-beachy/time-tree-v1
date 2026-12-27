@@ -2,11 +2,12 @@ import { useEffect, useState } from 'react';
 import { Chapter } from './Chapter';
 import { Landing } from './Landing';
 import { LongScroll } from './LongScroll';
+import { Sources } from './Sources';
 import { loadIndex } from './lib/content';
 import type { HumanIndex } from './lib/types';
 import './human.css';
 
-/** Entry point for the Human Story area: #/human, #/human/to-scale, #/human/<chapter>, #/human/<chapter>/<stop>?d=1 */
+/** Entry point for the Human Story area: #/human, #/human/to-scale, #/human/sources, #/human/<chapter>, #/human/<chapter>/<stop>?d=1 */
 export function HumanArea({ args, query }: { args: string[]; query: URLSearchParams }) {
   const [index, setIndex] = useState<HumanIndex | null>(null);
   const [err, setErr] = useState<string | null>(null);
@@ -18,7 +19,8 @@ export function HumanArea({ args, query }: { args: string[]; query: URLSearchPar
   if (err) return <p className="error center" style={{ padding: 80 }}>Couldn't load Human Story: {err}</p>;
   if (!index) return <div className="center" style={{ padding: 80 }}><div className="spinner" /></div>;
   if (args[0] === 'to-scale') return <LongScroll index={index} at={query.get('at')} />;
+  if (args[0] === 'sources') return <Sources index={index} />;
   const chapter = index.chapters.find((c) => c.id === args[0]);
   if (!chapter) return <Landing index={index} />;
-  return <Chapter key={chapter.id} index={index} chapter={chapter} stopId={args[1]} deepOpen={query.get('d') === '1'} />;
+  return <Chapter key={chapter.id} index={index} chapter={chapter} stopId={args[1]} deepOpen={query.get('d') === '1'} visit={query} />;
 }

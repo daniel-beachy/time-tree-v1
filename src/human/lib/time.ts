@@ -15,11 +15,13 @@ const num = (n: number) => n.toLocaleString('en-US');
 
 /** Years before 10,000 BCE read as "N years ago"; later ones as calendar dates. */
 const isDeep = (y: Year) => y < -10000;
-const yearsAgo = (y: Year) => sig(2000 - y, 2000 - y >= 100000 ? 2 : 3);
+/** Three figures, so the date above a card never disagrees with the text below it (135,000, not 140,000). */
+const yearsAgo = (y: Year) => sig(2000 - y, 3);
 
 function one(y: Year): string {
   if (isDeep(y)) return `${num(yearsAgo(y))} years ago`;
-  if (y < 0) return `${num(-y)} BCE`;
+  if (y < 0) return `${-y} BCE`; // no comma, like the text
+  if (y === 0) return '1 CE'; // there was no year 0
   return y < 1500 ? `${y} CE` : String(y);
 }
 
@@ -33,7 +35,7 @@ export function fmtWhen(year: Year, yearEnd?: Year, precision: 'exact' | 'circa'
   for (const unit of [' years ago', ' BCE', ' CE']) {
     if (a.endsWith(unit) && b.endsWith(unit)) return `${about}${a.slice(0, -unit.length)} to ${b}`;
   }
-  return `${about}${a} to ${b}`;
+  return `${about}${year > 0 ? a.replace(' CE', '') : a} to ${b}`; // "1450 to 1800", but "750 BCE to 350 CE"
 }
 
 export function generationsAgo(year: Year): number {

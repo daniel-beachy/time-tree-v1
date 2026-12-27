@@ -67,8 +67,7 @@ const tests = {
   async 'A species without a photo still opens'(page, ok) {
     for (const [sci, name] of [['Ichthyophis bannanicus', 'Banna caecilian'], ['Mola mola', 'Ocean sunfish']]) {
       await page.goto(`${base}#/relate/${encodeURIComponent(sci)}/9606`);
-      await page.waitForTimeout(400);
-      ok((await page.innerText('.relate')).includes(name), `${name} does not open`);
+      ok(await page.locator('.relate', { hasText: name }).waitFor().then(() => true, () => false), `${name} does not open`);
     }
   },
 };
