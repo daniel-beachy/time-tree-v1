@@ -7,7 +7,7 @@ export type Box = [number, number, number, number];
 export type Spots = (w: number, h: number) => [number, number][];
 /** One way to place a label: how big, where, and the point a thin line should lead to if the name stands apart from its thing. */
 export interface Try { size: number; spots: Spots; to?: [number, number] }
-export interface Ask { text: string; tries: Try[]; color: string; alpha: number; italic?: boolean }
+export interface Ask { text: string; tries: Try[]; color: string; alpha: number; italic?: boolean; /** May repeat a name already on the map, such as a second ice sheet. */ again?: boolean }
 export interface Placed extends Ask { size: number; x: number; y: number; /** The leader line, from the label's edge. */ line?: [number, number, number, number] }
 /** The same places at each size, largest first. */
 export const at = (sizes: number[], spots: Spots): Try[] => sizes.map((size) => ({ size, spots }));
@@ -33,7 +33,7 @@ export class LabelSheet {
   /** True if the label found a place. */
   place(a: Ask): boolean {
     const name = same(a.text);
-    if (this.names.has(name) || a.alpha <= 0.05) return false;
+    if ((this.names.has(name) && !a.again) || a.alpha <= 0.05) return false;
     for (const { size, spots, to } of a.tries) {
       const tw = this.measure(a.text, size, !!a.italic), th = size * 1.1;
       const free = spots(tw, th).map(([x, y]) => ({ x, y, box: [x - tw / 2, y - th / 2, x + tw / 2, y + th / 2] as Box, line: undefined as Placed['line'], beads: [] as Box[] }))
@@ -46,7 +46,8 @@ export class LabelSheet {
           c.line = [x, y, to[0], to[1]]; c.beads = beads([x, y], to);
           return !c.beads.some((d) => this.boxes.some((o) => hit(d, o)));
         });
-      const best = free.find(({ box }) => !this.avoid.some((o) => hit(box, o))) ?? free[0];
+      // Dodging dots is worth a small move, not a trip to the other end of an empire.
+      const best = free.slice(0, 16).find(({ box }) => !this.avoid.some((o) => hit(box, o))) ?? free[0];
       if (!best) continue;
       this.boxes.push(best.box); this.names.add(name); this.blocked.push(...best.beads);
       this.placed.push({ ...a, size, x: best.x, y: best.y, line: best.line });
@@ -78,7 +79,7 @@ export const near = ([x, y]: [number, number]): Spots => (w, h) => {
 };
 
 /** A state's shape as horizontal slices, for finding where a name fits inside it. In map units, so it is made once per projection. */
-export interface Slices { parts: { box: Box; step: number; rows: [number, number][][] }[] }
+export interface Slices { parts: { box: Box; step: number; rows: [number, number][][] }[]; home?: [number, number] | null }
 const ROWS = 28;
 
 /** `rings` are the outlines as drawn. The largest parts of the state are sliced; `home`, if given, puts the part around it first. */
@@ -92,6 +93,7 @@ export function slice(rings: [number, number][][], home?: [number, number] | nul
   const main = sized.slice(0, 6).filter((r) => r.area > sized[0].area * 0.05);
   if (home) main.sort((a, b) => gap(a.box) - gap(b.box));
   return {
+    home,
     parts: main.slice(0, home ? 1 : 4).map(({ ring, box }) => {
       const step = (box[3] - box[1]) / ROWS;
       const rows = Array.from({ length: ROWS }, (_, r) => {
@@ -131,13 +133,16 @@ export const inside = (s: Slices, f: Frame, over = 0): Spots => (tw, th) => {
         }
         const room = x1 - x0 - tw - 4;
         if (x1 <= x0 || room < -over * tw) continue;
-        const off = Math.abs(y - midY) * 0.6;
+        const off = s.home ? Math.hypot((x0 + x1) / 2 - (s.home[0] * f.k + f.x), y - (s.home[1] * f.k + f.y)) : Math.abs(y - midY) * 0.6;
+        if (s.home && off > tw * 1.1) continue;
         found.push({ x: (x0 + x1) / 2, y, score: Math.min(room, tw) - off });
         if (room > tw * 0.4) for (const g of [0.2, 0.8]) found.push({ x: x0 + tw / 2 + 2 + room * g, y, score: Math.min(room, tw) - off - tw * 0.5 });
       }
     });
     found.sort((p, q) => q.score - p.score);
     for (const c of found.slice(0, 40)) out.push([c.x, c.y]);
+    // Only the largest part with room: a name on a far-off strip reads as another state's.
+    if (out.length) break;
   }
   return out;
 };

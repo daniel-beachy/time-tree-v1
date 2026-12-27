@@ -46,8 +46,8 @@ const hash = (s: string) => { let h = 0; for (let i = 0; i < s.length; i++) h = 
 /** A polities slice is only shown within this many years after its date, so a stale slice never stands in for a missing one. */
 const POLITY_TOLERANCE = 600;
 const DURATION = 750;
-/** States whose far-off lands are larger than their homeland: where the name belongs. */
-const HOMES: Record<string, [number, number]> = { 'kingdom of great britain': [-1.5, 52.8], 'united kingdom of great britain and ireland': [-1.5, 52.8] };
+/** Where the name of a spread-out state belongs: the part around this point, as near to it as fits. */
+const HOMES: Record<string, [number, number]> = { 'ottoman empire': [34, 39], 'kingdom of great britain': [-1.5, 52.8], 'united kingdom of great britain and ireland': [-1.5, 52.8] };
 /** How many state names a map carries at once, beyond the ones a stop highlights. More than this reads as noise. */
 const MAX_POLITY_LABELS = 7;
 /** Rivers and lakes have today's courses, so they are left out before this year, when seas and rivers ran elsewhere. */
@@ -540,7 +540,7 @@ export class MapEngine {
     const sheet = new LabelSheet(w, h, (t, size, italic) => this.width(t, size, italic),
       [...(placeAt ? [dot(placeAt, 10)] : []), ...lit.map((d) => dot(scr(d.xy!), 9)), ...this.covered],
       [...cities.map((d) => dot(scr(d.xy!), 3)), ...lines]);
-    const askTries = (text: unknown, tries: Try[], color: string, alpha = 1, italic = false) => sheet.place({ text: String(text), tries, color, alpha, italic });
+    const askTries = (text: unknown, tries: Try[], color: string, alpha = 1, italic = false, again = false) => sheet.place({ text: String(text), tries, color, alpha, italic, again });
     const ask = (text: unknown, sizes: number[], spots: Spots, color: string, alpha = 1, italic = false) => askTries(text, at(sizes, spots), color, alpha, italic);
 
     // In order of importance: what the stop points at, what it says, then the background.
@@ -548,7 +548,7 @@ export class MapEngine {
     for (const l of s.labels ?? []) {
       const p = this.projection([l.lon, l.lat]); if (!p) continue;
       const l0 = scr(p), onPlace = placeAt && Math.hypot(l0[0] - placeAt[0], l0[1] - placeAt[1]) < 14;
-      ask(l.text, [12, 11], onPlace ? around(placeAt, 10) : near(l0), COLORS.said, this.anim ? 0.5 : 1, true);
+      askTries(l.text, at([12, 11], onPlace ? around(placeAt, 10) : near(l0)), COLORS.said, this.anim ? 0.5 : 1, true, (s.labels ?? []).filter((o) => o.text === l.text).length > 1);
     }
     const sized = a('polities') > 0 ? polities.filter((d) => d.xy).sort((p, q) => (q.size ?? 0) - (p.size ?? 0)) : [];
     const frame = { k, x, y, w, h };

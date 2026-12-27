@@ -14,7 +14,7 @@ const arg = (n) => { const i = process.argv.indexOf(`--${n}`); return i > 0 ? pr
 const only = arg('only')?.split(',');
 const shots = arg('shots');
 if (shots) mkdirSync(shots, { recursive: true });
-const SCREENS = [[1440, 900, 1], [375, 812, 2]].filter(([w]) => !arg('width') || w === Number(arg('width')));
+const SCREENS = arg('width') ? [[Number(arg('width')), 800, 1]] : [[1440, 900, 1], [375, 812, 2]];
 
 const index = JSON.parse(readFileSync(join(ROOT, 'public/data/human/index.json')));
 const stops = index.chapters.flatMap((c) => {
@@ -61,7 +61,7 @@ await Promise.all(SCREENS.flatMap(([w, h, dpr]) => [0, 1].map(async (half) => {
     const add = (kind, what) => found.push({ w, id: s.id, kind, what });
     const at = [...r.rings.map(([x, y]) => [x - 6, y - 6, x + 6, y + 6]), ...(r.place ? [[r.place[0] + 2, r.place[1] + 2, r.place[2] - 2, r.place[3] - 2]] : [])];
     r.text.forEach((a, i) => {
-      r.text.slice(i + 1).forEach((b) => { if (hit(a.box, b.box)) add('touch', `${a.t} / ${b.t}`); if (a.t.toLowerCase() === b.t.toLowerCase()) add('twice', a.t); });
+      r.text.slice(i + 1).forEach((b) => { if (hit(a.box, b.box)) add('touch', `${a.t} / ${b.t}`); if (a.t.toLowerCase() === b.t.toLowerCase() && (s.map.labels ?? []).filter((l) => l.text === a.t).length < 2) add('twice', a.t); });
       if (at.some((p) => hit(a.box, p))) add('place', a.t);
       if (r.panels.some((p) => hit(a.box, p))) add('panel', a.t);
     });

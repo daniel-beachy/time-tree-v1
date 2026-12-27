@@ -1084,3 +1084,12 @@ Eighteen more stops have a picture: six in chapter 7, seven in chapter 8 and fiv
 - **The soft coast** is painted once per middle longitude into two pictures, for the world view and close up, so it costs nothing while panning.
 - **Antarctica** is left out until the view is zoomed in more than twice, and the world view is centred on the lived-in latitudes.
 - **Large pictures are cut into tiles** (`ReliefLevel` in `reliefMath.ts`). With one 4096 px image plus the coast picture, Chrome stalled for 120 ms on every frame at 4x slowdown.
+
+### H3: labels (2026-12-27, Opus)
+
+- **How it works:** `src/human/map/labels.ts`. Labels are asked for in order of importance: the stop's highlighted places, its own labels, its highlighted states, farming, other humans and routes, named rivers, other states, other cities. Each takes the first free spot, gets smaller if it must, and is left out if nothing fits.
+- **Never covered:** other labels, the highlighted places, and the panels over the map (`setCovered` in the engine). Dots and route lines are avoided when a spot close by allows it.
+- **State names** go inside the state, else hang a little over its edges. A highlighted state gets a third try beside it, with a thin line to it. Other states go without a name. Names stay on the largest visible part; `HOMES` in the engine sets the homeland for Britain and the Ottomans.
+- **One name for one thing:** a name already on the map isn't written again, also in another spelling (Cusco, Cuzco). Two labels of one stop may share a name, like the two ice sheets.
+- **Names don't curve.** The line beside small states does that job and is easier to read.
+- **The check:** `npm run build && npm run check:labels` opens every stop's map at 1440 and 375 px and reads what was painted. Before: 42 and 133 pairs of touching labels, 67 and 108 labels on a highlighted place. After: none. `--all` lists names that were left out, `--shots <folder>` saves every map.
