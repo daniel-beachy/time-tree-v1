@@ -1093,3 +1093,12 @@ Eighteen more stops have a picture: six in chapter 7, seven in chapter 8 and fiv
 - **One name for one thing:** a name already on the map isn't written again, also in another spelling (Cusco, Cuzco). Two labels of one stop may share a name, like the two ice sheets.
 - **Names don't curve.** The line beside small states does that job and is easier to read.
 - **The check:** `npm run build && npm run check:labels` opens every stop's map at 1440 and 375 px and reads what was painted. Before: 42 and 133 pairs of touching labels, 67 and 108 labels on a highlighted place. After: none. `--all` lists names that were left out, `--shots <folder>` saves every map.
+
+### H4: 300,000 years at one scale (2026-12-27, Opus)
+
+- **Where:** `#/human/to-scale` (`src/human/LongScroll.tsx`), opened by a button under the strip on the landing page. The landing page keeps its short strip, so the nine chapters aren't 30 screens down.
+- **The scale:** the line is `SCREENS * 100svh` tall, one screen for every 10,000 years, so 30 screens on any device. Every mark sits at its stop's `year`. Nothing is moved to make room.
+- **What's on it:** stops that are both `major` and `checked`, except `not-alone`, which spans all of chapter 1. Titles and dates come from the stops; there is no new claim. Where names would touch, the less important one is left out and its mark stays (`placeLabels` and `FIRST`).
+- **The marker** is the ring in the middle of the screen, with its date in the bar at the bottom. "Skip to farming" jumps there and moves the keyboard too. Nothing glides, so reduced motion is the same page.
+- **Back** from a stop returns to that stop on the line (`?at=`). This turned up a bug in `Chapter.tsx`: a late scroll could write the chapter's address over the page the reader was going back to. Fixed.
+- **The check:** `npm run build && npm run check:scale` measures every mark against its date in the content files at 1440, 1024 and 375 px and with reduced motion.

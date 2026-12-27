@@ -228,7 +228,7 @@ const pop = series.find((s) => s.id === 'world-population');
 writeFileSync(join(OUT, 'index.json'), JSON.stringify({
   chapters: chapters.map((c) => ({ ...c, stopCount: compiled.find((x) => x.id === c.id).stops.length })),
   // Ticks for the to-scale strip, and enough to deep-link any stop.
-  stops: compiled.flatMap((c) => c.stops.map((s) => ({ id: s.id, chapter: c.id, year: s.year, title: s.title, major: s.major || undefined }))),
+  stops: compiled.flatMap((c) => c.stops.map((s) => ({ id: s.id, chapter: c.id, year: s.year, yearEnd: s.yearEnd, precision: s.precision, title: s.title, major: s.major || undefined, checked: s.checked ? true : undefined }))),
   population: pop ? pop.points : [],
   polityYears: builtLayers.map((f) => LAYERS.polities.slices.exec(f)?.[1]).filter(Boolean).map(Number).sort((a, b) => a - b),
 }));
