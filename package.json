@@ -9,7 +9,8 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "check:human": "node scripts/human/build-human.mjs --check",
-    "test:map": "node scripts/human/test-relief.mjs"
+    "test:map": "node scripts/human/test-relief.mjs",
+    "check:labels": "node scripts/human/check-labels.mjs"
   },
   "dependencies": {
     "d3": "^7.9.0",
