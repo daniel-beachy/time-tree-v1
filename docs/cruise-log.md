@@ -29,6 +29,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 00:06 UTC | lock | D8b
 2026-12-27 00:16 UTC | done | D8b | Last seven stops of chapter 4 checked with records, chapter 4 complete; the source of the Uluburun tin and Enheduanna's authorship are now shown as disputed, a Hammurabi quote corrected, about eight overstatements fixed, two sources added and one that no longer opens replaced; steppe-herders and caral re-opened and both pass; three papers read as abstracts only, one book as a sample. Subagents: one second reader (Opus)
 2026-12-27 01:06 UTC | lock | D9a
+2026-12-27 01:17 UTC | done | D9a | First seven stops of chapter 8 checked with records; a wrong literacy claim, the uncertainty of the first billion, the start of the first Opium War and who coined "vaccination" fixed, the vaccines deep dive moved to sources that open, the end of slavery added to the Haiti stop, chapter intro rewritten, eleven sources added; two papers read as abstracts only. D9b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 
 ## For the owner
 
@@ -65,6 +66,11 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-27, D8b: the Oxford translation of Enheduanna's hymn (`etcsl-inana-b`) refused every request, so it was replaced by a National Geographic article. If it opens again, it is the better page for readers who want the poem itself.
 - 2026-12-27, D8b: the introduction to chapter 4 no longer lists mathematics and taxes as inventions of the first cities, because no source of its stops says so. To reverse it, cite one that does and edit `content/human/chapters.json`.
 - 2026-12-27, for H3: in chapter 4, "Uluburun wreck" and "Taurus: tin?" sit on top of each other at every width, as do "Ur" and "Uruk", "Babylon" and "Babylonia", and "Anyang" and "Shang Dynasty".
+- 2026-12-27, D9a: `learning-to-read` says 21 percent could read by 1900, from Our World in Data's chart, although the page's own text says literacy "more than doubled" from 12 percent. To reverse it, restore the sentence and check the stop again.
+- 2026-12-27, D9a: `atlantic-revolutions` now ends "Neither ended slavery", and the Haiti deep dive says when France abolished it and that violence came from every side. To reverse it, cut those sentences, drop `chnm-haiti` where nothing else uses it, and check the stops again.
+- 2026-12-27, D9a: the introduction to chapter 8 no longer mentions factories, railways, telegraphs or life expectancy, because no stop or source in the chapter covers them. To reverse it, cite a source that does and edit `content/human/chapters.json`.
+- 2026-12-27, for H3: in chapter 8, "London" and "Amsterdam" sit on top of each other on `vaccines-and-germs` at every width, as do "Qing Dynasty" and "Qufu" on `opium-and-taiping` at 375 px.
+- 2026-12-27, for D12: the maps of 1800 and 1850 still mark ancient cities such as Carthage, Tyre and Sardis as if they were large then.
 
 ## D1: which sources open from here (2026-12-26)
 
