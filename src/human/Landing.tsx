@@ -28,7 +28,7 @@ export function Landing({ index }: { index: HumanIndex }) {
         <p className="muted small" style={{ marginTop: 10, maxWidth: 720 }}>
           Counted in lifetimes, our species is about {n(generationsAgo(START))} generations old. Farming began about {n(generationsAgo(-9500))} generations ago, writing about {n(generationsAgo(-3300))}, and the steam engine about {n(generationsAgo(1769))}.
         </p>
-        <a className="btn hs-long-link" href={href('human', ['to-scale'])}>Scroll through all of it at one scale: 30 screens</a>
+        <a className="btn hs-long-link" href={href('human', ['to-scale'])}>Scroll through it at one scale: 30 screens</a>
       </section>
 
       <section className="section">

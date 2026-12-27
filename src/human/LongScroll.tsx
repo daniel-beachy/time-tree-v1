@@ -94,6 +94,7 @@ export function LongScroll({ index, at }: { index: HumanIndex; at: string | null
 
       <div className="hs-long-body">
         <div className="hs-long-track" ref={track} style={{ height: `calc(${SCREENS} * 100svh)` }}>
+          <div className="hs-long-eye" aria-hidden><i /></div>
           {index.chapters.map((c) => <span key={c.id} className="hs-long-band" style={{ top: pct(c.from), height: `${(scalePos(c.to) - scalePos(c.from)) * 100}%`, background: c.color }} />)}
           {ticks.map((y) => (
             <span key={y} aria-hidden className={`hs-long-tick s${side[y] ?? 'x'}`} style={{ top: pct(y) }} ref={(e) => { if (e) labels.current.set(String(y), e); }}>{(2000 - y).toLocaleString('en-US')} years ago</span>
@@ -109,7 +110,6 @@ export function LongScroll({ index, at }: { index: HumanIndex; at: string | null
             ))}
           </ol>
         </div>
-        <div className="hs-long-eye" aria-hidden><i /></div>
         <div className="hs-long-bar">
           <div className="hs-long-now">
             <b style={{ color: here.color }}>{fmtRuler(year)}</b>
@@ -123,7 +123,7 @@ export function LongScroll({ index, at }: { index: HumanIndex; at: string | null
       <section className="hs-long-end">
         <h2>Today</h2>
         <p className="hs-lede">
-          On your screen, the first farmers are {px(yearOf(FARMING)).toLocaleString('en-US')} pixels above this point and the first writing is {px(yearOf('writing-begins'))}. Everything since 1750 takes up the last {px(1750)}.
+          On your screen, the first farmers are {px(yearOf(FARMING)).toLocaleString('en-US')} pixels above the end of the line and the first writing is {px(yearOf('writing-begins'))}. Everything since 1750 takes up the last {px(1750)}.
         </p>
         <p className="muted small">Only the main stops are marked, and where they crowd together some have no name. The chapters have them all. This is how tall each one is on the line above:</p>
         <ul>

@@ -29,6 +29,9 @@ await Promise.all([[1440, 900, 1, 'no-preference'], [1024, 768, 1, 'no-preferenc
   page.setDefaultTimeout(8000);
   page.on('pageerror', (e) => ok(false, `error: ${e.message}`));
   page.on('console', (m) => ok(m.type() !== 'error', `console: ${m.text()}`));
+  await page.goto(url.replace('/to-scale', ''));
+  const link = await page.locator('.hs-long-link').boundingBox();
+  ok(link.x >= 0 && link.x + link.width <= w - 16, 'the link on the landing page runs off the side');
   await page.goto(url);
   await page.waitForSelector('.hs-long-track a.s0');
   await page.evaluate(() => document.fonts.ready);
@@ -68,6 +71,7 @@ await Promise.all([[1440, 900, 1, 'no-preference'], [1024, 768, 1, 'no-preferenc
     await shot(`1-${want.replace(/\W+/g, '-')}`);
   }
   await page.evaluate(() => scrollTo(0, document.body.scrollHeight)); await page.waitForTimeout(120); await shot('3-end');
+  ok(await page.evaluate(() => { const b = document.querySelector('.hs-long-bar').getBoundingClientRect().top; return [...document.querySelectorAll('.hs-long-track a')].every((a) => getComputedStyle(a).visibility !== 'visible' || a.getBoundingClientRect().bottom <= b); }), 'the bar covers a name at the end of the line');
 
   // The skip link, then out to a stop and back.
   await page.evaluate(() => scrollTo(0, innerHeight * 5)); await page.waitForTimeout(120); await shot('2-empty');
