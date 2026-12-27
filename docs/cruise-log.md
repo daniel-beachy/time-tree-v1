@@ -35,6 +35,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 03:06 UTC | lock | D10a
 2026-12-27 03:17 UTC | done | D10a | First seven stops of chapter 9 checked with records; military losses of 1914 to 1918 shown as estimates, a death toll given for the Partition of India, the number of named Holocaust victims updated, fertiliser dates and the blame for the Green Revolution's harm corrected, chapter intro reworded, two sources added; two papers read as abstracts only. D10b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 2026-12-27 04:06 UTC | lock | D10b
+2026-12-27 04:14 UTC | done | D10b | Last seven stops of chapter 9 checked with records, chapter 9 complete, so all 119 stops are now checked; an outdated claim about antibiotics corrected, about eight wordings softened or made clearer, three sources added; second-world-war and china-revolution-famine-reform re-opened and both pass. Subagents: one second reader (Opus)
 
 ## For the owner
 
@@ -85,6 +86,10 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-27, D10a: the introduction to chapter 9 no longer mentions electricity or computers, because no stop covers them, and says "nearly half" of the chapter is charts (6 of 14 stops). To reverse it, edit `content/human/chapters.json`.
 - 2026-12-27, for the owner to decide: `first-world-war` doesn't mention the Armenian genocide. The fact-check rules forbid adding new subjects. The Holocaust Encyclopedia, already cited there, has an article on it.
 - 2026-12-27, for H3: in chapter 9, on `first-world-war` the label "Kingdom of Great Britain" sits near Turkey and "German Empire" inside Russia at every width; "Weimar Republic" overlaps the Soviet label at 375 px; on `empires-end` "Islamic Republic of Pakistan", "Republic of India" and "Burma" sit on top of each other, as do "Stalingrad" and "Nazi Germany" on `second-world-war`.
+- 2026-12-27, D10b: `less-poverty-more-reading` now says nearly nine in ten people over 15 can read, instead of more than four in five; Our World in Data's page has both, and its chart gives 87.7 percent for 2024. To reverse it, restore the sentence and check the stop again.
+- 2026-12-27, D10b: the carbon dioxide stop stays at 2024 although 2025 is out (39.0 billion tonnes). To move it on, change `to` in `scripts/human/fetch-series.mjs`, fetch again, edit the stop and check it again.
+- 2026-12-27, D10b: the last sentences of `living-longer` on antibiotics now set a 2010 review beside a WHO count from 2024. To reverse it, cut the WHO sentence, drop `who-antibacterials-2024`, and check the stop again.
+- 2026-12-27, for D12: at 375 px the "COVID-19" label on the carbon dioxide chart is cut off at the right edge.
 
 ## D1: which sources open from here (2026-12-26)
 
