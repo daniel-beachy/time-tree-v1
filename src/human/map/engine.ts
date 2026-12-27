@@ -12,12 +12,13 @@ import type { Feature, FeatureCollection, Geometry, Position } from 'geojson';
 import { feature } from 'topojson-client';
 import { loadJson } from '../lib/content';
 import type { LayerId, MapState, RegionId } from '../lib/types';
+import { around, inside, LabelSheet, near, slice, type Ask, type Box, type Slices } from './labels';
 import { loadRelief, type Relief, type ReliefSize } from './relief';
 import { PAD, type ReliefLevel } from './reliefMath';
 
 type Props = Record<string, unknown> & { id?: string; name?: string; from?: number; to?: number; date?: number; kind?: string; label?: string };
 type Feat = Feature<Geometry, Props>;
-interface Drawn { f: Feat; path: Path2D | null; xy: [number, number] | null; pts?: [number, number][]; /** Rough width in degrees, for deciding which shapes earn a label. */ size?: number; /** Land, rivers and lakes: [x0, y0, x1, y1] in map units, so pieces off screen can be skipped. */ box?: [number, number, number, number]; antarctic?: boolean }
+interface Drawn { f: Feat; path: Path2D | null; xy: [number, number] | null; pts?: [number, number][]; /** Rough width in degrees, for deciding which shapes earn a label. */ size?: number; /** Land, rivers and lakes: [x0, y0, x1, y1] in map units, so pieces off screen can be skipped. */ box?: [number, number, number, number]; antarctic?: boolean; /** States only, made when a name is first wanted. */ slices?: Slices }
 interface View { k: number; x: number; y: number }
 
 /** Region views as [west, south, east, north]. */
@@ -34,7 +35,7 @@ export const REGION_BOX: Record<Exclude<RegionId, 'global'>, [number, number, nu
 
 const COLORS = {
   water: '#0b1418', land: '#5a4a33', coast: '#8c7755', shelf: '#473c2b', ice: 'rgba(223,233,238,0.78)',
-  accent: '#f0b35a', accent2: '#d9694a', text: '#f3ead9', muted: '#a89a84', halo: 'rgba(11,20,24,0.85)',
+  accent: '#f0b35a', accent2: '#d9694a', text: '#f3ead9', said: '#d5c7ae', muted: '#b5a78f', halo: 'rgba(11,20,24,0.85)',
   farm: '#9cc46a', farmText: '#c8e3a2',
   river: '#6c9cb0', riverText: '#a9d0de', shallows: '#4d8797',
 };
@@ -45,6 +46,8 @@ const hash = (s: string) => { let h = 0; for (let i = 0; i < s.length; i++) h = 
 /** A polities slice is only shown within this many years after its date, so a stale slice never stands in for a missing one. */
 const POLITY_TOLERANCE = 600;
 const DURATION = 750;
+/** States whose far-off lands are larger than their homeland: where the name belongs. */
+const HOMES: Record<string, [number, number]> = { 'kingdom of great britain': [-1.5, 52.8], 'united kingdom of great britain and ireland': [-1.5, 52.8] };
 /** How many state names a map carries at once, beyond the ones a stop highlights. More than this reads as noise. */
 const MAX_POLITY_LABELS = 7;
 /** Rivers and lakes have today's courses, so they are left out before this year, when seas and rivers ran elsewhere. */
@@ -86,6 +89,9 @@ export class MapEngine {
   private userMoved = false;
   private destroyed = false;
   private reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /** Parts of the map covered by panels, in its own pixels. Labels keep out of them. */
+  private covered: Box[] = [];
+  private widths = new Map<string, number>();
   /** Called after each draw with the screen position of the active place (or null), so the page can position a marker. */
   onDraw?: (place: [number, number] | null, userMoved: boolean) => void;
   place: { lat: number; lon: number } | null = null;
@@ -107,9 +113,13 @@ export class MapEngine {
         this.requestDraw();
       });
     select(canvas).call(this.zoom).on('dblclick.zoom', null);
+    // Widths measured before the font arrives belong to another font.
+    document.fonts?.load('500 12px "Space Grotesk"').then(() => { this.widths.clear(); this.requestDraw(); }).catch(() => {});
   }
 
   destroy() { this.destroyed = true; cancelAnimationFrame(this.raf); select(this.canvas).on('.zoom', null); }
+
+  setCovered(boxes: Box[]) { this.covered = boxes; this.requestDraw(); }
 
   /** Call when the canvas's CSS size changes. */
   resize(w: number, h: number) {
@@ -522,64 +532,86 @@ export class MapEngine {
     // ── text, in screen space so it stays crisp and the same size at any zoom ──
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     const scr = (p: [number, number]): [number, number] => [p[0] * k + x, p[1] * k + y];
-    const boxes: [number, number, number, number][] = [];
-    const text = (label: string, at: [number, number], opt: { size?: number; color?: string; alpha?: number; dy?: number; italic?: boolean; force?: boolean } = {}) => {
-      const size = opt.size ?? 12;
-      ctx.font = `${opt.italic ? 'italic ' : ''}500 ${size}px "Space Grotesk", system-ui, sans-serif`;
-      const tw = ctx.measureText(label).width;
-      const bx = at[0] - tw / 2, by = at[1] + (opt.dy ?? 0) - size / 2;
-      if (bx < 2 || bx + tw > w - 2 || by < 2 || by + size > h - 2) return;
-      // Skip a label that would sit on top of one already drawn.
-      if (!opt.force && boxes.some(([x0, y0, x1, y1]) => bx < x1 + 4 && bx + tw > x0 - 4 && by < y1 + 2 && by + size > y0 - 2)) return;
-      boxes.push([bx, by, bx + tw, by + size]);
-      ctx.globalAlpha = opt.alpha ?? 1; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.lineWidth = 3; ctx.strokeStyle = COLORS.halo; ctx.strokeText(label, at[0], at[1] + (opt.dy ?? 0));
-      ctx.fillStyle = opt.color ?? COLORS.text; ctx.fillText(label, at[0], at[1] + (opt.dy ?? 0));
-    };
+    const spot = this.place && this.projection([this.place.lon, this.place.lat]);
+    const placeAt = spot ? scr(spot) : null;
+    const dot = ([px, py]: [number, number], r: number): Box => [px - r, py - r, px + r, py + r];
+    const lit = cities.filter((d) => hiPlaces.has(String(d.f.properties.id)));
+    const lines = [...routesShown, ...farmShown].flatMap(({ d }) => this.beads(d, scr));
+    const sheet = new LabelSheet(w, h, (t, size, italic) => this.width(t, size, italic),
+      [...(placeAt ? [dot(placeAt, 10)] : []), ...lit.map((d) => dot(scr(d.xy!), 9)), ...this.covered],
+      [...cities.map((d) => dot(scr(d.xy!), 3)), ...lines]);
+    const ask = (text: unknown, sizes: number[], spots: Ask['spots'], color: string, alpha = 1, italic = false) => sheet.place({ text: String(text), sizes, spots, color, alpha, italic });
 
-    for (const l of s.labels ?? []) { const p = this.projection([l.lon, l.lat]); if (p) text(l.text, scr(p), { size: 12, color: COLORS.muted, alpha: this.anim ? 0.5 : 1, italic: true, force: true }); }
-    for (const d of cities) {
-      const on = hiPlaces.has(String(d.f.properties.id));
-      if (on || k >= 2.5) text(String(d.f.properties.name), scr(d.xy!), { dy: -13, size: on ? 13 : 11, color: on ? COLORS.accent : COLORS.text, alpha: a('cities'), force: on });
+    // In order of importance: what the stop points at, what it says, then the background.
+    for (const d of lit) ask(d.f.properties.name, [13, 12, 11], around(scr(d.xy!), 9), COLORS.accent, a('cities'));
+    for (const l of s.labels ?? []) {
+      const p = this.projection([l.lon, l.lat]); if (!p) continue;
+      const at = scr(p), onPlace = placeAt && Math.hypot(at[0] - placeAt[0], at[1] - placeAt[1]) < 14;
+      ask(l.text, [12, 11], onPlace ? around(placeAt, 10) : near(at), COLORS.said, this.anim ? 0.5 : 1, true);
     }
-    if (a('polities') > 0) {
-      // Named states first and always; then only the largest few that are wide enough on screen to carry a name.
-      const sized = polities.filter((d) => d.xy).sort((p, q) => (q.size ?? 0) - (p.size ?? 0));
-      for (const d of sized) if (isHi(d)) text(String(d.f.properties.name), scr(d.xy!), { size: 12.5, alpha: a('polities'), force: true });
-      let n = 0;
-      for (const d of sized) {
-        if (isHi(d) || n >= MAX_POLITY_LABELS) continue;
-        const widthPx = (d.size ?? 0) * k * (w / 360);
-        if (widthPx < 46) break;
-        const before = boxes.length;
-        text(String(d.f.properties.name), scr(d.xy!), { size: 11, color: COLORS.muted, alpha: a('polities') * 0.9 });
-        if (boxes.length > before) n++;
-      }
-    }
-    if (a('hominins') > 0) for (const d of this.layers.get('hominins') ?? []) if (d.xy && this.alive(d.f.properties)) text(String(d.f.properties.name), scr(d.xy), { size: 11, color: '#e8a48f', alpha: a('hominins'), italic: true, dy: d.path ? 0 : 22 });
-    for (const { d, o, on } of farmShown) {
+    const sized = a('polities') > 0 ? polities.filter((d) => d.xy).sort((p, q) => (q.size ?? 0) - (p.size ?? 0)) : [];
+    const frame = { k, x, y, w, h };
+    for (const d of sized) if (isHi(d)) ask(d.f.properties.name, [12.5, 11, 10], inside(this.slicesOf(d), frame, true), COLORS.text, a('polities'));
+    for (const { d, o, on } of [...farmShown].sort((p, q) => Number(q.on) - Number(p.on))) {
       const line = d.f.geometry.type === 'LineString';
-      const label = line ? d.f.properties.label : d.f.properties.name;
-      const at = line ? d.pts?.[d.pts.length - 1] : d.xy;
-      if (label && at) text(String(label), scr(at), { dy: line ? 14 : 0, size: on ? 12 : 11, color: COLORS.farmText, alpha: o, force: on });
+      const label = line ? d.f.properties.label : d.f.properties.name, at = line ? d.pts?.[d.pts.length - 1] : d.xy;
+      if (label && at) ask(label, on ? [12, 11] : [11, 10], line ? around(scr(at), 8) : near(scr(at)), COLORS.farmText, Math.max(o, 0.6));
     }
+    if (a('hominins') > 0) for (const d of this.layers.get('hominins') ?? []) if (d.xy && this.alive(d.f.properties)) ask(d.f.properties.name, [11, 10], d.path ? near(scr(d.xy)) : around(scr(d.xy), 16), '#e8a48f', a('hominins'), true);
     for (const { d, o } of routesShown) {
       const p = d.pts, label = d.f.properties.label;
-      if (label && p && p.length) text(String(label), scr(p[p.length - 1]), { dy: 16, size: 11, color: COLORS.accent, alpha: a('dispersal') * o });
+      if (label && p && p.length) ask(label, [11, 10], around(scr(p[p.length - 1]), 9), COLORS.accent, a('dispersal') * o);
     }
-    // A river's name takes the first of its spots that is on screen and free.
-    for (const r of namedShown) for (const at of r.at) {
-      const p = this.projection(at), before = boxes.length;
-      if (p) text(r.label, scr(p), { size: 11, color: COLORS.riverText, italic: true, dy: -9 });
-      if (boxes.length > before) break;
+    for (const r of namedShown) ask(r.label, [11, 10], (tw, th) => r.at.flatMap((c) => { const p = this.projection(c); return p ? around(scr(p), 2)(tw, th).slice(0, 4) : []; }), COLORS.riverText, 1, true);
+    // Other states: only the largest few, and only where the name fits inside.
+    let n = 0;
+    for (const d of sized) {
+      if (n >= MAX_POLITY_LABELS || (d.size ?? 0) * k * (w / 360) < 34) break;
+      if (!isHi(d) && ask(d.f.properties.name, [11, 10, 9], inside(this.slicesOf(d), frame, false), COLORS.muted, a('polities') * 0.9)) n++;
+    }
+    if (k >= 2.5) for (const d of cities) if (!hiPlaces.has(String(d.f.properties.id))) ask(d.f.properties.name, [11, 10], (tw, th) => around(scr(d.xy!), 4)(tw, th).slice(0, 4), COLORS.text, a('cities'));
+
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineWidth = 3; ctx.strokeStyle = COLORS.halo;
+    for (const l of sheet.placed) {
+      ctx.font = font(l.size, !!l.italic); ctx.globalAlpha = l.alpha; ctx.fillStyle = l.color;
+      ctx.strokeText(l.text, l.x, l.y); ctx.fillText(l.text, l.x, l.y);
     }
     ctx.globalAlpha = 1;
 
-    const place = this.place && this.projection([this.place.lon, this.place.lat]);
-    this.onDraw?.(place ? scr(place) : null, this.userMoved);
+    this.onDraw?.(placeAt, this.userMoved);
+  }
+
+  private width(text: string, size: number, italic: boolean): number {
+    const key = `${size}${italic ? 'i' : ''}|${text}`;
+    let v = this.widths.get(key);
+    if (v == null) { this.ctx.font = font(size, italic); v = this.ctx.measureText(text).width; this.widths.set(key, v); }
+    return v;
+  }
+  /** Small boxes along a line, so names can stay off it. */
+  private beads(d: Drawn, scr: (p: [number, number]) => [number, number]): Box[] {
+    const out: Box[] = [], pts = d.pts?.map(scr) ?? [];
+    for (let i = 1; i < pts.length; i++) {
+      const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], n = Math.min(60, Math.ceil(Math.hypot(x1 - x0, y1 - y0) / 8));
+      for (let j = 0; j <= n; j++) { const px = x0 + ((x1 - x0) * j) / n, py = y0 + ((y1 - y0) * j) / n; out.push([px - 1.5, py - 1.5, px + 1.5, py + 1.5]); }
+    }
+    return out;
+  }
+  private slicesOf(d: Drawn): Slices {
+    if (!d.slices) {
+      const rings: [number, number][][] = [], home = HOMES[norm(d.f.properties.name)];
+      // geoPath draws into anything with these calls, which gives the outline exactly as it appears on the map.
+      geoPath(this.projection).context({
+        beginPath() {}, closePath() {}, arc() {},
+        moveTo(px: number, py: number) { rings.push([[px, py]]); },
+        lineTo(px: number, py: number) { rings[rings.length - 1].push([px, py]); },
+      })(d.f as GeoPermissibleObjects);
+      d.slices = slice(rings.filter((r) => r.length > 2), home && this.projection(home));
+    }
+    return d.slices;
   }
 }
 
+const font = (size: number, italic: boolean) => `${italic ? 'italic ' : ''}500 ${size}px "Space Grotesk", system-ui, sans-serif`;
 function circle(xy: [number, number] | null, r: number): Path2D | null {
   if (!xy) return null;
   const p = new Path2D(); p.arc(xy[0], xy[1], r, 0, Math.PI * 2); return p;

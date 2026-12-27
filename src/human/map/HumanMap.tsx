@@ -21,7 +21,15 @@ export function HumanMap({ state, polityYears, place }: { state: MapState; polit
     };
     const ro = new ResizeObserver(() => { const r = wrap.current!.getBoundingClientRect(); e.resize(Math.round(r.width), Math.round(r.height)); });
     ro.observe(wrap.current!);
-    return () => { ro.disconnect(); e.destroy(); engine.current = null; };
+    // The date panel and the unit switch lie over the map, and change size with their text.
+    const over = [...(wrap.current!.closest('.hs-mapcol')?.querySelectorAll<HTMLElement>('.hs-readout, .hs-unit') ?? [])];
+    const cover = new ResizeObserver(() => {
+      const m = wrap.current!.getBoundingClientRect();
+      e.setCovered(over.map((o) => o.getBoundingClientRect()).filter((b) => b.width > 0).map((b) => [b.left - m.left - 2, b.top - m.top - 2, b.right - m.left + 2, b.bottom - m.top + 2]));
+    });
+    for (const o of over) cover.observe(o);
+    cover.observe(wrap.current!);
+    return () => { ro.disconnect(); cover.disconnect(); e.destroy(); engine.current = null; };
   }, [polityYears]);
 
   useEffect(() => {
