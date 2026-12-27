@@ -186,7 +186,7 @@ function WhenView({ q, done, onAnswer }: { q: Extract<Question, { type: 'when' }
             onChange={(e) => setT(+e.target.value)} aria-label="Your guess" />
           {done && (
             <>
-              <span className="when-ci" style={{ left: `${toT(q.lo) * 100}%`, width: `${Math.max(0.6, (toT(q.hi) - toT(q.lo)) * 100)}%` }} />
+              {q.hi > 0 && <span className="when-ci" style={{ left: `${toT(q.lo) * 100}%`, width: `${Math.max(0.6, (toT(q.hi) - toT(q.lo)) * 100)}%` }} />}
               <span className="when-true" style={{ left: `${toT(q.age) * 100}%` }}><span>{fmtShort(q.age)}</span></span>
             </>
           )}
@@ -199,9 +199,9 @@ function WhenView({ q, done, onAnswer }: { q: Extract<Question, { type: 'when' }
       </div>
       {done && (
         <div className="q-explain fadein">
-          <p>The best estimate is <b>{fmtAge(q.age)}</b> (95% range {fmtShort(q.lo)}–{fmtShort(q.hi)}). You guessed {fmtAge(done.guess!)} —{' '}
+          <p>The best estimate is <b>{fmtAge(q.age)}</b>{q.hi > 0 && <> (95% range {fmtShort(q.lo)}–{fmtShort(q.hi)})</>}. You guessed {fmtAge(done.guess!)} —{' '}
             {(() => { const r = done.guess! / q.age; return r > 1 ? `${r.toFixed(r < 10 ? 1 : 0)}× too old` : `${(1 / r).toFixed(1 / r < 10 ? 1 : 0)}× too recent`; })()}.
-            {' '}Anything within 2× or inside the range counts.
+            {' '}Anything within 2×{q.hi > 0 && ' or inside the range'} counts.
           </p>
           <p className="small muted">The slider is “stretched” so recent and ancient times both fit. <Explain topic="scale">Why?</Explain></p>
           <Links pairs={[[q.a, q.b]]} />

@@ -1,0 +1,705 @@
+[
+ {
+  "id": "buried-sunshine",
+  "kind": "chart",
+  "title": "Burning buried sunshine",
+  "year": 1750,
+  "yearEnd": 1913,
+  "precision": "range",
+  "regions": [
+   "europe",
+   "global"
+  ],
+  "themes": [
+   "technology",
+   "environment"
+  ],
+  "blurb": "Before industry, almost all the energy people used for heat and work came from each year's plant growth, which set a hard limit on what an economy could make. In England people turned to coal: plant energy stored over geological ages. Energy use rose massively, and output with it. Worldwide, fossil fuels and industry released about 9 million tonnes of carbon dioxide in 1750, and 3.5 billion in 1913.",
+  "confidence": "established",
+  "sources": [
+   "wrigley-2013",
+   "owid-co2"
+  ],
+  "links": [
+   {
+    "label": "Industrial Revolution",
+    "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+   }
+  ],
+  "major": true,
+  "chart": {
+   "series": [
+    "co2-world"
+   ],
+   "from": 1750,
+   "to": 1914,
+   "title": "Carbon dioxide released each year, 1750 to 1914",
+   "note": "All figures are estimates. Fossil fuels and industry only."
+  },
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/buried-sunshine.webp",
+   "width": 788,
+   "height": 602,
+   "alt": "Boys in caps and coats sit bent over chutes in a dim, dusty hall, while a man with a stick stands beside them.",
+   "caption": "Boys at work in a coal company's breaker, where coal was broken up and sorted, in Pennsylvania in 1911.",
+   "credit": "Lewis Hine, Art Institute of Chicago (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.artic.edu/artworks/23334"
+  }
+ },
+ {
+  "id": "atlantic-revolutions",
+  "kind": "event",
+  "title": "Declarations of rights",
+  "year": 1776,
+  "yearEnd": 1789,
+  "precision": "range",
+  "regions": [
+   "n-america",
+   "europe"
+  ],
+  "themes": [
+   "power",
+   "knowledge"
+  ],
+  "blurb": "On 4 July 1776, thirteen British colonies in North America declared their independence, holding it \"self-evident, that all men are created equal\" and that governments get \"their just powers from the consent of the governed\". In August 1789, France's National Assembly declared that \"men are born and remain free and equal in rights\". Both held that government exists to protect people's rights. Neither ended slavery.",
+  "confidence": "established",
+  "sources": [
+   "archives-declaration-1776",
+   "conseil-declaration-1789",
+   "chnm-haiti"
+  ],
+  "links": [
+   {
+    "label": "Atlantic Revolutions",
+    "url": "https://en.wikipedia.org/wiki/Atlantic_Revolutions"
+   }
+  ],
+  "map": {
+   "year": 1800,
+   "view": {
+    "center": [
+     -35,
+     38
+    ],
+    "zoom": 1.9
+   },
+   "layers": [
+    "land",
+    "polities"
+   ],
+   "highlight": {
+    "polities": [
+     "United States of America"
+    ]
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "haitian-revolution",
+  "kind": "event",
+  "title": "Haiti: freedom won by the enslaved",
+  "year": 1791,
+  "yearEnd": 1804,
+  "precision": "range",
+  "regions": [
+   "c-s-america"
+  ],
+  "themes": [
+   "power",
+   "movement"
+  ],
+  "blurb": "In 1791, in the French colony of Saint-Domingue, enslaved Africans rose up in the first and only successful revolt of its kind. Toussaint Louverture, who became their leading general, controlled the colony by 1801, but Napoleon had him arrested; he died in a French prison in 1803. Jean-Jacques Dessalines fought on, the French were defeated, and in 1804 he declared independence. Haiti became the first independent Black republic.",
+  "confidence": "established",
+  "sources": [
+   "age-of-revolution-haiti",
+   "state-haitian-revolution",
+   "chnm-haiti"
+  ],
+  "deep": true,
+  "links": [
+   {
+    "label": "Haitian Revolution",
+    "url": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+   }
+  ],
+  "major": true,
+  "place": {
+   "name": "Saint-Domingue (Haiti)",
+   "lat": 19,
+   "lon": -72.4
+  },
+  "map": {
+   "year": 1800,
+   "view": {
+    "center": [
+     -72,
+     19
+    ],
+    "zoom": 5
+   },
+   "layers": [
+    "land",
+    "polities"
+   ]
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "vaccines-and-germs",
+  "kind": "event",
+  "title": "Vaccines and germs",
+  "year": 1796,
+  "yearEnd": 1876,
+  "precision": "range",
+  "regions": [
+   "europe"
+  ],
+  "themes": [
+   "health",
+   "knowledge"
+  ],
+  "blurb": "In 1796 the English doctor Edward Jenner inoculated an 8-year-old boy with matter from a dairymaid's cowpox sore, and later with smallpox; no disease followed. The method came to be called vaccination, from vacca, Latin for cow. In 1854 John Snow linked a London cholera outbreak to a single water pump, and in 1876 Robert Koch's proof that a particular bacterium causes anthrax was published.",
+  "confidence": "established",
+  "sources": [
+   "jenner-1798",
+   "weiss-esparza-2015",
+   "who-smallpox-vaccination",
+   "smith-2011-jenner",
+   "avdulla-2024",
+   "nobel-koch",
+   "blevins-2010"
+  ],
+  "links": [
+   {
+    "label": "History of smallpox",
+    "url": "https://en.wikipedia.org/wiki/History_of_smallpox"
+   }
+  ],
+  "deep": true,
+  "map": {
+   "year": 1800,
+   "view": {
+    "center": [
+     2,
+     51
+    ],
+    "zoom": 4.5
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities"
+   ],
+   "highlight": {
+    "places": [
+     "london"
+    ]
+   }
+  },
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/vaccines-and-germs.webp",
+   "width": 1056,
+   "height": 1013,
+   "alt": "A street map with small black bars stacked along the streets, thickest near the centre.",
+   "caption": "Part of the cholera map in John Snow's book of 1855. The black bars mark deaths. They cluster around the pump in Broad Street.",
+   "credit": "Wellcome Collection (cropped)",
+   "licence": "Public domain",
+   "sourceUrl": "https://wellcomecollection.org/works/uqa27qrt"
+  }
+ },
+ {
+  "id": "first-billion",
+  "kind": "chart",
+  "title": "The first billion people",
+  "year": 1805,
+  "yearEnd": 1914,
+  "precision": "range",
+  "regions": [
+   "global"
+  ],
+  "themes": [
+   "health"
+  ],
+  "blurb": "For almost all of history the number of people grew very slowly. By one estimate, the world passed one billion people for the first time around 1805. In 1750 there had been about 750 million; by 1914 there were about 1.8 billion. The second billion took only about 120 years, where the first had taken the whole of human history.",
+  "confidence": "established",
+  "sources": [
+   "owid-population",
+   "owid-population-growth",
+   "census-historical-population"
+  ],
+  "dateNote": "Population figures this far back are estimates, and they differ: from about 630 to 960 million people in 1750, and from about 810 million to 1.1 billion in 1800. The first billion may have come before 1800, or some decades after 1805.",
+  "links": [
+   {
+    "label": "World population",
+    "url": "https://en.wikipedia.org/wiki/World_population"
+   }
+  ],
+  "chart": {
+   "series": [
+    "world-population"
+   ],
+   "from": 1700,
+   "to": 1914,
+   "title": "People alive, 1700 to 1914",
+   "note": "Figures before 1950 are historical estimates."
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "learning-to-read",
+  "kind": "event",
+  "title": "Learning to read",
+  "year": 1820,
+  "yearEnd": 1900,
+  "precision": "range",
+  "regions": [
+   "global",
+   "europe"
+  ],
+  "themes": [
+   "knowledge"
+  ],
+  "blurb": "Two centuries ago only a small elite could read and write: the best estimate is 12 percent of the world's people in 1820. In 1870 only one person in four worldwide attended school, and by 1900 about 21 percent could read and write. England was ahead: two-thirds of men and about half of women were literate by 1840, and the gap between them had almost closed by 1900.",
+  "confidence": "established",
+  "sources": [
+   "owid-literacy"
+  ],
+  "dateNote": "Early literacy rates are estimates. England's come from the share of people who could sign documents, a very basic test.",
+  "links": [
+   {
+    "label": "Literacy",
+    "url": "https://en.wikipedia.org/wiki/Literacy"
+   }
+  ],
+  "map": {
+   "year": 1900,
+   "view": "world",
+   "layers": [
+    "land",
+    "polities"
+   ]
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "opium-and-taiping",
+  "kind": "event",
+  "title": "The Opium Wars and the Taiping war",
+  "year": 1839,
+  "yearEnd": 1864,
+  "precision": "range",
+  "regions": [
+   "e-asia"
+  ],
+  "themes": [
+   "power",
+   "exchange"
+  ],
+  "blurb": "Western traders wanted Chinese silk and tea, but China wanted few of their goods, so they sold it smuggled opium despite repeated bans. Britain won two Opium Wars, in 1839 to 1842 and 1856 to 1860, and Western powers forced concessions from the Qing. Inside China, Hong Xiuquan, who had failed the civil service examinations, led the Taiping Rebellion. It cost an estimated 20 million lives or more.",
+  "confidence": "established",
+  "sources": [
+   "orlandi-2023",
+   "state-first-opium-war",
+   "afe-opium-war",
+   "afe-taiping"
+  ],
+  "dateNote": "Sources give the Taiping Rebellion's start as 1850 or 1851; it was crushed in 1864. Its death toll is an estimate. The second Opium War is also dated 1857 to 1858 or 1858 to 1860.",
+  "links": [
+   {
+    "label": "Taiping Rebellion",
+    "url": "https://en.wikipedia.org/wiki/Taiping_Rebellion"
+   },
+   {
+    "label": "First Opium War",
+    "url": "https://en.wikipedia.org/wiki/First_Opium_War"
+   }
+  ],
+  "place": {
+   "name": "Nanjing, China",
+   "lat": 32.06,
+   "lon": 118.8
+  },
+  "map": {
+   "year": 1850,
+   "view": {
+    "center": [
+     112,
+     30
+    ],
+    "zoom": 3.6
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities"
+   ],
+   "highlight": {
+    "polities": [
+     "Qing Dynasty"
+    ]
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "mass-migration",
+  "kind": "map",
+  "title": "The age of mass migration",
+  "year": 1850,
+  "yearEnd": 1913,
+  "precision": "range",
+  "regions": [
+   "europe",
+   "n-america"
+  ],
+  "themes": [
+   "movement"
+  ],
+  "blurb": "Between 1850 and 1913, in one of the largest migrations in history, nearly 30 million Europeans moved to the United States. It kept a nearly open border to them, but barred Chinese labourers from 1882. Economists have since asked who left and how much they gained. One study compared Norwegian men who moved with their brothers who stayed home, and found that the migrants' jobs paid about 70 percent more.",
+  "confidence": "established",
+  "sources": [
+   "abramitzky-2012",
+   "archives-chinese-exclusion"
+  ],
+  "links": [
+   {
+    "label": "Age of Mass Migration",
+    "url": "https://en.wikipedia.org/wiki/Age_of_Mass_Migration"
+   }
+  ],
+  "map": {
+   "year": 1900,
+   "view": {
+    "center": [
+     -35,
+     45
+    ],
+    "zoom": 2
+   },
+   "layers": [
+    "land",
+    "polities"
+   ],
+   "highlight": {
+    "polities": [
+     "United States of America"
+    ]
+   }
+  },
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/mass-migration.webp",
+   "width": 792,
+   "height": 1128,
+   "alt": "A woman holding a baby stands with a boy carrying a large sack and a small girl, in front of piled-up luggage.",
+   "caption": "An Italian family looking for lost baggage at Ellis Island, New York, in 1905.",
+   "credit": "Lewis Hine, Art Institute of Chicago (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.artic.edu/artworks/23347"
+  }
+ },
+ {
+  "id": "meiji-japan",
+  "kind": "event",
+  "title": "Japan opens and remakes its state",
+  "year": 1853,
+  "yearEnd": 1890,
+  "precision": "range",
+  "regions": [
+   "e-asia"
+  ],
+  "themes": [
+   "power",
+   "exchange"
+  ],
+  "blurb": "In 1853 Commodore Perry's American \"Black Ships\" anchored in Edo Bay, and in 1854 Japan agreed to open two ports. In 1867 power was formally restored to the emperor, though he did not rule directly. In 1868 the Meiji government promised that public opinion would decide affairs of state. A constitution followed in 1889 and a parliament, the Imperial Diet, in 1890, but only the richest one percent could vote.",
+  "confidence": "established",
+  "sources": [
+   "ndl-meiji-1",
+   "ndl-meiji-2",
+   "afe-meiji"
+  ],
+  "links": [
+   {
+    "label": "Meiji Restoration",
+    "url": "https://en.wikipedia.org/wiki/Meiji_Restoration"
+   }
+  ],
+  "place": {
+   "name": "Edo (Tokyo), Japan",
+   "lat": 35.69,
+   "lon": 139.69
+  },
+  "map": {
+   "year": 1900,
+   "view": {
+    "center": [
+     136,
+     36
+    ],
+    "zoom": 4.4
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities"
+   ],
+   "highlight": {
+    "places": [
+     "edo"
+    ],
+    "polities": [
+     "Empire of Japan"
+    ]
+   }
+  },
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/meiji-japan.webp",
+   "width": 826,
+   "height": 1135,
+   "alt": "A Japanese print of a heavy-faced man in a decorated uniform, with writing and drawings of hats above him.",
+   "caption": "Commodore Perry as a Japanese printmaker showed him, about 1853 or 1854.",
+   "credit": "Art Institute of Chicago (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.artic.edu/artworks/14856"
+  }
+ },
+ {
+  "id": "darwin-origin",
+  "kind": "artifact",
+  "title": "Darwin's Origin of Species",
+  "year": 1859,
+  "precision": "exact",
+  "regions": [
+   "europe"
+  ],
+  "themes": [
+   "knowledge"
+  ],
+  "blurb": "On 24 November 1859 the London publisher John Murray released Charles Darwin's On the Origin of Species, which argued that species change through natural selection. Only 1,250 copies were printed, and booksellers had already ordered more than that. Darwin revised it through five later editions and pressed for translations. Its idea is the root of this app's Tree of Life: all living things share common ancestors.",
+  "confidence": "established",
+  "sources": [
+   "freeman-origin",
+   "freeman-tendency",
+   "nhm-darwin",
+   "nhm-wallace"
+  ],
+  "deep": true,
+  "links": [
+   {
+    "label": "On the Origin of Species",
+    "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+   },
+   {
+    "label": "Darwin Online",
+    "url": "https://darwin-online.org.uk/"
+   }
+  ],
+  "major": true,
+  "place": {
+   "name": "London",
+   "lat": 51.51,
+   "lon": -0.13
+  },
+  "map": {
+   "year": 1850,
+   "view": {
+    "center": [
+     -1,
+     52
+    ],
+    "zoom": 5
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities"
+   ],
+   "highlight": {
+    "places": [
+     "london"
+    ]
+   }
+  },
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/darwin-origin.webp",
+   "width": 722,
+   "height": 1280,
+   "alt": "The title page of On the Origin of Species, with an owner's signature at the top.",
+   "caption": "The title page of the first edition, printed by John Murray in 1859.",
+   "credit": "Wellcome Collection",
+   "licence": "Public domain",
+   "sourceUrl": "https://wellcomecollection.org/works/ts33w2rk"
+  }
+ },
+ {
+  "id": "steamships",
+  "kind": "map",
+  "title": "Steamships shrink the world",
+  "year": 1870,
+  "yearEnd": 1913,
+  "precision": "range",
+  "regions": [
+   "global"
+  ],
+  "themes": [
+   "technology",
+   "exchange"
+  ],
+  "blurb": "Before steamships, ocean trade routes depended on the winds. Steam cut the cost and time of shipping, far more on some routes than others. From 1870 to 1913 world trade grew enormously, in what is called the first era of trade globalisation. One study finds that few countries gained from it, and that it was the main driver of the growing gap between rich and poor nations.",
+  "confidence": "established",
+  "sources": [
+   "pascali-2017"
+  ],
+  "links": [
+   {
+    "label": "Steamship",
+    "url": "https://en.wikipedia.org/wiki/Steamship"
+   }
+  ],
+  "map": {
+   "year": 1900,
+   "view": "world",
+   "layers": [
+    "land",
+    "polities"
+   ]
+  },
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/steamships.webp",
+   "width": 1280,
+   "height": 1013,
+   "alt": "A long wooden ship's deck under construction, with funnels, loose pipes and a group of men standing in the middle.",
+   "caption": "The deck of the Great Eastern, for over forty years the largest steamship ever built, photographed in 1857.",
+   "credit": "Robert Howlett, Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1996.355"
+  }
+ },
+ {
+  "id": "scramble-for-africa",
+  "kind": "map",
+  "title": "Empires carve up Africa",
+  "year": 1880,
+  "yearEnd": 1914,
+  "precision": "range",
+  "regions": [
+   "africa",
+   "s-asia"
+  ],
+  "themes": [
+   "power"
+  ],
+  "blurb": "In 1850 the map of Africa still showed many independent states, among them the Ashanti Empire, the Sokoto Caliphate, Morocco and Zululand. By 1914 European powers had claimed almost the entire continent: only Ethiopia and Liberia remained independent. Britain, France, Germany, Belgium and others divided it among themselves. In South Asia, India was ruled as the British Raj.",
+  "confidence": "established",
+  "sources": [
+   "cliopatria-2025",
+   "paine-2025",
+   "berlin-act-1885",
+   "roes-2010",
+   "zimmerer-2014",
+   "ebsco-adowa",
+   "ebsco-samory-toure",
+   "ghdi-herero",
+   "bomholt-nielsen-2017",
+   "gaddy-gargiulo-2025",
+   "michalopoulos-papaioannou-2016"
+  ],
+  "deep": true,
+  "dateNote": "As late as the 1870s, Europeans mostly held only trading posts on the coast. Most of the conquest came after about 1880.",
+  "links": [
+   {
+    "label": "Scramble for Africa",
+    "url": "https://en.wikipedia.org/wiki/Scramble_for_Africa"
+   }
+  ],
+  "map": {
+   "year": 1914,
+   "view": {
+    "center": [
+     25,
+     8
+    ],
+    "zoom": 2.4
+   },
+   "layers": [
+    "land",
+    "polities"
+   ],
+   "highlight": {
+    "polities": [
+     "Ethiopian Empire",
+     "Republic of Liberia",
+     "British Raj"
+    ]
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "first-flight",
+  "kind": "event",
+  "title": "The first successful aeroplane flight",
+  "year": 1903,
+  "precision": "exact",
+  "regions": [
+   "n-america"
+  ],
+  "themes": [
+   "technology"
+  ],
+  "blurb": "On 17 December 1903 at Kitty Hawk, North Carolina, Orville Wright flew a powered, heavier-than-air machine for 12 seconds and 120 feet (37 metres). Later that day his brother Wilbur flew 852 feet (260 metres) in 59 seconds. The Wright Flyer came out of four years of research and testing, including full-sized gliders, and the brothers' work laid the foundations of aeronautical engineering.",
+  "confidence": "established",
+  "sources": [
+   "nasm-wright-flyer"
+  ],
+  "links": [
+   {
+    "label": "Wright Flyer",
+    "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+   }
+  ],
+  "place": {
+   "name": "Kitty Hawk, North Carolina",
+   "lat": 36.02,
+   "lon": -75.67
+  },
+  "map": {
+   "year": 1900,
+   "view": {
+    "center": [
+     -84,
+     37
+    ],
+    "zoom": 3.4
+   },
+   "layers": [
+    "land",
+    "polities"
+   ],
+   "highlight": {
+    "polities": [
+     "United States of America"
+    ]
+   }
+  },
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/first-flight.webp",
+   "width": 1280,
+   "height": 661,
+   "alt": "A biplane just above the sand with a man lying on its lower wing, and another man standing to the right.",
+   "caption": "The first flight, 17 December 1903. Orville is at the controls; Wilbur looks on.",
+   "credit": "NASA (cropped)",
+   "licence": "Public domain",
+   "sourceUrl": "https://images.nasa.gov/details/9248164"
+  }
+ }
+]

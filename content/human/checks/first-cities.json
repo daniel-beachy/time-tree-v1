@@ -1,0 +1,1069 @@
+{
+ "stops": {
+  "uruk": {
+   "hash": "8904ca87d3e1",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Between about 3350 and 3100 BCE Uruk grew to 20,000 to 50,000 people, arguably the first true city",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Chapter 2, 'Uruk and the archaic text corpus': Late Uruk ca. 3350–3100 bc, '20,000 to 50,000 individuals', 'arguably, the world's first true city'"
+    },
+    {
+     "in": "blurb",
+     "text": "Fully developed city-states emerged earlier in southern Mesopotamia than elsewhere",
+     "verdict": "supported",
+     "source": "algaze-2008",
+     "evidence": "Publisher's abstract: 'fully developed city-states emerged earlier in southern Mesopotamia than elsewhere in Southwest Asia or the world'"
+    },
+    {
+     "in": "blurb",
+     "text": "It had monumental buildings",
+     "verdict": "supported",
+     "source": "ur-2014",
+     "evidence": "Figure 3 and the text beside it: the largest structures come from the Eanna precinct at Uruk, 'buildings of this monumentality'"
+    },
+    {
+     "in": "blurb",
+     "text": "Mass-produced pottery",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "On beveled-rim bowls, figure 2.17: 'crude, moldmade bowls were mass produced'"
+    },
+    {
+     "in": "blurb",
+     "text": "Officials kept track of animals, goods and labour",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Chapter 2: 'a need to maintain records of production, goods, and labor' and 'the corresponding rise of a complex administration'"
+    },
+    {
+     "in": "blurb",
+     "text": "Seals and other objects in its style turn up from Iran to Syria and Turkey",
+     "verdict": "supported",
+     "source": "kelley-2024",
+     "evidence": "Background section: seals and impressed objects 'with Uruk-related iconography appear in Iran, Iraq, Syria and Türkiye'"
+    }
+   ]
+  },
+  "writing-begins": {
+   "hash": "b743bb3eb4c5",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "In Mesopotamia writing began as accounting",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Chapter 2: 'the vast majority of the earliest texts are administrative in nature'"
+    },
+    {
+     "in": "blurb",
+     "text": "Around 3300 BCE, on clay tablets at Uruk (also deep dive)",
+     "verdict": "supported",
+     "source": "kelley-2024",
+     "evidence": "Introduction: proto-cuneiform 'first attested on clay tablets at the city of Uruk in southern Iraq c. 3350–3000 BC'"
+    },
+    {
+     "in": "blurb",
+     "text": "Tablets record grain, livestock, rations and workers",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Catalog nos. 48 to 55: archaic tablets on barley, livestock, rations and transferred slaves"
+    },
+    {
+     "in": "blurb",
+     "text": "Signs later came to stand for sounds, so names could be written; letters and stories came later",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Introduction and chapter 2: rebus writing matters from the early third millennium; letters and literature from its middle"
+    },
+    {
+     "in": "blurb",
+     "text": "Egypt's first writing appeared at almost the same time (also deep dive)",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Chapter 5: first evidence of writing in Egypt, 'from Tomb U-j at Abydos', dates 'to around 3320 bc'"
+    },
+    {
+     "in": "blurb",
+     "text": "Writing was probably invented separately in China and Mesoamerica (also deep dive)",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Introduction: Mesopotamia, Egypt, China and Mesoamerica are 'the best candidates for the independent inventions of writing'"
+    },
+    {
+     "in": "blurb",
+     "text": "The oldest tablets are placed between about 3350 and 3200 BCE (date note)",
+     "verdict": "supported",
+     "source": "kelley-2024",
+     "evidence": "Table 1: 'Uruk IV script phase (c. 3350–3200 BC)'"
+    },
+    {
+     "in": "blurb",
+     "text": "They were found in rubbish used as building fill, so their age is uncertain (date note and deep dive)",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Chapter 2: found 'in rubbish heaps', used as fill; 'impossible to establish when the tablets were written'"
+    },
+    {
+     "in": "deep",
+     "text": "Proto-cuneiform was made for administration, not to record sentences",
+     "verdict": "supported",
+     "source": "damerow-2006",
+     "evidence": "Sections 5 and 8.7: most are 'bookkeeping documents'; no direct relation to oral language"
+    },
+    {
+     "in": "deep",
+     "text": "Most tablets record what came in and went out, and the people and institutions involved",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Chapter 2: 'receipts and expenditures of animals and a wide range of commodities', with 'the individuals and institutions involved'"
+    },
+    {
+     "in": "deep",
+     "text": "Scribes began using signs for sounds, at first for names",
+     "verdict": "supported",
+     "source": "damerow-2006",
+     "evidence": "Section 10.1: signs partly replaced 'by phonetic writing of names'; later documents try to write oral language"
+    },
+    {
+     "in": "deep",
+     "text": "Cuneiform was used for more than 3,000 years and for many unrelated languages",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Chapter 2: Akkadian, Elamite and Hittite among others; texts written 'more than three thousand years after the script's invention'"
+    },
+    {
+     "in": "deep",
+     "text": "About five thousand tablets and fragments came from Uruk",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Chapter 2: 'Approximately five thousand proto-cuneiform tablets were unearthed at Uruk'; they 'are frequently fragmentary'"
+    },
+    {
+     "in": "deep",
+     "text": "About nine in ten are administrative; the rest are word lists copied by scribes",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Chapter 2: 'about 90 percent' administrative; lexical lists of professions, plants, animals, jars and cities"
+    },
+    {
+     "in": "deep",
+     "text": "Clay lasts, papyrus often does not, so Mesopotamia is unusually well documented",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Chapter 2: durable clay 'rather than perishable material such as papyrus'; 'one of the best-documented civilizations'"
+    },
+    {
+     "in": "deep",
+     "text": "Schmandt-Besserat derived signs from clay tokens; others accept this mainly for numbers",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Chapter 2, 'tokens': calls the theory 'problematic', while numeral graphs were made by impressing tokens"
+    },
+    {
+     "in": "deep",
+     "text": "Other sources include pictures on seals",
+     "verdict": "supported",
+     "source": "kelley-2024",
+     "evidence": "Abstract and introduction: seals and other imagery as sources of signs; token comparisons 'numerical notations aside, are rarely demonstrable'"
+    },
+    {
+     "in": "deep",
+     "text": "Whether Egypt borrowed the idea of writing from Mesopotamia is unsettled",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Stauder's chapter: the 'always controversial' hypothesis that Egyptian writing arose from 'cultural influence from Mesopotamia'"
+    },
+    {
+     "in": "deep",
+     "text": "Religious texts, historical records and letters began around the middle of the third millennium BCE",
+     "verdict": "supported",
+     "source": "woods-2015",
+     "evidence": "Chapter 2: 'beginning in the middle of the third millennium, some seven hundred or more years after the first written evidence'"
+    }
+   ]
+  },
+  "steppe-herders": {
+   "hash": "6bd963ebc1dd",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "The Yamnaya appeared around 3300 BCE north of the Black and Caspian Seas and by 3000 BCE reached from Hungary to Kazakhstan (also date note and deep dive)",
+     "verdict": "supported",
+     "source": "lazaridis-2025",
+     "evidence": "Abstract: 'around 3300 BCE', and 'by 3000 BCE reached its maximal extent from Hungary in the west to Kazakhstan in the east'"
+    },
+    {
+     "in": "blurb",
+     "text": "About 4,500 years ago Corded Ware people in what is now Germany had about three-quarters Yamnaya ancestry (also deep dive)",
+     "verdict": "supported",
+     "source": "haak-2015",
+     "evidence": "Abstract: 'Corded Ware people from Germany traced 75% of their ancestry to the Yamnaya'"
+    },
+    {
+     "in": "blurb",
+     "text": "The migrations carried at least some of Europe's Indo-European languages (also what's in question)",
+     "verdict": "supported",
+     "source": "haak-2015",
+     "evidence": "Abstract: 'support for a steppe origin of at least some of the Indo-European languages of Europe'"
+    },
+    {
+     "in": "blurb",
+     "text": "Where the language family arose is disputed; a 2023 study gives a root about 8,100 years ago (also deep dive)",
+     "verdict": "supported",
+     "source": "heggarty-2023",
+     "evidence": "Abstract: origins 'hotly disputed'; 'a root age of ~8120 yr B.P.'"
+    },
+    {
+     "in": "deep",
+     "text": "The Yamnaya were herders",
+     "verdict": "supported",
+     "source": "haak-2015",
+     "evidence": "Abstract: 'the Yamnaya steppe herders'"
+    },
+    {
+     "in": "deep",
+     "text": "Four-fifths of their ancestry came from people between the Caucasus and the lower Volga",
+     "verdict": "supported",
+     "source": "lazaridis-2025",
+     "evidence": "Abstract: 'CLV people contributed four-fifths of the ancestry of the Yamnaya'"
+    },
+    {
+     "in": "deep",
+     "text": "About a fifth came from hunter-gatherers of the Dnipro and Don region",
+     "verdict": "supported",
+     "source": "lazaridis-2025",
+     "evidence": "Dnipro Cline section: 'about a fifth of their ancestry from Dnipro/Don hunter-gatherers'"
+    },
+    {
+     "in": "deep",
+     "text": "This was a large migration; steppe ancestry is found in Europeans today",
+     "verdict": "supported",
+     "source": "haak-2015",
+     "evidence": "Abstract: 'a massive migration into the heartland of Europe'; steppe ancestry 'is ubiquitous in present-day Europeans'"
+    },
+    {
+     "in": "deep",
+     "text": "69 people who lived 8,000 to 3,000 years ago",
+     "verdict": "supported",
+     "source": "haak-2015",
+     "evidence": "Abstract: 'genome-wide data from 69 Europeans who lived between 8,000–3,000 years ago'"
+    },
+    {
+     "in": "deep",
+     "text": "The 2025 study used new or improved DNA from 435 people, most from Russia",
+     "verdict": "supported",
+     "source": "lazaridis-2025",
+     "evidence": "Introduction: '367 newly reported individuals' and 'increased data quality for 68'; more than 80% from Russia"
+    },
+    {
+     "in": "deep",
+     "text": "Two views: horse-using herders about 6,000 years ago, or farmers from Anatolia about 9,000 years ago",
+     "verdict": "supported",
+     "source": "heggarty-2023",
+     "evidence": "Abstract: farming expansion '~9000' and 'horse-based pastoralism' '~6000 yr B.P.'"
+    },
+    {
+     "in": "deep",
+     "text": "The 2023 date does not fit the steppe view; its authors suggest a homeland south of the Caucasus with a branch onto the steppe",
+     "verdict": "supported",
+     "source": "heggarty-2023",
+     "evidence": "Abstract: 'not consistent with the Steppe hypothesis'; 'homeland south of the Caucasus, with a subsequent branch northward onto the steppe'"
+    },
+    {
+     "in": "deep",
+     "text": "The shared ancestor of Hittite and the other languages was spoken north of the Caucasus between 4400 and 4000 BCE",
+     "verdict": "supported",
+     "source": "lazaridis-2025",
+     "evidence": "Abstract: final unity 'was among CLV people sometime between 4400–4000 BCE'"
+    },
+    {
+     "in": "deep",
+     "text": "Every central European tested down to 3,000 years ago carried steppe ancestry; DNA can confirm or rule out proposed migrations",
+     "verdict": "supported",
+     "source": "haak-2015",
+     "evidence": "Abstract: 'persisted in all sampled central Europeans until at least 3,000 years ago'; discussion: DNA can 'reject or confirm the proposed migratory movements'"
+    }
+   ]
+  },
+  "indus-cities": {
+   "hash": "05cae1aae6bd",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Cities from about 2600 BCE in what is now Pakistan and northwest India (also deep dive: largest of thousands of settlements)",
+     "verdict": "supported",
+     "source": "green-petrie-2018",
+     "evidence": "Section 'The Indus Civilization in northwestern India': ca. 2600–1900 b.c., 'the largest of thousands of settlements'"
+    },
+    {
+     "in": "blurb",
+     "text": "Mohenjo-daro had an orderly plan, baked brick, wells, baths and drains",
+     "verdict": "supported",
+     "source": "unesco-mohenjo-daro",
+     "evidence": "Integrity and description: 'well planned city mostly built with baked bricks', baths, wells and 'an elaborate drainage system'"
+    },
+    {
+     "in": "blurb",
+     "text": "Trade with Mesopotamia; Meluhha from 2400 to 2000 BCE (also deep dive)",
+     "verdict": "supported",
+     "source": "robbins-schug-2013",
+     "evidence": "Introduction: records from Mesopotamia 'describe regular trade with Meluhha (the Indus Valley) from 2400-2000 B.C.'"
+    },
+    {
+     "in": "blurb",
+     "text": "The script is undeciphered (also deep dive)",
+     "verdict": "supported",
+     "source": "valentine-2015",
+     "evidence": "Introduction: 'the Indus script is undeciphered'"
+    },
+    {
+     "in": "blurb",
+     "text": "After about 1900 BCE people left the cities as the monsoon weakened",
+     "verdict": "supported",
+     "source": "giosan-2012",
+     "evidence": "Introduction and abstract: deurbanisation after about 3,900 years ago; the monsoon weakened"
+    },
+    {
+     "in": "deep",
+     "text": "The settlements covered a wider area than Mesopotamia or Egypt",
+     "verdict": "supported",
+     "source": "giosan-2012",
+     "evidence": "Introduction: 'larger than the contemporary extent of Egypt and Mesopotamia combined'"
+    },
+    {
+     "in": "deep",
+     "text": "Five sites are usually counted as cities",
+     "verdict": "supported",
+     "source": "green-petrie-2018",
+     "evidence": "Same section: 'Five Indus sites are typically considered cities'"
+    },
+    {
+     "in": "deep",
+     "text": "Neighbourhoods on brick platforms, wide north-south streets and narrow lanes; bathing platforms piped to street drains",
+     "verdict": "supported",
+     "source": "green-2022-indus",
+     "evidence": "Section on public goods: 'wide streets that ran from north to south'; pipes from bathing platforms to 'the city's drains'"
+    },
+    {
+     "in": "deep",
+     "text": "Reservoirs cut into bedrock at Dholavira; one weight system in towns and villages",
+     "verdict": "supported",
+     "source": "green-2022-indus",
+     "evidence": "'interconnected reservoirs that were cut deeply into the bedrock'; weights 'recovered from rural as well as urban sites'"
+    },
+    {
+     "in": "deep",
+     "text": "From about 1900 BCE the settled area shrank, sites were abandoned, and more lay to the east",
+     "verdict": "supported",
+     "source": "giosan-2012",
+     "evidence": "Introduction: since about 3,900 years ago 'total settled area and settlement sizes declined, many sites were abandoned', with a shift east"
+    },
+    {
+     "in": "deep",
+     "text": "Smaller, scattered settlements replaced the cities",
+     "verdict": "supported",
+     "source": "green-petrie-2018",
+     "evidence": "'smaller and more dispersed settlements replaced larger population aggregations'"
+    },
+    {
+     "in": "deep",
+     "text": "More than 1,000 seals at Mohenjo-daro, most Indus seals from ordinary houses",
+     "verdict": "supported",
+     "source": "green-2022-indus",
+     "evidence": "'More than 1,000 seals'; 'the vast majority of Indus seals were recovered from everyday households'"
+    },
+    {
+     "in": "deep",
+     "text": "Nearly all people in the cemeteries at Harappa and Farmana had moved in; cemetery burial was for a particular group",
+     "verdict": "supported",
+     "source": "valentine-2015",
+     "evidence": "Abstract: 'almost entirely of first-generation immigrants'; introduction: cemetery populations a 'specific group distinct from the population-at-large'"
+    },
+    {
+     "in": "deep",
+     "text": "One genome: mostly related to ancient Iranians, rest Southeast Asian hunter-gatherers, little if any steppe ancestry",
+     "verdict": "supported",
+     "source": "shinde-2019",
+     "evidence": "Abstract: ancient Iranians '(the largest component) and Southeast Asian hunter-gatherers'; 'little if any Steppe pastoralist-derived ancestry'"
+    },
+    {
+     "in": "deep",
+     "text": "Green argues there was no ruling class: no clear palaces, large temples or elaborate tombs in a century of digging",
+     "verdict": "supported",
+     "source": "green-2021-indus",
+     "evidence": "Abstract: lacks clear evidence for 'elaborate tombs', 'large temples, and palaces'; 'after nearly a century of investigation'"
+    },
+    {
+     "in": "deep",
+     "text": "Others think competing elites governed",
+     "verdict": "supported",
+     "source": "green-2022-indus",
+     "evidence": "On Vidale 2018: heterarchy 'analogous to competition between groups of elites'"
+    },
+    {
+     "in": "deep",
+     "text": "About 4,000 inscriptions averaging five signs; the 2004 paper against writing and the reply",
+     "verdict": "supported",
+     "source": "rao-2010",
+     "evidence": "Section 2: 'approximately 4,000 inscriptions', 'average length being 5 signs', Farmer, Sproat and Witzel 2004; neither view provable without decipherment"
+    },
+    {
+     "in": "deep",
+     "text": "Stalagmites from Sahiya Cave: a drying trend over centuries from about 4,100 years ago",
+     "verdict": "supported",
+     "source": "kathayat-2017",
+     "evidence": "'a multicentennial trend to drier and possibly cooler conditions in the Indus Valley region started around ~4100 years ago'"
+    },
+    {
+     "in": "deep",
+     "text": "Lake sediment: a sharper drought from about 4,200 years ago",
+     "verdict": "supported",
+     "source": "niederman-2021",
+     "evidence": "Abstract: 'An abrupt shift' marks 'the onset of lake drawdown at 4200 cal yr BP'"
+    },
+    {
+     "in": "deep",
+     "text": "A weaker monsoon made farming less secure; more kinds of crops and more settlements in wetter lands",
+     "verdict": "supported",
+     "source": "giosan-2012",
+     "evidence": "Abstract: hydroclimatic stress 'increased the vulnerability of agricultural production', with 'diversification of crops' and more settlements in moister regions"
+    },
+    {
+     "in": "deep",
+     "text": "Climate alone does not decide a society's fate; infection and violence increased at Harappa",
+     "verdict": "supported",
+     "source": "robbins-schug-2013",
+     "evidence": "Introduction: 'climate alone does not determine the fate of human societies'; conclusion: violence and disease increased"
+    }
+   ]
+  },
+  "caral": {
+   "hash": "61538f2105a2",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Raised at about the time of the Egyptian pyramids",
+     "verdict": "supported",
+     "source": "shady-2006",
+     "evidence": "Opening section: inhabited 'nearly contemporaneously with' Sumerian cities and the pyramids of Sakkara and Giza"
+    },
+    {
+     "in": "blurb",
+     "text": "Flourished from about 2600 to 2000 BCE, with irrigated fields; dates 2627 to 1977 BCE (also date note)",
+     "verdict": "supported",
+     "source": "shady-2001",
+     "evidence": "Abstract: urban settlement and irrigation agriculture from '2627 calibrated years B.C.' to '1977 calibrated years B.C.'"
+    },
+    {
+     "in": "blurb",
+     "text": "No pottery",
+     "verdict": "supported",
+     "source": "shady-2001",
+     "evidence": "Title and abstract: 'a preceramic site'"
+    },
+    {
+     "in": "blurb",
+     "text": "Six large pyramid-shaped mounds and sunken circular plazas",
+     "verdict": "supported",
+     "source": "unesco-caral",
+     "evidence": "Description: 'sunken circular courts' and 'six large pyramidal structures'"
+    },
+    {
+     "in": "blurb",
+     "text": "Shady argues that this civilisation arose in isolation, unlike Mesopotamia, Egypt and India",
+     "verdict": "supported",
+     "source": "shady-2006",
+     "evidence": "Opening section: those societies had 'exchange networks of goods and knowledge'; Peru's process 'took place in total isolation'"
+    },
+    {
+     "in": "blurb",
+     "text": "Later work places its development between 3000 and 1800 BCE (date note)",
+     "verdict": "supported",
+     "source": "unesco-caral",
+     "evidence": "Integrity and authenticity: radiocarbon work by the site's project puts it 'between the years 3000 to 1800 B.C.'"
+    }
+   ]
+  },
+  "great-pyramid": {
+   "hash": "5599affe1ee8",
+   "date": "2026-12-26",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "The Great Pyramid was built for Khufu at Giza; one reckoning puts the Giza pyramids at 2589 to 2504 BCE (also date note)",
+     "verdict": "supported",
+     "source": "aera-pyramid-dates",
+     "evidence": "Introduction: Giza pyramids built 'in a span of 85 years between 2589 and 2504 BC'"
+    },
+    {
+     "in": "blurb",
+     "text": "Papyri from Khufu's Red Sea harbour are the oldest inscribed papyri found in Egypt",
+     "verdict": "supported",
+     "source": "tallet-2014",
+     "evidence": "Abstract: 'the oldest inscribed papyri ever unearthed in Egypt'"
+    },
+    {
+     "in": "blurb",
+     "text": "The logbooks record a crew ferrying limestone to Giza",
+     "verdict": "supported",
+     "source": "smithsonian-papyri-2015",
+     "evidence": "On Merer's journal: filling his boat with stone at Tura 'and taking it up the Nile River to Giza'"
+    },
+    {
+     "in": "blurb",
+     "text": "Built around 2600 BCE; a recent account has Khufu buried in 2605 BCE (also date note)",
+     "verdict": "supported",
+     "source": "cioffi-2025",
+     "evidence": "Review of Tallet and Lehner: 'In 2605 bce, Khufu was buried here'"
+    },
+    {
+     "in": "blurb",
+     "text": "Radiocarbon samples tested in 1995 came out 100 to 200 years older, perhaps from old wood (date note)",
+     "verdict": "supported",
+     "source": "aera-pyramid-dates",
+     "evidence": "Results: the 1995 dates 'tended to be 100 to 200 years older'; the page discusses the reuse of old wood"
+    },
+    {
+     "in": "blurb",
+     "text": "Mammoths were cut off on Wrangel Island about 10,000 years ago and died out about 4,000 years ago",
+     "verdict": "supported",
+     "source": "dehasque-2024",
+     "evidence": "Abstract: 'isolated on Wrangel Island around 10,000 years ago', 'extinct around 4,000 years ago'"
+    }
+   ]
+  },
+  "kerma": {
+   "hash": "26ed5e28b89c",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "A Nubian city at the northern end of the Great Bend, founded around 2500 BCE, the earliest in Africa outside Egypt",
+     "verdict": "supported",
+     "source": "archaeology-kerma-2020",
+     "evidence": "Opening: 'founded there around 2500 B.C.'; 'the earliest urban center in Africa outside Egypt'"
+    },
+    {
+     "in": "blurb",
+     "text": "Nubians founded it",
+     "verdict": "supported",
+     "source": "archaeology-kerma-2020",
+     "evidence": "On Bonnet: 'determining that Nubians had founded the city'"
+    },
+    {
+     "in": "blurb",
+     "text": "Its kingdom came to rule much of the Nile valley south of Egypt",
+     "verdict": "supported",
+     "source": "archaeology-kerma-2020",
+     "evidence": "Capital of 'a far-reaching kingdom that dominated the Nile south of Egypt'"
+    },
+    {
+     "in": "blurb",
+     "text": "Kings buried in vast tombs with hundreds of sacrifices",
+     "verdict": "supported",
+     "source": "archaeology-kerma-2020",
+     "evidence": "Royal tombs 'contained hundreds of human and animal sacrifices'; some '200 feet in diameter'"
+    },
+    {
+     "in": "blurb",
+     "text": "Traded and fought with Egypt for centuries; conquered around 1450 BCE",
+     "verdict": "supported",
+     "source": "archaeology-kerma-2020",
+     "evidence": "Frequent clashes and 'close economic connections'; 'In 1450 B.C., Thutmose III' launched a final campaign and conquered Kerma"
+    }
+   ]
+  },
+  "sargon-and-enheduanna": {
+   "hash": "1f834be8d08c",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Sargon came to power around 2340 BCE, conquered the Sumerian cities and founded the first empire, joining different peoples, languages and beliefs (also deep dive)",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "'r. ca. 2340–2285 B.C.'; 'the world’s first empire, joining a range of ethnicities with different beliefs and different languages'"
+    },
+    {
+     "in": "blurb",
+     "text": "He made his daughter Enheduanna high priestess of the moon god at Ur (also deep dive)",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "'appointed as high priestess of the Sumerian moon god Nanna in the city of Ur'"
+    },
+    {
+     "in": "blurb",
+     "text": "In two songs, in Sumerian, she names herself \"I, Enheduanna\"; the first author known by name (also deep dive)",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "'names herself “I, Enheduanna” in the text of two songs praising Inanna'; 'the world’s first named author'"
+    },
+    {
+     "in": "blurb",
+     "text": "Surviving copies date from centuries after her death, and whether she wrote the poems is disputed (what's in question)",
+     "verdict": "supported",
+     "source": "natgeo-enheduanna-2026",
+     "evidence": "'surviving copies of her work date from the centuries after her death'; whether she wrote the exact words 'is still up for debate'"
+    },
+    {
+     "in": "deep",
+     "text": "City-states each had a king and a temple to a patron god: Nanna at Ur, Inanna at Uruk",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "Paragraph 'Prior to the rise of the Akkadian Empire'"
+    },
+    {
+     "in": "deep",
+     "text": "Legend of the cupbearer at Kish; he overthrew its king, then Lugalzagesi of Umma, and unified Mesopotamia",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "Paragraph 'During this time, according to legend'"
+    },
+    {
+     "in": "deep",
+     "text": "Akkadian governors, Akkadian as official language, a force of 5,400 men",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "Paragraph 'Sargon had established the world’s first empire'"
+    },
+    {
+     "in": "deep",
+     "text": "Sumerian cities revolted at least twice; the empire grew under Naram-Sin and collapsed after Sharkalisharri",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "Schrakamp: 'revolted at least twice'; 'Upon Sharkalisharri’s death, the empire collapsed'"
+    },
+    {
+     "in": "deep",
+     "text": "Her first language was probably Akkadian; the poems are in Sumerian, the language of the south",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "'Although Akkadian is thought to have been her first language, Enheduanna wrote in Sumerian'"
+    },
+    {
+     "in": "deep",
+     "text": "Woolley found the alabaster disk at Ur in 1927, with a larger woman at an altar and an inscription naming her",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "Opening paragraph on the disk"
+    },
+    {
+     "in": "deep",
+     "text": "About 8,000 tablets, royal inscriptions and records of trade and law",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "'a group of about 8,000 more prosaic cuneiform texts'"
+    },
+    {
+     "in": "deep",
+     "text": "About 100 tablets carry one song, all written after her death",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "'some 100 clay tablet versions of it exist, all of which postdate Enheduanna’s death'"
+    },
+    {
+     "in": "deep",
+     "text": "How the empire was built is unclear: plan or accident",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "Foster: 'by accident … or was there a grand plan?' 'We just don’t know enough'"
+    },
+    {
+     "in": "deep",
+     "text": "Gadotti argues later authors and editors shaped the poems under the name of a celebrated figure",
+     "verdict": "supported",
+     "source": "natgeo-enheduanna-2026",
+     "evidence": "'shaped by editors and later authors into their own compositions, albeit under the name of a celebrated historical and literary figure'"
+    },
+    {
+     "in": "deep",
+     "text": "The texts are among the hardest in Sumerian, with words found only there and no living relative",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "Zgoll: 'some of the most difficult text'; 'words that are found only in her poems'; 'doesn’t have a modern relative'"
+    },
+    {
+     "in": "deep",
+     "text": "First state to join several peoples and city-states; Hammurabi among those who modelled their reigns on it",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "'the first state that brought multiple peoples, territories, and city-states under the same rule'"
+    },
+    {
+     "in": "deep",
+     "text": "Only Mesopotamian author with a portrait from her lifetime",
+     "verdict": "supported",
+     "source": "archaeology-enheduanna-2022",
+     "evidence": "Foster: the only author 'of whom we have a contemporary illustration'"
+    }
+   ]
+  },
+  "hammurabi-laws": {
+   "hash": "9ee291e3e368",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "King of Babylon, 1792 to 1750 BCE",
+     "verdict": "supported",
+     "source": "louvre-hammurabi",
+     "evidence": "Date field: '-1792 / -1750 (1ère dynastie de Babylone : Hammurabi)'"
+    },
+    {
+     "in": "blurb",
+     "text": "A basalt stele over two metres tall, with a relief of the king before Shamash and his legal decisions",
+     "verdict": "supported",
+     "source": "louvre-hammurabi",
+     "evidence": "Material 'basalte'; 'Hauteur : 225 cm'; relief shows 'la rencontre entre le dieu Shamash et le roi Hammurabi'"
+    },
+    {
+     "in": "blurb",
+     "text": "He set them up so \"the strong might not injure the weak\"",
+     "verdict": "supported",
+     "source": "avalon-hammurabi",
+     "evidence": "Epilogue: 'That the strong might not injure the weak … I have … set up these my precious words'"
+    },
+    {
+     "in": "blurb",
+     "text": "A man's eye cost an eye; a slave's eye half the slave's value",
+     "verdict": "supported",
+     "source": "avalon-hammurabi",
+     "evidence": "Laws 196 and 199: 'his eye shall be put out'; 'he shall pay one-half of its value'"
+    },
+    {
+     "in": "blurb",
+     "text": "Punishments depended on rank",
+     "verdict": "supported",
+     "source": "avalon-hammurabi",
+     "evidence": "Laws 196 to 205 set different penalties for a man, a freed man and a slave"
+    }
+   ]
+  },
+  "lapita-voyagers": {
+   "hash": "f1516fed7ee4",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Lapita pottery appeared in the Bismarck Archipelago between about 1500 and 1300 BCE",
+     "verdict": "supported",
+     "source": "denham-2012",
+     "evidence": "Abstract: Mussau '3470–3250 cal BP', the rest of the archipelago '3360–3240 cal BP'"
+    },
+    {
+     "in": "blurb",
+     "text": "One to three centuries later it spread to Vanuatu, then Fiji",
+     "verdict": "supported",
+     "source": "denham-2012",
+     "evidence": "Abstract: 'After a period of 130–290 years', Vanuatu by 3250–3100 and Fiji by 3130–3010 cal BP"
+    },
+    {
+     "in": "blurb",
+     "text": "The islands were uninhabited, and Tonga was reached around 890 BCE",
+     "verdict": "supported",
+     "source": "burley-2012",
+     "evidence": "Introduction: 'the uninhabited islands of central Oceania'; abstract: 'founder event by 2838±8 BP', about 888 BCE"
+    },
+    {
+     "in": "blurb",
+     "text": "DNA from four early islanders of Vanuatu and Tonga shows little or no Papuan ancestry",
+     "verdict": "supported",
+     "source": "skoglund-2016",
+     "evidence": "Abstract: 'four individuals from Vanuatu … and Tonga'; they 'had little to no Papuan ancestry'"
+    }
+   ]
+  },
+  "uluburun": {
+   "hash": "6bee751eeafe",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "A merchant ship sank off Uluburun, Turkey, around 1320 BCE",
+     "verdict": "supported",
+     "source": "powell-2022",
+     "evidence": "'1320 cal. BCE ± 15 2σ', 'off the coast of Turkey'; 'merchantmen such as the Uluburun ship'"
+    },
+    {
+     "in": "blurb",
+     "text": "10 tonnes of copper ingots from Cyprus and a tonne of tin",
+     "verdict": "supported",
+     "source": "powell-2022",
+     "evidence": "'10 metric tons (MT) of Cypriot copper ingots (5) and a staggering 1 MT of tin ingots'"
+    },
+    {
+     "in": "blurb",
+     "text": "Tin is far rarer than copper, and most ores lay far from the great cities",
+     "verdict": "supported",
+     "source": "powell-2022",
+     "evidence": "Tin is 'more than 30 times less abundant than copper'; most deposits 'lay far from major urban centers'"
+    },
+    {
+     "in": "blurb",
+     "text": "The 2022 study: two-thirds of the ingots from the Taurus, a third from Uzbekistan and Tajikistan (what's in question)",
+     "verdict": "supported",
+     "source": "powell-2022",
+     "evidence": "Introduction: 'two-thirds of the ingots' and 'the remaining one-third (n = 35)'"
+    },
+    {
+     "in": "blurb",
+     "text": "The 2023 reply: not the Tajik mine, the origin cannot be settled, south-west England very likely for part (what's in question)",
+     "verdict": "supported",
+     "source": "berger-2023-uluburun",
+     "evidence": "Conclusion: Mushiston 'can in no way be a source'; 'no definite statements can be made'; abstract: south-west England 'a very likely source region'"
+    },
+    {
+     "in": "map",
+     "text": "Taurus and Central Asia marked as possible tin sources",
+     "verdict": "supported",
+     "source": "powell-2022",
+     "evidence": "Abstract and results: Taurus, Uzbekistan and Tajikistan"
+    },
+    {
+     "in": "map",
+     "text": "South-west England marked as a possible tin source",
+     "verdict": "supported",
+     "source": "berger-2023-uluburun",
+     "evidence": "Abstract: 'South-west England is considered a very likely source region'"
+    }
+   ]
+  },
+  "shang-oracle-bones": {
+   "hash": "3b982df24cdc",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "The earliest Chinese writing known; ox shoulder blades and turtle shells used for divination in the late Shang",
+     "verdict": "supported",
+     "source": "liu-2020",
+     "evidence": "History section: 'the earliest Chinese writing known to date'; 'made of ox scapula or turtle plastron for divination'"
+    },
+    {
+     "in": "blurb",
+     "text": "Mostly divination records of the royal family",
+     "verdict": "supported",
+     "source": "liu-2020",
+     "evidence": "'pertain mostly to the divination records of royal family in the late Shang era'"
+    },
+    {
+     "in": "blurb",
+     "text": "Over 150,000 found, most at Yinxu near Anyang, the late Shang capital",
+     "verdict": "supported",
+     "source": "liu-2020",
+     "evidence": "'a total over 150,000 late-Shang oracle bones'; most come from Yinxu, 'the capital of late Shang'"
+    },
+    {
+     "in": "blurb",
+     "text": "Farmers dug them up as \"dragon bones\" for medicine; a scholar noticed the writing in 1899",
+     "verdict": "supported",
+     "source": "liu-2020",
+     "evidence": "'unearthed from time to time by local farmers'; 'In 1899 Wang Yirong … noted the markings'"
+    },
+    {
+     "in": "blurb",
+     "text": "Nearly all known bones begin with Wu Ding; another study ends the dynasty in 1046 (date note)",
+     "verdict": "supported",
+     "source": "liu-2020",
+     "evidence": "Bones attributed to 'the last nine kings', from Wu Ding on; 'Li Xueqin et al. suggest that this event occurred in 1046 BC'"
+    },
+    {
+     "in": "blurb",
+     "text": "Wu Ding reigned about 1254 to 1197 BCE and the dynasty ended around 1041 (also date note)",
+     "verdict": "supported",
+     "source": "liu-2020",
+     "evidence": "Abstract: 'reigned during 1254 BC to 1197 BC, and the Shang Dynasty terminated around 1041 BC'"
+    }
+   ]
+  },
+  "bronze-age-collapse": {
+   "hash": "ca8d40932fb5",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Between about 1225 and 1150 BCE the connected world came apart",
+     "verdict": "supported",
+     "source": "ebsco-bronze-age-collapse",
+     "evidence": "'roughly between about 1225 BCE and 1150 BCE, something occurred that radically changed the landscape of the ancient world'"
+    },
+    {
+     "in": "blurb",
+     "text": "The Mycenaean kingdoms, the Hittite empire and Ugarit came to an end",
+     "verdict": "supported",
+     "source": "middleton-2024",
+     "evidence": "Opening: 'saw the end of the Mycenaean kingdoms, the Hittite state and its empire and the kingdom of Ugarit'"
+    },
+    {
+     "in": "blurb",
+     "text": "Ugarit was destroyed and abandoned",
+     "verdict": "supported",
+     "source": "archaeology-ugarit-2021",
+     "evidence": "Fires 'burned simultaneously all over the city'; it 'seems to have been completely abandoned'"
+    },
+    {
+     "in": "blurb",
+     "text": "Egypt began to lose its lands abroad",
+     "verdict": "supported",
+     "source": "archaeology-jaffa-2017",
+     "evidence": "'Egypt’s colonial rule began to crumble around 1200 B.C.'"
+    },
+    {
+     "in": "blurb",
+     "text": "Drought, earthquakes, migration, war and dependence on trade are the suggested causes (also deep dive)",
+     "verdict": "supported",
+     "source": "ebsco-bronze-age-collapse",
+     "evidence": "Sections on Sea Peoples, drought, earthquakes, and civilizations 'reliant on the interconnected trade network'"
+    },
+    {
+     "in": "blurb",
+     "text": "No overarching explanation for changes that came at different times (what's in question; also deep dive)",
+     "verdict": "supported",
+     "source": "knapp-2016",
+     "evidence": "Abstract: 'There has never been any overarching explanation'; some changes 'occurred at different times'"
+    },
+    {
+     "in": "blurb",
+     "text": "Others give more weight to a long drought (what's in question)",
+     "verdict": "supported",
+     "source": "kaniewski-2013",
+     "evidence": "Conclusion: 'ca. 300-year drought event', which 'precipitated or hastened socio-economic crises'"
+    },
+    {
+     "in": "deep",
+     "text": "Ugarit handled tin from Afghanistan, Greek pottery and dried fish from the Nile, and was a Hittite vassal",
+     "verdict": "supported",
+     "source": "archaeology-ugarit-2021",
+     "evidence": "'Tin from Afghanistan, dried fish from the Nile, Mycenaean pottery'; 'a Hittite vassal city-state'"
+    },
+    {
+     "in": "deep",
+     "text": "Hattusa was abandoned by the royal administration and burned later; no ruler recorded after Suppiluliuma II, from about 1207",
+     "verdict": "supported",
+     "source": "manning-2023",
+     "evidence": "Paragraphs 2 and 3: 'abandoned and emptied by the royal administration and only later burnt'"
+    },
+    {
+     "in": "deep",
+     "text": "Fire destroyed the palace at Thebes around 1200; other palaces fell at different times",
+     "verdict": "supported",
+     "source": "middleton-2024",
+     "evidence": "Thebes: 'destruction layer with fire … c. 1200 BC'; slightly later than Mycenae and Tiryns"
+    },
+    {
+     "in": "deep",
+     "text": "Ramesses III claimed to have defeated the Sea Peoples",
+     "verdict": "supported",
+     "source": "kaniewski-2011",
+     "evidence": "'Ramses III defeated the Sea Peoples during the 8th year of his reign', from the Harris Papyrus and Medinet Habu"
+    },
+    {
+     "in": "deep",
+     "text": "Dated to about 1188 or 1177 BCE depending on the chronology",
+     "verdict": "supported",
+     "source": "manning-2023",
+     "evidence": "'approximately dated to 1188 bc or 1177 bc, depending on selection and debate in Egyptian history'"
+    },
+    {
+     "in": "deep",
+     "text": "Egyptian rule in Canaan crumbled gradually; the garrison at Jaffa burned twice in ten years, the second time around 1125 BCE",
+     "verdict": "supported",
+     "source": "archaeology-jaffa-2017",
+     "evidence": "'gradually, and then suddenly'; 'two catastrophic blazes, ten years apart', 'the second one occurring in about 1125 B.C.'"
+    },
+    {
+     "in": "deep",
+     "text": "About 650 tablets from Urtenu's house; Ammurapi's letter on hunger; a letter begging for troops, probably never sent; spearpoints and fires",
+     "verdict": "supported",
+     "source": "archaeology-ugarit-2021",
+     "evidence": "Paragraphs on the Urtenu archive: 'there is a severe hunger'; 'likely one of the archive’s last and probably never sent'"
+    },
+    {
+     "in": "deep",
+     "text": "Ammurapi was Ugarit's last king",
+     "verdict": "supported",
+     "source": "kaniewski-2011",
+     "evidence": "'the last king of Ugarit (Ammurapi; first regnal year 1215 BC)'"
+    },
+    {
+     "in": "deep",
+     "text": "Juniper from Gordion, 230 km west of Hattusa: three very dry years around 1198 to 1196 BCE, give or take three",
+     "verdict": "supported",
+     "source": "manning-2023",
+     "evidence": "Abstract: 'unusually severe continuous dry period from around 1198 to 1196 (±3) BC'; 'about 230 km west'"
+    },
+    {
+     "in": "deep",
+     "text": "Pollen from Cyprus and Syria: a dry period of about 300 years; famine hastened crisis and migration",
+     "verdict": "supported",
+     "source": "kaniewski-2013",
+     "evidence": "Conclusion: 'data from coastal Cyprus and coastal Syria'; 'ca. 300-year drought event 3200 years ago'"
+    },
+    {
+     "in": "deep",
+     "text": "Four infants at Ashkelon beneath houses of the late 1100s BCE had European-related ancestry, plausibly southern European",
+     "verdict": "supported",
+     "source": "feldman-2019",
+     "evidence": "'Four early Iron Age infants … beneath late 12th century Iron Age I houses'; 'a southern European gene pool as a plausible source'"
+    },
+    {
+     "in": "deep",
+     "text": "Drought may have been a tipping point for the Hittites but not the sole cause",
+     "verdict": "supported",
+     "source": "manning-2023",
+     "evidence": "Abstract: 'potentially indicating a tipping point'; text: 'Climate alone was not the sole cause'"
+    },
+    {
+     "in": "deep",
+     "text": "Some scholars are unsure whether the Sea Peoples were a cause or a result",
+     "verdict": "supported",
+     "source": "kaniewski-2013",
+     "evidence": "Introduction: 'uncertain whether the Sea People’s existence was a cause or an effect of the decline'"
+    },
+    {
+     "in": "deep",
+     "text": "A 2018 study found a destructive earthquake at Tiryns and Midea unlikely",
+     "verdict": "supported",
+     "source": "hinzen-2018",
+     "evidence": "Abstract, last sentence: the hypothesis of a destructive earthquake in Tiryns and Midea 'is unlikely'"
+    },
+    {
+     "in": "deep",
+     "text": "Millek re-examined 153 destructions and rejected 94 as misdated, assumed or unsupported",
+     "verdict": "supported",
+     "source": "middleton-2024",
+     "evidence": "'of the 153 proposed destructions c. 1200 BC, 94 (61%) are ‘false’ destructions', in three categories"
+    },
+    {
+     "in": "deep",
+     "text": "Greece lost its writing but kept its language",
+     "verdict": "supported",
+     "source": "millek-2023",
+     "evidence": "Sample, p. 286: 'the loss of Linear B and writing in Greece'; 'at least Greek survived'"
+    },
+    {
+     "in": "deep",
+     "text": "Smaller states kept parts of Hittite culture and politics, in the south-east and northern Syria; total collapse is rare",
+     "verdict": "supported",
+     "source": "manning-2023",
+     "evidence": "'neo-Hittite states'; methods: 'in history there are few cases of real total collapse'"
+    },
+    {
+     "in": "deep",
+     "text": "Most cities of northern Syria were soon reoccupied, but not Ugarit for at least three centuries",
+     "verdict": "supported",
+     "source": "archaeology-ugarit-2021",
+     "evidence": "'Unlike nearly all other cities in northern Syria … no sign of large-scale repopulation for at least three centuries'"
+    }
+   ]
+  }
+ }
+}

@@ -9,7 +9,7 @@ import { displayTree } from '../lib/layout';
 import { go, href } from '../lib/router';
 import { usePref } from '../lib/store';
 import type { ScaleMode } from '../lib/timescale';
-import { resolveSpecies, spArg } from './Relate';
+import { NONE, resolveSpecies, spArg } from './Relate';
 import './Build.css';
 
 const PRESETS: [string, string, string[]][] = [
@@ -39,7 +39,7 @@ export function Build({ query }: { query: URLSearchParams }) {
     });
   }, [idsArg]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const update = (next: Species[]) => go('build', [], { ids: next.map(spArg).join(',') }, true);
+  const update = (next: Species[]) => go('build', [], { ids: next.map(spArg).join(',') || NONE }, true);
   const presetIds = (names: string[]) => names.map((n) => tree.allSpecies().find((s) => s.sci === n)).filter(Boolean).map((s) => spArg(s!));
   const newick = useMemo(() => (list.length >= 2 ? toNewick(tree, list) : ''), [list, tree, tree.version]);
 

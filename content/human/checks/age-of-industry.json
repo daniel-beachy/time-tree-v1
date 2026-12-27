@@ -1,0 +1,1027 @@
+{
+ "stops": {
+  "buried-sunshine": {
+   "hash": "7085776d0d7b",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Before industry, energy for heat and work came from each year's plant growth",
+     "verdict": "supported",
+     "source": "wrigley-2013",
+     "evidence": "Abstract: societies before it 'were dependent on the annual cycle of plant photosynthesis for both heat and mechanical energy'"
+    },
+    {
+     "in": "blurb",
+     "text": "That set a hard limit on what an economy could make",
+     "verdict": "supported",
+     "source": "wrigley-2013",
+     "evidence": "Abstract: energy each year 'was therefore limited, and economic growth was necessarily constrained'"
+    },
+    {
+     "in": "blurb",
+     "text": "In England people turned to coal, plant energy stored over geological ages",
+     "verdict": "supported",
+     "source": "wrigley-2013",
+     "evidence": "Title (English Industrial Revolution) and abstract: photosynthesis 'accumulated over a geological age in the form of coal'"
+    },
+    {
+     "in": "blurb",
+     "text": "Energy use rose massively, and output with it",
+     "verdict": "supported",
+     "source": "wrigley-2013",
+     "evidence": "Abstract: 'energy usage increased massively and output rose accordingly'"
+    },
+    {
+     "in": "blurb",
+     "text": "Fossil fuels and industry released about 9 million tonnes of CO₂ in 1750 and 3.5 billion in 1913",
+     "verdict": "supported",
+     "source": "owid-co2",
+     "evidence": "Chart data, World: 9,305,937 tonnes in 1750 and 3,532,941,600 in 1913"
+    },
+    {
+     "in": "chart",
+     "text": "All figures are estimates; fossil fuels and industry only",
+     "verdict": "supported",
+     "source": "owid-co2",
+     "evidence": "Chart subtitle: 'from fossil fuels and industry. Land-use change emissions are not included'; the data's origin note calls them estimates"
+    }
+   ]
+  },
+  "atlantic-revolutions": {
+   "hash": "60a71d7ddd14",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "On 4 July 1776 thirteen British colonies declared their independence",
+     "verdict": "supported",
+     "source": "archives-declaration-1776",
+     "evidence": "Heading and first line: 'In Congress, July 4, 1776', 'the thirteen united States of America'; the close ends allegiance to the British Crown"
+    },
+    {
+     "in": "blurb",
+     "text": "Quotations: \"self-evident, that all men are created equal\" and \"their just powers from the consent of the governed\"",
+     "verdict": "supported",
+     "source": "archives-declaration-1776",
+     "evidence": "Second paragraph, both phrases word for word"
+    },
+    {
+     "in": "blurb",
+     "text": "In August 1789 the National Assembly declared that \"men are born and remain free and equal in rights\"",
+     "verdict": "supported",
+     "source": "conseil-declaration-1789",
+     "evidence": "Title (26 August 1789), preamble (National Assembly) and Article 1, word for word"
+    },
+    {
+     "in": "blurb",
+     "text": "Both held that government exists to protect people's rights",
+     "verdict": "supported",
+     "source": "conseil-declaration-1789",
+     "evidence": "Article 2: 'The aim of every political association is the preservation' of rights; the American text: 'to secure these rights, Governments are instituted'"
+    },
+    {
+     "in": "blurb",
+     "text": "Neither ended slavery",
+     "verdict": "supported",
+     "source": "chnm-haiti",
+     "evidence": "France abolished it in its colonies only on 4 February 1794; it also notes 'the U.S. refusal to give up slavery'"
+    }
+   ]
+  },
+  "haitian-revolution": {
+   "hash": "8e69037d8345",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "In 1791 enslaved Africans in Saint-Domingue rose in the first and only successful revolt of its kind",
+     "verdict": "supported",
+     "source": "age-of-revolution-haiti",
+     "evidence": "'the first – and only – successful uprising of enslaved Africans in St Domingue'"
+    },
+    {
+     "in": "blurb",
+     "text": "Louverture became their leading general",
+     "verdict": "supported",
+     "source": "chnm-haiti",
+     "evidence": "He 'in the uprising rose to become the leading general of the slave rebels'"
+    },
+    {
+     "in": "blurb",
+     "text": "He controlled the colony by 1801; Napoleon had him arrested; he died in a French prison in 1803",
+     "verdict": "supported",
+     "source": "age-of-revolution-haiti",
+     "evidence": "Main text: 'complete control' in 1801; 'arrested and shipped to France, where he died in prison in 1803'"
+    },
+    {
+     "in": "blurb",
+     "text": "Dessalines fought on, the French were defeated, and in 1804 he declared independence",
+     "verdict": "supported",
+     "source": "age-of-revolution-haiti",
+     "evidence": "Main text: Dessalines 'continued the bloody fight'; he declared the republic in 1804 after French forces surrendered"
+    },
+    {
+     "in": "blurb",
+     "text": "Haiti became the first independent Black republic",
+     "verdict": "supported",
+     "source": "age-of-revolution-haiti",
+     "evidence": "Main text: 'the first independent ‘black’ republic'"
+    },
+    {
+     "in": "deep",
+     "text": "Most profitable colony in the Americas by the 1760s; enslaved people were the overwhelming majority",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Third paragraph, both statements"
+    },
+    {
+     "in": "deep",
+     "text": "Whites split into royalists and revolutionaries, people of mixed race campaigned for rights; the rebellion began on 22 August 1791",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Fourth paragraph: 'organized and planned a massive rebellion which began on August 22, 1791'"
+    },
+    {
+     "in": "deep",
+     "text": "Spanish and British forces intervened; French envoys convinced Louverture that France would end slavery",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Fifth paragraph: civil commissioners 'convinced one of the slave revolt leaders'; 'Spanish and British forces also intervened'"
+    },
+    {
+     "in": "deep",
+     "text": "French envoys abolished slavery there in 1793; France voted to abolish it in all its colonies in 1794",
+     "verdict": "supported",
+     "source": "chnm-haiti",
+     "evidence": "'abolished slavery in the colony (August–October 1793)'; the Convention voted to abolish it on 4 February 1794"
+    },
+    {
+     "in": "deep",
+     "text": "By 1801 the colony had its own constitution",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Caption: Louverture holds 'the Haitian Constitution of 1801'"
+    },
+    {
+     "in": "deep",
+     "text": "Napoleon sent an army to retake the colony and bring slavery back",
+     "verdict": "supported",
+     "source": "chnm-haiti",
+     "evidence": "In 1802 he 'reestablished slavery' in colonies still French and 'sent a major expeditionary force'"
+    },
+    {
+     "in": "deep",
+     "text": "American leaders first sent aid against the revolt; Adams then supported Louverture against British-backed rivals",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Introduction and the paragraph on Adams: 'aid to L’Ouverture against his British-supported rivals'"
+    },
+    {
+     "in": "deep",
+     "text": "Refugees of 1793 reached Norfolk, Baltimore, Philadelphia and New York; most were white and many brought enslaved people",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Refugee paragraph: 'predominantly white, though many had brought their slaves with them'"
+    },
+    {
+     "in": "deep",
+     "text": "The sources differ: Louverture led the 1791 rising, was one of its leaders, or rose during it",
+     "verdict": "supported",
+     "source": "age-of-revolution-haiti",
+     "evidence": "This page: 'Toussaint Louverture led' it; the State Department page: 'one of the slave revolt leaders'; CHNM: he 'rose' in it"
+    },
+    {
+     "in": "deep",
+     "text": "He insisted the colony was French, ran his own foreign policy and made himself ruler for life",
+     "verdict": "supported",
+     "source": "age-of-revolution-haiti",
+     "evidence": "'proclaimed himself ruler for life'; the foreign policy is in the State Department page's paragraph on Adams"
+    },
+    {
+     "in": "deep",
+     "text": "Harsh punishments in colonial law; rebels burned plantations and killed slaveholders",
+     "verdict": "supported",
+     "source": "chnm-haiti",
+     "evidence": "The Code noir set 'a harsh regime of penalties'; slaves 'burned down plantations, murdered their white masters'"
+    },
+    {
+     "in": "deep",
+     "text": "Dessalines ordered the killing of remaining whites; Haiti's leaders cared more for survival than exporting revolution",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Jefferson paragraph: 'ordered the execution of whites remaining'; 'more concerned with its own survival'"
+    },
+    {
+     "in": "deep",
+     "text": "Second independent country in the Americas; French defeat helped lead to the Louisiana sale; recognised in 1825 and 1862",
+     "verdict": "supported",
+     "source": "state-haitian-revolution",
+     "evidence": "Introduction, '(French defeat led to the Louisiana Purchase.)' and the last paragraph"
+    }
+   ]
+  },
+  "vaccines-and-germs": {
+   "hash": "adf0046672a0",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "In 1796 Jenner inoculated a boy of about 8 with matter from a dairymaid's cowpox sore, then smallpox; no disease followed",
+     "verdict": "supported",
+     "source": "jenner-1798",
+     "evidence": "Case XVII: 14 May 1796, then 1 July 'with variolous matter'; 'no disease followed'"
+    },
+    {
+     "in": "blurb",
+     "text": "The method came to be called vaccination, from vacca, Latin for cow (also deep dive: coined by Dunning)",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "'‘vacca’, is Latin for cow'; 'Richard Dunning, a surgeon in Plymouth, coined the term vaccination in 1803'"
+    },
+    {
+     "in": "blurb",
+     "text": "In 1854 John Snow linked a London cholera outbreak to one pump",
+     "verdict": "supported",
+     "source": "avdulla-2024",
+     "evidence": "Section on the 1854 Broad Street outbreak: evidence linking it to the pump's contaminated water"
+    },
+    {
+     "in": "blurb",
+     "text": "In 1876 Koch's proof that a particular bacterium causes anthrax was published",
+     "verdict": "supported",
+     "source": "nobel-koch",
+     "evidence": "He set out 'to prove scientifically that this bacillus is, in fact, the cause'; Cohn published the work in 1876"
+    },
+    {
+     "in": "deep",
+     "text": "It killed roughly a quarter to a third of those infected, and left many scarred or blind",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "Variola major: 'mean case fatality rate of 25–30%'; blindness and pock marks. WHO: 'at least 1 in 3'"
+    },
+    {
+     "in": "deep",
+     "text": "Variolation was long practised in Asia and parts of Africa",
+     "verdict": "supported",
+     "source": "who-smallpox-vaccination",
+     "evidence": "'widely used in Asia and some parts of Africa', giving milder illness and much lower mortality"
+    },
+    {
+     "in": "deep",
+     "text": "Montagu saw it in Turkey, had her son inoculated there and her daughter in England in 1721",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "'had her son inoculated there in 1717 and her daughter in England during the 1721 epidemic'"
+    },
+    {
+     "in": "deep",
+     "text": "About 2 percent of those inoculated died, later fewer",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "'about 2% of those inoculated developed severe smallpox and died', reduced with refinement to about 0.3%"
+    },
+    {
+     "in": "deep",
+     "text": "The dairymaid was Sarah Nelmes",
+     "verdict": "supported",
+     "source": "jenner-1798",
+     "evidence": "Case XVI names her; the note to Case XVII says the matter came from her hand"
+    },
+    {
+     "in": "deep",
+     "text": "The boy was James Phipps",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "'an eight year old boy named James Phipps'"
+    },
+    {
+     "in": "deep",
+     "text": "The Royal Society turned the paper down; he added cases and published it himself in 1798",
+     "verdict": "supported",
+     "source": "smith-2011-jenner",
+     "evidence": "'Rebuffed by the Royal Society, Jenner extended the manuscript' and published it 'at his own expense' (1798)"
+    },
+    {
+     "in": "deep",
+     "text": "Miasma theory was still widely believed; Snow mapped cases, asked about water, and the pump handle was removed",
+     "verdict": "supported",
+     "source": "avdulla-2024",
+     "evidence": "Section on Broad Street: miasma theory predominant; mapping, interviews on water sources, removal of the handle"
+    },
+    {
+     "in": "deep",
+     "text": "Others had seen the anthrax bacterium before Koch showed it causes the disease",
+     "verdict": "supported",
+     "source": "nobel-koch",
+     "evidence": "'Earlier the anthrax bacillus had been discovered by Pollender, Rayer and Davaine'"
+    },
+    {
+     "in": "deep",
+     "text": "His results launched medical bacteriology and a \"golden age\"",
+     "verdict": "supported",
+     "source": "blevins-2010",
+     "evidence": "Abstract: it 'launched the field of medical bacteriology. A ‘golden age’ of scientific discovery ensued'"
+    },
+    {
+     "in": "deep",
+     "text": "Cowpox's protection was widely known in the west of England; Jesty used it 22 years earlier, without a test",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "Box 4: 'widely appreciated in the west of England'; Jesty in Dorset 'inoculated his wife and two sons'"
+    },
+    {
+     "in": "deep",
+     "text": "Doctors were divided, and variolation went on in Britain until banned in 1840",
+     "verdict": "supported",
+     "source": "smith-2011-jenner",
+     "evidence": "'It was not until 1840 that Parliament outlawed the practice of variolation'"
+    },
+    {
+     "in": "deep",
+     "text": "Jenner suspected a horse disease; vaccinia is not cowpox and some strains may come from horsepox",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "The vaccine virus 'remains a puzzle to this day'; 'some strains of vaccinia may be derived from horsepox'"
+    },
+    {
+     "in": "deep",
+     "text": "In 1801 he predicted \"the annihilation of the Small Pox\"; last natural case in Somalia in 1977",
+     "verdict": "supported",
+     "source": "weiss-esparza-2015",
+     "evidence": "Quoted from his 1801 text; the campaign began in 1967 and the last natural case came 'only 10 years later'"
+    },
+    {
+     "in": "deep",
+     "text": "In 1980 the WHO declared smallpox eradicated",
+     "verdict": "supported",
+     "source": "who-smallpox-vaccination",
+     "evidence": "'In 1980, WHO declared smallpox officially eradicated'"
+    }
+   ]
+  },
+  "first-billion": {
+   "hash": "6ac654004d69",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "For almost all of history the number of people grew very slowly",
+     "verdict": "supported",
+     "source": "owid-population-growth",
+     "evidence": "'grew very slowly from 10,000 BCE to 1700 (by 0.04% annually)'"
+    },
+    {
+     "in": "blurb",
+     "text": "By one estimate the world passed one billion around 1805",
+     "verdict": "supported",
+     "source": "owid-population-growth",
+     "evidence": "'It wasn’t until 1805 that the world reached a population of 1 billion'"
+    },
+    {
+     "in": "blurb",
+     "text": "About 750 million in 1750 and 1.8 billion in 1914",
+     "verdict": "supported",
+     "source": "owid-population",
+     "evidence": "Chart data, World: 753,279,296 in 1750 and 1,816,884,694 in 1914"
+    },
+    {
+     "in": "blurb",
+     "text": "The second billion took about 120 years",
+     "verdict": "supported",
+     "source": "owid-population-growth",
+     "evidence": "'it then took another 121 years to reach two billion'"
+    },
+    {
+     "in": "blurb",
+     "text": "Estimates run from about 630 to 960 million in 1750 and 810 million to 1.1 billion in 1800 (date note)",
+     "verdict": "supported",
+     "source": "census-historical-population",
+     "evidence": "Summary columns: 629 to 961 for 1750 and 813 to 1,125 for 1800 (millions)"
+    },
+    {
+     "in": "blurb",
+     "text": "The first billion may have come before 1800 or decades after 1805 (date note)",
+     "verdict": "supported",
+     "source": "census-historical-population",
+     "evidence": "Follows from the ranges: 813 to 1,125 million in 1800, and at least 1,128 million in 1850"
+    },
+    {
+     "in": "chart",
+     "text": "Figures before 1950 are historical estimates",
+     "verdict": "supported",
+     "source": "owid-population",
+     "evidence": "Data notes: 'historical estimates' by HYDE and Gapminder to 1949, UN records from 1950"
+    }
+   ]
+  },
+  "learning-to-read": {
+   "hash": "2984469ebff8",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "A small elite could read and write two centuries ago; the best estimate is 12 percent in 1820",
+     "verdict": "supported",
+     "source": "owid-literacy",
+     "evidence": "'the best estimate is that 12% of the world population was literate'"
+    },
+    {
+     "in": "blurb",
+     "text": "In 1870 one person in four worldwide attended school",
+     "verdict": "supported",
+     "source": "owid-literacy",
+     "evidence": "'in 1870, only one in four people in the world attended school'"
+    },
+    {
+     "in": "blurb",
+     "text": "By 1900 about 21 percent could read and write",
+     "verdict": "supported",
+     "source": "owid-literacy",
+     "evidence": "Chart 'Literate and illiterate world population', 1900: 21.4%. The page's text says 'more than doubled', which its chart does not bear out"
+    },
+    {
+     "in": "blurb",
+     "text": "In England two-thirds of men and about half of women were literate by 1840",
+     "verdict": "supported",
+     "source": "owid-literacy",
+     "evidence": "Section on Europe: 'By 1840, two-thirds of men and about half of women were literate in England'"
+    },
+    {
+     "in": "blurb",
+     "text": "The gap had almost closed by 1900",
+     "verdict": "supported",
+     "source": "owid-literacy",
+     "evidence": "Section on the US: 'England virtually closed literacy gender gaps by 1900'"
+    },
+    {
+     "in": "blurb",
+     "text": "England's rates come from signing documents, a very basic test (date note)",
+     "verdict": "supported",
+     "source": "owid-literacy",
+     "evidence": "'the percentage of men and women who could sign documents, a very basic definition of literacy'"
+    }
+   ]
+  },
+  "opium-and-taiping": {
+   "hash": "d3fba4ed6193",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Western traders wanted silk and tea, but China wanted few of their goods, so they sold smuggled opium",
+     "verdict": "supported",
+     "source": "state-first-opium-war",
+     "evidence": "They 'found there were few products that China wanted from the West'; 'a great market in southern China for smuggled opium'"
+    },
+    {
+     "in": "blurb",
+     "text": "Despite repeated bans",
+     "verdict": "supported",
+     "source": "afe-opium-war",
+     "evidence": "'in spite of repeated prohibitions by the Chinese government and officials'"
+    },
+    {
+     "in": "blurb",
+     "text": "First Opium War 1839 to 1842, won by Britain",
+     "verdict": "supported",
+     "source": "state-first-opium-war",
+     "evidence": "'the First Opium War between Great Britain and China, from 1839 to 1842'; naval defeats, then the Treaty of Nanjing"
+    },
+    {
+     "in": "blurb",
+     "text": "Second Opium War 1856 to 1860, lost by the Qing",
+     "verdict": "supported",
+     "source": "orlandi-2023",
+     "evidence": "Section on external wars: 'the Second Opium War (1856–60)'; 'China’s loss in the two Opium Wars'"
+    },
+    {
+     "in": "blurb",
+     "text": "Western powers forced concessions from the Qing",
+     "verdict": "supported",
+     "source": "state-first-opium-war",
+     "evidence": "The 'unequal treaties' 'gave foreigners privileged status and extracted concessions from the Chinese'"
+    },
+    {
+     "in": "blurb",
+     "text": "Hong Xiuquan, who had failed the examinations, led the Taiping Rebellion",
+     "verdict": "supported",
+     "source": "orlandi-2023",
+     "evidence": "'commanded by Hong Xiuquan, an ethnic Hakka who failed the civil examinations four times'"
+    },
+    {
+     "in": "blurb",
+     "text": "It cost an estimated 20 million lives or more; crushed in 1864 (blurb and date note)",
+     "verdict": "supported",
+     "source": "afe-taiping",
+     "evidence": "'It is estimated that the entire rebellion cost more than twenty million lives'; 'Not until 1864' was it put down"
+    },
+    {
+     "in": "blurb",
+     "text": "Start given as 1850 or 1851 (date note)",
+     "verdict": "supported",
+     "source": "orlandi-2023",
+     "evidence": "Gives both 'Taiping Rebellion (1851–64)' and '(1850–64)'"
+    },
+    {
+     "in": "blurb",
+     "text": "The second war is also dated 1857 to 1858 or 1858 to 1860 (date note)",
+     "verdict": "supported",
+     "source": "afe-opium-war",
+     "evidence": "This page: 'a second war with China from 1858-1860'; the State Department page: 'Second Opium War (1857–1858)'"
+    }
+   ]
+  },
+  "mass-migration": {
+   "hash": "6740d7363193",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "One of the largest migrations in history, 1850 to 1913",
+     "verdict": "supported",
+     "source": "abramitzky-2012",
+     "evidence": "Abstract: 'the age of mass migration (1850–1913), one of the largest migration episodes in history'"
+    },
+    {
+     "in": "blurb",
+     "text": "Nearly 30 million Europeans moved to the United States",
+     "verdict": "supported",
+     "source": "abramitzky-2012",
+     "evidence": "Introduction: 'absorbed nearly 30 million European immigrants'"
+    },
+    {
+     "in": "blurb",
+     "text": "It kept a nearly open border to them",
+     "verdict": "supported",
+     "source": "abramitzky-2012",
+     "evidence": "Abstract: 'the United States maintained a nearly open border'"
+    },
+    {
+     "in": "blurb",
+     "text": "It barred Chinese labourers from 1882",
+     "verdict": "supported",
+     "source": "archives-chinese-exclusion",
+     "evidence": "First paragraph: 'an absolute 10-year ban on Chinese laborers immigrating', 6 May 1882; later extended"
+    },
+    {
+     "in": "blurb",
+     "text": "Norwegian migrants compared with brothers at home; the migrants' jobs paid about 70 percent more",
+     "verdict": "supported",
+     "source": "abramitzky-2012",
+     "evidence": "Abstract: return of 70 percent; Introduction: each man is given 'the mean earnings for their occupation'"
+    }
+   ]
+  },
+  "meiji-japan": {
+   "hash": "408de572dc93",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Commodore Perry's Black Ships anchored in Edo Bay in 1853",
+     "verdict": "supported",
+     "source": "ndl-meiji-1",
+     "evidence": "Outline ('Perry's \"Black Ships\" in 1853') and its page 1-1: 'dropped anchor off Uraga in Edo (Tokyo) Bay'"
+    },
+    {
+     "in": "blurb",
+     "text": "The next year Japan agreed to open two ports",
+     "verdict": "supported",
+     "source": "ndl-meiji-1",
+     "evidence": "Page 1-1: talks in March 1854; treaty for 'opening of the ports of Shimoda and Hakodate'"
+    },
+    {
+     "in": "blurb",
+     "text": "In 1867 power was formally restored to the emperor",
+     "verdict": "supported",
+     "source": "ndl-meiji-1",
+     "evidence": "Outline: Taisei Hokan, 'formal restoration of political authority to the Emperor', of 1867"
+    },
+    {
+     "in": "blurb",
+     "text": "The emperor did not rule directly",
+     "verdict": "supported",
+     "source": "afe-meiji",
+     "evidence": "'restored the emperor to power, but he did not rule directly'"
+    },
+    {
+     "in": "blurb",
+     "text": "In 1868 the government promised that public opinion would decide affairs of state",
+     "verdict": "supported",
+     "source": "ndl-meiji-1",
+     "evidence": "Outline, on the Charter Oath: 'affairs of state would be decided by public opinion'"
+    },
+    {
+     "in": "blurb",
+     "text": "Constitution adopted in 1889; the Imperial Diet opened in 1890",
+     "verdict": "supported",
+     "source": "ndl-meiji-2",
+     "evidence": "Outline: promulgated 'on February 11, 1889'; 'the Imperial Diet was inaugurated in 1890'"
+    },
+    {
+     "in": "blurb",
+     "text": "Only the richest one percent could vote",
+     "verdict": "supported",
+     "source": "afe-meiji",
+     "evidence": "'only the wealthiest one percent of the population could vote in elections'"
+    }
+   ]
+  },
+  "darwin-origin": {
+   "hash": "c7b937aeaf78",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Published by John Murray on 24 November 1859",
+     "verdict": "supported",
+     "source": "freeman-origin",
+     "evidence": "Section on the first edition: 'publication day, Thursday 24th'; Murray's accounts and autumn sale"
+    },
+    {
+     "in": "blurb",
+     "text": "It argued that species change through natural selection",
+     "verdict": "supported",
+     "source": "nhm-darwin",
+     "evidence": "'What is the theory of natural selection?' and the section on the book"
+    },
+    {
+     "in": "blurb",
+     "text": "1,250 copies printed; booksellers had already ordered more",
+     "verdict": "supported",
+     "source": "freeman-origin",
+     "evidence": "'most sources say that 1,500 were taken up'; 'Only 1,250 had however been printed'"
+    },
+    {
+     "in": "blurb",
+     "text": "Five later editions, and Darwin pressed for translations",
+     "verdict": "supported",
+     "source": "freeman-origin",
+     "evidence": "'the five editions which follow the first'; he 'corresponded with translators and with publishers'"
+    },
+    {
+     "in": "blurb",
+     "text": "All living things share common ancestors",
+     "verdict": "supported",
+     "source": "nhm-darwin",
+     "evidence": "'all species on Earth are related and evolved from a common ancestor'"
+    },
+    {
+     "in": "deep",
+     "text": "Theology at Cambridge; HMS Beagle from 1831, five years, naturalist; back in 1836",
+     "verdict": "supported",
+     "source": "nhm-darwin",
+     "evidence": "Sections 'Young Charles Darwin' and 'The voyage of HMS Beagle'"
+    },
+    {
+     "in": "deep",
+     "text": "Galápagos finches: seed and insect eaters, one ancestor, adapted to foods of different islands",
+     "verdict": "supported",
+     "source": "nhm-darwin",
+     "evidence": "'they were all descendants of a single ancestor'"
+    },
+    {
+     "in": "deep",
+     "text": "How natural selection works",
+     "verdict": "supported",
+     "source": "nhm-darwin",
+     "evidence": "'those with the characteristics best suited to their environment' survive, reproduce and pass them on"
+    },
+    {
+     "in": "deep",
+     "text": "The 'big book'; Wallace's letter arrived on 18 June 1858",
+     "verdict": "supported",
+     "source": "freeman-origin",
+     "evidence": "'when he received, on June 18th 1858, the letter from Wallace'"
+    },
+    {
+     "in": "deep",
+     "text": "Friends had both men's work presented at the Linnean Society",
+     "verdict": "supported",
+     "source": "nhm-wallace",
+     "evidence": "'his friends, who determined that the ideas of both men would be presented'"
+    },
+    {
+     "in": "deep",
+     "text": "1 July 1858; Darwin absent because of ill children; printed that August",
+     "verdict": "supported",
+     "source": "freeman-tendency",
+     "evidence": "'Darwin was not present because of serious illness amongst his children'; the August 1858 Proceedings"
+    },
+    {
+     "in": "deep",
+     "text": "Wallace was still travelling in the Malay Archipelago",
+     "verdict": "supported",
+     "source": "nhm-wallace",
+     "evidence": "There from 1854 'over a period of eight years'; the idea came on Ternate in 1858"
+    },
+    {
+     "in": "deep",
+     "text": "An \"abstract\" until March 1859; Murray accepted it in April",
+     "verdict": "supported",
+     "source": "freeman-origin",
+     "evidence": "'still calling it an abstract up until the end of March'; Murray 'accepted it in April'"
+    },
+    {
+     "in": "deep",
+     "text": "One folded diagram, kept in every later edition",
+     "verdict": "supported",
+     "source": "freeman-origin",
+     "evidence": "'The single folded lithographic diagram' was 'used in all subsequent editions'"
+    },
+    {
+     "in": "deep",
+     "text": "The tale that all copies sold on the first day is a mistake; about 1,170 were available to the trade",
+     "verdict": "supported",
+     "source": "freeman-origin",
+     "evidence": "'The origin of this mistake is in Darwin's diary'; trade sale on the 22nd; 'about 1,170'"
+    },
+    {
+     "in": "deep",
+     "text": "Bestseller; outrage from some in the Church of England; accusations of blasphemy",
+     "verdict": "supported",
+     "source": "nhm-darwin",
+     "evidence": "Section on the book: 'provoked outrage from some members'; 'quickly became a bestseller'"
+    },
+    {
+     "in": "deep",
+     "text": "Historical sketch written after complaints; in Britain first in the third edition",
+     "verdict": "supported",
+     "source": "freeman-origin",
+     "evidence": "'complaints that Darwin had not sufficiently considered his predecessors'"
+    },
+    {
+     "in": "deep",
+     "text": "Second printing of 3,000 within weeks, the largest in his lifetime",
+     "verdict": "supported",
+     "source": "freeman-origin",
+     "evidence": "Second edition, 7 January 1860: 'the largest printing of any edition or issue in Darwin's lifetime'"
+    },
+    {
+     "in": "deep",
+     "text": "Scientists accept it as the best explanation based on evidence",
+     "verdict": "supported",
+     "source": "nhm-darwin",
+     "evidence": "'accepted by the scientific community as the best evidence-based explanation'"
+    }
+   ]
+  },
+  "steamships": {
+   "hash": "97ff7659c860",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Before steamships, ocean trade routes depended on the winds",
+     "verdict": "supported",
+     "source": "pascali-2017",
+     "evidence": "Abstract: 'trade routes depended on wind patterns'"
+    },
+    {
+     "in": "blurb",
+     "text": "Steam cut cost and time, far more on some routes than others",
+     "verdict": "supported",
+     "source": "pascali-2017",
+     "evidence": "Abstract: reduced them 'in a disproportionate manner across countries and trade routes'"
+    },
+    {
+     "in": "blurb",
+     "text": "1870 to 1913: enormous growth, the first era of trade globalisation",
+     "verdict": "supported",
+     "source": "pascali-2017",
+     "evidence": "Abstract: 'the birth of the first era of trade globalization'; 'this tremendous increase in trade'"
+    },
+    {
+     "in": "blurb",
+     "text": "Few countries gained",
+     "verdict": "supported",
+     "source": "pascali-2017",
+     "evidence": "Abstract: 'only a small number of countries' benefited"
+    },
+    {
+     "in": "blurb",
+     "text": "Trade was the main driver of the growing gap between rich and poor nations",
+     "verdict": "supported",
+     "source": "pascali-2017",
+     "evidence": "Abstract: 'the major driver of the economic divergence', for the years 1850–1900"
+    }
+   ]
+  },
+  "scramble-for-africa": {
+   "hash": "f92c37d5b067",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "In 1850 Ashanti, Sokoto, Morocco and Zululand were among many independent states",
+     "verdict": "supported",
+     "source": "cliopatria-2025",
+     "evidence": "The dataset's 1850 slice, which names all four"
+    },
+    {
+     "in": "blurb",
+     "text": "By 1914 Britain, France, Germany, Belgium and others had divided the continent",
+     "verdict": "supported",
+     "source": "cliopatria-2025",
+     "evidence": "The 1914 slice: British, French, German and Italian Africa, Belgian Congo, Portugal"
+    },
+    {
+     "in": "blurb",
+     "text": "European powers had claimed almost the entire continent; only Ethiopia and Liberia stayed independent",
+     "verdict": "supported",
+     "source": "paine-2025",
+     "evidence": "Border section: 'claimed almost the entire continent' by 1902; note 17: 'Ethiopia and Liberia (not colonized)'"
+    },
+    {
+     "in": "map",
+     "text": "India was ruled as the British Raj",
+     "verdict": "supported",
+     "source": "cliopatria-2025",
+     "evidence": "The 1900 and 1914 slices, 'British Raj'"
+    },
+    {
+     "in": "blurb",
+     "text": "Date note: mostly trading posts on the coast as late as the 1870s; most of the conquest came later",
+     "verdict": "supported",
+     "source": "paine-2025",
+     "evidence": "'As late as the 1870s' colonised areas 'were mostly limited to coastal trading posts'"
+    },
+    {
+     "in": "deep",
+     "text": "Fourteen powers signed on 26 February 1885; free trade in the Congo basin",
+     "verdict": "supported",
+     "source": "berlin-act-1885",
+     "evidence": "Heading, which lists the fourteen, and Article 1"
+    },
+    {
+     "in": "deep",
+     "text": "Notify the others and establish enough authority on the coasts",
+     "verdict": "supported",
+     "source": "berlin-act-1885",
+     "evidence": "Articles 34 and 35"
+    },
+    {
+     "in": "deep",
+     "text": "No representatives of the African peoples were present",
+     "verdict": "supported",
+     "source": "zimmerer-2014",
+     "evidence": "Second section, on the Berlin conference: representatives of the colonised 'waren nicht anwesend'"
+    },
+    {
+     "in": "deep",
+     "text": "It did not share out the continent; it drew only Congo Free State frontiers, mostly revised later",
+     "verdict": "supported",
+     "source": "paine-2025",
+     "evidence": "'it created frontiers for the Congo Free State' only, 'most of which were later revised'"
+    },
+    {
+     "in": "deep",
+     "text": "22 percent of the interior claimed in 1887 and 90 percent in 1902",
+     "verdict": "supported",
+     "source": "paine-2025",
+     "evidence": "Section on border formation over time, Figure 3"
+    },
+    {
+     "in": "deep",
+     "text": "Samory Touré enslaved enemies to pay for his wars, fought the French from 1882, captured in 1898, a national hero in Guinea",
+     "verdict": "supported",
+     "source": "ebsco-samory-toure",
+     "evidence": "Opening paragraph, 'Life's Work' and 'Significance'"
+    },
+    {
+     "in": "deep",
+     "text": "Treaty of 1889, 100,000 troops, Adwa on 1 March 1896, about 7,000 dead, independence recognised",
+     "verdict": "supported",
+     "source": "ebsco-adowa",
+     "evidence": "Full article, all five; 'recognizing the absolute independence of Ethiopia'"
+    },
+    {
+     "in": "deep",
+     "text": "Congo: armed men in villages, rubber quotas, beatings, hostages, massacres; resistance; annexed in 1908",
+     "verdict": "supported",
+     "source": "roes-2010",
+     "evidence": "Section 1: 'corporal punishment and hostage taking'; resistance 'excluded sizeable regions from its control'"
+    },
+    {
+     "in": "deep",
+     "text": "Herero war from January 1904; the desert sealed; the order of 2 October, withdrawn some weeks later for strategic, not humane, reasons",
+     "verdict": "supported",
+     "source": "zimmerer-2014",
+     "evidence": "Section 'Kriegsbeginn und Kriegsverlauf', with the order quoted; reasons 'nicht humanitäre Überlegungen, sondern strategische'"
+    },
+    {
+     "in": "deep",
+     "text": "Then the Nama fought; both peoples, civilians included, held in camps and used for forced labour",
+     "verdict": "supported",
+     "source": "zimmerer-2014",
+     "evidence": "Same section: 'auch unbeteiligte Zivilisten in Lager deportiert'; 'Zwangsarbeits-' camps"
+    },
+    {
+     "in": "deep",
+     "text": "Often called the first genocide of the 20th century",
+     "verdict": "supported",
+     "source": "bomholt-nielsen-2017",
+     "evidence": "Introduction: 'have been called the first genocide of the 20th century'; Zimmerer says the same"
+    },
+    {
+     "in": "deep",
+     "text": "107 borders traced; half first drawn in 1891 or later",
+     "verdict": "supported",
+     "source": "paine-2025",
+     "evidence": "Introduction: 'the median years of initial and final border formation were 1891 and 1908'"
+    },
+    {
+     "in": "deep",
+     "text": "State records say little about the killed; other evidence; the views on how many died",
+     "verdict": "supported",
+     "source": "roes-2010",
+     "evidence": "Section 2, with its note 55: 'largely silent on casualties'; 'roughly fifty per cent'; 'agnostics'"
+    },
+    {
+     "in": "deep",
+     "text": "The 10 million goes back to Twain in 1905 and rests on a fall in population",
+     "verdict": "supported",
+     "source": "gaddy-gargiulo-2025",
+     "evidence": "Section on Method 3: 'seems to be the origin of the popularly cited figure'"
+    },
+    {
+     "in": "deep",
+     "text": "Up to 65,000 Herero (80 percent) and 10,000 Nama (half)",
+     "verdict": "supported",
+     "source": "ghdi-herero",
+     "evidence": "Abstract: 'Rough estimates' run 'as high as' both"
+    },
+    {
+     "in": "deep",
+     "text": "Zimmerer gives up to 100,000 deaths",
+     "verdict": "supported",
+     "source": "zimmerer-2014",
+     "evidence": "First paragraph: 'bis zu 100.000 Toten in Südwestafrika'"
+    },
+    {
+     "in": "deep",
+     "text": "British book of 1916: about 20,000 Herero dead; report of 1918: 92,258 killed, from two censuses, thought exaggerated",
+     "verdict": "supported",
+     "source": "bomholt-nielsen-2017",
+     "evidence": "Page 7: Calvert's estimate and the Blue Book's, from censuses of 1877 and 1911, which Hillebrecht found 'exaggerated'"
+    },
+    {
+     "in": "deep",
+     "text": "Older frontiers directly shaped 62 percent of borders; many groups were still split; borders largely kept",
+     "verdict": "supported",
+     "source": "paine-2025",
+     "evidence": "'66 of 107', 47 of them African states; 'many ethnic groups were partitioned'; 'largely retained'"
+    },
+    {
+     "in": "deep",
+     "text": "More political violence in divided homelands, whose people are economically disadvantaged",
+     "verdict": "supported",
+     "source": "michalopoulos-papaioannou-2016",
+     "evidence": "Abstract, second and fourth findings"
+    }
+   ]
+  },
+  "first-flight": {
+   "hash": "1900ca4512da",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "17 December 1903, Kitty Hawk, Orville Wright, 12 seconds and 120 feet",
+     "verdict": "supported",
+     "source": "nasm-wright-flyer",
+     "evidence": "Summary: 'a 12-second flight, traveling 36 m (120 ft), with Orville piloting'"
+    },
+    {
+     "in": "blurb",
+     "text": "Wilbur flew 852 feet in 59 seconds",
+     "verdict": "supported",
+     "source": "nasm-wright-flyer",
+     "evidence": "Summary: '(852 ft) in 59 seconds'. The page's 255.6 m is a wrong conversion; 852 ft is 260 m"
+    },
+    {
+     "in": "blurb",
+     "text": "Four years of research and testing, with full-sized gliders",
+     "verdict": "supported",
+     "source": "nasm-wright-flyer",
+     "evidence": "Summary: 'a sophisticated four-year program'; 'three full-sized gliders'"
+    },
+    {
+     "in": "blurb",
+     "text": "It laid the foundations of aeronautical engineering",
+     "verdict": "supported",
+     "source": "nasm-wright-flyer",
+     "evidence": "Summary: 'establishing the foundation of aeronautical engineering'"
+    },
+    {
+     "in": "blurb",
+     "text": "Title: the first successful aeroplane flight",
+     "verdict": "supported",
+     "source": "nasm-wright-flyer",
+     "evidence": "Summary: 'the world's first successful flights of a powered heavier-than-air flying machine'"
+    }
+   ]
+  }
+ }
+}

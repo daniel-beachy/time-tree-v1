@@ -1,0 +1,898 @@
+[
+ {
+  "id": "uruk",
+  "kind": "event",
+  "title": "Uruk, the first big city",
+  "year": -3300,
+  "precision": "circa",
+  "regions": [
+   "sw-asia"
+  ],
+  "themes": [
+   "settlement",
+   "power"
+  ],
+  "blurb": "Between about 3350 and 3100 BCE, Uruk in southern Mesopotamia grew into arguably the first true city in the world, with 20,000 to 50,000 people. It had monumental buildings, mass-produced pottery, and officials who kept track of animals, goods and labour. Seals and other objects in its style turn up from Iran to Syria and Turkey.",
+  "confidence": "established",
+  "sources": [
+   "woods-2015",
+   "ur-2014",
+   "kelley-2024",
+   "algaze-2008"
+  ],
+  "links": [
+   {
+    "label": "Uruk",
+    "url": "https://en.wikipedia.org/wiki/Uruk"
+   }
+  ],
+  "major": true,
+  "place": {
+   "name": "Uruk, Iraq",
+   "lat": 31.32,
+   "lon": 45.64
+  },
+  "map": {
+   "year": -3000,
+   "view": {
+    "center": [
+     44,
+     32
+    ],
+    "zoom": 5.5
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "uruk"
+    ],
+    "rivers": [
+     "tigris",
+     "euphrates"
+    ]
+   }
+  },
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/uruk.webp",
+   "width": 1280,
+   "height": 923,
+   "alt": "A small pale stone bull lying down, with round black eyes.",
+   "caption": "A seal in the shape of a bull, from Iraq, about 3250 BCE. Two running animals are cut into its underside; pressed into something soft, they left a print.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1981.7"
+  }
+ },
+ {
+  "id": "writing-begins",
+  "kind": "artifact",
+  "title": "Writing begins as bookkeeping",
+  "year": -3250,
+  "precision": "circa",
+  "regions": [
+   "sw-asia",
+   "africa",
+   "e-asia",
+   "c-s-america"
+  ],
+  "themes": [
+   "knowledge",
+   "exchange"
+  ],
+  "blurb": "In Mesopotamia, writing began as accounting. Around 3300 BCE, officials in Uruk marked signs in clay tablets to record grain, livestock, rations and workers. Over the next centuries the signs came to stand for sounds too, so they could record names, and later letters and stories. Egypt's first writing appeared at almost the same time. Writing was probably invented separately in China and in Mesoamerica.",
+  "confidence": "established",
+  "sources": [
+   "woods-2015",
+   "damerow-2006",
+   "kelley-2024"
+  ],
+  "links": [
+   {
+    "label": "Proto-cuneiform",
+    "url": "https://en.wikipedia.org/wiki/Proto-cuneiform"
+   },
+   {
+    "label": "History of writing",
+    "url": "https://en.wikipedia.org/wiki/History_of_writing"
+   }
+  ],
+  "deep": true,
+  "major": true,
+  "place": {
+   "name": "Uruk, Iraq",
+   "lat": 31.32,
+   "lon": 45.64
+  },
+  "dateNote": "The oldest tablets from Uruk are placed somewhere between about 3350 and 3200 BCE. They were found in rubbish used as building fill, so their exact age is uncertain.",
+  "map": {
+   "year": -3000,
+   "view": {
+    "center": [
+     40,
+     30
+    ],
+    "zoom": 3.6
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "uruk"
+    ],
+    "rivers": [
+     "tigris",
+     "euphrates",
+     "nile"
+    ]
+   }
+  },
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/writing-begins.webp",
+   "width": 723,
+   "height": 1126,
+   "alt": "A clay tablet covered in rows and columns of wedge-shaped signs.",
+   "caption": "A clay tablet in cuneiform, the wedge-shaped writing of Mesopotamia. This one is about medicine. The collection gives no date for it.",
+   "credit": "Wellcome Collection (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://wellcomecollection.org/works/g5amdhuc"
+  }
+ },
+ {
+  "id": "steppe-herders",
+  "kind": "map",
+  "title": "Herders from the steppe",
+  "year": -3000,
+  "yearEnd": -2500,
+  "precision": "range",
+  "regions": [
+   "europe"
+  ],
+  "themes": [
+   "movement",
+   "exchange"
+  ],
+  "blurb": "Around 3300 BCE the Yamnaya herders appeared on the grasslands north of the Black and Caspian Seas, and by 3000 BCE they ranged from Hungary to Kazakhstan. About 4,500 years ago, people of the Corded Ware culture in what is now Germany traced roughly three-quarters of their ancestry to them. Ancient DNA suggests these migrations carried at least some of Europe's Indo-European languages, though where that family arose is disputed.",
+  "confidence": "debated",
+  "debate": "Where and when the Indo-European languages began. Ancient DNA supports a spread from the steppe into Europe; a 2023 study of vocabulary dates the family's root to about 8,100 years ago, earlier than the steppe migrations.",
+  "dateNote": "The Yamnaya culture appeared around 3300 BCE. This stop starts at 3000 BCE, when it reached its widest extent.",
+  "sources": [
+   "lazaridis-2025",
+   "haak-2015",
+   "heggarty-2023"
+  ],
+  "links": [
+   {
+    "label": "Yamnaya culture",
+    "url": "https://en.wikipedia.org/wiki/Yamnaya_culture"
+   }
+  ],
+  "deep": true,
+  "map": {
+   "year": -2500,
+   "view": {
+    "center": [
+     35,
+     48
+    ],
+    "zoom": 2.6
+   },
+   "layers": [
+    "land",
+    "polities"
+   ],
+   "labels": [
+    {
+     "lat": 47.5,
+     "lon": 45,
+     "text": "Yamnaya steppe"
+    },
+    {
+     "lat": 51,
+     "lon": 11,
+     "text": "Corded Ware"
+    }
+   ],
+   "highlight": {
+    "rivers": [
+     "volga",
+     "don"
+    ]
+   }
+  },
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "indus-cities",
+  "kind": "map",
+  "title": "The planned cities of the Indus",
+  "year": -2600,
+  "precision": "range",
+  "regions": [
+   "s-asia"
+  ],
+  "themes": [
+   "settlement",
+   "exchange"
+  ],
+  "blurb": "From about 2600 BCE, cities rose along the Indus and neighbouring rivers in what is now Pakistan and northwest India. Mohenjo-daro was laid out in an orderly plan, with baked-brick houses, wells, bathing platforms and street drains. Their people traded with Mesopotamia and used a script nobody has deciphered. After about 1900 BCE people left the cities, at a time when the monsoon was weakening.",
+  "confidence": "established",
+  "sources": [
+   "giosan-2012",
+   "unesco-mohenjo-daro",
+   "green-2022-indus",
+   "green-2021-indus",
+   "green-petrie-2018",
+   "robbins-schug-2013",
+   "valentine-2015",
+   "shinde-2019",
+   "rao-2010",
+   "kathayat-2017",
+   "niederman-2021"
+  ],
+  "deep": true,
+  "links": [
+   {
+    "label": "Indus Valley Civilisation",
+    "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+   }
+  ],
+  "yearEnd": -1900,
+  "place": {
+   "name": "Mohenjo-daro, Pakistan",
+   "lat": 27.33,
+   "lon": 68.14
+  },
+  "map": {
+   "year": -2400,
+   "view": {
+    "center": [
+     60,
+     28
+    ],
+    "zoom": 3.6
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "mohenjo-daro",
+     "harappa"
+    ],
+    "routes": [
+     "gulf-trade"
+    ],
+    "rivers": [
+     "indus"
+    ]
+   }
+  },
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/indus-cities.webp",
+   "width": 1280,
+   "height": 1231,
+   "alt": "A square stone seal with a one-horned animal facing a stand, under a row of signs.",
+   "caption": "A stone seal from an Indus city, about 2000 BCE. The signs along the top are the script nobody has deciphered.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1973.161"
+  }
+ },
+ {
+  "id": "caral",
+  "kind": "event",
+  "title": "Caral: cities on the far side of the world",
+  "year": -2600,
+  "precision": "range",
+  "regions": [
+   "c-s-america"
+  ],
+  "themes": [
+   "settlement"
+  ],
+  "blurb": "While pyramids were rising in Egypt, people on the desert coast of Peru were raising their own. Caral, which flourished from about 2600 to 2000 BCE, had six large pyramid-shaped mounds, sunken circular plazas and irrigated fields, but no pottery. Archaeologist Ruth Shady, who led the excavations, argues that this civilisation arose in isolation, without the exchange of goods and ideas that linked Egypt, Mesopotamia and India.",
+  "confidence": "established",
+  "sources": [
+   "shady-2001",
+   "shady-2006",
+   "unesco-caral"
+  ],
+  "links": [
+   {
+    "label": "Caral–Supe civilization",
+    "url": "https://en.wikipedia.org/wiki/Caral%E2%80%93Supe_civilization"
+   }
+  ],
+  "yearEnd": -2000,
+  "place": {
+   "name": "Caral, Peru",
+   "lat": -10.89,
+   "lon": -77.52
+  },
+  "map": {
+   "year": -2500,
+   "view": {
+    "center": [
+     -72,
+     -12
+    ],
+    "zoom": 3.2
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "caral"
+    ]
+   }
+  },
+  "dateNote": "Radiocarbon dates in the first study ran from about 2627 to 1977 BCE. Later work by the site's own project places its development between 3000 and 1800 BCE.",
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "great-pyramid",
+  "kind": "event",
+  "title": "The Great Pyramid, and the last mammoths",
+  "year": -2600,
+  "precision": "circa",
+  "regions": [
+   "africa"
+  ],
+  "themes": [
+   "power",
+   "technology"
+  ],
+  "blurb": "Around 2600 BCE, Egypt's king Khufu had the Great Pyramid built at Giza. Papyrus logbooks found at a Red Sea harbour, the oldest inscribed papyri found in Egypt, record a work crew ferrying limestone blocks to Giza. Far to the north, woolly mammoths were still alive on Wrangel Island in the Arctic, cut off there since about 10,000 years ago. They died out about 4,000 years ago.",
+  "confidence": "established",
+  "sources": [
+   "tallet-2014",
+   "smithsonian-papyri-2015",
+   "aera-pyramid-dates",
+   "cioffi-2025",
+   "dehasque-2024"
+  ],
+  "links": [
+   {
+    "label": "Great Pyramid of Giza",
+    "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+   },
+   {
+    "label": "Diary of Merer",
+    "url": "https://en.wikipedia.org/wiki/Diary_of_Merer"
+   }
+  ],
+  "major": true,
+  "place": {
+   "name": "Giza, Egypt",
+   "lat": 29.98,
+   "lon": 31.13
+  },
+  "map": {
+   "year": -2500,
+   "view": {
+    "center": [
+     32,
+     27
+    ],
+    "zoom": 4.4
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "giza"
+    ],
+    "rivers": [
+     "nile"
+    ]
+   }
+  },
+  "dateNote": "Historical estimates differ by a few decades. One puts the three Giza pyramids between 2589 and 2504 BCE; a recent account of the papyri has Khufu buried in 2605 BCE. Radiocarbon samples tested in 1995 came out 100 to 200 years older, perhaps because old wood was burned.",
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/great-pyramid.webp",
+   "width": 805,
+   "height": 561,
+   "alt": "An old brown photograph of a huge pyramid, with the Sphinx half buried in sand in front of it.",
+   "caption": "The Great Pyramid and the Sphinx, photographed in 1857.",
+   "credit": "Francis Frith, Art Institute of Chicago (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.artic.edu/artworks/38025"
+  }
+ },
+ {
+  "id": "kerma",
+  "kind": "event",
+  "title": "Kerma, a Nubian kingdom on the Nile",
+  "year": -2500,
+  "yearEnd": -1450,
+  "precision": "range",
+  "regions": [
+   "africa"
+  ],
+  "themes": [
+   "settlement",
+   "power"
+  ],
+  "blurb": "Around 2500 BCE, at the northern end of the Great Bend of the Nile in what is now Sudan, Nubians founded Kerma, the earliest city in Africa outside Egypt. Its kings came to rule much of the Nile valley south of Egypt and were buried in vast tombs with hundreds of sacrifices. Kerma traded and fought with Egypt for centuries, until Egyptian armies conquered it around 1450 BCE.",
+  "confidence": "established",
+  "sources": [
+   "archaeology-kerma-2020"
+  ],
+  "links": [
+   {
+    "label": "Kerma culture",
+    "url": "https://en.wikipedia.org/wiki/Kerma_culture"
+   }
+  ],
+  "place": {
+   "name": "Kerma, Sudan",
+   "lat": 19.6,
+   "lon": 30.41
+  },
+  "map": {
+   "year": -1750,
+   "view": {
+    "center": [
+     31,
+     22
+    ],
+    "zoom": 4.4
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities"
+   ],
+   "highlight": {
+    "places": [
+     "kerma",
+     "thebes"
+    ],
+    "rivers": [
+     "nile"
+    ]
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sargon-and-enheduanna",
+  "kind": "event",
+  "title": "The first empire, and the first author we can name",
+  "year": -2340,
+  "yearEnd": -2150,
+  "precision": "range",
+  "regions": [
+   "sw-asia"
+  ],
+  "themes": [
+   "power",
+   "knowledge",
+   "belief"
+  ],
+  "blurb": "Sargon of Akkad, who came to power around 2340 BCE, conquered the city-states of Sumer and joined peoples of different languages and gods under one ruler: the first empire. He made his daughter Enheduanna high priestess of the moon god at Ur. Hymns in Sumerian are credited to her, and in two she names herself: \"I, Enheduanna\". If they are hers, she is the earliest author we know by name.",
+  "confidence": "debated",
+  "sources": [
+   "archaeology-enheduanna-2022",
+   "natgeo-enheduanna-2026"
+  ],
+  "links": [
+   {
+    "label": "Enheduanna",
+    "url": "https://en.wikipedia.org/wiki/Enheduanna"
+   },
+   {
+    "label": "Akkadian Empire",
+    "url": "https://en.wikipedia.org/wiki/Akkadian_Empire"
+   }
+  ],
+  "deep": true,
+  "major": true,
+  "place": {
+   "name": "Ur, Iraq",
+   "lat": 30.96,
+   "lon": 46.1
+  },
+  "map": {
+   "year": -2300,
+   "view": {
+    "center": [
+     44,
+     33
+    ],
+    "zoom": 4.6
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities"
+   ],
+   "highlight": {
+    "places": [
+     "ur",
+     "uruk"
+    ],
+    "rivers": [
+     "tigris",
+     "euphrates"
+    ]
+   }
+  },
+  "debate": "Whether Enheduanna wrote the poems as we have them. The surviving copies date from centuries after her death. Some scholars think later writers shaped them under her famous name; others treat them as her own work.",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "hammurabi-laws",
+  "kind": "artifact",
+  "title": "Hammurabi's laws in stone",
+  "year": -1792,
+  "yearEnd": -1750,
+  "precision": "range",
+  "regions": [
+   "sw-asia"
+  ],
+  "themes": [
+   "power",
+   "knowledge"
+  ],
+  "blurb": "Hammurabi, king of Babylon from 1792 to 1750 BCE, had his laws carved on a basalt pillar more than two metres tall, topped by a relief of the king before the sun god Shamash. He wrote that he set them up so \"the strong might not injure the weak\". Punishments depended on rank: putting out a man's eye cost an eye, but a slave's eye cost half the slave's value.",
+  "confidence": "established",
+  "sources": [
+   "louvre-hammurabi",
+   "avalon-hammurabi"
+  ],
+  "links": [
+   {
+    "label": "Code of Hammurabi",
+    "url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
+   }
+  ],
+  "place": {
+   "name": "Babylon, Iraq",
+   "lat": 32.54,
+   "lon": 44.42
+  },
+  "map": {
+   "year": -1750,
+   "view": {
+    "center": [
+     44,
+     32
+    ],
+    "zoom": 4.8
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities"
+   ],
+   "highlight": {
+    "places": [
+     "babylon"
+    ],
+    "polities": [
+     "Babylonia"
+    ],
+    "rivers": [
+     "tigris",
+     "euphrates"
+    ]
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "lapita-voyagers",
+  "kind": "map",
+  "title": "Lapita voyagers sail into the open Pacific",
+  "year": -1500,
+  "yearEnd": -890,
+  "precision": "range",
+  "regions": [
+   "se-asia-pacific"
+  ],
+  "themes": [
+   "movement"
+  ],
+  "blurb": "Between about 1500 and 1300 BCE a new style of pottery, called Lapita, appeared in the Bismarck Archipelago off New Guinea. One to three centuries later its makers began sailing east into the open Pacific, to islands where no one had lived before: first Vanuatu, then Fiji, then, around 890 BCE, Tonga. Ancient DNA from four early islanders of Vanuatu and Tonga shows little or no Papuan ancestry.",
+  "confidence": "established",
+  "sources": [
+   "denham-2012",
+   "burley-2012",
+   "skoglund-2016"
+  ],
+  "links": [
+   {
+    "label": "Lapita culture",
+    "url": "https://en.wikipedia.org/wiki/Lapita_culture"
+   }
+  ],
+  "map": {
+   "year": -1000,
+   "centerLon": 165,
+   "view": {
+    "center": [
+     163,
+     -11
+    ],
+    "zoom": 3.4
+   },
+   "layers": [
+    "land"
+   ],
+   "labels": [
+    {
+     "lat": -3,
+     "lon": 151,
+     "text": "Bismarck Archipelago"
+    },
+    {
+     "lat": -16,
+     "lon": 167.5,
+     "text": "Vanuatu"
+    },
+    {
+     "lat": -17.8,
+     "lon": 178,
+     "text": "Fiji"
+    },
+    {
+     "lat": -21.1,
+     "lon": -175.2,
+     "text": "Tonga"
+    }
+   ]
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "uluburun",
+  "kind": "artifact",
+  "title": "Bronze, tin and the Uluburun ship",
+  "year": -1320,
+  "precision": "circa",
+  "regions": [
+   "sw-asia",
+   "europe"
+  ],
+  "themes": [
+   "exchange",
+   "technology"
+  ],
+  "blurb": "Around 1320 BCE a merchant ship sank off Uluburun on the coast of Turkey. It carried 10 tonnes of copper ingots from Cyprus and a tonne of tin, the two metals that make bronze. Tin is far rarer than copper, and most of its ores lay far from the great cities of the time. Where this ship's tin was mined is disputed.",
+  "confidence": "debated",
+  "sources": [
+   "powell-2022",
+   "berger-2023-uluburun"
+  ],
+  "links": [
+   {
+    "label": "Uluburun shipwreck",
+    "url": "https://en.wikipedia.org/wiki/Uluburun_shipwreck"
+   }
+  ],
+  "place": {
+   "name": "Uluburun, Turkey",
+   "lat": 36.13,
+   "lon": 29.68
+  },
+  "map": {
+   "year": -1300,
+   "view": {
+    "center": [
+     32,
+     42
+    ],
+    "zoom": 2.4
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "routes": [
+     "east-med-trade"
+    ]
+   },
+   "labels": [
+    {
+     "lat": 36.13,
+     "lon": 29.68,
+     "text": "Uluburun wreck"
+    },
+    {
+     "lat": 37.2,
+     "lon": 34.5,
+     "text": "Taurus: tin?"
+    },
+    {
+     "lat": 39.5,
+     "lon": 68.5,
+     "text": "Central Asia: tin?"
+    },
+    {
+     "lat": 50.4,
+     "lon": -4.7,
+     "text": "South-west England: tin?"
+    }
+   ]
+  },
+  "debate": "Where the tin came from. A 2022 study traced about two-thirds of the ingots to Turkey's Taurus Mountains and a third to today's Uzbekistan and Tajikistan. In 2023 another team ruled out the Tajik mine that study named, said the data cannot settle the source, and called south-west England very likely for part of the cargo.",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "shang-oracle-bones",
+  "kind": "artifact",
+  "title": "Shang China and the oracle bones",
+  "year": -1254,
+  "yearEnd": -1041,
+  "precision": "range",
+  "regions": [
+   "e-asia"
+  ],
+  "themes": [
+   "knowledge",
+   "belief",
+   "power"
+  ],
+  "blurb": "The oldest Chinese writing known is carved on oracle bones: ox shoulder blades and turtle shells used for divination, mostly by the royal family of the late Shang. Over 150,000 have been found, most at Yinxu, their capital, near Anyang. Farmers dug them up as \"dragon bones\" for medicine before a scholar noticed the writing in 1899. Radiocarbon dates put King Wu Ding's reign at about 1254 to 1197 BCE.",
+  "confidence": "established",
+  "sources": [
+   "liu-2020"
+  ],
+  "dateNote": "Nearly all the known bones date from Wu Ding's reign or later. The dates run from his reign to the dynasty's end around 1041 BCE, as estimated from radiocarbon dates on the bones. Estimates of the end vary; another study gives 1046 BCE.",
+  "links": [
+   {
+    "label": "Oracle bone",
+    "url": "https://en.wikipedia.org/wiki/Oracle_bone"
+   }
+  ],
+  "major": true,
+  "place": {
+   "name": "Yinxu, Anyang, China",
+   "lat": 36.12,
+   "lon": 114.31
+  },
+  "map": {
+   "year": -1300,
+   "view": {
+    "center": [
+     112,
+     34
+    ],
+    "zoom": 5
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities"
+   ],
+   "highlight": {
+    "places": [
+     "anyang"
+    ],
+    "polities": [
+     "Shang Dynasty"
+    ],
+    "rivers": [
+     "yellow-river"
+    ]
+   }
+  },
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/shang-oracle-bones.webp",
+   "width": 855,
+   "height": 1280,
+   "alt": "Seven pieces of old bone on a black cloth. Most have small signs carved down their length; one has rows of round hollows.",
+   "caption": "Oracle bones of the Shang dynasty, polished, burned and carved. Look closely to see the writing.",
+   "credit": "Art Institute of Chicago (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.artic.edu/artworks/192727"
+  }
+ },
+ {
+  "id": "bronze-age-collapse",
+  "kind": "event",
+  "title": "The Bronze Age world falls apart",
+  "year": -1200,
+  "precision": "circa",
+  "regions": [
+   "sw-asia",
+   "europe",
+   "africa"
+  ],
+  "themes": [
+   "power",
+   "exchange",
+   "environment"
+  ],
+  "blurb": "Between about 1225 and 1150 BCE, the connected world of the eastern Mediterranean came apart. The Hittite empire vanished, the Mycenaean palaces were destroyed, the trading city of Ugarit was destroyed and abandoned, and Egypt began to lose its lands abroad. Historians point to drought, earthquakes, migration and war, and to how much these states had come to depend on one another.",
+  "confidence": "debated",
+  "sources": [
+   "knapp-2016",
+   "kaniewski-2013",
+   "manning-2023",
+   "middleton-2024",
+   "archaeology-ugarit-2021",
+   "archaeology-jaffa-2017",
+   "feldman-2019",
+   "kaniewski-2011",
+   "hinzen-2018",
+   "millek-2023",
+   "ebsco-bronze-age-collapse"
+  ],
+  "deep": true,
+  "links": [
+   {
+    "label": "Late Bronze Age collapse",
+    "url": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
+   }
+  ],
+  "major": true,
+  "debate": "No single cause is agreed. Knapp and Manning find no overarching explanation for changes that came at different times; others give more weight to a long drought.",
+  "map": {
+   "year": -1200,
+   "view": {
+    "center": [
+     32,
+     35
+    ],
+    "zoom": 4.6
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "ugarit",
+     "hattusa",
+     "mycenae"
+    ],
+    "routes": [
+     "east-med-trade"
+    ]
+   }
+  },
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/bronze-age-collapse.webp",
+   "width": 1277,
+   "height": 1280,
+   "alt": "A pear-shaped clay jar with three small handles, painted with red-brown bands and crossed lines.",
+   "caption": "A Mycenaean storage jar, about 1400 to 1300 BCE, before the palaces fell. Jars of this shape were exported and imitated all over the Mediterranean.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1978.60"
+  }
+ }
+]

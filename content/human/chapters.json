@@ -1,0 +1,300 @@
+[
+ {
+  "id": "becoming-human",
+  "n": 1,
+  "title": "Becoming human",
+  "subtitle": "300,000 to 70,000 years ago",
+  "from": -298000,
+  "to": -68000,
+  "color": "#8a6a9e",
+  "status": "complete",
+  "intro": "Our species appears in Africa about 300,000 years ago, and for most of the time since, that is where most of our species lived. People made tools, fire, pigments and beads, buried their dead, and shared the planet with several other kinds of human. Nothing from these 230,000 years was written down, because writing was still far in the future.",
+  "map": {
+   "year": -298000,
+   "view": "africa",
+   "layers": [
+    "land",
+    "hominins"
+   ]
+  },
+  "keyNumbers": [
+   {
+    "label": "Age of the oldest Homo sapiens fossils",
+    "value": "about 315,000 years",
+    "sources": [
+     "hublin-2017",
+     "richter-2017"
+    ]
+   },
+   {
+    "label": "Human lineages in Africa about 300,000 years ago",
+    "value": "at least 3",
+    "sources": [
+     "grun-2020"
+    ]
+   },
+   {
+    "label": "Age of the oldest known shell beads",
+    "value": "at least 142,000 years",
+    "sources": [
+     "sehasseh-2021"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "across-the-world",
+  "n": 2,
+  "title": "Across the world",
+  "subtitle": "70,000 to 12,000 years ago",
+  "from": -68000,
+  "to": -10000,
+  "color": "#4f8f9c",
+  "status": "complete",
+  "intro": "In about fifty thousand years, people walked and paddled from Africa to every continent except Antarctica. They met other humans along the way, painted caves, made music, tamed the wolf, and lived through an ice age that locked up enough water to redraw the coastlines. By the end, the Neanderthals were gone.",
+  "map": {
+   "year": -68000,
+   "view": "world",
+   "layers": [
+    "land",
+    "hominins",
+    "dispersal"
+   ]
+  },
+  "keyNumbers": []
+ },
+ {
+  "id": "settling-down",
+  "n": 3,
+  "title": "Settling down",
+  "subtitle": "10,000 to 3500 BCE",
+  "from": -10000,
+  "to": -3500,
+  "color": "#7da35c",
+  "status": "complete",
+  "intro": "As the ice age ended, people in several parts of the world, independently of one another, began to plant crops and keep animals. Farming let populations grow fast. It also tied them to one place, and brought villages, stored wealth, new diseases and harder work. Most of what followed depends on it.",
+  "map": {
+   "year": -10000,
+   "view": "world",
+   "layers": [
+    "land",
+    "farming"
+   ]
+  },
+  "keyNumbers": [
+   {
+    "label": "Regions where farming began independently",
+    "value": "at least 11",
+    "sources": [
+     "larson-2014"
+    ]
+   },
+   {
+    "label": "Extra births per woman as farming took hold",
+    "value": "about 2",
+    "sources": [
+     "bocquet-appel-2011"
+    ]
+   },
+   {
+    "label": "People at Çatalhöyük at its peak",
+    "value": "3,500 to 8,000",
+    "sources": [
+     "osu-catalhoyuk-2019"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "first-cities",
+  "n": 4,
+  "title": "First cities and writing",
+  "subtitle": "3500 to 1200 BCE",
+  "from": -3500,
+  "to": -1200,
+  "color": "#d1a53c",
+  "status": "complete",
+  "intro": "In a few river valleys, villages grew into cities of tens of thousands of strangers. Many of them came to have kings, armies, written records and, in time, written laws. Bronze tied distant regions together through trade in copper and tin. Cities appeared in several parts of the world, among them Mesopotamia, Egypt, the Indus valley, China and Peru, and by the end the connected world of the eastern Mediterranean had come apart.",
+  "map": {
+   "year": -3500,
+   "view": "world",
+   "layers": [
+    "land",
+    "polities",
+    "cities"
+   ]
+  },
+  "keyNumbers": []
+ },
+ {
+  "id": "empires-and-ideas",
+  "n": 5,
+  "title": "Empires and big ideas",
+  "subtitle": "1200 BCE to 500 CE",
+  "from": -1200,
+  "to": 500,
+  "color": "#e28c3a",
+  "status": "complete",
+  "intro": "Iron tools, alphabets and coins spread widely. Great empires rose: Persia, the Mauryas, Han China, Rome. Teachers in China, India, Israel and Greece asked how a person should live, and faiths still alive today grew from their answers. In Africa, Bantu-speaking farmers spread across central, eastern and southern Africa, and in Mexico, Teotihuacan grew into a great city. Roads and sea lanes began to link distant peoples.",
+  "map": {
+   "year": -1200,
+   "view": "world",
+   "layers": [
+    "land",
+    "polities"
+   ]
+  },
+  "keyNumbers": [
+   {
+    "label": "stages on the Persian Royal Road from Sardis to Susa",
+    "value": "111",
+    "sources": [
+     "herodotus-royal-road"
+    ]
+   },
+   {
+    "label": "kilometres of Roman roads around 150 CE",
+    "value": "about 300,000",
+    "sources": [
+     "desoto-2025"
+    ]
+   },
+   {
+    "label": "Bantu languages spoken today",
+    "value": "more than 500",
+    "sources": [
+     "koile-2022"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "connected-old-world",
+  "n": 6,
+  "title": "A connected Old World",
+  "subtitle": "500 to 1450",
+  "from": 500,
+  "to": 1450,
+  "color": "#d96a4a",
+  "status": "complete",
+  "intro": "Africa, Asia and Europe grew into one web of trade, faith and learning. Paper, printing, gunpowder, the compass and the number system we use travelled along it. So did plague. In the Pacific, voyagers settled the last great island groups, and in the Americas great cities rose almost entirely apart from the rest of the world.",
+  "map": {
+   "year": 500,
+   "view": "world",
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ]
+  },
+  "keyNumbers": [
+   {
+    "label": "Settling East Polynesia, from the Society Islands to Aotearoa",
+    "value": "about 1025 to 1290",
+    "sources": [
+     "wilmshurst-2011"
+    ]
+   },
+   {
+    "label": "Zheng He's first fleet",
+    "value": "317 ships, nearly 28,000 men",
+    "sources": [
+     "afe-ming-voyages"
+    ]
+   },
+   {
+    "label": "Black Death deaths in the regions it struck",
+    "value": "up to about half",
+    "sources": [
+     "green-2020",
+     "izdebski-2022"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "one-world",
+  "n": 7,
+  "title": "One world",
+  "subtitle": "1450 to 1750",
+  "from": 1450,
+  "to": 1750,
+  "color": "#c4527c",
+  "status": "complete",
+  "intro": "Ocean voyages joined the two halves of the world, this time for good. Crops, animals, silver, people and diseases crossed the oceans. For the Americas it was a catastrophe; for millions of Africans it meant enslavement. A single global economy took shape, and a new way of finding things out, science, began to pay off.",
+  "map": {
+   "year": 1450,
+   "view": "world",
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ]
+  },
+  "keyNumbers": [
+   {
+    "label": "Indigenous population of the Americas lost within a century of 1492",
+    "value": "about 90%",
+    "sources": [
+     "koch-2019",
+     "nunn-qian-2010"
+    ]
+   },
+   {
+    "label": "Africans forced onto slave ships for the Americas, 1501 to 1750",
+    "value": "about 4.7 million",
+    "sources": [
+     "slavevoyages-estimates"
+    ]
+   },
+   {
+    "label": "Silver reaching China across the Pacific each year after 1571",
+    "value": "about 50 tons",
+    "sources": [
+     "flynn-giraldez-2002"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "age-of-industry",
+  "n": 8,
+  "title": "The age of industry",
+  "subtitle": "1750 to 1914",
+  "from": 1750,
+  "to": 1914,
+  "color": "#8f72d2",
+  "status": "complete",
+  "intro": "For most of history, almost all the energy people used for heat and work came from each year's plant growth. Then, in England, people turned to coal, plant energy stored up over geological ages, and energy use and output soared. Steamships cut the cost and time of crossing oceans. The number of people passed one billion, and more of them learned to read. The gains were shared unevenly, and European powers took control of India and almost all of Africa.",
+  "map": {
+   "year": 1750,
+   "view": "world",
+   "layers": [
+    "land"
+   ]
+  },
+  "keyNumbers": []
+ },
+ {
+  "id": "modern-world",
+  "n": 9,
+  "title": "The modern world",
+  "subtitle": "1914 to today",
+  "from": 1914,
+  "to": 2026,
+  "color": "#5aa5dc",
+  "status": "complete",
+  "intro": "In one long lifetime, the number of people quadrupled, and by its end more than half of them lived in towns and cities. Two world wars killed tens of millions. Empires broke up, and the United Nations grew from 51 members to 193. Vaccines, factory-made fertiliser and the internet changed lives around the world. Nearly half of this chapter is told in charts, because the numbers are the story.",
+  "map": {
+   "year": 1914,
+   "view": "world",
+   "layers": [
+    "land",
+    "borders"
+   ]
+  },
+  "keyNumbers": []
+ }
+]

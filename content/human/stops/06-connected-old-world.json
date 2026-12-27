@@ -1,0 +1,1080 @@
+[
+ {
+  "id": "plague-of-justinian",
+  "kind": "event",
+  "title": "The Plague of Justinian",
+  "year": 541,
+  "yearEnd": 750,
+  "precision": "range",
+  "place": {
+   "name": "Constantinople (Istanbul, Turkey)",
+   "lat": 41.01,
+   "lon": 28.98
+  },
+  "regions": [
+   "europe",
+   "sw-asia",
+   "africa"
+  ],
+  "themes": [
+   "health"
+  ],
+  "blurb": "In 541 a deadly epidemic broke out in the Eastern Roman Empire, in the reign of the emperor Justinian. Outbreaks kept returning for two centuries, until about 750. DNA from graves in Britain, France, Spain and Germany shows the disease was plague, caused by the bacterium Yersinia pestis, the same germ behind the later Black Death. How many people it killed is still argued over.",
+  "confidence": "debated",
+  "debate": "Many estimates put the deaths in the tens of millions. Mordechai and colleagues argue that coins, laws, papyri, pollen and graves show no sign of a collapse on that scale.",
+  "sources": [
+   "keller-2019",
+   "mordechai-2019"
+  ],
+  "links": [
+   {
+    "label": "Plague of Justinian",
+    "url": "https://en.wikipedia.org/wiki/Plague_of_Justinian"
+   }
+  ],
+  "major": true,
+  "map": {
+   "year": 541,
+   "view": {
+    "center": [
+     22,
+     38
+    ],
+    "zoom": 2.8
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "constantinople"
+    ],
+    "polities": [
+     "Eastern Roman Empire"
+    ]
+   }
+  },
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "rise-of-islam",
+  "kind": "map",
+  "title": "Islam and the caliphates",
+  "year": 622,
+  "yearEnd": 750,
+  "precision": "range",
+  "place": {
+   "name": "Medina, Saudi Arabia",
+   "lat": 24.47,
+   "lon": 39.61
+  },
+  "regions": [
+   "sw-asia",
+   "africa",
+   "europe"
+  ],
+  "themes": [
+   "belief",
+   "power"
+  ],
+  "blurb": "In the early 600s Muhammad, a man of Mecca in Arabia, began preaching a new faith, Islam, based on revelations Muslims believe he received from God. In 622 he and his followers moved to Medina, the year the Muslim calendar counts from. Within about a century of his death in 632, the caliphs, his successors as leaders of the community, ruled from Persia to Spain.",
+  "confidence": "established",
+  "sources": [
+   "damen-usu-islam",
+   "cliopatria-2025"
+  ],
+  "links": [
+   {
+    "label": "Spread of Islam",
+    "url": "https://en.wikipedia.org/wiki/Spread_of_Islam"
+   },
+   {
+    "label": "Umayyad Caliphate",
+    "url": "https://en.wikipedia.org/wiki/Umayyad_Caliphate"
+   }
+  ],
+  "major": true,
+  "map": {
+   "year": 720,
+   "view": {
+    "center": [
+     25,
+     30
+    ],
+    "zoom": 2
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "medina",
+     "damascus"
+    ],
+    "polities": [
+     "Umayyad Caliphate"
+    ]
+   },
+   "labels": [
+    {
+     "lat": 39.6,
+     "lon": -3.5,
+     "text": "Spain, from 711"
+    }
+   ]
+  },
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/rise-of-islam.webp",
+   "width": 1280,
+   "height": 957,
+   "alt": "A parchment page of angular Arabic writing in gold, inside a patterned border.",
+   "caption": "A page of a Qur'an written in gold on parchment in North Africa in the 800s.",
+   "credit": "Cleveland Museum of Art",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1993.39.2.a"
+  }
+ },
+ {
+  "id": "maya-and-cahokia",
+  "kind": "event",
+  "title": "Maya kingdoms break up; Cahokia rises and falls",
+  "year": 660,
+  "yearEnd": 1150,
+  "precision": "range",
+  "place": {
+   "name": "Tikal, Guatemala",
+   "lat": 17.22,
+   "lon": -89.62
+  },
+  "regions": [
+   "c-s-america",
+   "n-america"
+  ],
+  "themes": [
+   "environment",
+   "settlement",
+   "power"
+  ],
+  "blurb": "In the Maya lowlands of Mexico and Central America, wet centuries helped kingdoms multiply. A drying trend from about 660 may have brought more warfare, and kingdoms broke up one by one; a long drought from 1020 to 1100 followed. Far to the north, by the Mississippi, Cahokia became the largest town in what is now the United States, until floods and droughts around 1150 may have strained it.",
+  "confidence": "debated",
+  "debate": "Kennett and colleagues tie the Maya breakup to drought, a view still contested. At Cahokia, climate is one of several proposed causes of decline, alongside environmental damage and political change.",
+  "sources": [
+   "kennett-2012",
+   "white-2019"
+  ],
+  "links": [
+   {
+    "label": "Classic Maya collapse",
+    "url": "https://en.wikipedia.org/wiki/Classic_Maya_collapse"
+   },
+   {
+    "label": "Cahokia",
+    "url": "https://en.wikipedia.org/wiki/Cahokia"
+   }
+  ],
+  "map": {
+   "year": 900,
+   "view": {
+    "center": [
+     -92,
+     28
+    ],
+    "zoom": 2.4
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "tikal"
+    ],
+    "polities": [
+     "Later Mayan City-States"
+    ],
+    "rivers": [
+     "mississippi"
+    ]
+   },
+   "labels": [
+    {
+     "lat": 38.66,
+     "lon": -90.06,
+     "text": "Cahokia"
+    }
+   ]
+  },
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "house-of-wisdom",
+  "kind": "event",
+  "title": "Baghdad's House of Wisdom, and algebra",
+  "year": 830,
+  "precision": "circa",
+  "place": {
+   "name": "Baghdad, Iraq",
+   "lat": 33.31,
+   "lon": 44.36
+  },
+  "regions": [
+   "sw-asia",
+   "s-asia"
+  ],
+  "themes": [
+   "knowledge"
+  ],
+  "blurb": "The Abbasid caliphs founded a new capital, Baghdad, in 762. Under the caliph al-Mamun, who ruled from 813, scholars at its House of Wisdom translated Greek science and philosophy into Arabic, and observatories were built. One scholar, al-Khwarizmi, wrote the book whose title gave us the word algebra, and another explaining the Indian way of writing numbers with nine digits and zero.",
+  "confidence": "established",
+  "dateNote": "Al-Khwarizmi lived from about 780 to about 850; exact dates for his books are not known. 830 stands for the reign of al-Mamun, which began in 813.",
+  "sources": [
+   "mactutor-khwarizmi",
+   "damen-usu-islam"
+  ],
+  "links": [
+   {
+    "label": "House of Wisdom",
+    "url": "https://en.wikipedia.org/wiki/House_of_Wisdom"
+   },
+   {
+    "label": "Al-Khwarizmi",
+    "url": "https://en.wikipedia.org/wiki/Al-Khwarizmi"
+   }
+  ],
+  "map": {
+   "year": 830,
+   "view": {
+    "center": [
+     48,
+     30
+    ],
+    "zoom": 3.4
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "baghdad"
+    ],
+    "polities": [
+     "Abbasid Caliphate"
+    ],
+    "rivers": [
+     "tigris"
+    ]
+   }
+  },
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "chinese-inventions",
+  "kind": "artifact",
+  "title": "Printing, paper money, gunpowder and the compass",
+  "year": 868,
+  "yearEnd": 1095,
+  "precision": "range",
+  "place": {
+   "name": "Dunhuang and Kaifeng, China",
+   "lat": 34.8,
+   "lon": 114.31
+  },
+  "regions": [
+   "e-asia"
+  ],
+  "themes": [
+   "technology",
+   "knowledge",
+   "exchange"
+  ],
+  "blurb": "In 868 a Buddhist scripture, the Diamond Sutra, was printed in China from carved wooden blocks; it is the oldest known printed book that carries a date. Under the Song dynasty (960 to 1279) came movable type made of clay, the first government paper money in the 1020s, a written gunpowder recipe in 1044, and, by 1095, the first known account of a magnetic compass needle.",
+  "confidence": "established",
+  "sources": [
+   "lindahall-diamond-sutra",
+   "afe-song-printing",
+   "afe-song-money",
+   "afe-song-gunpowder",
+   "afe-song-compass",
+   "sparavigna-2017",
+   "mactutor-shen-kua",
+   "bnf-jikji"
+  ],
+  "links": [
+   {
+    "label": "Diamond Sutra",
+    "url": "https://en.wikipedia.org/wiki/Diamond_Sutra"
+   },
+   {
+    "label": "Bi Sheng",
+    "url": "https://en.wikipedia.org/wiki/Bi_Sheng"
+   },
+   {
+    "label": "Jiaozi (currency)",
+    "url": "https://en.wikipedia.org/wiki/Jiaozi_(currency)"
+   }
+  ],
+  "deep": true,
+  "major": true,
+  "map": {
+   "year": 1100,
+   "view": {
+    "center": [
+     108,
+     34
+    ],
+    "zoom": 3
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "kaifeng",
+     "dunhuang"
+    ],
+    "routes": [
+     "silk-roads"
+    ],
+    "polities": [
+     "Northern Song"
+    ]
+   }
+  },
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "swahili-and-great-zimbabwe",
+  "kind": "map",
+  "title": "The Swahili coast and Great Zimbabwe",
+  "year": 1000,
+  "yearEnd": 1450,
+  "precision": "range",
+  "place": {
+   "name": "Kilwa Kisiwani, Tanzania",
+   "lat": -8.96,
+   "lon": 39.51
+  },
+  "regions": [
+   "africa"
+  ],
+  "themes": [
+   "exchange",
+   "settlement",
+   "belief"
+  ],
+  "blurb": "The Swahili towns of the East African coast traded across eastern Africa and the Indian Ocean, and their people were among the first south of the Sahara to practise Islam. Ancient DNA shows African and Asian people mixing there by about 1000; the Asian ancestry was mostly Persian. Inland, the stone-walled town of Great Zimbabwe held Chinese porcelain, Islamic glass and glass beads brought by long-distance trade.",
+  "confidence": "established",
+  "debate": "Great Zimbabwe is often said to have held 18,000 to 20,000 people. Chirikure and colleagues estimate about 2,000 at most at its busiest, and probably no more than 10,000 in all over nearly 800 years.",
+  "sources": [
+   "brielle-2023",
+   "chirikure-2017"
+  ],
+  "links": [
+   {
+    "label": "Swahili culture",
+    "url": "https://en.wikipedia.org/wiki/Swahili_culture"
+   },
+   {
+    "label": "Great Zimbabwe",
+    "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe"
+   }
+  ],
+  "map": {
+   "year": 1300,
+   "view": {
+    "center": [
+     42,
+     -8
+    ],
+    "zoom": 2.9
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "kilwa",
+     "great-zimbabwe",
+     "malindi"
+    ],
+    "routes": [
+     "indian-ocean-monsoon"
+    ]
+   }
+  },
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/swahili-and-great-zimbabwe.webp",
+   "width": 1280,
+   "height": 718,
+   "alt": "Part of a broken white porcelain dish painted with blue flowers and dots.",
+   "caption": "Chinese blue-and-white porcelain found at Great Zimbabwe.",
+   "credit": "Chirikure and others 2017, PLOS ONE (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1371/journal.pone.0178335"
+  }
+ },
+ {
+  "id": "norse-in-newfoundland",
+  "kind": "event",
+  "title": "The Norse in Newfoundland",
+  "year": 1021,
+  "precision": "exact",
+  "place": {
+   "name": "L'Anse aux Meadows, Newfoundland, Canada",
+   "lat": 51.6,
+   "lon": -55.53
+  },
+  "regions": [
+   "n-america",
+   "europe"
+  ],
+  "themes": [
+   "movement"
+  ],
+  "blurb": "Around the year 1000, Norse sailors from Greenland built a small camp at L'Anse aux Meadows, on the northern tip of Newfoundland. Wood they cut there with metal tools comes from trees felled in 1021, a date fixed by a burst of cosmic rays in 993 that left a mark in tree rings. Perhaps they stayed only a few years. It is the oldest known European site in the Americas.",
+  "confidence": "established",
+  "dateNote": "1021 is the year the cut trees were felled. The Norse presence may have begun a few years earlier.",
+  "sources": [
+   "kuitems-2021",
+   "parks-canada-lam",
+   "parks-canada-saga"
+  ],
+  "links": [
+   {
+    "label": "L'Anse aux Meadows",
+    "url": "https://en.wikipedia.org/wiki/L%27Anse_aux_Meadows"
+   },
+   {
+    "label": "Vinland",
+    "url": "https://en.wikipedia.org/wiki/Vinland"
+   }
+  ],
+  "deep": true,
+  "major": true,
+  "map": {
+   "year": 1021,
+   "view": {
+    "center": [
+     -26,
+     58
+    ],
+    "zoom": 3
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "lanse-aux-meadows"
+    ],
+    "routes": [
+     "norse-atlantic"
+    ],
+    "polities": [
+     "Viking settlements",
+     "Icelandic Commonwealth"
+    ]
+   },
+   "labels": [
+    {
+     "lat": 72,
+     "lon": -41,
+     "text": "Greenland"
+    },
+    {
+     "lat": 49,
+     "lon": -58,
+     "text": "Newfoundland"
+    }
+   ]
+  },
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/norse-in-newfoundland.webp",
+   "width": 693,
+   "height": 462,
+   "alt": "Four pieces of dark old wood: a split log, a gnarled stump, a thin branch and a curved stick.",
+   "caption": "Wood from the Norse camp. All but the curved stick could be dated, to trees felled in 1021. X marks where samples were taken; the bars are five centimetres long.",
+   "credit": "M. Kuitems, in Kuitems and others 2021, Nature",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1038/s41586-021-03972-8"
+  }
+ },
+ {
+  "id": "chola-srivijaya-angkor",
+  "kind": "map",
+  "title": "Chola, Srivijaya and Angkor",
+  "year": 1025,
+  "precision": "exact",
+  "place": {
+   "name": "Thanjavur, India",
+   "lat": 10.78,
+   "lon": 79.13
+  },
+  "regions": [
+   "s-asia",
+   "se-asia-pacific"
+  ],
+  "themes": [
+   "power",
+   "exchange",
+   "settlement"
+  ],
+  "blurb": "Srivijaya, centred on Sumatra, grew powerful as a trading hub between China, India and the Middle East. A Chinese book of 1225 says it forced passing ships into its ports. In 1025 the south Indian Chola king Rajendra sent a fleet that raided Srivijaya and other ports. On the mainland, the Khmer capital of Angkor, home of Angkor Wat, became the largest settlement complex of the preindustrial world.",
+  "confidence": "established",
+  "debate": "Why Rajendra sent the fleet is not recorded. Historians have proposed a trade war, plunder, or conquest for its own sake.",
+  "sources": [
+   "ebsco-srivijaya",
+   "kulke-2009",
+   "evans-2013"
+  ],
+  "checked": "2026-12-26",
+  "links": [
+   {
+    "label": "Chola invasion of Srivijaya",
+    "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya"
+   },
+   {
+    "label": "Angkor",
+    "url": "https://en.wikipedia.org/wiki/Angkor"
+   }
+  ],
+  "map": {
+   "year": 1025,
+   "view": {
+    "center": [
+     95,
+     8
+    ],
+    "zoom": 2.8
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "thanjavur",
+     "palembang",
+     "angkor"
+    ],
+    "routes": [
+     "indian-ocean-monsoon"
+    ],
+    "polities": [
+     "Chola Empire",
+     "Srivijaya",
+     "Khmer Empire"
+    ]
+   }
+  },
+  "image": {
+   "src": "img/human/chola-srivijaya-angkor.webp",
+   "width": 1060,
+   "height": 1280,
+   "alt": "A bronze figure with four arms dancing on one leg inside a ring of flames.",
+   "caption": "The Hindu god Shiva as Lord of the Dance, cast in bronze in Chola south India in the 1000s.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1930.331"
+  }
+ },
+ {
+  "id": "polynesian-voyagers",
+  "kind": "map",
+  "title": "Polynesian voyagers settle the last islands",
+  "year": 1025,
+  "yearEnd": 1290,
+  "precision": "range",
+  "place": {
+   "name": "Society Islands, French Polynesia",
+   "lat": -17.6,
+   "lon": -149.5
+  },
+  "regions": [
+   "se-asia-pacific"
+  ],
+  "themes": [
+   "movement",
+   "technology"
+  ],
+  "blurb": "Across an ocean covering a third of the Earth, Polynesian voyagers settled the last large habitable lands. Radiocarbon dates suggest people reached the Society Islands around 1025 to 1120, then spread in one burst to Hawaii, Rapa Nui (Easter Island) and Aotearoa (New Zealand) between about 1190 and 1290. Their genes show they also met people from South America around 1200.",
+  "confidence": "debated",
+  "debate": "Older studies put the first settlement centuries earlier. Wilmshurst and colleagues argue those dates came from unreliable samples; a genetic study supports their dates for most islands, but puts the Cook Islands and the Marquesas earlier.",
+  "sources": [
+   "wilmshurst-2011",
+   "ioannidis-2021",
+   "ioannidis-2020"
+  ],
+  "checked": "2026-12-26",
+  "links": [
+   {
+    "label": "Polynesian navigation",
+    "url": "https://en.wikipedia.org/wiki/Polynesian_navigation"
+   },
+   {
+    "label": "Polynesia",
+    "url": "https://en.wikipedia.org/wiki/Polynesia"
+   }
+  ],
+  "deep": true,
+  "major": true,
+  "map": {
+   "year": 1200,
+   "centerLon": -160,
+   "view": {
+    "center": [
+     -160,
+     -8
+    ],
+    "zoom": 1.7
+   },
+   "layers": [
+    "land",
+    "routes"
+   ],
+   "highlight": {
+    "routes": [
+     "polynesian-voyaging"
+    ]
+   },
+   "labels": [
+    {
+     "lat": 21,
+     "lon": -157,
+     "text": "Hawaii"
+    },
+    {
+     "lat": -27.1,
+     "lon": -109.4,
+     "text": "Rapa Nui"
+    },
+    {
+     "lat": -41,
+     "lon": 174,
+     "text": "Aotearoa"
+    },
+    {
+     "lat": -17.6,
+     "lon": -149.5,
+     "text": "Society Islands"
+    },
+    {
+     "lat": -13.8,
+     "lon": -172,
+     "text": "Samoa"
+    }
+   ]
+  },
+  "image": {
+   "src": "img/human/polynesian-voyagers.webp",
+   "width": 990,
+   "height": 899,
+   "alt": "Large stone figures lying side by side in a rock-cut trench, still joined to the rock beneath.",
+   "caption": "Unfinished statues, called moai, still attached to the rock in a quarry on Rapa Nui. This is a 3D model built from drone photos.",
+   "credit": "Lipo and others 2025, PLOS ONE (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1371/journal.pone.0336251"
+  }
+ },
+ {
+  "id": "mongol-empire",
+  "kind": "map",
+  "title": "The Mongol Empire",
+  "year": 1206,
+  "yearEnd": 1368,
+  "precision": "range",
+  "place": {
+   "name": "Karakorum, Mongolia",
+   "lat": 47.2,
+   "lon": 102.84
+  },
+  "regions": [
+   "e-asia",
+   "sw-asia",
+   "europe"
+  ],
+  "themes": [
+   "power",
+   "exchange",
+   "environment"
+  ],
+  "blurb": "In 1206 an assembly of Mongol nobles gave the leader Temujin the title Chinggis Khan. He and his successors conquered the largest contiguous land empire in history. By 1260 it had split into four parts, from China to Persia and Russia. Even so, during what is called the Mongol peace, merchants, missionaries and envoys could cross Eurasia in relative safety.",
+  "confidence": "established",
+  "debate": "Why the Mongols expanded is not agreed. Tree rings show fifteen unusually wet years as Chinggis rose, which probably fed grass and horses; other accounts stress a cold spell that shortened the growing season for grass, and cuts in trade with northern China.",
+  "sources": [
+   "afe-mongols",
+   "afe-mongols-chinggis",
+   "afe-mongol-conquests",
+   "pederson-2014",
+   "cliopatria-2025"
+  ],
+  "checked": "2026-12-26",
+  "links": [
+   {
+    "label": "Mongol Empire",
+    "url": "https://en.wikipedia.org/wiki/Mongol_Empire"
+   }
+  ],
+  "major": true,
+  "map": {
+   "year": 1300,
+   "view": {
+    "center": [
+     78,
+     42
+    ],
+    "zoom": 1.7
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "karakorum"
+    ],
+    "routes": [
+     "silk-roads"
+    ],
+    "polities": [
+     "Yuan Dynasty",
+     "Golden Horde",
+     "Ilkhanate",
+     "Chagatai Khanate"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mansa-musa",
+  "checked": "2026-12-26",
+  "kind": "event",
+  "title": "Mansa Musa and the gold of Mali",
+  "year": 1324,
+  "precision": "exact",
+  "place": {
+   "name": "Timbuktu, Mali",
+   "lat": 16.77,
+   "lon": -3
+  },
+  "regions": [
+   "africa",
+   "sw-asia"
+  ],
+  "themes": [
+   "exchange",
+   "belief",
+   "power"
+  ],
+  "blurb": "For some 800 years, from the 700s to the 1500s, camel caravans carried West African gold across the Sahara. In 1324 Mansa Musa, ruler of Mali, passed through Cairo on pilgrimage to Mecca. The scholar al-Umari wrote that he gave away and spent so much gold that its price in Egypt fell for years. Back home, Timbuktu grew into a centre of Islamic learning.",
+  "confidence": "established",
+  "sources": [
+   "northwestern-caravans",
+   "northwestern-mansa-musa",
+   "bu-al-umari",
+   "ebsco-mansa-musa",
+   "samuel-mansa-musa",
+   "cliopatria-2025"
+  ],
+  "links": [
+   {
+    "label": "Mansa Musa",
+    "url": "https://en.wikipedia.org/wiki/Mansa_Musa"
+   },
+   {
+    "label": "Trans-Saharan trade",
+    "url": "https://en.wikipedia.org/wiki/Trans-Saharan_trade"
+   }
+  ],
+  "deep": true,
+  "major": true,
+  "map": {
+   "year": 1324,
+   "view": {
+    "center": [
+     8,
+     22
+    ],
+    "zoom": 2.6
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "timbuktu",
+     "gao",
+     "sijilmasa",
+     "cairo"
+    ],
+    "routes": [
+     "trans-saharan"
+    ],
+    "polities": [
+     "Mali Empire",
+     "Mamluk Sultanate"
+    ],
+    "rivers": [
+     "niger"
+    ]
+   }
+  }
+ },
+ {
+  "id": "tenochtitlan-and-cusco",
+  "kind": "map",
+  "title": "Tenochtitlan and the Inca",
+  "year": 1325,
+  "yearEnd": 1450,
+  "precision": "range",
+  "place": {
+   "name": "Tenochtitlan (Mexico City)",
+   "lat": 19.43,
+   "lon": -99.13
+  },
+  "regions": [
+   "c-s-america"
+  ],
+  "themes": [
+   "settlement",
+   "power"
+  ],
+  "blurb": "Around 1325 the Mexica founded Tenochtitlan on an island in Lake Texcoco. They extended it with chinampas, artificial islands that could be farmed, and linked it to the shore by causeways that doubled as dikes. In time it covered over 13 square kilometres. In the Andes, the Inca ruler Pachacuti began conquests that led to a vast empire; his estate at Machu Picchu was in use by about 1420.",
+  "confidence": "debated",
+  "debate": "Spanish-era accounts say Pachacuti took power in 1438. Radiocarbon dates from Machu Picchu suggest his conquests began about two decades earlier.",
+  "sources": [
+   "natgeo-tenochtitlan",
+   "nasa-chinampas",
+   "yale-machu-picchu-2021",
+   "burger-2021"
+  ],
+  "checked": "2026-12-26",
+  "links": [
+   {
+    "label": "Tenochtitlan",
+    "url": "https://en.wikipedia.org/wiki/Tenochtitlan"
+   },
+   {
+    "label": "Inca Empire",
+    "url": "https://en.wikipedia.org/wiki/Inca_Empire"
+   }
+  ],
+  "map": {
+   "year": 1400,
+   "view": {
+    "center": [
+     -85,
+     2
+    ],
+    "zoom": 1.6
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "tenochtitlan",
+     "cusco"
+    ],
+    "polities": [
+     "Tenochtitlan",
+     "Cuzco"
+    ]
+   }
+  },
+  "image": {
+   "src": "img/human/tenochtitlan-and-cusco.webp",
+   "width": 864,
+   "height": 990,
+   "alt": "A square block of grey stone carved with a sun-like sign in the centre and other signs around it.",
+   "caption": "A stone from the ritual centre of Tenochtitlan, carved about 1503 for the start of Moctezuma II's reign. The sign in the centre stands for the present age of the world.",
+   "credit": "Art Institute of Chicago (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.artic.edu/artworks/75644"
+  }
+ },
+ {
+  "id": "black-death",
+  "kind": "event",
+  "title": "The Black Death",
+  "year": 1346,
+  "yearEnd": 1353,
+  "precision": "range",
+  "place": {
+   "name": "Black Sea and Mediterranean",
+   "lat": 42,
+   "lon": 35
+  },
+  "regions": [
+   "europe",
+   "sw-asia",
+   "africa"
+  ],
+  "themes": [
+   "health"
+  ],
+  "blurb": "Between 1346 and 1353, plague swept around the Black Sea and the Mediterranean and into the lands beyond. DNA from graves near Lake Issyk-Kul in Kyrgyzstan, where some tombstones of 1338 and 1339 name pestilence as the cause of death, points to a source in Central Asia. In the worst-hit places perhaps half the people or more died, while some regions escaped lightly.",
+  "confidence": "debated",
+  "debate": "The often-quoted figure of half the population is uncertain. Pollen records show farming collapsing in some regions and carrying on almost unchanged in others.",
+  "sources": [
+   "spyrou-2022",
+   "izdebski-2022",
+   "green-2020"
+  ],
+  "checked": "2026-12-26",
+  "links": [
+   {
+    "label": "Black Death",
+    "url": "https://en.wikipedia.org/wiki/Black_Death"
+   }
+  ],
+  "deep": true,
+  "major": true,
+  "map": {
+   "year": 1348,
+   "view": {
+    "center": [
+     42,
+     42
+    ],
+    "zoom": 2
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "constantinople",
+     "cairo"
+    ],
+    "routes": [
+     "silk-roads"
+    ],
+    "polities": [
+     "Golden Horde",
+     "Mamluk Sultanate"
+    ]
+   },
+   "labels": [
+    {
+     "lat": 42.4,
+     "lon": 77.3,
+     "text": "Issyk-Kul"
+    }
+   ]
+  },
+  "image": {
+   "src": "img/human/black-death.webp",
+   "width": 489,
+   "height": 266,
+   "alt": "Two rounded grey tombstones. On the left one, writing and a cross are traced in black.",
+   "caption": "Two of the tombstones from Kyrgyzstan that name pestilence, from 1338 and 1339. On the left one, the researchers traced the inscription.",
+   "credit": "P.-G. Borbone, in Spyrou and others 2022, Nature (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1038/s41586-022-04800-3"
+  }
+ },
+ {
+  "id": "zheng-he",
+  "kind": "map",
+  "title": "Zheng He's fleets",
+  "year": 1405,
+  "yearEnd": 1433,
+  "precision": "range",
+  "place": {
+   "name": "Nanjing, China",
+   "lat": 32.06,
+   "lon": 118.8
+  },
+  "regions": [
+   "e-asia",
+   "se-asia-pacific",
+   "s-asia",
+   "africa"
+  ],
+  "themes": [
+   "exchange",
+   "power",
+   "technology"
+  ],
+  "blurb": "Between 1405 and 1433, the Ming court sent seven great fleets into the Indian Ocean under the admiral Zheng He. The first carried nearly 28,000 men in 317 ships. They called at Malacca, Calicut, Hormuz, Aden and the East African coast, bringing envoys back to China. Factions at court had long objected to the emperor's costly projects, and after 1433 the voyages stopped.",
+  "confidence": "established",
+  "sources": [
+   "afe-ming-voyages"
+  ],
+  "checked": "2026-12-26",
+  "links": [
+   {
+    "label": "Ming treasure voyages",
+    "url": "https://en.wikipedia.org/wiki/Ming_treasure_voyages"
+   }
+  ],
+  "map": {
+   "year": 1410,
+   "view": {
+    "center": [
+     85,
+     10
+    ],
+    "zoom": 1.9
+   },
+   "layers": [
+    "land",
+    "polities",
+    "cities",
+    "routes"
+   ],
+   "highlight": {
+    "places": [
+     "nanjing",
+     "malacca",
+     "calicut",
+     "hormuz",
+     "malindi"
+    ],
+    "routes": [
+     "zheng-he"
+    ],
+    "polities": [
+     "Ming Dynasty"
+    ]
+   }
+  }
+ }
+]
