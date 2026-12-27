@@ -986,3 +986,13 @@ All five are `checked`. Chapter 7 is `complete` (14 of 14), and `mansa-musa` is 
 - A second reader, given only the packet and the sources, found six problems in the corrected text, among them a quote of Hammurabi's taken from the wrong passage. All were fixed.
 - **Audit of D8a:** `steppe-herders` and `caral` were picked at random and their sources re-opened. Both pass.
 - **Read as abstracts only:** Denham 2012, Knapp and Manning 2016, Hinzen 2018. Millek 2023 only as the publisher's sample.
+
+### Fact-check pass: chapter 8, first half (2026-12-27, cruise run D9a)
+
+Seven of 13 stops checked: `buried-sunshine`, `atlantic-revolutions`, `haitian-revolution`, `vaccines-and-germs`, `first-billion`, `learning-to-read`, `opium-and-taiping`. Records in `content/human/checks/age-of-industry.json`. The other six are for D9b, which must be another run and also re-opens two of these.
+
+- **Wrong against the source:** world literacy did not "more than double" in the 19th century (Our World in Data's text says so, but its own chart goes from 12 to 21 percent); the first billion is uncertain by decades, not "several years" (Census Bureau table: 813 million to 1.1 billion in 1800); Jenner did not name "vaccination" (Richard Dunning did); Koch did not discover the anthrax bacterium but proved what it does; the first Opium War began in 1839, not 1840.
+- **Replaced:** `riedel-2005` opens nowhere, so the vaccines deep dive now rests on Jenner's own text, a Royal Society review and the WHO. Figures only Riedel gave were cut: 400,000 deaths a year, a third of survivors blind, no volunteers in London. His claim that the horse origin of cowpox was disproved gave way to newer work that leaves it open.
+- **Added because leaving it out misled:** the abolition of slavery in Saint-Domingue in 1793 and by France in 1794, the violence before 1804, and that neither declaration of rights ended slavery.
+- **Chapter intro:** rewritten without railways, factories, telegraphs and life expectancy, which no stop covers. D9b should check its lines on steamships, uneven gains and industrial powers against the second half.
+- A second reader, given only the packet and the sources, found eleven points; nearly all led to a change. `wrigley-2013` and `blevins-2010` were read as abstracts only.
