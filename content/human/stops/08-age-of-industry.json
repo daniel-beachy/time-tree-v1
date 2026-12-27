@@ -339,10 +339,11 @@
   "themes": [
    "movement"
   ],
-  "blurb": "Between 1850 and 1913, in one of the largest migrations in history, Europeans left for the United States, which kept a nearly open border. Economists have since asked who left and how much they gained. One study compared Norwegian men who moved to the United States with their brothers who stayed home, and found the migrants ended up earning about 70 percent more.",
+  "blurb": "Between 1850 and 1913, in one of the largest migrations in history, nearly 30 million Europeans moved to the United States. It kept a nearly open border to them, but barred Chinese labourers from 1882. Economists have since asked who left and how much they gained. One study compared Norwegian men who moved with their brothers who stayed home, and found that the migrants' jobs paid about 70 percent more.",
   "confidence": "established",
   "sources": [
-   "abramitzky-2012"
+   "abramitzky-2012",
+   "archives-chinese-exclusion"
   ],
   "links": [
    {
@@ -384,11 +385,12 @@
    "power",
    "exchange"
   ],
-  "blurb": "In 1853 Commodore Perry's American \"Black Ships\" arrived in Japan, and soon after the country was opened to the outside world. In 1867 political authority was formally restored to the emperor. In 1868 the new Meiji government promised that affairs of state would be decided by public debate. Japan adopted a written constitution in 1889, and its parliament, the Imperial Diet, first met in 1890.",
+  "blurb": "In 1853 Commodore Perry's American \"Black Ships\" anchored in Edo Bay, now Tokyo Bay, and the next year Japan agreed to open two ports. In 1867 political authority was formally restored to the emperor, though he did not rule directly. In 1868 the new Meiji government promised deliberative assemblies, with affairs of state decided by public opinion. Japan adopted a constitution in 1889, and its parliament, the Imperial Diet, opened in 1890.",
   "confidence": "established",
   "sources": [
    "ndl-meiji-1",
-   "ndl-meiji-2"
+   "ndl-meiji-2",
+   "afe-meiji"
   ],
   "links": [
    {
@@ -441,7 +443,9 @@
   "confidence": "established",
   "sources": [
    "freeman-origin",
-   "nhm-darwin"
+   "freeman-tendency",
+   "nhm-darwin",
+   "nhm-wallace"
   ],
   "deep": true,
   "links": [
@@ -495,7 +499,7 @@
    "technology",
    "exchange"
   ],
-  "blurb": "Before steamships, ocean trade followed the winds. Steam freed ships from them and cut the cost and time of shipping, far more on some routes than others. From 1870 to 1913 trade grew so fast that the period is called the first era of globalisation. One study finds that only a few countries gained much from it, and that it widened the gap between rich and poor nations.",
+  "blurb": "Before steamships, the routes of ocean trade depended on the winds. Steam cut the cost and time of shipping, far more on some routes than on others. From 1870 to 1913 world trade grew enormously, in what is called the first era of trade globalisation. One study finds that only a few countries gained from it, and that it was the main reason the gap between rich and poor nations widened between 1850 and 1900.",
   "confidence": "established",
   "sources": [
    "pascali-2017"
@@ -529,7 +533,7 @@
   "themes": [
    "power"
   ],
-  "blurb": "In 1850 the map of Africa still showed many independent states, among them the Ashanti Empire, the Sokoto Caliphate, Morocco and Zululand. By 1914 European powers ruled almost the entire continent: only Ethiopia and Liberia remained independent. Britain, France, Germany, Belgium and others divided it among themselves. In South Asia, India was ruled as the British Raj.",
+  "blurb": "In 1850 the map of Africa still showed many independent states, among them the Ashanti Empire, the Sokoto Caliphate, Morocco and Zululand. By 1914 European powers had claimed almost the entire continent: only Ethiopia and Liberia remained independent. Britain, France, Germany, Belgium and others divided it among themselves. In South Asia, India was ruled as the British Raj.",
   "confidence": "established",
   "sources": [
    "cliopatria-2025",
@@ -545,7 +549,7 @@
    "michalopoulos-papaioannou-2016"
   ],
   "deep": true,
-  "dateNote": "The years follow the map's slices for 1850, 1900 and 1914; most of the conquest took place after about 1880.",
+  "dateNote": "As late as the 1870s, Europeans mostly held only trading posts on the coast. Most of the conquest came after about 1880.",
   "links": [
    {
     "label": "Scramble for Africa",
@@ -577,7 +581,7 @@
  {
   "id": "first-flight",
   "kind": "event",
-  "title": "The first powered flight",
+  "title": "The first powered aeroplane flight",
   "year": 1903,
   "precision": "exact",
   "regions": [
@@ -586,7 +590,7 @@
   "themes": [
    "technology"
   ],
-  "blurb": "On 17 December 1903 at Kitty Hawk, North Carolina, Orville Wright flew a powered, heavier-than-air machine for 12 seconds and 36 metres. Later that day his brother Wilbur flew 256 metres in 59 seconds. The Wright Flyer came out of four years of research and testing, including full-sized gliders, and laid the foundations of aeronautical engineering.",
+  "blurb": "On 17 December 1903 at Kitty Hawk, North Carolina, Orville Wright flew a powered, heavier-than-air machine for 12 seconds and 120 feet (37 metres). Later that day his brother Wilbur flew 852 feet (260 metres) in 59 seconds. The Wright Flyer came out of four years of research and testing, including full-sized gliders, and the brothers' work laid the foundations of aeronautical engineering.",
   "confidence": "established",
   "sources": [
    "nasm-wright-flyer"

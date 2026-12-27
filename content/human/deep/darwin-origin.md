@@ -4,7 +4,7 @@ In 1831 Charles Darwin, who had been studying theology at Cambridge, joined HMS 
 
 His explanation was natural selection. Individuals with the characteristics best suited to their surroundings are more likely to survive and reproduce, and they pass those characteristics on. Over time the features become more common, so species change.
 
-Darwin spent many years gathering evidence and writing what he called his "big book". Then, on 18 June 1858, a letter arrived from a younger naturalist, Alfred Russel Wallace, who had reached similar ideas. On the advice of friends the two made a joint announcement, presented at the Linnean Society in London, and their joint paper was published that August. Darwin then wrote a shorter account, which he went on calling an "abstract" until March 1859. The publisher John Murray accepted it in April, and *On the Origin of Species* appeared on 24 November 1859.
+Darwin spent many years gathering evidence and writing what he called his "big book". Then, on 18 June 1858, a letter arrived from a younger naturalist, Alfred Russel Wallace, who had reached similar ideas. Darwin turned to friends, who had the work of both men presented together at the Linnean Society in London on 1 July. Neither was there: Darwin's children were seriously ill, and Wallace was still travelling in the Malay Archipelago. The joint paper was printed that August. Darwin then wrote a shorter account, which he went on calling an "abstract" until March 1859. The publisher John Murray accepted it in April, and *On the Origin of Species* appeared on 24 November 1859.
 
 ## How we know
 
@@ -12,9 +12,9 @@ Darwin's diary and letters survive, as do his publisher's records, so the book's
 
 ## What's debated
 
-It is often said that all 1,250 copies sold to the public on the first day. Darwin wrote as much in his diary. The bibliographer R. B. Freeman showed that this is a misreading: booksellers ordered about 1,500 copies at the publisher's trade sale two days earlier, and only about 1,170 were available to them. Nobody could know how quickly shops then sold them.
+It is often said that all 1,250 copies sold to the public on the first day. Darwin wrote as much in his diary. The bibliographer R. B. Freeman showed that this is a mistake: booksellers ordered about 1,500 copies at the publisher's trade sale two days earlier, and only about 1,170 were available to them. Nobody could know how quickly shops then sold them.
 
-The reception was mixed. The book provoked outrage from some members of the Church of England, because it implicitly contradicted the belief in divine creation, and Darwin was accused of blasphemy. Critics also complained that he had ignored earlier writers on evolution, so he added a historical sketch to the third edition.
+The book sold quickly, but it also provoked outrage from some members of the Church of England, because it implicitly contradicted the belief in divine creation, and Darwin was accused of blasphemy. Critics also complained that he had not said enough about earlier writers on evolution, so he added a historical sketch to the third edition.
 
 ## Why it matters
 
