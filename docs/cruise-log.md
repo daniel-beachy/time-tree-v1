@@ -58,6 +58,8 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 07:23 UTC | done | B3 | Same branch and check: Clear, or removing the last species, leaves an empty tree; a first visit still opens the preset
 2026-12-27 07:23 UTC | done | B4 | Same branch and check: no range is shown where none is published, in the quiz (text and bar) and in the pop-up on a fork
 2026-12-27 08:06 UTC | lock | D12
+2026-12-27 08:28 UTC | done | D12 | Sources and method page, README section and CLAUDE.md written; every chapter gone through at 1440 and 375 px by script and by eye (1024 px by script), notes in `docs/qa/2026-12-27-release.md`; all "for D12" notes below handled; 212 KB to first render, 3.90 MB of data. Not tried on a real phone, Safari or Firefox. Subagents: none
+2026-12-27 08:28 UTC | lock | D13
 
 ## For the owner
 
@@ -129,6 +131,11 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-27, H4: the long scroll is its own page (`#/human/to-scale`) with a button under the strip on the landing page, because 30 screens in the middle of the landing page would bury the chapters. To reverse it, put `LongScroll` in `src/human/Landing.tsx` in place of the button.
 - 2026-12-27, H5: thirteen ancient cities without an end date (Carthage, Tyre, Chang'an and others) now leave the map after 1450, so they no longer look large in 1800. To reverse it, remove `"to": 1450` from them in `content/human/map/cities.geojson`.
 - 2026-12-27, H5: the map of `second-world-war` is centred on Asia, so the Atlantic and most of the Americas are out of view. To reverse it, set its `view` to `"world"` and remove `centerLon`.
+- 2026-12-27, D12: the sources page and README say that an AI model, Claude, wrote and checked the text and that no historian has reviewed it. To change it, edit the third point in `src/human/Sources.tsx` and the "Human Story" section of `README.md`.
+- 2026-12-27, D12: open questions on stops marked established now show as "Still argued over", and debated stops show their date note too. To reverse it, restore the two lines about `s.debate` in `src/human/Chapter.tsx`.
+- 2026-12-27, D12: dates above cards have three figures instead of two (135,000, not 140,000), as in the text. To reverse it, change `yearsAgo` in `src/human/lib/time.ts`.
+- 2026-12-27, D12: the map of `rise-of-islam` has a label "Spain, from 711", because its borders are those of the year 700. To reverse it, remove `labels` from the stop's `map`.
+- 2026-12-27, D12: only 100 KB of the 4 MB data budget is left. The border snapshots take most of it.
 
 ## D1: which sources open from here (2026-12-26)
 
