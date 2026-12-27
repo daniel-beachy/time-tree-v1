@@ -248,7 +248,7 @@ for (const f of ['relief-2048.webp', 'relief-4096.webp']) copyFileSync(join(SRC,
 const MAN_MADE = /Canal|Csatorna|Reservoir|Réservoir|^Rés\.|Res\.$|^(Lake (Volta|Kariba|Mead|Sakakawea|Argyle|Tharthar|Rossignol)|Razzaza Lake|F(or)?t\.? Peck Lake|Falcon Lake|Wheeler Lake|Shasta Lake|Millerton Lake|Williston Lake|Lago Gatun|Salton Sea|IJsselmeer|Van Blommestein Meer|Sarygamysh Köli)$/;
 for (const id of ['rivers', 'lakes']) {
   const t = readJson(join(SRC, 'map', `${id}.json`)), o = t.objects[id];
-  o.geometries = o.geometries.filter((g) => !MAN_MADE.test(g.properties.name ?? '') && (id === 'rivers' || g.properties.name));
+  o.geometries = o.geometries.filter((g) => g.type && !MAN_MADE.test(g.properties.name ?? '') && (id === 'rivers' || g.properties.name));
   writeFileSync(join(OUT, 'map', `${id}.json`), JSON.stringify(t));
 }
 writeFileSync(join(OUT, 'map', 'river-names.json'), JSON.stringify(riverNames));

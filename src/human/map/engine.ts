@@ -61,7 +61,6 @@ export class MapEngine {
   private ctx: CanvasRenderingContext2D;
   private w = 0; private h = 0; private dpr = 1;
   private projection: GeoProjection = geoEqualEarth();
-  private sphere: Path2D | null = null;
   /** The globe's outline in map units, which is also where the terrain picture goes: [x, y, width, height]. */
   private globe: [number, number, number, number] = [0, 0, 1, 1];
   /** Map height of ANTARCTIC. */
@@ -137,7 +136,6 @@ export class MapEngine {
     p.translate([t[0] + w / 2 - mid[0], t[1] + h / 2 - (yOf(NORTH) + yOf(SOUTH)) / 2]);
     this.projection = p;
     this.southY = yOf(ANTARCTIC);
-    this.sphere = new Path2D(geoPath(this.projection)({ type: 'Sphere' }) ?? '');
     const [[x0, y0], [x1, y1]] = geoPath(this.projection).bounds({ type: 'Sphere' });
     this.globe = [x0, y0, x1 - x0, y1 - y0];
     for (const [key, feats] of this.raw) this.layers.set(key, this.project(feats, key));
@@ -245,19 +243,19 @@ export class MapEngine {
     const land = this.layers.get('land-50m');
     if (!land || shores.has(this.lon0)) return;
     const [gx, gy, gw, gh] = this.globe;
-    const make = (width: number, reach: number[], shade: number) => {
+    const make = (width: number, reach: number[], shade: number, least: number) => {
       const c = document.createElement('canvas'), k = width / gw;
       c.width = width; c.height = Math.round(gh * k);
       const g = c.getContext('2d')!;
       g.setTransform(k, 0, 0, k, -gx * k, -gy * k);
       g.lineJoin = 'round'; g.strokeStyle = COLORS.shallows; g.globalAlpha = shade;
-      // One path for all land, so neighbouring islands don't pile up into bright patches.
+      // One path for all land, so neighbours don't pile up into bright patches; small islands would become glowing dots.
       const all = new Path2D();
-      for (const d of land) if (d.path && !d.antarctic) all.addPath(d.path);
+      for (const d of land) if (d.path && !d.antarctic && d.box && Math.max(d.box[2] - d.box[0], d.box[3] - d.box[1]) > (least * gw) / 360) all.addPath(d.path);
       for (const px of reach) { g.lineWidth = (2 * px) / k; g.stroke(all); }
       return c;
     };
-    shores.set(this.lon0, { far: make(1024, [11, 8, 5.5, 3.5, 2], 0.11), near: make(2048, [7, 5, 3.5, 2], 0.13) });
+    shores.set(this.lon0, { far: make(1024, [9, 6.5, 4.5, 3, 1.5], 0.07, 3), near: make(2048, [7, 5.5, 4, 2.8, 1.8, 0.9], 0.065, 1.2) });
     this.requestDraw();
   }
   /** Lays a picture of the whole globe over the map, between two map heights. Only the part on screen is drawn, so a close-up costs no more than the world view. */
@@ -370,11 +368,10 @@ export class MapEngine {
     const a = (id: LayerId) => this.alpha.get(id) ?? 0;
     const moving = !!this.anim;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.clearRect(0, 0, w, h);
+    ctx.fillStyle = COLORS.water; ctx.fillRect(0, 0, w, h);
     ctx.setTransform(dpr * k, 0, 0, dpr * k, dpr * x, dpr * y);
     ctx.lineJoin = 'round'; ctx.lineCap = 'round';
 
-    if (this.sphere) { ctx.fillStyle = COLORS.water; ctx.fill(this.sphere); }
 
     const vx0 = -x / k - px, vy0 = -y / k - px, vx1 = (w - x) / k + px, vy1 = (h - y) / k + px;
     const seen = ({ box: b }: Drawn) => !b || (b[0] < vx1 && b[2] > vx0 && b[1] < vy1 && b[3] > vy0);
@@ -388,7 +385,7 @@ export class MapEngine {
     if (a('paleo') > 0) {
       ctx.strokeStyle = COLORS.shallows;
       for (const reach of [7, 4.5, 2.5]) {
-        ctx.globalAlpha = a('paleo') * 0.13; ctx.lineWidth = 2 * reach * px;
+        ctx.globalAlpha = a('paleo') * 0.08; ctx.lineWidth = 2 * reach * px;
         for (const d of paleo) if (d.path && d.f.properties.kind === 'shelf' && this.alive(d.f.properties)) ctx.stroke(d.path);
       }
       ctx.globalAlpha = a('paleo'); ctx.fillStyle = COLORS.shelf;
@@ -465,6 +462,13 @@ export class MapEngine {
           ctx.globalAlpha = a('polities') * line; ctx.strokeStyle = pass ? COLORS.text : c; ctx.lineWidth = (pass ? 1.4 : 1) * px; ctx.stroke(d.path);
         }
       }
+    }
+
+    // The rivers a stop names run on across the states drawn over them.
+    if (namedShown.length && a('polities') > 0) {
+      const names = new Set(namedShown.flatMap((r) => r.names));
+      ctx.globalAlpha = a('polities') * 0.85; ctx.strokeStyle = COLORS.river; ctx.lineWidth = 1.8 * px;
+      for (const d of this.layers.get('rivers') ?? []) if (d.path && names.has(String(d.f.properties.name)) && seen(d)) ctx.stroke(d.path);
     }
 
     if (a('borders') > 0) {
@@ -579,8 +583,9 @@ function arrow(ctx: CanvasRenderingContext2D, a: [number, number], b: [number, n
   ctx.closePath(); ctx.fill();
 }
 
-/** Accepts GeoJSON or TopoJSON and returns plain features. */
-function toFeatures(data: unknown, key: string): Feat[] {
+/** Accepts GeoJSON or TopoJSON and returns plain features. An entry without a shape would stop its whole layer from drawing. */
+function toFeatures(data: unknown, key: string): Feat[] { return anyFeatures(data, key).filter((f) => f.geometry); }
+function anyFeatures(data: unknown, key: string): Feat[] {
   const d = data as { type: string; objects?: Record<string, unknown>; features?: Feat[] };
   if (d.type === 'Topology' && d.objects) {
     // The borders layer is drawn as outlines only; everything else keeps its own features.
