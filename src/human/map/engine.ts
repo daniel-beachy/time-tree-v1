@@ -94,7 +94,7 @@ export class MapEngine {
   private widths = new Map<string, number>();
   /** Called after each draw with the screen position of the active place (or null), so the page can position a marker. */
   onDraw?: (place: [number, number] | null, userMoved: boolean) => void;
-  place: { lat: number; lon: number } | null = null;
+  place: { lat: number; lon: number; name: string } | null = null;
 
   private canvas: HTMLCanvasElement;
   private polityYears: number[];
@@ -119,7 +119,18 @@ export class MapEngine {
 
   destroy() { this.destroyed = true; cancelAnimationFrame(this.raf); select(this.canvas).on('.zoom', null); }
 
-  setCovered(boxes: Box[]) { this.covered = boxes; this.requestDraw(); }
+  setCovered(boxes: Box[]) { this.covered = boxes; this.aim(); this.requestDraw(); }
+
+  /** Points the view again, when a panel changed size or the places just loaded. Leaves a map the reader has moved alone. */
+  private aim() {
+    if (!this.w || !this.state || this.userMoved) return;
+    const to = this.viewFor(this.state), now = this.anim?.to ?? this.view;
+    if (Math.abs(to.k - now.k) + Math.abs(to.x - now.x) + Math.abs(to.y - now.y) < 1) return;
+    if (this.anim) this.anim.to = to;
+    else if (this.reduceMotion) { this.view = to; this.syncZoom(); }
+    else this.anim = { t0: performance.now(), from: { ...this.view }, to, y0: this.year, y1: this.state.year, a0: new Map(this.alpha) };
+    this.requestDraw();
+  }
 
   /** Call when the canvas's CSS size changes. */
   resize(w: number, h: number) {
@@ -178,7 +189,34 @@ export class MapEngine {
   resetView() { if (this.state) this.setState(this.state); }
 
   // ── views ──────────────────────────────────────────────────────────────────────────────────────
-  private viewFor(s: MapState): View {
+  private viewFor(s: MapState): View { return this.uncover(this.plainView(s), s); }
+
+  /**
+   * Moves a view as little as it can so that no panel hides a place the stop points at. If moving isn't enough
+   * it zooms out a step at a time, and if nothing works the view stays as it was written.
+   */
+  private uncover(v: View, s: MapState): View {
+    const { w, h } = this, ids = new Set(s.highlight?.places ?? []);
+    const pts = (s.layers.includes('cities') ? this.layers.get('cities') ?? [] : [])
+      .filter((d) => ids.has(String(d.f.properties.id)) && d.xy && aliveAt(d.f.properties, s.year)).map((d) => d.xy!);
+    const own = this.place && this.projection([this.place.lon, this.place.lat]);
+    if (own) pts.push(own);
+    if (!pts.length || !this.covered.length) return v;
+    // Room for the ring, and above it for the name.
+    const clear = (c: View) => pts.every(([px, py]) => {
+      const x = px * c.k + c.x, y = py * c.k + c.y;
+      return x > 14 && x < w - 14 && y > 14 && y < h - 14 && !this.covered.some((b) => x > b[0] - 14 && x < b[2] + 14 && y > b[1] - 14 && y < b[3] + 26);
+    });
+    for (const f of [1, 0.9, 0.8, 0.7]) {
+      const k = Math.max(1, v.k * f), base = { k, x: w / 2 - ((w / 2 - v.x) / v.k) * k, y: h / 2 - ((h / 2 - v.y) / v.k) * k };
+      for (let r = 0; r <= Math.max(w, h) / 2; r += 8) for (let n = 0; n < (r ? 16 : 1); n++) {
+        const c = this.clamp({ k, x: base.x + Math.cos((n * Math.PI) / 8) * r, y: base.y + Math.sin((n * Math.PI) / 8) * r });
+        if (clear(c)) return c;
+      }
+    }
+    return v;
+  }
+  private plainView(s: MapState): View {
     const { w, h } = this;
     if (s.view === 'world' || s.view === 'global') return { k: 1, x: 0, y: 0 };
     if (typeof s.view === 'string') {
@@ -224,6 +262,7 @@ export class MapEngine {
         const feats = (key.startsWith('land') ? toFeatures(data, key).flatMap(pieces) : toFeatures(data, key)).map(rewind);
         this.raw.set(key, feats);
         if (this.w) this.layers.set(key, this.project(feats, key));
+        if (key === 'cities') this.aim();
         this.requestDraw();
       }).catch(() => { /* a missing layer just does not draw */ }).finally(() => this.loading.delete(key));
     }
@@ -375,10 +414,7 @@ export class MapEngine {
     this.draw();
   }
 
-  private alive(p: Props): boolean {
-    const y = this.year;
-    return (p.from == null || y >= p.from) && (p.to == null || y <= p.to);
-  }
+  private alive(p: Props): boolean { return aliveAt(p, this.year); }
 
   private draw() {
     const { ctx, dpr, view: { k, x, y }, w, h } = this;
@@ -545,6 +581,10 @@ export class MapEngine {
 
     // In order of importance: what the stop points at, what it says, then the background.
     for (const d of lit) ask(d.f.properties.name, [13, 12, 11], around(scr(d.xy!), 9), COLORS.accent, a('cities'));
+    // The stop's own place, unless a city or a label there already names it.
+    const own = this.place, by = (lon: number, lat: number, deg: number) => !!own && Math.hypot(lon - own.lon, lat - own.lat) < deg;
+    if (own && placeAt && !lit.some((d) => d.f.geometry.type === 'Point' && by(d.f.geometry.coordinates[0], d.f.geometry.coordinates[1], 0.6)) && !(s.labels ?? []).some((l) => by(l.lon, l.lat, 2)))
+      ask(own.name.split(/,| \(/)[0], [13, 12, 11], around(placeAt, 10), COLORS.accent);
     for (const l of s.labels ?? []) {
       const p = this.projection([l.lon, l.lat]); if (!p) continue;
       const l0 = scr(p), onPlace = placeAt && Math.hypot(l0[0] - placeAt[0], l0[1] - placeAt[1]) < 14;
@@ -617,6 +657,7 @@ export class MapEngine {
   }
 }
 
+const aliveAt = (p: Props, y: number) => (p.from == null || y >= p.from) && (p.to == null || y <= p.to);
 const font = (size: number, italic: boolean) => `${italic ? 'italic ' : ''}500 ${size}px "Space Grotesk", system-ui, sans-serif`;
 function circle(xy: [number, number] | null, r: number): Path2D | null {
   if (!xy) return null;

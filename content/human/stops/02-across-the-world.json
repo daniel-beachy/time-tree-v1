@@ -28,7 +28,7 @@
   "major": true,
   "dateNote": "Genetic evidence puts the main dispersal between about 60,000 and 50,000 years ago.",
   "map": {
-   "year": -58000,
+   "year": -50000,
    "view": {
     "center": [
      50,
@@ -414,7 +414,7 @@
     },
     {
      "lat": 64,
-     "lon": -170,
+     "lon": 178,
      "text": "Beringia"
     }
    ]
@@ -469,10 +469,10 @@
    "year": -13000,
    "view": {
     "center": [
-     -110,
-     30
+     -95,
+     8
     ],
-    "zoom": 1.7
+    "zoom": 1.5
    },
    "layers": [
     "land",
@@ -645,6 +645,13 @@
    "layers": [
     "land",
     "paleo"
+   ],
+   "labels": [
+    {
+     "lat": 32.4,
+     "lon": 37.1,
+     "text": "Shubayqa 1"
+    }
    ]
   },
   "checked": "2026-12-26",

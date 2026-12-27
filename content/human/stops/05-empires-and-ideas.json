@@ -659,7 +659,6 @@
    ],
    "highlight": {
     "places": [
-     "xianyang",
      "chang-an",
      "luoyang"
     ],
@@ -972,10 +971,10 @@
    "year": 500,
    "view": {
     "center": [
-     60,
-     35
+     62,
+     38
     ],
-    "zoom": 1.6
+    "zoom": 2.1
    },
    "layers": [
     "land",

@@ -189,8 +189,7 @@
    ],
    "highlight": {
     "places": [
-     "tikal",
-     "cahokia"
+     "tikal"
     ],
     "polities": [
      "Later Mayan City-States"
@@ -198,7 +197,14 @@
     "rivers": [
      "mississippi"
     ]
-   }
+   },
+   "labels": [
+    {
+     "lat": 38.66,
+     "lon": -90.06,
+     "text": "Cahokia"
+    }
+   ]
   },
   "checked": "2026-12-26"
  },
@@ -461,10 +467,10 @@
    "year": 1021,
    "view": {
     "center": [
-     -28,
+     -26,
      58
     ],
-    "zoom": 2.3
+    "zoom": 3
    },
    "layers": [
     "land",

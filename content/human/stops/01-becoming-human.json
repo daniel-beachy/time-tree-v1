@@ -215,7 +215,7 @@
   ],
   "deep": true,
   "map": {
-   "year": -235000,
+   "year": -231000,
    "view": "africa",
    "layers": [
     "land",
@@ -277,7 +277,7 @@
   ],
   "deep": true,
   "map": {
-   "year": -150000,
+   "year": -120000,
    "view": {
     "center": [
      30,
@@ -414,7 +414,7 @@
   "deep": true,
   "major": true,
   "map": {
-   "year": -100000,
+   "year": -76000,
    "view": "africa",
    "layers": [
     "land",

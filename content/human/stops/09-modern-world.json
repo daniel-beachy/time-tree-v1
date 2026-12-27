@@ -230,7 +230,13 @@
   "deep": true,
   "map": {
    "year": 1938,
-   "view": "world",
+   "view": {
+    "center": [
+     110,
+     30
+    ],
+    "zoom": 1.5
+   },
    "layers": [
     "land",
     "polities"
@@ -245,7 +251,7 @@
     {
      "lat": 50.03,
      "lon": 19.2,
-     "text": "Auschwitz-Birkenau"
+     "text": "Auschwitz"
     },
     {
      "lat": 48.7,
@@ -262,7 +268,8 @@
      "lon": 132.45,
      "text": "Hiroshima"
     }
-   ]
+   ],
+   "centerLon": 110
   },
   "checked": "2026-12-27"
  },
@@ -377,10 +384,10 @@
    "year": 1950,
    "view": {
     "center": [
-     55,
-     10
+     92,
+     12
     ],
-    "zoom": 1.5
+    "zoom": 2.6
    },
    "layers": [
     "land",
