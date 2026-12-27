@@ -90,7 +90,17 @@
     "paleo"
    ]
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/giant-animals-vanish.webp",
+   "width": 1280,
+   "height": 853,
+   "alt": "Two long curved mammoth tusks and other bones lying half dug out of pale earth.",
+   "caption": "Mammoth bones, still in the ground where they were found, at Waco Mammoth National Monument in Texas.",
+   "credit": "National Park Service",
+   "licence": "Public domain",
+   "sourceUrl": "https://www.nps.gov/waco/index.htm"
+  }
  },
  {
   "id": "first-pictures",
@@ -153,7 +163,17 @@
     }
    ]
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/first-pictures.webp",
+   "width": 749,
+   "height": 526,
+   "alt": "A cave ceiling covered in pale crusts, with a large dark red animal shape and small white sample labels.",
+   "caption": "The painted ceiling at Leang Karampuang. The pig is the large red shape right of centre, facing left. The labels show where samples were dated.",
+   "credit": "Oktaviana and others 2024, Nature (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11269172/"
+  }
  },
  {
   "id": "meeting-the-relatives",
@@ -270,7 +290,17 @@
     }
    ]
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/reaching-sahul.webp",
+   "width": 632,
+   "height": 364,
+   "alt": "A sandstone outcrop rising above green woodland, with a small blue tarpaulin at its foot and an inset map of northern Australia.",
+   "caption": "Madjedbebe from the north. The blue tarpaulin at the foot of the rock marks the excavation.",
+   "credit": "Tiina Manne, in Hayes and others 2022, Scientific Reports (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9273753/"
+  }
  },
  {
   "id": "ice-age-peak",
@@ -458,7 +488,17 @@
     }
    ]
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/into-the-americas.webp",
+   "width": 791,
+   "height": 1006,
+   "alt": "About a dozen bare human footprints standing out from pale, cracked ground, with a black and white ruler beside them.",
+   "caption": "Fossil human footprints at White Sands. The ruler shows their size.",
+   "credit": "National Park Service",
+   "licence": "Public domain",
+   "sourceUrl": "https://www.nps.gov/whsa/learn/nature/fossilized-footprints.htm"
+  }
  },
  {
   "id": "first-pottery",
@@ -556,7 +596,17 @@
     "paleo"
    ]
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/ice-age-ends.webp",
+   "width": 628,
+   "height": 81,
+   "alt": "A long strip of ice crossed by many thin pale and dark bands.",
+   "caption": "Part of an ice core from more than 1,800 metres down in Greenland's ice, showing its yearly bands.",
+   "credit": "U.S. National Ice Core Laboratory, via NASA (cropped)",
+   "licence": "Public domain",
+   "sourceUrl": "https://earthobservatory.nasa.gov/features/Paleoclimatology_IceCores"
+  }
  },
  {
   "id": "natufians",
@@ -597,6 +647,16 @@
     "paleo"
    ]
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/natufians.webp",
+   "width": 630,
+   "height": 879,
+   "alt": "An excavation seen from above: an oval floor of fitted grey stones with a round pit at its centre, amid dark basalt rubble.",
+   "caption": "Shubayqa 1 from above, with the stone floor of the half-sunken building.",
+   "credit": "Alexis Pantos, in Richter and others 2017, Scientific Reports (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5717003/"
+  }
  }
 ]

@@ -161,7 +161,17 @@
     "hominins"
    ]
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/not-alone.webp",
+   "width": 1280,
+   "height": 1252,
+   "alt": "Several hundred fossil bones laid out on a black table, with a partial human-like skeleton in the middle.",
+   "caption": "Bones of Homo naledi from a cave in South Africa. The skeleton in the middle is put together from several individuals.",
+   "credit": "Berger and others 2015, eLife (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4559886/"
+  }
  },
  {
   "id": "across-africa",
@@ -289,7 +299,17 @@
     ]
    }
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/early-ventures.webp",
+   "width": 1019,
+   "height": 1278,
+   "alt": "Front view of a nearly complete human skull with a rounded forehead; an arrow points to a small mark high on the forehead.",
+   "caption": "Skull of a child of about 12 or 13, buried in Qafzeh Cave in Israel. The arrow points to a healed injury.",
+   "credit": "Coqueugniot and others 2014, PLOS ONE (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1371/journal.pone.0102822"
+  }
  },
  {
   "id": "by-the-sea",
@@ -343,7 +363,17 @@
     ]
    }
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/by-the-sea.webp",
+   "width": 1280,
+   "height": 668,
+   "alt": "Rocky cliffs above a rough sea, with arrows pointing to three caves partway up.",
+   "caption": "The cliffs at Pinnacle Point. The arrow marked PP13B points to the cave with the early shellfish remains.",
+   "credit": "Esteban and others 2018, PLOS ONE (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1371/journal.pone.0198558"
+  }
  },
  {
   "id": "beads-and-ochre",
@@ -398,7 +428,17 @@
     ]
    }
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/beads-and-ochre.webp",
+   "width": 750,
+   "height": 812,
+   "alt": "Seven pieces of red and brown ochre, each photographed from three or four sides, with a five-centimetre scale bar.",
+   "caption": "Seven pieces of ochre from Blombos Cave, each seen from several sides. They are 90,000 to 70,000 years old and were used to finish the edges of stone tools.",
+   "credit": "Velliky and others 2025, Science Advances",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12204176/"
+  }
  },
  {
   "id": "language",
@@ -561,7 +601,17 @@
     ]
    }
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/fire-and-cooking.webp",
+   "width": 902,
+   "height": 1119,
+   "alt": "The dark inside of a large cave, lit towards its bright mouth, with a dug-out section marked by red lines.",
+   "caption": "Inside Wonderwerk Cave. The red lines lead to the dug section where traces of burning about a million years old were found.",
+   "credit": "Marin-Monfort and others 2026, PLOS ONE (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1371/journal.pone.0347480"
+  }
  },
  {
   "id": "panga-ya-saidi",
@@ -617,7 +667,17 @@
     ]
    }
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/panga-ya-saidi.webp",
+   "width": 1280,
+   "height": 845,
+   "alt": "A wide rock overhang framed by hanging roots and trees, with a few people working on the cave floor.",
+   "caption": "The main excavation area at Panga ya Saidi, under the overhang of the cave.",
+   "credit": "Miller and others 2026, PLOS ONE (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1371/journal.pone.0347491"
+  }
  },
  {
   "id": "toba",

@@ -90,7 +90,8 @@
 .hs-badge { font-family: var(--sans); font-size: 11px; color: var(--glow2); border: 1px solid var(--glow2); border-radius: 99px; padding: 1px 8px; }
 .hs-place { font-size: 13px; color: var(--muted); }
 .hs-card figure { margin: 4px 0; }
-.hs-card img { width: 100%; border-radius: 10px; display: block; }
+.hs-card img { width: 100%; height: auto; border-radius: 10px; display: block; margin: 0 auto; }
+.hs-card figcaption { margin-top: 6px; }
 .hs-debate { border-left: 2px solid var(--glow2); padding-left: 10px; color: var(--muted) !important; }
 .hs-actions { display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin-top: 4px; }
 .hs-deeper { border-color: var(--chapter); color: var(--chapter); }

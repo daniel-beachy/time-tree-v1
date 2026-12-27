@@ -172,7 +172,7 @@ interface Stop {
   place?: { name: string; lat: number; lon: number };
   regions: RegionId[]; themes: ThemeId[];
   blurb: string;              // level 2, 40 to 70 words
-  image?: { src: string; alt: string; credit: string; licence: string; sourceUrl: string };
+  image?: { src: string; width: number; height: number; alt: string; caption: string; credit: string; licence: string; sourceUrl: string };
   map?: MapState;             // omitted: keep the previous stop's state
   chart?: { series: string[]; from?: Year; to?: Year; log?: boolean; note?: string };
   deep?: boolean;             // content/human/deep/<id>.md exists

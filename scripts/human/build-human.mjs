@@ -152,9 +152,16 @@ chapters.forEach((c, i) => {
       for (const id of cs) for (const src of series.find((x) => x.id === id)?.sources ?? []) if (!(s.sources ?? []).includes(src)) err(w, `chart series "${id}" comes from source "${src}", which the stop must list`);
     }
     if (s.image) {
-      for (const k of ['src', 'alt', 'credit', 'licence', 'sourceUrl']) if (!s.image[k]) err(w, `image missing ${k}`);
+      for (const k of ['src', 'width', 'height', 'alt', 'caption', 'credit', 'licence', 'sourceUrl']) if (!s.image[k]) err(w, `image missing ${k}`);
       if (s.image.licence && !IMAGE_LICENCES.test(s.image.licence)) err(w, `image licence "${s.image.licence}" is not public domain, CC0 or CC BY`);
       if (s.image.src && !existsSync(join(ROOT, 'public', s.image.src))) err(w, `image file public/${s.image.src} does not exist`);
+      else if (s.image.src) {
+        const f = readFileSync(join(ROOT, 'public', s.image.src));
+        // Lossy WebP keeps its size in bytes 26 to 29.
+        if (f.toString('latin1', 8, 16) !== 'WEBPVP8 ') err(w, 'image must be a lossy WebP');
+        else if (f.readUInt16LE(26) !== s.image.width || f.readUInt16LE(28) !== s.image.height) err(w, `image is ${f.readUInt16LE(26)} x ${f.readUInt16LE(28)} px, not ${s.image.width} x ${s.image.height}`);
+        if (f.length > 200_000 || s.image.width > 1600) err(w, 'image must be at most 200 KB and 1600 px wide');
+      }
     }
     if (s.checked && !/^\d{4}-\d{2}-\d{2}$/.test(s.checked)) err(w, 'checked must be a YYYY-MM-DD date');
     if (s.checked) for (const p of recordProblems(s, deepText(SRC, s), records[s.id])) err(w, p);
