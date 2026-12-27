@@ -207,9 +207,10 @@ export class MapEngine {
       const x = px * c.k + c.x, y = py * c.k + c.y;
       return x > 14 && x < w - 14 && y > 14 && y < h - 14 && !this.covered.some((b) => x > b[0] - 14 && x < b[2] + 14 && y > b[1] - 14 && y < b[3] + 26);
     });
-    for (const f of [1, 0.9, 0.8, 0.7]) {
+    // A short move first, at any of the zooms; a long one, which can push the subject to the edge, only after that.
+    for (const far of [0.18, 0.5]) for (const f of [1, 0.9, 0.8, 0.7]) {
       const k = Math.max(1, v.k * f), base = { k, x: w / 2 - ((w / 2 - v.x) / v.k) * k, y: h / 2 - ((h / 2 - v.y) / v.k) * k };
-      for (let r = 0; r <= Math.max(w, h) / 2; r += 8) for (let n = 0; n < (r ? 16 : 1); n++) {
+      for (let r = 0; r <= Math.max(w, h) * far; r += 8) for (let n = 0; n < (r ? 16 : 1); n++) {
         const c = this.clamp({ k, x: base.x + Math.cos((n * Math.PI) / 8) * r, y: base.y + Math.sin((n * Math.PI) / 8) * r });
         if (clear(c)) return c;
       }

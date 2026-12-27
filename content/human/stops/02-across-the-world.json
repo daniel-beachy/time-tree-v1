@@ -615,6 +615,11 @@
   "year": -12650,
   "yearEnd": -9650,
   "precision": "range",
+  "place": {
+   "name": "Shubayqa 1, Jordan",
+   "lat": 32.4,
+   "lon": 37.1
+  },
   "regions": [
    "sw-asia"
   ],
@@ -645,13 +650,6 @@
    "layers": [
     "land",
     "paleo"
-   ],
-   "labels": [
-    {
-     "lat": 32.4,
-     "lon": 37.1,
-     "text": "Shubayqa 1"
-    }
    ]
   },
   "checked": "2026-12-26",
