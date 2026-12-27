@@ -15,7 +15,7 @@
    "power",
    "health"
   ],
-  "blurb": "On 28 June 1914 the heir to the Austro-Hungarian throne was assassinated in Sarajevo. By August the Allies, among them Britain, France and Russia, were at war with the Central Powers, Germany and Austria-Hungary. Fighting spread to Africa, Asia and the Pacific, and stopped on 11 November 1918. More than 8.5 million soldiers died, and as many as 13 million civilians.",
+  "blurb": "On 28 June 1914 the heir to the Austro-Hungarian throne was assassinated in Sarajevo. By August the Allies, among them Britain, France and Russia, were at war with the Central Powers, Germany and Austria-Hungary. Fighting spread to Africa, Asia and the Pacific. An armistice silenced the western front on 11 November 1918. More than 8.5 million soldiers died, and as many as 13 million civilians.",
   "confidence": "established",
   "sources": [
    "ushmm-ww1",
@@ -24,7 +24,7 @@
    "johnson-mueller-2002",
    "spreeuwenberg-2018"
   ],
-  "dateNote": "No official body kept count of civilian deaths; the figure is an estimate by historians.",
+  "dateNote": "No official body kept careful count of civilian deaths. The figure is a high estimate by scholars, and covers deaths from starvation, disease, fighting and massacres.",
   "links": [
    {
     "label": "World War I",
@@ -70,7 +70,7 @@
  {
   "id": "revolution-and-depression",
   "kind": "event",
-  "title": "Revolution in Russia, depression everywhere",
+  "title": "Revolution in Russia, depression worldwide",
   "year": 1917,
   "yearEnd": 1933,
   "precision": "range",
@@ -133,7 +133,7 @@
    "health",
    "food"
   ],
-  "blurb": "Around 1927 there were two billion people alive. By 1974 there were four billion, and in 2022 the count passed eight billion. The two world wars barely show on the curve. Growth was fastest in the 1960s, at over 2 percent a year. It has slowed since, to under 1 percent a year today.",
+  "blurb": "Around 1927 there were two billion people alive. By 1974 there were about four billion, and in 2022 the count passed eight billion. The two world wars barely show on the curve. Growth was fastest in the 1960s, at over 2 percent a year. It has slowed since, to under 1 percent a year today.",
   "confidence": "established",
   "sources": [
    "owid-population",
@@ -185,7 +185,7 @@
   "themes": [
    "power"
   ],
-  "blurb": "Japan had been at war with China since 1937. On 1 September 1939 Germany invaded Poland, and in December 1941 Japan attacked the United States at Pearl Harbor. Germany surrendered in May 1945 and Japan on 2 September. Some 55 to 65 million people died, most of them civilians. Six million were Jews, murdered by Nazi Germany and its collaborators in the Holocaust.",
+  "blurb": "Japan had been at war with China since 1937. On 1 September 1939 Germany invaded Poland, and in December 1941 Japan attacked the United States at Pearl Harbor. Germany surrendered in May 1945 and Japan, formally, on 2 September. Between 55 million and more than 65 million people died, most of them civilians. Six million were Jews, murdered by Nazi Germany and its collaborators in the Holocaust.",
   "confidence": "established",
   "sources": [
    "ushmm-ww2",
@@ -195,7 +195,8 @@
    "ushmm-killing-centers",
    "yadvashem-faq",
    "auschwitz-victims",
-   "nam-ww2"
+   "nam-ww2",
+   "nbc-names-2025"
   ],
   "dateNote": "Totals for the war's dead are estimates: the museums cited here give 55 million and over 65 million.",
   "links": [
@@ -277,7 +278,7 @@
    "owid-nuclear",
    "state-soviet-collapse"
   ],
-  "dateNote": "The number killed by the two bombs is not known precisely: records were destroyed and whole families died.",
+  "dateNote": "The number killed by the two bombs is not known precisely: records were destroyed, whole families died, and nobody knows how many forced labourers were in the two cities.",
   "links": [
    {
     "label": "Atomic bombings of Hiroshima and Nagasaki",
@@ -325,16 +326,17 @@
    "power",
    "movement"
   ],
-  "blurb": "The United Nations began on 24 October 1945 with 51 member states. At that time some 750 million people, nearly a third of humanity, lived in territories ruled by colonial powers. In 1947 British India was divided into India and Pakistan, with great loss of life. By 1960 three dozen new states in Asia and Africa had won independence. The UN now has 193 members.",
+  "blurb": "The United Nations began on 24 October 1945 with 51 members. Some 750 million people, nearly a third of humanity, then lived in territories ruled by colonial powers. In 1947 British India was divided into India and Pakistan; millions fled across the new borders, and at least 200,000 people died. By 1960 three dozen new states in Asia and Africa had gained self-rule or independence. The UN now has 193 members.",
   "confidence": "established",
   "sources": [
    "un-history",
    "un-membership",
    "un-decolonization",
    "state-decolonization",
-   "hill-2008"
+   "hill-2008",
+   "ansari-2017"
   ],
-  "dateNote": "Decolonisation went on after 1960: the UN counts 80 former colonies that have gained independence since 1945.",
+  "dateNote": "Estimates of the deaths at Partition run from 200,000 to two million; one study puts the losses in the Punjab alone at 2.3 to 3.2 million, counting unrecorded migrants. Decolonisation went on after 1960: the UN counts 80 former colonies that have gained independence since 1945.",
   "links": [
    {
     "label": "Decolonization",
@@ -384,9 +386,9 @@
    "power",
    "food"
   ],
-  "blurb": "On 1 October 1949 Mao Zedong declared the People's Republic of China, ending a long civil war. His Great Leap Forward, a drive to industrialise within a few years, forced peasants into communes and into making steel. Harvests collapsed, and between 1959 and 1961 some 30 million people starved. In 1979, less than three years after Mao's death, reformers dissolved the communes and freed farm prices.",
+  "blurb": "On 1 October 1949 Mao Zedong declared the People's Republic of China, ending a long civil war. His Great Leap Forward, a drive to industrialise within a few years, forced peasants into communes and into making steel. Harvests collapsed, and between 1959 and 1961 some 30 million people starved. From 1979, less than three years after Mao's death, reformers began to dissolve the communes and free farm prices.",
   "confidence": "debated",
-  "debate": "Estimates of deaths in the famine run from about 30 million to 45 million. The precise number will never be known.",
+  "debate": "Estimates of deaths in the famine run from 16.5 million to 45 million; the review cited here finds about 30 million best supported. The precise number will never be known.",
   "sources": [
    "state-chinese-revolution",
    "smil-1999",
