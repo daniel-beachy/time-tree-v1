@@ -483,7 +483,7 @@ Measured on 2026-12-27 for item D11a.
 | PLOS papers (CC BY) | yes | search captions at `api.plos.org/search` with `figure_table_caption:"..."`; picture at `journals.plos.org/plosone/article/figure/image?size=large&id=<doi>.g001` |
 | Papers in PMC, including Nature and Science Advances | mostly | licence and captions from E-utilities; picture links (`cdn.ncbi.nlm.nih.gov/pmc/blobs/...`) are in the article's web page. If that shows a check page, try once more later. Check for CC BY: many are CC BY-NC |
 | eLife (CC BY) | yes | `iiif.elifesciences.org/lax/<number>%2Felife-<number>-fig1-v1.tif/full/1500,/0/default.jpg` |
-| National Park Service, NASA | yes | the picture's address on its page; read the credit under it, since some belong to others |
+| National Park Service, NASA | yes | NASA search: `images-api.nasa.gov/search?media_type=image&q=...`, picture at `images-assets.nasa.gov/image/<id>/<id>~large.jpg`; otherwise the picture's address on its page; read the credit under it, since some belong to others |
 | Art Institute of Chicago | yes | `api.artic.edu/api/v1/artworks/search?query[term][is_public_domain]=true&fields=id,title,date_display,image_id&q=...`; picture at `www.artic.edu/iiif/2/<image_id>/full/1686,/0/default.jpg` (some come only at 843 px) |
 | Minneapolis Institute of Art | search yes, pictures not tried | `search.artsmia.org/<words>`; take only `rights_type` Public Domain |
 | Library of Congress | on and off (503 after about ten requests) | `www.loc.gov/photos/?fo=json&q=...`; picture files on `tile.loc.gov` open, but read the rights on the item's page first |

@@ -66,7 +66,17 @@
     ]
    }
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/first-world-war.webp",
+   "width": 990,
+   "height": 694,
+   "alt": "Soldiers in helmets tend wounded men on the ground beside motor ambulances on bare, churned-up land.",
+   "caption": "Wounded soldiers treated at a dressing station on the Somme front. A British official photograph printed at the time.",
+   "credit": "Wellcome Collection (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://wellcomecollection.org/works/n9rnvukx"
+  }
  },
  {
   "id": "revolution-and-depression",
@@ -312,7 +322,17 @@
     ]
    }
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/bomb-and-cold-war.webp",
+   "width": 768,
+   "height": 446,
+   "alt": "A huge white cloud rises over a flat, dark desert.",
+   "caption": "The first atomic explosion, in the New Mexico desert, eight seconds after it began.",
+   "credit": "White Sands Missile Range, U.S. National Park Service (cropped)",
+   "licence": "Public domain",
+   "sourceUrl": "https://www.nps.gov/whsa/learn/historyculture/trinity-site.htm"
+  }
  },
  {
   "id": "empires-end",
@@ -580,7 +600,17 @@
     ]
    }
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/into-space.webp",
+   "width": 1280,
+   "height": 1196,
+   "alt": "An astronaut in a white suit stands on the grey surface of the Moon beside an American flag, with footprints all around.",
+   "caption": "Buzz Aldrin on the Moon, 20 July 1969, photographed by Neil Armstrong.",
+   "credit": "NASA (cropped)",
+   "licence": "Public domain",
+   "sourceUrl": "https://images.nasa.gov/details/as11-40-5874"
+  }
  },
  {
   "id": "the-web-and-the-internet",
@@ -724,7 +754,17 @@
    ],
    "note": "United Nations figures, using each country's own definition of an urban area."
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/world-of-cities.webp",
+   "width": 1126,
+   "height": 775,
+   "alt": "A vast web of city lights at night around a dark bay.",
+   "caption": "Tokyo at night, photographed from the International Space Station in December 2020.",
+   "credit": "NASA (cropped)",
+   "licence": "Public domain",
+   "sourceUrl": "https://images.nasa.gov/details/iss064e014965"
+  }
  },
  {
   "id": "eight-billion",
@@ -762,6 +802,16 @@
     "polities"
    ]
   },
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "image": {
+   "src": "img/human/eight-billion.webp",
+   "width": 1280,
+   "height": 1280,
+   "alt": "The dark globe of the Earth, with city lights glowing across India, China, Japan and South-East Asia.",
+   "caption": "City lights of Asia and Australia in 2012, pieced together from satellite images.",
+   "credit": "NASA (cropped)",
+   "licence": "Public domain",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001592"
+  }
  }
 ]
