@@ -64,7 +64,7 @@ await Promise.all([[1440, 900, 1, 'no-preference'], [1024, 768, 1, 'no-preferenc
   // Scroll by hand to a few dates and read the marker.
   const now = () => page.textContent('.hs-long-now b');
   const top = await page.evaluate(() => document.querySelector('.hs-long-track').getBoundingClientRect().top + scrollY);
-  for (const [y, want] of [[-198000, '200,000 years ago'], [-9500, '9,500 BCE'], [1500, '1500'], [NOW, 'today']]) {
+  for (const [y, want] of [[-198000, '200,000 years ago'], [-9500, '9500 BCE'], [1500, '1500'], [NOW, 'today']]) {
     await page.evaluate((v) => scrollTo(0, v), top + at(y) - h / 2);
     await page.waitForTimeout(120);
     ok((await now()) === want, `marker says ${await now()} at ${want}`);
@@ -76,7 +76,7 @@ await Promise.all([[1440, 900, 1, 'no-preference'], [1024, 768, 1, 'no-preferenc
   // The skip link, then out to a stop and back.
   await page.evaluate(() => scrollTo(0, innerHeight * 5)); await page.waitForTimeout(120); await shot('2-empty');
   await page.click('.hs-long-bar .btn'); await page.waitForTimeout(150);
-  ok((await now()) === '9,500 BCE', `skipping to farming lands on ${await now()}`);
+  ok((await now()) === '9500 BCE', `skipping to farming lands on ${await now()}`);
   ok(await page.evaluate(() => document.activeElement?.dataset.stop === 'fertile-crescent'), 'skipping does not move the keyboard to farming');
   await page.evaluate(() => document.querySelector('[data-stop="ice-age-peak"]').scrollIntoView({ block: 'center' })); await page.waitForTimeout(150);
   await page.click('[data-stop="ice-age-peak"]');

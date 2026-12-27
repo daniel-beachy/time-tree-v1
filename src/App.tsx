@@ -80,7 +80,7 @@ export default function App() {
           Human Story · borders from <a href="https://doi.org/10.1038/s41597-025-04516-9" target="_blank" rel="noreferrer">Seshat Cliopatria</a> (CC BY 4.0, simplified) ·
           base map made with <a href="https://www.naturalearthdata.com" target="_blank" rel="noreferrer">Natural Earth</a> ·
           population data processed by <a href="https://ourworldindata.org/grapher/population" target="_blank" rel="noreferrer">Our World in Data</a> ·
-          <a href="#/human/sources">Sources & method</a>
+          {' '}<a href="#/human/sources">Sources & method</a>
         </footer>
       )}
       {!full && !human && (

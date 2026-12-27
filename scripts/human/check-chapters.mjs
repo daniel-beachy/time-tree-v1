@@ -61,7 +61,6 @@ async function firstRender(c) {
   await cdp.send('Network.emulateNetworkConditions', { offline: false, latency: 40, downloadThroughput: 1_250_000, uploadThroughput: 1_250_000 });
   await page.goto(`${base}#/human/${c.id}`);
   await page.waitForFunction((id) => ['land-110m', `chapters/${id}`].every((n) => performance.getEntriesByType('resource').some((r) => r.name.includes(n) && r.responseEnd > 0)), c.id);
-  await page.waitForLoadState('networkidle');
   const files = await page.evaluate((id) => {
     const all = performance.getEntriesByType('resource'), end = (n) => all.find((r) => r.name.includes(n)).responseEnd;
     const ready = Math.max(end('land-110m'), end(`chapters/${id}`));
@@ -190,7 +189,8 @@ async function others(w, h) {
 }
 
 const jobs = SCREENS.flatMap(([w, h]) => [...chapters.map((c) => () => chapterAt(c, w, h).catch((e) => bad.push(`${c.id} (${w} px): stopped: ${e.message.split('\n')[0]}`))), () => others(w, h).catch((e) => bad.push(`other pages (${w} px): stopped: ${e.message.split('\n')[0]}`))]);
-for (const c of chapters) await firstRender(c).catch((e) => bad.push(`${c.id} (first render): stopped: ${e.message.split('\n')[0]}`));
+const first = [...chapters];
+await Promise.all([0, 1, 2].map(async () => { for (let c; (c = first.shift());) await firstRender(c).catch((e) => bad.push(`${c.id} (first render): stopped: ${e.message.split('\n')[0]}`)); }));
 await Promise.all(Array.from({ length: 6 }, async () => { for (let j; (j = jobs.shift());) await j(); }));
 await browser.close();
 await server.close();

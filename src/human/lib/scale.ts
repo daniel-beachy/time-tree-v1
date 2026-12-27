@@ -11,7 +11,7 @@ export function fmtRuler(y: Year): string {
   const step = y < -10000 ? 1000 : y < 0 ? 100 : 50;
   const r = y < -10000 ? 2000 - Math.round((2000 - y) / step) * step : Math.round(y / step) * step;
   if (r < -10000) return `${(2000 - r).toLocaleString('en-US')} years ago`;
-  if (r < 0) return `${(-r).toLocaleString('en-US')} BCE`;
+  if (r < 0) return `${-r} BCE`;
   return r === 0 ? '1 CE' : r < 1500 ? `${r} CE` : String(r);
 }
 
