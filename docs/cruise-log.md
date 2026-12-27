@@ -39,6 +39,8 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 04:14 UTC | lock | D11a
 2026-12-27 04:28 UTC | done | D11a | Pictures on 18 stops, six each in chapters 1 to 3, from CC BY papers and public-domain collections, with captions; the build now checks size and caption; each looked at on its card at 1440 and 375 px, seven also at 1024. Lake Toba, Jericho's tower and Mehrgarh have none, because Wikimedia refuses downloads from here. Subagents: none
 2026-12-27 05:06 UTC | lock | D11b
+2026-12-27 05:21 UTC | done | D11b | Pictures on 20 stops (six in chapter 4, seven each in 5 and 6), CC0 from the Cleveland Museum of Art and the Art Institute of Chicago or CC BY; each looked at on its card at 1440 and 375 px, six also at 1024. No picture for Hammurabi's pillar, Kerma, Lapita or Caral. Subagents: none
+2026-12-27 05:21 UTC | lock | D11c
 
 ## For the owner
 
