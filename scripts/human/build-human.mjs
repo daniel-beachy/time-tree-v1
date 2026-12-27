@@ -231,3 +231,5 @@ for (const f of handLayers) writeFileSync(join(OUT, 'map', f.replace('.geojson',
 for (const [from, to] of [['land-110m.json', 'land-110m.json'], ['land-50m.json', 'land-50m.json'], ['countries-110m.json', 'borders.json']]) {
   copyFileSync(join(ROOT, 'node_modules/world-atlas', from), join(OUT, 'map', to));
 }
+// Terrain, made from Natural Earth's shaded relief (public domain).
+for (const f of ['relief-2048.webp', 'relief-4096.webp']) copyFileSync(join(SRC, 'map', f), join(OUT, 'map', f));

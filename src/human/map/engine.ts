@@ -5,12 +5,14 @@
 // - The view is a 2D transform {k, x, y} applied on top, so panning, zooming and animating never re-project.
 // - A layer is a set of features plus a draw function. Features carry `from`/`to` (or `date`) years and a layer
 //   draws only what exists at the current year. The year itself is animated, so things appear in sequence.
+// - Terrain is a ready-made picture (relief.ts) laid over the land, under everything else. It arrives after the map.
 // Adding a layer: add its id to LayerId, load it in `loadLayer`, and draw it in `draw` at the right depth.
 import { geoArea, geoCentroid, geoEqualEarth, geoPath, interpolateZoom, select, zoom as d3zoom, zoomIdentity, type GeoPermissibleObjects, type GeoProjection, type ZoomBehavior } from 'd3';
 import type { Feature, FeatureCollection, Geometry, Position } from 'geojson';
 import { feature } from 'topojson-client';
 import { loadJson } from '../lib/content';
 import type { LayerId, MapState, RegionId } from '../lib/types';
+import { loadRelief, type Relief, type ReliefSize } from './relief';
 
 type Props = Record<string, unknown> & { id?: string; name?: string; from?: number; to?: number; date?: number; kind?: string; label?: string };
 type Feat = Feature<Geometry, Props>;
@@ -50,6 +52,12 @@ export class MapEngine {
   private w = 0; private h = 0; private dpr = 1;
   private projection: GeoProjection = geoEqualEarth();
   private sphere: Path2D | null = null;
+  /** The globe's outline in map units, which is also where the terrain picture goes: [x, y, width, height]. */
+  private globe: [number, number, number, number] = [0, 0, 1, 1];
+  private relief = new Map<ReliefSize, Relief>();
+  private reliefAsked = new Set<ReliefSize>();
+  /** When the first terrain picture arrived, for fading it in. */
+  private reliefT0 = 0;
   private layers = new Map<string, Drawn[]>();
   private raw = new Map<string, Feat[]>();
   private loading = new Set<string>();
@@ -109,6 +117,8 @@ export class MapEngine {
     const { w, h } = this;
     this.projection = geoEqualEarth().rotate([-this.lon0, 0]).fitExtent([[8, 8], [w - 8, h - 8]], { type: 'Sphere' });
     this.sphere = new Path2D(geoPath(this.projection)({ type: 'Sphere' }) ?? '');
+    const [[x0, y0], [x1, y1]] = geoPath(this.projection).bounds({ type: 'Sphere' });
+    this.globe = [x0, y0, x1 - x0, y1 - y0];
     for (const [key, feats] of this.raw) this.layers.set(key, this.project(feats));
   }
 
@@ -119,7 +129,7 @@ export class MapEngine {
     for (const id of state.layers) this.ensure(id, state.year);
     // A different middle longitude is a different map, so there is nothing to glide between: cut straight to it.
     const turned = (state.centerLon ?? 0) !== this.lon0;
-    if (turned) { this.lon0 = state.centerLon ?? 0; if (this.w) this.reproject(); }
+    if (turned) { this.lon0 = state.centerLon ?? 0; this.relief.clear(); this.reliefAsked.clear(); if (this.w) this.reproject(); }
     if (!this.w) return;
     const to = this.viewFor(state);
     if (turned && !instant && !this.reduceMotion) {
@@ -184,6 +194,41 @@ export class MapEngine {
         this.requestDraw();
       }).catch(() => { /* a missing layer just does not draw */ }).finally(() => this.loading.delete(key));
     }
+  }
+  /** Width in real pixels the whole globe would have at this zoom, which decides how fine the terrain must be. */
+  private globePx() { return this.globe[2] * this.view.k * this.dpr; }
+  /** Terrain comes last: only once there is a map to put it on. The large file is for big screens, once zoomed in. */
+  private wantRelief() {
+    if (this.anim) return;
+    this.askRelief(2048);
+    if (this.relief.has(2048) && this.w >= 600 && this.globePx() > 2600) this.askRelief(4096);
+  }
+  private askRelief(size: ReliefSize) {
+    if (this.reliefAsked.has(size)) return;
+    this.reliefAsked.add(size);
+    const lon0 = this.lon0;
+    loadRelief(size, lon0).then((r) => {
+      if (this.destroyed || !r || lon0 !== this.lon0) return;
+      if (!this.relief.size) this.reliefT0 = performance.now();
+      this.relief.set(size, r);
+      this.requestDraw();
+    });
+  }
+  private drawRelief() {
+    const levels = [...(this.relief.get(4096)?.slice(0, 1) ?? []), ...(this.relief.get(2048) ?? [])];
+    if (!levels.length) return;
+    const { ctx, view: { k, x, y }, w, h, globe: [gx, gy, gw, gh] } = this;
+    const need = this.globePx() * 0.8;
+    const img = levels.findLast((l) => l.width >= need) ?? levels[0];
+    // Only the part on screen, so a close-up costs no more than the world view.
+    const x0 = Math.max(gx, -x / k), y0 = Math.max(gy, -y / k), x1 = Math.min(gx + gw, (w - x) / k), y1 = Math.min(gy + gh, (h - y) / k);
+    if (x1 <= x0 || y1 <= y0) return;
+    const fade = this.reduceMotion ? 1 : Math.min(1, (performance.now() - this.reliefT0) / 500);
+    if (fade < 1) this.requestDraw();
+    const sx = img.width / gw, sy = img.height / gh;
+    ctx.globalAlpha = fade;
+    ctx.drawImage(img, (x0 - gx) * sx, (y0 - gy) * sy, (x1 - x0) * sx, (y1 - y0) * sy, x0, y0, x1 - x0, y1 - y0);
+    ctx.globalAlpha = 1;
   }
   private project(feats: Feat[]): Drawn[] {
     const path = geoPath(this.projection);
@@ -262,6 +307,8 @@ export class MapEngine {
     if (land) {
       ctx.fillStyle = COLORS.land; ctx.strokeStyle = COLORS.coast; ctx.lineWidth = 0.6 * px;
       for (const d of land) if (d.path) { ctx.fill(d.path); ctx.stroke(d.path); }
+      this.drawRelief();
+      this.wantRelief();
     }
     if (a('paleo') > 0) {
       ctx.globalAlpha = a('paleo'); ctx.fillStyle = COLORS.ice;
