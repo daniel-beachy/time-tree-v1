@@ -1771,13 +1771,6 @@
   "accessed": "2026-11-13"
  },
  {
-  "id": "riedel-2005",
-  "type": "paper",
-  "citation": "Riedel S. (2005). Edward Jenner and the history of smallpox and vaccination. Proceedings (Baylor University Medical Center) 18, 21–25.",
-  "url": "https://doi.org/10.1080/08998280.2005.11928028",
-  "accessed": "2026-11-13"
- },
- {
   "id": "avdulla-2024",
   "type": "paper",
   "citation": "Avdulla C. S. & Tachirai N. (2024). John Snow: the pioneer of modern epidemiology and anesthesia. Cureus 16, e67602.",
@@ -2812,5 +2805,82 @@
   "citation": "Cioffi R. (2025). In gold and lapis lazuli. London Review of Books 47 (8), 8 May 2025.",
   "url": "https://www.lrb.co.uk/the-paper/v47/n08/robert-cioffi/in-gold-and-lapis-lazuli",
   "accessed": "2026-12-26"
+ },
+ {
+  "id": "chnm-haiti",
+  "type": "web",
+  "citation": "Roy Rosenzweig Center for History and New Media & American Social History Project. Slavery and the Haitian Revolution. Liberty, Equality, Fraternity: Exploring the French Revolution.",
+  "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/slavery-and-the-haitian-revolu",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "jenner-1798",
+  "type": "book",
+  "citation": "Jenner E. (1798). An Inquiry into the Causes and Effects of the Variolae Vaccinae. London: Sampson Low. Project Gutenberg.",
+  "url": "https://www.gutenberg.org/ebooks/29414",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "weiss-esparza-2015",
+  "type": "paper",
+  "citation": "Weiss R. A. & Esparza J. (2015). The prevention and eradication of smallpox: a commentary on Sloane (1755) 'An account of inoculation'. Philosophical Transactions of the Royal Society B 370, 20140378.",
+  "url": "https://doi.org/10.1098/rstb.2014.0378",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "who-smallpox-vaccination",
+  "type": "reference",
+  "citation": "World Health Organization. History of smallpox vaccination.",
+  "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "smith-2011-jenner",
+  "type": "paper",
+  "citation": "Smith K. A. (2011). Edward Jenner and the small pox vaccine. Frontiers in Immunology 2, 21.",
+  "url": "https://doi.org/10.3389/fimmu.2011.00021",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "nobel-koch",
+  "type": "reference",
+  "citation": "The Nobel Foundation. Robert Koch: biographical. NobelPrize.org.",
+  "url": "https://www.nobelprize.org/prizes/medicine/1905/koch/biographical/",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "owid-population-growth",
+  "type": "web",
+  "citation": "Roser M., Ritchie H. et al. (2023). How has world population growth changed over time? Our World in Data.",
+  "url": "https://ourworldindata.org/population-growth-over-time",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "census-historical-population",
+  "type": "reference",
+  "citation": "U.S. Census Bureau. Historical Estimates of World Population.",
+  "url": "https://www.census.gov/data/tables/time-series/demo/international-programs/historical-est-worldpop.html",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "state-first-opium-war",
+  "type": "reference",
+  "citation": "Office of the Historian, U.S. Department of State. The Opening to China Part I: the First Opium War, the United States, and the Treaty of Wangxia, 1839–1844. Milestones in the History of U.S. Foreign Relations.",
+  "url": "https://history.state.gov/milestones/1830-1860/china-1",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "afe-opium-war",
+  "type": "web",
+  "citation": "Asia for Educators, Columbia University. The Opium War and foreign encroachment.",
+  "url": "https://afe.easia.columbia.edu/special/china_1750_opium.htm",
+  "accessed": "2026-12-27"
+ },
+ {
+  "id": "afe-taiping",
+  "type": "web",
+  "citation": "Asia for Educators, Columbia University. Taiping Rebellion (1850–1864).",
+  "url": "https://afe.easia.columbia.edu/special/china_1750_taiping.htm",
+  "accessed": "2026-12-27"
  }
 ]
