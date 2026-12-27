@@ -608,6 +608,349 @@
      "evidence": "Paragraphs on opening up and on 'by far the largest famine in human history'"
     }
    ]
+  },
+  "living-longer": {
+   "hash": "2a236170a5ac",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "World life expectancy at birth was about 46 years in 1950 and 73 in 2023",
+     "verdict": "supported",
+     "source": "owid-life-expectancy",
+     "evidence": "Chart data, World: 46.39 in 1950, 73.17 in 2023"
+    },
+    {
+     "in": "blurb",
+     "text": "Africa went from 37 to 64, Asia from 42 to 75, Europe from 62 to 79; every region gained; the gap narrowed",
+     "verdict": "supported",
+     "source": "owid-life-expectancy",
+     "evidence": "Chart data: 37.2 to 63.8, 42.0 to 74.6, 62.0 to 79.1; Americas and Oceania also rose"
+    },
+    {
+     "in": "blurb",
+     "text": "The dip in 2020 and 2021 is the COVID-19 pandemic",
+     "verdict": "supported",
+     "source": "owid-life-expectancy",
+     "evidence": "World 72.6 (2019), 71.9, 70.9, 72.6 (2022); 'What you should know' lists COVID-19 among the causes of large drops"
+    },
+    {
+     "in": "chart",
+     "text": "Life expectancy is an average; part of the rise is fewer child deaths, but people live longer at every age",
+     "verdict": "supported",
+     "source": "owid-life-expectancy",
+     "evidence": "'This wasn't just due to falling child mortality; people started living longer at all ages'"
+    },
+    {
+     "in": "deep",
+     "text": "Infectious diseases were the leading causes of illness and death for most of human existence",
+     "verdict": "supported",
+     "source": "aminov-2010",
+     "evidence": "Introduction: 'the leading causes of human morbidity and mortality for most of human existence'"
+    },
+    {
+     "in": "deep",
+     "text": "In 1909 Ehrlich's laboratory, testing hundreds of chemicals, found a drug for syphilis sold as Salvarsan; sulfa drugs followed in the 1930s",
+     "verdict": "supported",
+     "source": "aminov-2010",
+     "evidence": "'In 1909 they came across the sixth compound in the 600th series tested', marketed as Salvarsan; Prontosil, Domagk 1935"
+    },
+    {
+     "in": "deep",
+     "text": "Fleming, 3 September 1928; he could not purify the substance; Florey and Chain at Oxford did in 1940; mass production by 1945",
+     "verdict": "supported",
+     "source": "aminov-2010",
+     "evidence": "Paragraph on penicillin: all three dates; 'penicillin mass production and distribution in 1945'"
+    },
+    {
+     "in": "deep",
+     "text": "The 1950s to the 1970s were the golden years for new kinds of antibiotic; no new class since, as of 2010; the main approach is altering old drugs",
+     "verdict": "supported",
+     "source": "aminov-2010",
+     "evidence": "'the golden era of discovery of novel antibiotics classes, with no new classes discovered since then'; next sentence on modification"
+    },
+    {
+     "in": "deep",
+     "text": "Fleming warned of resistance",
+     "verdict": "supported",
+     "source": "aminov-2010",
+     "evidence": "'Fleming was also among the first who cautioned about the potential resistance to penicillin'"
+    },
+    {
+     "in": "deep",
+     "text": "13 new antibiotics approved from mid-2017 to mid-2024, two of a new chemical class",
+     "verdict": "supported",
+     "source": "who-antibacterials-2024",
+     "evidence": "'since 1 July 2017, 13 new antibiotics have obtained marketing authorization but only 2 represent a new chemical class' (14 June 2024)"
+    },
+    {
+     "in": "deep",
+     "text": "Smallpox: thought to be at least 3,000 years old, fatal in up to 30 percent; campaign from 1967; last natural case in Somalia in 1977; declared eradicated in 1980; the only infectious disease wiped out",
+     "verdict": "supported",
+     "source": "who-smallpox",
+     "evidence": "Overview and Symptoms: 'at least 3000 years'; 'fatal in up to 30% of cases'; 1967, 1977 and 1980; 'the only infectious disease to achieve this distinction'"
+    },
+    {
+     "in": "deep",
+     "text": "In 1974 the WHO launched a programme to bring vaccines against several diseases to all children; vaccines reached far more people",
+     "verdict": "supported",
+     "source": "shattock-2024",
+     "evidence": "Introduction: 1974, seven diseases, 'all children'; third-dose DTP coverage from under 5% in 1974 to 84%"
+    },
+    {
+     "in": "deep",
+     "text": "Models of 14 diseases against a world with no vaccination since 1974: 154 million deaths averted, 146 million under five",
+     "verdict": "supported",
+     "source": "shattock-2024",
+     "evidence": "Abstract, Methods and Findings"
+    },
+    {
+     "in": "deep",
+     "text": "Vaccination accounts for 40 percent of the fall in infant deaths, the greatest single contribution; child survival improved in every region",
+     "verdict": "supported",
+     "source": "shattock-2024",
+     "evidence": "Abstract: '40% of the observed decline in global infant mortality'; 'the single greatest contribution'; gains 'in every global region'"
+    },
+    {
+     "in": "deep",
+     "text": "The chart's figures are UN estimates built on censuses, death registers and surveys",
+     "verdict": "supported",
+     "source": "owid-life-expectancy",
+     "evidence": "Source notes on the UN data: 'population censuses, vital registration of births and deaths, and household surveys'"
+    },
+    {
+     "in": "deep",
+     "text": "The UN lists public health, nutrition and personal hygiene alongside medicine",
+     "verdict": "supported",
+     "source": "un-8-billion",
+     "evidence": "First paragraph: 'improvements in public health, nutrition, personal hygiene and medicine'"
+    }
+   ]
+  },
+  "carbon-dioxide": {
+   "hash": "982aa9a4cf5c",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Burning coal, oil and gas releases carbon dioxide, which traps heat in the air",
+     "verdict": "supported",
+     "source": "noaa-co2-2025",
+     "evidence": "Sections on fossil fuels and 'Why carbon dioxide matters': 'a gas that absorbs and radiates heat'"
+    },
+    {
+     "in": "blurb",
+     "text": "About 0.2 billion tonnes from fossil fuels and industry in 1850, 6 billion in 1950, 39 billion in 2024",
+     "verdict": "supported",
+     "source": "owid-co2",
+     "evidence": "Chart data, World: 0.197, 5.92 and 38.65 billion tonnes; subtitle: fossil fuels and industry, land use not included"
+    },
+    {
+     "in": "blurb",
+     "text": "Nearly nine-tenths of these emissions since 1750 came since 1950, more than half since 1990",
+     "verdict": "supported",
+     "source": "owid-co2",
+     "evidence": "Our sum of the yearly World figures, 1750 to 2025: 88.0% from 1950 on, 58.5% from 1990 on"
+    },
+    {
+     "in": "chart",
+     "text": "Emissions each year, 1750 to 2024, with the fall of 2020",
+     "verdict": "supported",
+     "source": "owid-co2",
+     "evidence": "Chart data, World: 37.06 billion in 2019, 35.10 billion in 2020"
+    }
+   ]
+  },
+  "into-space": {
+   "hash": "4aad1f45219b",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "Sputnik 1, 4 October 1957, the first artificial satellite, beach-ball size, about 98 minutes an orbit",
+     "verdict": "supported",
+     "source": "nasa-sputnik",
+     "evidence": "'October 4, 1957'; 'about the size of a beach ball'; 'about 98 minutes to orbit Earth'"
+    },
+    {
+     "in": "blurb",
+     "text": "Yuri Gagarin became the first human in space in April 1961, on a flight of 108 minutes",
+     "verdict": "supported",
+     "source": "nasa-gagarin",
+     "evidence": "Title and text: 'the first human in space'; 'the flight lasting 108 minutes'"
+    },
+    {
+     "in": "blurb",
+     "text": "Armstrong and Aldrin of Apollo 11 walked on the Moon on 20 July 1969, watched by an estimated 650 million",
+     "verdict": "supported",
+     "source": "nasm-apollo-11",
+     "evidence": "Timeline: 'On July 20, 1969, humans walked on the Moon'; 'An estimated 650 million viewers were watching'; both 'two and half hours on the Moon'"
+    }
+   ]
+  },
+  "the-web-and-the-internet": {
+   "hash": "4032e1aa98fb",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "In March 1989 Berners-Lee at CERN proposed a way to link documents across computer networks",
+     "verdict": "supported",
+     "source": "berners-lee-1989",
+     "evidence": "Title and date; 'a distributed hypertext system'; 'Remote access across networks'; 'Hypertext allows documents to be linked'"
+    },
+    {
+     "in": "blurb",
+     "text": "The first web server and browser were running by the end of 1990; CERN is in Geneva",
+     "verdict": "supported",
+     "source": "w3c-history",
+     "evidence": "1990, November and Christmas: first server named, browser 'demonstrable'; 1994 entry: 'CERN, Geneva'"
+    },
+    {
+     "in": "blurb",
+     "text": "Over 200 servers by October 1993",
+     "verdict": "supported",
+     "source": "w3c-history",
+     "evidence": "1993, October: 'Over 200 known HTTP servers'"
+    },
+    {
+     "in": "blurb",
+     "text": "About 16 percent of people used the internet in 2005, more than half by 2019, about 74 percent in 2025",
+     "verdict": "supported",
+     "source": "owid-internet-data",
+     "evidence": "Chart data, World: 15.6, 49.4 (2018), 53.9 (2019), 73.6 (2025)"
+    },
+    {
+     "in": "chart",
+     "text": "World totals begin in 2005; a user is anyone online in the last three months",
+     "verdict": "supported",
+     "source": "owid-internet-data",
+     "evidence": "First World figure is 2005; 'accessed the Internet from any location in the last three months'"
+    },
+    {
+     "in": "chart",
+     "text": "Mosaic browser, 1993",
+     "verdict": "supported",
+     "source": "w3c-history",
+     "evidence": "1993, February: first alpha of 'Mosaic for X'; September: versions for all common platforms"
+    }
+   ]
+  },
+  "less-poverty-more-reading": {
+   "hash": "af5330d3235a",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "43 percent lived in extreme poverty in 1990, an estimated 10 percent in 2024; the share rose in 2020",
+     "verdict": "supported",
+     "source": "owid-poverty-data",
+     "evidence": "Chart data, World: 43.4 (1990), 10.8 (2019), 11.4 (2020), 10.1 (2024)"
+    },
+    {
+     "in": "blurb",
+     "text": "The World Bank defines extreme poverty as living on less than 3 dollars a day",
+     "verdict": "supported",
+     "source": "owid-poverty-data",
+     "evidence": "'The World Bank defines extreme poverty as living on less than $3 per day'"
+    },
+    {
+     "in": "blurb",
+     "text": "The pandemic pushed the share up; the 2024 figure is an estimate",
+     "verdict": "supported",
+     "source": "owid-poverty",
+     "evidence": "'increased by around 50 million between 2019 and 2020'; note: preliminary estimates ('nowcasts') for 2024 and 2025"
+    },
+    {
+     "in": "blurb",
+     "text": "By the best estimate 12 percent could read and write in 1820; nearly nine in ten over 15 can today",
+     "verdict": "supported",
+     "source": "owid-literacy",
+     "evidence": "'the best estimate is that 12%'; 'only one in ten remaining illiterate'; its chart gives 12.0% for 1820 and 87.7% for 2024"
+    },
+    {
+     "in": "chart",
+     "text": "Less than $3 a day, in 2021 prices adjusted for the cost of living in each country",
+     "verdict": "supported",
+     "source": "owid-poverty-data",
+     "evidence": "Subtitle and note: 'adjusted for inflation and differences in living costs'; 'international-$ at 2021 prices'"
+    }
+   ]
+  },
+  "world-of-cities": {
+   "hash": "3792eebd434b",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "29 percent urban in 1950, 58 percent in 2025, by each country's own definition",
+     "verdict": "supported",
+     "source": "owid-urban-data",
+     "evidence": "Chart data, World: 28.8 and 57.8; subtitle: 'based on each country's national definition'"
+    },
+    {
+     "in": "blurb",
+     "text": "The share passed half for the first time in 2007",
+     "verdict": "supported",
+     "source": "owid-urban-data",
+     "evidence": "Chart data, World: 49.9 in 2006, 50.4 in 2007"
+    },
+    {
+     "in": "blurb",
+     "text": "By one shared standard that counts towns with cities, most people have been urban since at least the 1950s",
+     "verdict": "supported",
+     "source": "owid-urbanization",
+     "evidence": "'By this measure, the world has been mostly urban since at least the 1950s'; the 2007 milestone rests on national definitions"
+    },
+    {
+     "in": "chart",
+     "text": "UN figures, using each country's own definition",
+     "verdict": "supported",
+     "source": "owid-urban-data",
+     "evidence": "Source: UN Population Division (2025), World Urbanization Prospects, national definitions"
+    }
+   ]
+  },
+  "eight-billion": {
+   "hash": "54df1939fc50",
+   "date": "2026-12-27",
+   "claims": [
+    {
+     "in": "blurb",
+     "text": "The UN marked 15 November 2022 as the day of eight billion; the date is a projection",
+     "verdict": "supported",
+     "source": "un-8-billion",
+     "evidence": "'On 15 November 2022, the world's population is projected to reach 8 billion people'"
+    },
+    {
+     "in": "blurb",
+     "text": "12 years from seven billion; about 15 to the next, because growth is slowing",
+     "verdict": "supported",
+     "source": "un-8-billion",
+     "evidence": "'12 years to grow from 7 to 8 billion'; 'approximately 15 years'; 'overall growth rate ... is slowing'"
+    },
+    {
+     "in": "blurb",
+     "text": "The oldest known fossils of our species are about 300,000 years old",
+     "verdict": "supported",
+     "source": "hublin-2017",
+     "evidence": "'the new date of 300-350 ka'; Jebel Irhoud is 'the oldest and richest' such site for early Homo sapiens"
+    },
+    {
+     "in": "blurb",
+     "text": "Nearly all of the growth to eight billion falls in the last thin sliver of 300,000 years",
+     "verdict": "supported",
+     "source": "owid-population",
+     "evidence": "Chart data, World: 4.5 million in 10,000 BCE, under 1 billion in 1800, 8.02 billion in 2022"
+    },
+    {
+     "in": "blurb",
+     "text": "Date note: later UN estimates put 2022 at about 8.02 billion",
+     "verdict": "supported",
+     "source": "owid-population",
+     "evidence": "Chart data, World: 8,021,407,196 in 2022, from UN World Population Prospects 2024"
+    }
+   ]
   }
  }
 }

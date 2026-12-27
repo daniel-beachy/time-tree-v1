@@ -470,3 +470,6 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `aminov-2010` | full | PMC3109405 (E-utilities XML) |
 | `who-smallpox` | full | https://www.who.int/health-topics/smallpox |
 | `shattock-2024` | full | PMC11140691 (E-utilities XML) |
+| `who-antibacterials-2024` | full | its own page |
+| `noaa-co2-2025` | full | its own page |
+| `berners-lee-1989` | full | its own page |

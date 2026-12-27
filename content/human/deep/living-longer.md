@@ -10,9 +10,9 @@ The chart's figures come from United Nations estimates built on censuses, death 
 
 ## What's debated
 
-How much of the gain is owed to medicine is a real question. The same study credits vaccination with 40 percent of the fall in infant deaths since 1974, which leaves most of the fall to other causes. The United Nations lists public health, nutrition and personal hygiene alongside medicine. Because the figure for deaths averted comes from models, it depends on their assumptions.
+How much of the gain is owed to medicine is a real question. The same study credits vaccination with 40 percent of the fall in infant deaths since 1974, the greatest single contribution, with the rest owed to other causes. The United Nations lists public health, nutrition and personal hygiene alongside medicine. Because the figure for deaths averted comes from models, it depends on their assumptions.
 
-Antibiotics carry a risk of their own. Bacteria evolve resistance to them, as Fleming himself warned. A review in 2010 counted no new class of antibiotic discovered since the 1970s, and said that most new drugs were altered versions of old ones.
+Antibiotics carry a risk of their own. Bacteria evolve resistance to them, as Fleming himself warned. A review in 2010 found that no new class had been discovered since the 1970s and that the main approach had become altering old drugs. The World Health Organization counted 13 new antibiotics approved between mid-2017 and mid-2024, only two of them a new chemical class.
 
 ## Why it matters
 
