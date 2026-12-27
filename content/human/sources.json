@@ -1624,11 +1624,11 @@
   "accessed": "2026-11-13"
  },
  {
-  "id": "etcsl-inana-b",
-  "type": "reference",
-  "citation": "Electronic Text Corpus of Sumerian Literature, University of Oxford. The exaltation of Inana (Inana B): translation.",
-  "url": "https://etcsl.orinst.ox.ac.uk/section4/tr4072.htm",
-  "accessed": "2026-11-13"
+  "id": "natgeo-enheduanna-2026",
+  "type": "web",
+  "citation": "National Geographic (2026). The Ancient Princess Who Crushed Enemies With Her Quick Tongue. 8 September 2026.",
+  "url": "https://www.nationalgeographic.com/history/article/enheduanna-princess-first-author",
+  "accessed": "2026-12-27"
  },
  {
   "id": "louvre-hammurabi",
@@ -1671,6 +1671,13 @@
   "citation": "Powell W. et al. (2022). Tin from Uluburun shipwreck shows small-scale commodity exchange fueled continental tin supply across Late Bronze Age Eurasia. Science Advances 8.",
   "url": "https://doi.org/10.1126/sciadv.abq3766",
   "accessed": "2026-11-13"
+ },
+ {
+  "id": "berger-2023-uluburun",
+  "type": "paper",
+  "citation": "Berger D., Kaniuth K., Brügmann G. & Pernicka E. (2023). Why Central Asia’s Mushiston is not a source for the Late Bronze Age tin ingots from the Uluburun shipwreck. Frontiers in Earth Science 11, 1211478.",
+  "url": "https://doi.org/10.3389/feart.2023.1211478",
+  "accessed": "2026-12-27"
  },
  {
   "id": "liu-2020",
