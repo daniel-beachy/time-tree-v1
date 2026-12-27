@@ -30,6 +30,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 00:16 UTC | done | D8b | Last seven stops of chapter 4 checked with records, chapter 4 complete; the source of the Uluburun tin and Enheduanna's authorship are now shown as disputed, a Hammurabi quote corrected, about eight overstatements fixed, two sources added and one that no longer opens replaced; steppe-herders and caral re-opened and both pass; three papers read as abstracts only, one book as a sample. Subagents: one second reader (Opus)
 2026-12-27 01:06 UTC | lock | D9a
 2026-12-27 01:17 UTC | done | D9a | First seven stops of chapter 8 checked with records; a wrong literacy claim, the uncertainty of the first billion, the start of the first Opium War and who coined "vaccination" fixed, the vaccines deep dive moved to sources that open, the end of slavery added to the Haiti stop, chapter intro rewritten, eleven sources added; two papers read as abstracts only. D9b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
+2026-12-27 02:06 UTC | lock | D9b
 
 ## For the owner
 
