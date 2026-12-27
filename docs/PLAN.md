@@ -1056,3 +1056,12 @@ Twenty more stops have a picture: six in chapter 4, seven each in chapters 5 and
 - **`black-death`** shows two of the tombstones the stop is about. The writing on one was traced in black by the researchers; the caption says so.
 - **`polynesian-voyagers`** shows a 3D model made from drone photos of the real quarry, not a drawing; the caption says so.
 - **Tried and left out:** Hammurabi's pillar and a Roman road (Library of Congress: its record pages stopped answering, so the rights couldn't be read), Kerma, Lapita and Caral (no openly licensed photo found), the Uluburun ingots (the open paper shows tin from other wrecks), and a jade teapot from Great Zimbabwe (the paper gives no date for it).
+
+### D11c: pictures for chapters 7 to 9 (2026-12-27, Opus)
+
+Eighteen more stops have a picture: six in chapter 7, seven in chapter 8 and five in chapter 9, which makes 56 of 119. Six are from the Cleveland Museum of Art, three from the Art Institute of Chicago (both CC0), four from the Wellcome Collection (three public domain, one CC BY 4.0), four from NASA and one from the National Park Service (public domain).
+
+- **Captions** say only what the picture's record says, or what can be read in the picture. That the bars on John Snow's map mark deaths comes from his own book (Project Gutenberg 72894).
+- **Pictures by people of the time**, called what they are: Akbar's elephant hunt was painted for him some 40 years later, the screen in `tokugawa-and-qing` shows Portuguese merchants before they were shut out, and `meiji-japan` has a Japanese print of Perry.
+- **`first-world-war`** shows wounded soldiers being treated, from a page printed at the time. No faces or injuries can be made out.
+- **Tried and left out:** a 1750 engraving of a Potosí mine and lithographs of an opium factory (artists' impressions), and Wedgwood's anti-slavery medallion (the stop doesn't cover abolition). No good free picture turned up for the Great Dying, Haiti, the Scramble for Africa, the Second World War, the end of empires, China or the web.
