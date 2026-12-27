@@ -28,11 +28,11 @@ export default function App() {
   const route = useRoute();
   const [tree, setTree] = useState<Tree | null>(null);
   const [err, setErr] = useState<string | null>(null);
-  useEffect(() => { loadTree().then(setTree).catch((e) => setErr(String(e))); }, []);
   useEffect(() => { window.scrollTo(0, 0); }, [route.view]);
 
   // Human Story is its own area: it has its own palette (src/human/human.css) and does not need the species tree.
   const human = route.view === 'human';
+  useEffect(() => { if (!human) loadTree().then(setTree).catch((e) => setErr(String(e))); }, [human]);
   useEffect(() => {
     if (human) document.documentElement.dataset.area = 'human';
     else delete document.documentElement.dataset.area;

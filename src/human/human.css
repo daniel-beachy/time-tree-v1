@@ -144,6 +144,7 @@
 .hs-card img { width: 100%; max-width: calc(var(--pic-h) * var(--ratio)); height: auto; aspect-ratio: var(--ratio); border-radius: 10px; display: block; margin: 0 auto; }
 .hs-card figcaption { margin-top: 6px; }
 .hs-debate { border-left: 2px solid var(--glow2); padding-left: 10px; color: var(--muted) !important; }
+.hs-chapter .chip { max-width: 100%; white-space: normal; }
 .hs-actions { display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin-top: 4px; }
 .hs-deeper { border-color: var(--chapter); color: var(--chapter); }
 .hs-src { font-size: 13px; color: var(--muted); flex: 1; min-width: 180px; }
@@ -215,6 +216,7 @@
   .hs-reset { right: auto; left: 10px; }
   .hs-cards { padding: 14px 14px 50vh; }
   .hs-card { min-height: 0; padding: 16px 16px; opacity: 0.8; }
+  .hs-rail { gap: 4px; }
   .hs-long-track { --sides: 1; --x: 30px; }
   .hs-long-track li a, .hs-long-tick { width: calc(100% - 76px); }
   .hs-long-bar { grid-template-columns: 1fr auto; gap: 8px 12px; padding: 10px 16px 14px; }

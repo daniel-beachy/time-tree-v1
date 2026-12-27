@@ -11,6 +11,7 @@
     "check:human": "node scripts/human/build-human.mjs --check",
     "test:map": "node scripts/human/test-relief.mjs",
     "check:labels": "node scripts/human/check-labels.mjs",
+    "check:chapters": "node scripts/human/check-chapters.mjs",
     "check:scale": "node scripts/human/check-scale.mjs",
     "check:tree": "node scripts/check-tree-pages.mjs",
     "check:photos": "node scripts/check-photos.mjs"
