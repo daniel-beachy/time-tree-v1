@@ -38,6 +38,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 04:14 UTC | done | D10b | Last seven stops of chapter 9 checked with records, chapter 9 complete, so all 119 stops are now checked; an outdated claim about antibiotics corrected, about eight wordings softened or made clearer, three sources added; second-world-war and china-revolution-famine-reform re-opened and both pass. Subagents: one second reader (Opus)
 2026-12-27 04:14 UTC | lock | D11a
 2026-12-27 04:28 UTC | done | D11a | Pictures on 18 stops, six each in chapters 1 to 3, from CC BY papers and public-domain collections, with captions; the build now checks size and caption; each looked at on its card at 1440 and 375 px, seven also at 1024. Lake Toba, Jericho's tower and Mehrgarh have none, because Wikimedia refuses downloads from here. Subagents: none
+2026-12-27 05:06 UTC | lock | D11b
 
 ## For the owner
 
