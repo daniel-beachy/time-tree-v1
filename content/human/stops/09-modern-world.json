@@ -483,7 +483,7 @@
      "label": "COVID-19"
     }
    ],
-   "note": "Life expectancy at birth is an average. Much of the rise comes from fewer children dying young, not only from adults living longer."
+   "note": "Life expectancy at birth is an average. Part of the rise comes from fewer children dying young, but people of every age now live longer."
   }
  },
  {
@@ -500,10 +500,11 @@
    "environment",
    "technology"
   ],
-  "blurb": "Burning coal, oil and gas releases carbon dioxide, which traps heat in the air. In 1850 the world released about 0.2 billion tonnes a year. By 1950 it was about 6 billion, and in 2024 about 39 billion. Nearly nine-tenths of everything released since 1750 has come since 1950, and more than half since 1990.",
+  "blurb": "Burning coal, oil and gas releases carbon dioxide, which traps heat in the air. In 1850 the world released about 0.2 billion tonnes a year from fossil fuels and industry. By 1950 it was about 6 billion, and in 2024 about 39 billion. Nearly nine-tenths of all these emissions since 1750 have come since 1950, and more than half since 1990.",
   "confidence": "established",
   "sources": [
-   "owid-co2"
+   "owid-co2",
+   "noaa-co2-2025"
   ],
   "links": [
    {
@@ -597,6 +598,7 @@
   "confidence": "established",
   "sources": [
    "w3c-history",
+   "berners-lee-1989",
    "owid-internet-data"
   ],
   "links": [
@@ -643,7 +645,7 @@
    "knowledge",
    "exchange"
   ],
-  "blurb": "In 1990, 43 percent of the world's people lived in extreme poverty, which the World Bank defines as less than 3 dollars a day. By 2024 it was about 10 percent, though the pandemic year of 2020 pushed the share up. Reading spread too. About 12 percent of people could read and write in 1820; today more than four in five can.",
+  "blurb": "In 1990, 43 percent of the world's people lived in extreme poverty, which the World Bank defines as less than 3 dollars a day. By 2024 it was an estimated 10 percent, though the pandemic year of 2020 pushed the share up. Reading spread too. By the best estimate, 12 percent of people could read and write in 1820; today more than four in five of those over 15 can.",
   "confidence": "established",
   "sources": [
    "owid-poverty-data",
