@@ -53,6 +53,10 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 07:13 UTC | lock | H5
 2026-12-27 07:19 UTC | done | H5 | All 111 maps looked at in contact sheets at 1440 and 375 px (1024 px by script only); hidden places, rings without a name, a missing route and highlights outside their dates fixed, and all of these but the route are now checked by script. Notes in `docs/qa/2026-12-27-maps.md`. Two state names still don't fit at 375 px. Subagents: none
 2026-12-27 07:19 UTC | lock | B1
+2026-12-27 07:23 UTC | done | B1 | Eight species show the right photo and page again; the Banna caecilian and *Thermus aquaticus* have none, because iNaturalist has no entry of their own. The ten other names that differ were looked at and are the same species or a wider one. `npm run check:photos` listed the ten wrong ones before and none after. The full data build wasn't run, only its iNaturalist part. Subagents: none
+2026-12-27 07:23 UTC | done | B2 | Done with B1, on the same branch: the second species stays when it is picked first. `npm run check:tree` failed before and passes now
+2026-12-27 07:23 UTC | done | B3 | Same branch and check: Clear, or removing the last species, leaves an empty tree; a first visit still opens the preset
+2026-12-27 07:23 UTC | done | B4 | Same branch and check: no range is shown where none is published, in the quiz (text and bar) and in the pop-up on a fork
 
 ## For the owner
 
