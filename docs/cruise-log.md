@@ -48,6 +48,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 06:22 UTC | done | H2 | Rivers and lakes appear with zoom, 20 stops name the rivers they are about, the coast has a soft edge, Antarctica is out of the world view and ice-age maps show no rivers. Looked at 13 stops at 1440 and 375 px and four of them at three zooms; 1024 px was only shot, not looked at closely. Panning at 4x slowdown keeps a median of 60 fps, but close up at 2x pixels one frame in ten still takes over 100 ms without a graphics card. Subagents: none
 2026-12-27 06:22 UTC | lock | H3
 2026-12-27 06:33 UTC | done | H3 | Labels are placed by importance and never touch: 42 pairs touched at 1440 px and 133 at 375 px, now none, and none sits on a highlighted place (also 0 at 1024 px). `npm run check:labels` checks all 111 map stops. State names stay on their state or get a thin line to it. Looked at every map at 375 px and most at 1440 px, small; five names don't fit at 375 px. Label movement while panning was timed (6 ms a frame at 4x slowdown), not watched. Subagents: none
+2026-12-27 07:06 UTC | lock | H4
 
 ## For the owner
 
