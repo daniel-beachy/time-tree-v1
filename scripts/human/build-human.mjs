@@ -58,6 +58,7 @@ const riverIds = new Set(riverNames.map((r) => r.id));
 
 // Named things a stop may highlight: features in hand-authored layers carry properties.id.
 const featureIds = { places: new Set(), routes: new Set() };
+const placeFeatures = readJson(join(SRC, 'map/cities.geojson')).features;
 for (const f of handLayers) {
   const g = readJson(join(SRC, 'map', f));
   const kind = f === 'cities.geojson' ? 'places' : 'routes';
@@ -90,6 +91,8 @@ function checkMap(where, m) {
     else if (!haveLayer(l) && !ALLOW_MISSING_LAYERS) err(where, `layer "${l}" has no data file yet`);
   }
   for (const p of m.highlight?.places ?? []) if (!featureIds.places.has(p)) err(where, `highlight place "${p}" is not in cities.geojson`);
+  // A highlighted place that isn't there in the map's year is silently not drawn.
+  for (const f of placeFeatures) if (m.highlight?.places?.includes(f.properties.id) && (m.year < (f.properties.from ?? -Infinity) || m.year > (f.properties.to ?? Infinity))) err(where, `highlight place "${f.properties.id}" doesn't exist in the map's year, ${m.year}`);
   for (const r of m.highlight?.rivers ?? []) if (!riverIds.has(r)) err(where, `highlight river "${r}" is not in river-names.json`);
   for (const r of m.highlight?.routes ?? []) if (!featureIds.routes.has(r)) err(where, `highlight route "${r}" is not in a hand-authored layer`);
   if (m.centerLon != null && (typeof m.centerLon !== 'number' || Math.abs(m.centerLon) > 180)) err(where, 'map.centerLon must be a longitude');

@@ -1102,3 +1102,7 @@ Eighteen more stops have a picture: six in chapter 7, seven in chapter 8 and fiv
 - **The marker** is the ring in the middle of the screen, with its date in the bar at the bottom. "Skip to farming" jumps there and moves the keyboard too. Nothing glides, so reduced motion is the same page.
 - **Back** from a stop returns to that stop on the line (`?at=`). This turned up a bug in `Chapter.tsx`: a late scroll could write the chapter's address over the page the reader was going back to. Fixed.
 - **The check:** `npm run build && npm run check:scale` measures every mark against its date in the content files at 1440, 1024 and 375 px and with reduced motion.
+
+### H5: every map looked at (2026-12-27, Opus)
+
+What was found and fixed is in `docs/qa/2026-12-27-maps.md`. New rules in the engine: a view moves until no panel covers a highlighted place, and the ring always has a name. New rule in the validator: a highlighted place must exist in the map's year. A map's `year` may differ from the stop's `year`, and should be the moment that shows what the text is about.

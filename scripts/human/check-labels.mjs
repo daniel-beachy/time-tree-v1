@@ -14,7 +14,7 @@ const arg = (n) => { const i = process.argv.indexOf(`--${n}`); return i > 0 ? pr
 const only = arg('only')?.split(',');
 const shots = arg('shots');
 if (shots) mkdirSync(shots, { recursive: true });
-const SCREENS = arg('width') ? [[Number(arg('width')), 800, 1]] : [[1440, 900, 1], [375, 812, 2]];
+const SCREENS = [[1440, 900, 1], [1024, 768, 1], [375, 812, 2]].filter(([w]) => (arg('width') ? w === Number(arg('width')) : w !== 1024));
 
 const index = JSON.parse(readFileSync(join(ROOT, 'public/data/human/index.json')));
 const stops = index.chapters.flatMap((c) => {
@@ -55,7 +55,7 @@ await Promise.all(SCREENS.flatMap(([w, h, dpr]) => [0, 1].map(async (half) => {
     const r = await page.evaluate(() => {
       const map = document.querySelector('.hs-map').getBoundingClientRect();
       const rel = (e) => { if (!e || getComputedStyle(e).display === 'none') return null; const b = e.getBoundingClientRect(); return [b.left - map.left, b.top - map.top, b.right - map.left, b.bottom - map.top]; };
-      return { ...window.__map, place: rel(document.querySelector('.hs-marker')), panels: [rel(document.querySelector('.hs-readout')), rel(document.querySelector('.hs-unit'))].filter(Boolean) };
+      return { ...window.__map, size: [map.width, map.height], place: rel(document.querySelector('.hs-marker')), panels: [rel(document.querySelector('.hs-readout')), rel(document.querySelector('.hs-unit'))].filter(Boolean) };
     });
     const hit = (a, b) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
     const add = (kind, what) => found.push({ w, id: s.id, kind, what });
@@ -65,6 +65,9 @@ await Promise.all(SCREENS.flatMap(([w, h, dpr]) => [0, 1].map(async (half) => {
       if (at.some((p) => hit(a.box, p))) add('place', a.t);
       if (r.panels.some((p) => hit(a.box, p))) add('panel', a.t);
     });
+    for (const p of at) if (r.panels.some((o) => hit(p, o)) || p[0] < 0 || p[1] < 0 || p[2] > r.size[0] || p[3] > r.size[1]) add('hidden', 'a highlighted place is under a panel or off the map');
+    // A ring needs a name beside it.
+    if (r.place) { const [x0, y0, x1, y1] = r.place, near = [x0 - 24, y0 - 24, x1 + 24, y1 + 24]; if (!r.text.some((t) => hit(t.box, near))) add('nameless', 'the marked place has no name'); }
     const drawn = new Set(r.text.map((t) => t.t.toLowerCase().replace(/z/g, 's')));
     for (const t of [...(s.map.labels ?? []).map((l) => l.text), ...(s.map.highlight?.polities ?? [])]) if (!drawn.has(t.toLowerCase().replace(/z/g, 's'))) add('left out', t);
     if (shots) await page.locator('.hs-mapcol').screenshot({ path: join(shots, `${s.chapter}-${String(stops.indexOf(s)).padStart(3, '0')}-${s.id}-${w}.png`) });
@@ -76,7 +79,7 @@ await server.close();
 
 for (const [w] of SCREENS) {
   const mine = found.filter((f) => f.w === w), n = (k) => mine.filter((f) => f.kind === k).length;
-  console.log(`${w} px, ${stops.length} stops: ${n('touch')} labels touching, ${n('place')} on a highlighted place, ${n('panel')} under a panel, ${n('twice')} names twice, ${n('left out')} asked for but left out${n('error') ? `, ${n('error')} errors` : ''}`);
+  console.log(`${w} px, ${stops.length} stops: ${n('touch')} labels touching, ${n('place')} on a highlighted place, ${n('panel')} under a panel, ${n('hidden')} highlighted places hidden, ${n('nameless')} without a name, ${n('twice')} names twice, ${n('left out')} asked for but left out${n('error') ? `, ${n('error')} errors` : ''}`);
   for (const f of mine) if (f.kind !== 'left out' || process.argv.includes('--all')) console.log(`  ${f.id}  ${f.kind}: ${f.what}`);
 }
 process.exit(found.some((f) => f.kind !== 'left out') ? 1 : 0);
