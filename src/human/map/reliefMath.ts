@@ -6,6 +6,12 @@ const FLAT = 206;
 /** Greys this close to flat are compression noise or plains, and stay clear. */
 const DEAD = 3;
 
+/** Pixels each tile repeats of its neighbours, so smoothing has something to work with at the edges. */
+export const PAD = 2;
+export const TILE = 1024;
+/** One size of the picture. Tiles keep a close-up cheap: Chrome stalls on one 33 MB image, but only the tiles on screen are used. */
+export interface ReliefLevel { width: number; height: number; tiles: { img: ImageBitmap; x: number; y: number; w: number; h: number }[] }
+
 const A1 = 1.340264, A2 = -0.081106, A3 = 0.000893, A4 = 0.003796, M = Math.sqrt(3) / 2;
 /** Equal Earth's own y for a value of its angle, which runs from -π/3 to π/3 as latitude runs from pole to pole. */
 const poly = (l: number) => l * (A1 + A2 * l ** 2 + l ** 6 * (A3 + A4 * l ** 2));

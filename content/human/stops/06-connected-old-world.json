@@ -194,6 +194,9 @@
     ],
     "polities": [
      "Later Mayan City-States"
+    ],
+    "rivers": [
+     "mississippi"
     ]
    }
   },
@@ -255,6 +258,9 @@
     ],
     "polities": [
      "Abbasid Caliphate"
+    ],
+    "rivers": [
+     "tigris"
     ]
    }
   },
@@ -824,6 +830,9 @@
     "polities": [
      "Mali Empire",
      "Mamluk Sultanate"
+    ],
+    "rivers": [
+     "niger"
     ]
    }
   }

@@ -13,10 +13,11 @@ import { feature } from 'topojson-client';
 import { loadJson } from '../lib/content';
 import type { LayerId, MapState, RegionId } from '../lib/types';
 import { loadRelief, type Relief, type ReliefSize } from './relief';
+import { PAD, type ReliefLevel } from './reliefMath';
 
 type Props = Record<string, unknown> & { id?: string; name?: string; from?: number; to?: number; date?: number; kind?: string; label?: string };
 type Feat = Feature<Geometry, Props>;
-interface Drawn { f: Feat; path: Path2D | null; xy: [number, number] | null; pts?: [number, number][]; /** Rough width in degrees, for deciding which shapes earn a label. */ size?: number; /** Land only: [x0, y0, x1, y1] in map units, so pieces off screen can be skipped. */ box?: [number, number, number, number] }
+interface Drawn { f: Feat; path: Path2D | null; xy: [number, number] | null; pts?: [number, number][]; /** Rough width in degrees, for deciding which shapes earn a label. */ size?: number; /** Land, rivers and lakes: [x0, y0, x1, y1] in map units, so pieces off screen can be skipped. */ box?: [number, number, number, number]; antarctic?: boolean }
 interface View { k: number; x: number; y: number }
 
 /** Region views as [west, south, east, north]. */
@@ -35,6 +36,7 @@ const COLORS = {
   water: '#0b1418', land: '#5a4a33', coast: '#8c7755', shelf: '#473c2b', ice: 'rgba(223,233,238,0.78)',
   accent: '#f0b35a', accent2: '#d9694a', text: '#f3ead9', muted: '#a89a84', halo: 'rgba(11,20,24,0.85)',
   farm: '#9cc46a', farmText: '#c8e3a2',
+  river: '#6c9cb0', riverText: '#a9d0de', shallows: '#4d8797',
 };
 // Muted fills for states and empires; a polity's colour is picked from its name so it stays the same across slices.
 const POLITY_COLORS = ['#c98f4a', '#b5654c', '#8f9a5b', '#6f93a0', '#a07fb0', '#c2a24a', '#7d8fc0', '#b0747f'];
@@ -45,15 +47,26 @@ const POLITY_TOLERANCE = 600;
 const DURATION = 750;
 /** How many state names a map carries at once, beyond the ones a stop highlights. More than this reads as noise. */
 const MAX_POLITY_LABELS = 7;
+/** Rivers and lakes have today's courses, so they are left out before this year, when seas and rivers ran elsewhere. */
+const RIVERS_FROM = -10000;
+/** Latitudes the world view is fitted to. Antarctica, below ANTARCTIC, only appears once zoomed in. */
+const NORTH = 84, SOUTH = -58, ANTARCTIC = -60;
+/** 0 at `a`, 1 at `b`, a straight line between. */
+const ramp = (v: number, a: number, b: number) => Math.max(0, Math.min(1, (v - a) / (b - a)));
+/** Soft light in the water along the coast: one picture for the world view and a finer one for close up, for each middle longitude. */
+const shores = new Map<number, { far: HTMLCanvasElement; near: HTMLCanvasElement }>();
+interface RiverName { id: string; label: string; names: string[]; at: [number, number][] }
 const norm = (s: unknown) => String(s).trim().toLowerCase();
 
 export class MapEngine {
   private ctx: CanvasRenderingContext2D;
   private w = 0; private h = 0; private dpr = 1;
   private projection: GeoProjection = geoEqualEarth();
-  private sphere: Path2D | null = null;
   /** The globe's outline in map units, which is also where the terrain picture goes: [x, y, width, height]. */
   private globe: [number, number, number, number] = [0, 0, 1, 1];
+  /** Map height of ANTARCTIC. */
+  private southY = 0;
+  private riverNames: RiverName[] = [];
   private relief = new Map<ReliefSize, Relief>();
   private reliefAsked = new Set<ReliefSize>();
   /** When the first terrain picture arrived, for fading it in. */
@@ -115,8 +128,15 @@ export class MapEngine {
 
   private reproject() {
     const { w, h } = this;
-    this.projection = geoEqualEarth().rotate([-this.lon0, 0]).fitExtent([[8, 8], [w - 8, h - 8]], { type: 'Sphere' });
-    this.sphere = new Path2D(geoPath(this.projection)({ type: 'Sphere' }) ?? '');
+    // Fit the full width of the globe, but only the height people live in.
+    const p = geoEqualEarth().rotate([-this.lon0, 0]).fitWidth(w - 16, { type: 'Sphere' });
+    const yOf = (lat: number) => p([this.lon0, lat])![1];
+    const tall = (yOf(SOUTH) - yOf(NORTH)) / (h - 16);
+    if (tall > 1) p.scale(p.scale() / tall);
+    const mid = p([this.lon0, 0])!, t = p.translate();
+    p.translate([t[0] + w / 2 - mid[0], t[1] + h / 2 - (yOf(NORTH) + yOf(SOUTH)) / 2]);
+    this.projection = p;
+    this.southY = yOf(ANTARCTIC);
     const [[x0, y0], [x1, y1]] = geoPath(this.projection).bounds({ type: 'Sphere' });
     this.globe = [x0, y0, x1 - x0, y1 - y0];
     for (const [key, feats] of this.raw) this.layers.set(key, this.project(feats, key));
@@ -181,8 +201,11 @@ export class MapEngine {
     const y = [...this.polityYears].reverse().find((v) => v <= year);
     return y != null && year - y <= POLITY_TOLERANCE ? `polities-${y}` : null;
   }
-  private ensure(id: LayerId, year: number) {
-    const keys = id === 'land' ? ['land-110m', 'land-50m'] : id === 'polities' ? [this.polityKey(year)].filter((k): k is string => !!k) : [id];
+  /** Rivers and lakes belong on this stop's map: it is recent enough and shows no ice-age coast. */
+  private hasRivers() { return !!this.state && this.state.year >= RIVERS_FROM && !this.state.layers.includes('paleo'); }
+  private ensure(id: LayerId | 'water', year: number) {
+    if (id === 'water' && !this.riverNames.length) loadJson<RiverName[]>('map/river-names.json').then((r) => { this.riverNames = r; this.requestDraw(); }).catch(() => {});
+    const keys = id === 'water' ? ['rivers', 'lakes'] : id === 'land' ? ['land-110m', 'land-50m'] : id === 'polities' ? [this.polityKey(year)].filter((k): k is string => !!k) : [id];
     for (const key of keys) {
       if (this.raw.has(key) || this.loading.has(key)) continue;
       this.loading.add(key);
@@ -200,6 +223,8 @@ export class MapEngine {
   /** Terrain comes last: only once there is a map to put it on. The large file is for big screens, once zoomed in. */
   private wantRelief() {
     if (this.anim) return;
+    if (this.hasRivers()) this.ensure('water', this.year);
+    this.drawShores();
     this.askRelief(2048);
     if (this.relief.has(2048) && this.w >= 600 && this.globePx() > 2600) this.askRelief(4096);
   }
@@ -214,27 +239,86 @@ export class MapEngine {
       this.requestDraw();
     });
   }
-  private drawRelief() {
+  /** Makes the soft coast once, from the fine land shapes when they are in. */
+  private drawShores() {
+    const land = this.layers.get('land-50m');
+    if (!land || shores.has(this.lon0)) return;
+    const [gx, gy, gw, gh] = this.globe;
+    const make = (width: number, reach: number[], shade: number, least: number) => {
+      const c = document.createElement('canvas'), k = width / gw;
+      c.width = width; c.height = Math.round(gh * k);
+      const g = c.getContext('2d')!;
+      g.setTransform(k, 0, 0, k, -gx * k, -gy * k);
+      g.lineJoin = 'round'; g.strokeStyle = COLORS.shallows; g.globalAlpha = shade;
+      // One path for all land, so neighbours don't pile up into bright patches; small islands would become glowing dots.
+      const all = new Path2D();
+      for (const d of land) if (d.path && !d.antarctic && d.box && Math.max(d.box[2] - d.box[0], d.box[3] - d.box[1]) > (least * gw) / 360) all.addPath(d.path);
+      for (const px of reach) { g.lineWidth = (2 * px) / k; g.stroke(all); }
+      return c;
+    };
+    shores.set(this.lon0, { far: make(1024, [9, 6.5, 4.5, 3, 1.5], 0.07, 3), near: make(2048, [7, 5.5, 4, 2.8, 1.8, 0.9], 0.065, 1.2) });
+    this.requestDraw();
+  }
+  /**
+   * Lays a picture of the whole globe over the map, between two map heights. Only the part on screen is drawn, so a
+   * close-up costs no more than the world view. A picture in tiles is cut on whole screen pixels, so no seams show.
+   */
+  private blit(pic: HTMLCanvasElement | ReliefLevel, alpha: number, top = -Infinity, bottom = Infinity) {
+    const { ctx, dpr, view: { k, x, y }, w, h, globe: [gx, gy, gw, gh] } = this;
+    const x0 = Math.max(gx, -x / k), y0 = Math.max(gy, -y / k, top), x1 = Math.min(gx + gw, (w - x) / k), y1 = Math.min(gy + gh, (h - y) / k, bottom);
+    if (x1 <= x0 || y1 <= y0 || alpha <= 0) return;
+    const sx = pic.width / gw, sy = pic.height / gh;
+    ctx.globalAlpha = alpha;
+    if (pic instanceof HTMLCanvasElement) ctx.drawImage(pic, (x0 - gx) * sx, (y0 - gy) * sy, (x1 - x0) * sx, (y1 - y0) * sy, x0, y0, x1 - x0, y1 - y0);
+    else for (const t of pic.tiles) {
+      const cut = (v: number, shift: number) => (Math.round((v * k + shift) * dpr) / dpr - shift) / k;
+      const a0 = Math.max(x0, cut(gx + t.x / sx, x)), b0 = Math.max(y0, cut(gy + t.y / sy, y));
+      const a1 = Math.min(x1, cut(gx + (t.x + t.w) / sx, x)), b1 = Math.min(y1, cut(gy + (t.y + t.h) / sy, y));
+      if (a1 > a0 && b1 > b0) ctx.drawImage(t.img, (a0 - gx) * sx - t.x + PAD, (b0 - gy) * sy - t.y + PAD, (a1 - a0) * sx, (b1 - b0) * sy, a0, b0, a1 - a0, b1 - b0);
+    }
+    ctx.globalAlpha = 1;
+  }
+  private drawRelief(antarctica: number) {
     const levels = [...(this.relief.get(4096)?.slice(0, 1) ?? []), ...(this.relief.get(2048) ?? [])];
     if (!levels.length) return;
-    const { ctx, view: { k, x, y }, w, h, globe: [gx, gy, gw, gh] } = this;
     const need = this.globePx() * 0.8;
     const img = levels.findLast((l) => l.width >= need) ?? levels[0];
-    // Only the part on screen, so a close-up costs no more than the world view.
-    const x0 = Math.max(gx, -x / k), y0 = Math.max(gy, -y / k), x1 = Math.min(gx + gw, (w - x) / k), y1 = Math.min(gy + gh, (h - y) / k);
-    if (x1 <= x0 || y1 <= y0) return;
     const fade = this.reduceMotion ? 1 : Math.min(1, (performance.now() - this.reliefT0) / 500);
     if (fade < 1) this.requestDraw();
-    const sx = img.width / gw, sy = img.height / gh;
-    ctx.globalAlpha = fade;
-    ctx.drawImage(img, (x0 - gx) * sx, (y0 - gy) * sy, (x1 - x0) * sx, (y1 - y0) * sy, x0, y0, x1 - x0, y1 - y0);
+    this.blit(img, fade, -Infinity, this.southY);
+    this.blit(img, fade * antarctica, this.southY);
+  }
+  /** Rivers and lakes, more of them the closer you look. Returns the rivers this stop names, so their labels can go on top. */
+  private drawWater(named: Set<string>, seen: (d: Drawn) => boolean): RiverName[] {
+    if (!this.hasRivers()) return [];
+    const { ctx, view: { k }, globe } = this, px = 1 / k;
+    const wide = globe[2] * k; // width of the whole globe on screen
+    const shown = this.riverNames.filter((r) => named.has(r.id)), strong = new Set(shown.flatMap((r) => r.names));
+    ctx.strokeStyle = COLORS.river;
+    for (const d of this.layers.get('rivers') ?? []) {
+      if (!d.path || !seen(d)) continue;
+      const rank = Number(d.f.properties.scalerank), on = strong.has(String(d.f.properties.name));
+      const o = on ? 1 : 0.75 * (rank <= 3 ? ramp(wide, 800, 1200) : rank <= 5 ? ramp(wide, 1500, 2100) : ramp(wide, 2600, 3600));
+      if (o <= 0) continue;
+      ctx.globalAlpha = o;
+      ctx.lineWidth = (on ? 1.8 : rank <= 3 ? 1.1 : rank <= 5 ? 0.8 : 0.6) * px * (1 + 0.5 * ramp(wide, 1500, 6000));
+      ctx.stroke(d.path);
+    }
+    ctx.fillStyle = COLORS.water; ctx.strokeStyle = COLORS.coast; ctx.lineWidth = 0.5 * px;
+    for (const d of this.layers.get('lakes') ?? []) {
+      if (!d.path || !seen(d)) continue;
+      ctx.globalAlpha = ramp(((d.size ?? 0) * wide) / 360, 2, 4);
+      if (ctx.globalAlpha > 0) { ctx.fill(d.path); ctx.stroke(d.path); }
+    }
     ctx.globalAlpha = 1;
+    return shown;
   }
   private project(feats: Feat[], key: string): Drawn[] {
     const path = geoPath(this.projection);
-    if (key.startsWith('land')) return feats.map((f) => {
+    if (key.startsWith('land') || key === 'rivers' || key === 'lakes') return feats.map((f) => {
       const d = path(f as GeoPermissibleObjects), [[x0, y0], [x1, y1]] = path.bounds(f as GeoPermissibleObjects);
-      return { f, path: d ? new Path2D(d) : null, xy: null, box: [x0, y0, x1, y1] };
+      const size = key === 'lakes' ? Math.sqrt(geoArea(f as GeoPermissibleObjects)) * (180 / Math.PI) : undefined;
+      return { f, path: d ? new Path2D(d) : null, xy: null, box: [x0, y0, x1, y1], size, antarctic: key.startsWith('land') && y0 > this.southY };
     });
     return feats.map((f) => {
       if (f.geometry.type === 'Point') return { f, path: null, xy: this.projection(f.geometry.coordinates as [number, number]) };
@@ -294,15 +378,26 @@ export class MapEngine {
     const a = (id: LayerId) => this.alpha.get(id) ?? 0;
     const moving = !!this.anim;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.clearRect(0, 0, w, h);
+    ctx.fillStyle = COLORS.water; ctx.fillRect(0, 0, w, h);
     ctx.setTransform(dpr * k, 0, 0, dpr * k, dpr * x, dpr * y);
     ctx.lineJoin = 'round'; ctx.lineCap = 'round';
 
-    if (this.sphere) { ctx.fillStyle = COLORS.water; ctx.fill(this.sphere); }
+
+    const vx0 = -x / k - px, vy0 = -y / k - px, vx1 = (w - x) / k + px, vy1 = (h - y) / k + px;
+    const seen = ({ box: b }: Drawn) => !b || (b[0] < vx1 && b[2] > vx0 && b[1] < vy1 && b[3] > vy0);
+    const antarctica = ramp(k, 2.2, 3.2);
+
+    const shore = shores.get(this.lon0);
+    if (shore) { const close = ramp(k, 1.3, 3); this.blit(shore.far, 1 - close); this.blit(shore.near, close); }
 
     // Land exposed by low seas goes under the modern land so the two read as one landmass.
     const paleo = this.layers.get('paleo') ?? [];
     if (a('paleo') > 0) {
+      ctx.strokeStyle = COLORS.shallows;
+      for (const reach of [7, 4.5, 2.5]) {
+        ctx.globalAlpha = a('paleo') * 0.08; ctx.lineWidth = 2 * reach * px;
+        for (const d of paleo) if (d.path && d.f.properties.kind === 'shelf' && this.alive(d.f.properties)) ctx.stroke(d.path);
+      }
       ctx.globalAlpha = a('paleo'); ctx.fillStyle = COLORS.shelf;
       for (const d of paleo) if (d.path && d.f.properties.kind === 'shelf' && this.alive(d.f.properties)) ctx.fill(d.path);
     }
@@ -310,11 +405,15 @@ export class MapEngine {
     const land = (!moving && this.layers.get('land-50m')) || this.layers.get('land-110m') || this.layers.get('land-50m');
     if (land) {
       ctx.fillStyle = COLORS.land; ctx.strokeStyle = COLORS.coast; ctx.lineWidth = 0.6 * px;
-      const x0 = -x / k - px, y0 = -y / k - px, x1 = (w - x) / k + px, y1 = (h - y) / k + px;
-      for (const { path, box: b } of land) if (path && (!b || (b[0] < x1 && b[2] > x0 && b[1] < y1 && b[3] > y0))) { ctx.fill(path); ctx.stroke(path); }
-      this.drawRelief();
+      for (const d of land) if (d.path && seen(d) && (!d.antarctic || antarctica > 0)) {
+        ctx.globalAlpha = d.antarctic ? antarctica : 1;
+        ctx.fill(d.path); ctx.stroke(d.path);
+      }
+      ctx.globalAlpha = 1;
+      this.drawRelief(antarctica);
       this.wantRelief();
     }
+    const named = new Set(s.highlight?.rivers ?? []), namedShown = this.drawWater(named, seen);
     if (a('paleo') > 0) {
       ctx.globalAlpha = a('paleo'); ctx.fillStyle = COLORS.ice;
       for (const d of paleo) if (d.path && d.f.properties.kind === 'ice' && this.alive(d.f.properties)) ctx.fill(d.path);
@@ -375,9 +474,16 @@ export class MapEngine {
       }
     }
 
+    // The rivers a stop names run on across the states drawn over them.
+    if (namedShown.length && a('polities') > 0) {
+      const names = new Set(namedShown.flatMap((r) => r.names));
+      ctx.globalAlpha = a('polities') * 0.85; ctx.strokeStyle = COLORS.river; ctx.lineWidth = 1.8 * px;
+      for (const d of this.layers.get('rivers') ?? []) if (d.path && names.has(String(d.f.properties.name)) && seen(d)) ctx.stroke(d.path);
+    }
+
     if (a('borders') > 0) {
       ctx.globalAlpha = a('borders') * 0.5; ctx.strokeStyle = COLORS.muted; ctx.lineWidth = 0.5 * px;
-      for (const d of this.layers.get('borders') ?? []) if (d.path) ctx.stroke(d.path);
+      for (const d of this.layers.get('borders') ?? []) if (d.path && (antarctica > 0 || d.f.properties.name !== 'Antarctica')) ctx.stroke(d.path);
     }
 
     if (a('routes') > 0) {
@@ -461,6 +567,12 @@ export class MapEngine {
       const p = d.pts, label = d.f.properties.label;
       if (label && p && p.length) text(String(label), scr(p[p.length - 1]), { dy: 16, size: 11, color: COLORS.accent, alpha: a('dispersal') * o });
     }
+    // A river's name takes the first of its spots that is on screen and free.
+    for (const r of namedShown) for (const at of r.at) {
+      const p = this.projection(at), before = boxes.length;
+      if (p) text(r.label, scr(p), { size: 11, color: COLORS.riverText, italic: true, dy: -9 });
+      if (boxes.length > before) break;
+    }
     ctx.globalAlpha = 1;
 
     const place = this.place && this.projection([this.place.lon, this.place.lat]);
@@ -481,8 +593,9 @@ function arrow(ctx: CanvasRenderingContext2D, a: [number, number], b: [number, n
   ctx.closePath(); ctx.fill();
 }
 
-/** Accepts GeoJSON or TopoJSON and returns plain features. */
-function toFeatures(data: unknown, key: string): Feat[] {
+/** Accepts GeoJSON or TopoJSON and returns plain features. An entry without a shape would stop its whole layer from drawing. */
+function toFeatures(data: unknown, key: string): Feat[] { return anyFeatures(data, key).filter((f) => f.geometry); }
+function anyFeatures(data: unknown, key: string): Feat[] {
   const d = data as { type: string; objects?: Record<string, unknown>; features?: Feat[] };
   if (d.type === 'Topology' && d.objects) {
     // The borders layer is drawn as outlines only; everything else keeps its own features.
