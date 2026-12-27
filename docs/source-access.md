@@ -473,3 +473,18 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `who-antibacterials-2024` | full | its own page |
 | `noaa-co2-2025` | full | its own page |
 | `berners-lee-1989` | full | its own page |
+
+## Where pictures can be fetched from the cloud
+
+Measured on 2026-12-27 for item D11a.
+
+| Place | Works? | How |
+|---|---|---|
+| PLOS papers (CC BY) | yes | search captions at `api.plos.org/search` with `figure_table_caption:"..."`; picture at `journals.plos.org/plosone/article/figure/image?size=large&id=<doi>.g001` |
+| Papers in PMC, including Nature and Science Advances | mostly | licence and captions from E-utilities; picture links (`cdn.ncbi.nlm.nih.gov/pmc/blobs/...`) are in the article's web page. If that shows a check page, try once more later. Check for CC BY: many are CC BY-NC |
+| eLife (CC BY) | yes | `iiif.elifesciences.org/lax/<number>%2Felife-<number>-fig1-v1.tif/full/1500,/0/default.jpg` |
+| National Park Service, NASA | yes | the picture's address on its page; read the credit under it, since some belong to others |
+| Wellcome Collection, Cleveland Museum of Art | yes | `api.wellcomecollection.org/catalogue/v2/images?query=...&locations.license=cc-by,pdm,cc-0`; `openaccess-api.clevelandart.org/api/artworks/?q=...&cc0=1&has_image=1` |
+| The Met | search yes, objects on and off (410 on old addresses, 429 when busy) | `collectionapi.metmuseum.org/public/collection/v1.1/search?hasImages=true&isPublicDomain=true&q=...` |
+| Wikimedia Commons | pages yes, picture files no (429, also in the sizes it recommends) | file pages are still good for reading a licence |
+| Openverse, Springer's picture server, Smithsonian | no (429, 503, 403) | |

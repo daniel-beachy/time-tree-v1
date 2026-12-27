@@ -36,7 +36,7 @@ export interface Stop {
   place?: { name: string; lat: number; lon: number };
   regions: RegionId[]; themes: ThemeId[];
   blurb: string;
-  image?: { src: string; alt: string; credit: string; licence: string; sourceUrl: string };
+  image?: { src: string; width: number; height: number; alt: string; caption: string; credit: string; licence: string; sourceUrl: string };
   map?: MapState;
   /**
    * A chart for this stop. On a `kind: 'chart'` stop it takes over the sticky panel in place of the map;

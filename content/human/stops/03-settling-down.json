@@ -56,6 +56,16 @@
      "text": "Göbekli Tepe"
     }
    ]
+  },
+  "image": {
+   "src": "img/human/goebekli-tepe.webp",
+   "width": 1280,
+   "height": 1109,
+   "alt": "An excavation seen from high above: rings of stone walls with upright pillars set into them, next to smaller square rooms.",
+   "caption": "Göbekli Tepe from above. The large rings are the monumental round buildings, with pillars set in their walls.",
+   "credit": "German Archaeological Institute, photo E. Kücük, in Dietrich and others 2019, PLOS ONE (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1371/journal.pone.0215214"
   }
  },
  {
@@ -244,6 +254,16 @@
      "text": "Çatalhöyük"
     }
    ]
+  },
+  "image": {
+   "src": "img/human/jericho-catalhoyuk.webp",
+   "width": 558,
+   "height": 388,
+   "alt": "The low mud-brick walls of an excavated house seen from above, with small square bins along one side and a measuring rod on the floor.",
+   "caption": "Part of a house at Çatalhöyük, with its storage room and clay bins.",
+   "credit": "Çatalhöyük Research Project, in Santiago-Marrero and others 2021, PLOS ONE (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1371/journal.pone.0252312"
   }
  },
  {
@@ -360,6 +380,16 @@
     "land",
     "farming"
    ]
+  },
+  "image": {
+   "src": "img/human/squash-and-maize.webp",
+   "width": 1280,
+   "height": 630,
+   "alt": "Three small, knobbly ancient maize cobs with a one-centimetre scale bar.",
+   "caption": "Maize cobs from Paredones on the coast of Peru. The one at top left is about 6,800 to 6,500 years old. The bar is one centimetre long.",
+   "credit": "Vallebueno-Estrada and others 2023, eLife (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10112886/"
   }
  },
  {
@@ -591,6 +621,16 @@
      "text": "Storegga slide"
     }
    ]
+  },
+  "image": {
+   "src": "img/human/doggerland-drowns.webp",
+   "width": 1280,
+   "height": 671,
+   "alt": "Ten small pointed tools of brown bone or antler, most with barbs along one edge, each shown from both sides.",
+   "caption": "Points of bone and antler from the Dutch North Sea, most of them barbed. The barbed ones were probably tips for hunting and fishing.",
+   "credit": "Aleo and others 2023, PLOS ONE (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1371/journal.pone.0288629"
   }
  },
  {
@@ -707,6 +747,16 @@
      "text": "Lake Yoa"
     }
    ]
+  },
+  "image": {
+   "src": "img/human/green-sahara-ends.webp",
+   "width": 1280,
+   "height": 722,
+   "alt": "A reddish rock wall covered in engraved lines and animal shapes, in a desert valley.",
+   "caption": "Engraved rock at In Erahar in the Libyan Sahara. The remains of a sacrificed bull were found just above it.",
+   "credit": "di Lernia and others 2013, PLOS ONE (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1371/journal.pone.0056879"
   }
  },
  {
@@ -771,6 +821,16 @@
      "text": "Stonehenge"
     }
    ]
+  },
+  "image": {
+   "src": "img/human/megaliths.webp",
+   "width": 1280,
+   "height": 827,
+   "alt": "Stonehenge in an old sepia photograph: tall upright stones, some still capped by lintels, one leaning steeply.",
+   "caption": "Stonehenge, photographed in about 1880.",
+   "credit": "Wellcome Collection",
+   "licence": "Public domain",
+   "sourceUrl": "https://wellcomecollection.org/works/p7265qmh"
   }
  },
  {
