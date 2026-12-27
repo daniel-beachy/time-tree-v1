@@ -13,7 +13,7 @@ export interface MapState {
   /** Longitude at the middle of the map, for stories that cross the Pacific. Default 0. */
   centerLon?: number;
   layers: LayerId[];
-  highlight?: { places?: string[]; routes?: string[]; polities?: string[] };
+  highlight?: { places?: string[]; routes?: string[]; polities?: string[]; /** Ids from content/human/map/river-names.json: drawn stronger and named. */ rivers?: string[] };
   labels?: { lat: number; lon: number; text: string }[];
 }
 

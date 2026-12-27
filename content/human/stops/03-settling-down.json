@@ -118,6 +118,10 @@
    "highlight": {
     "routes": [
      "fc-centre"
+    ],
+    "rivers": [
+     "tigris",
+     "euphrates"
     ]
    },
    "labels": [
@@ -327,7 +331,13 @@
      "lon": 113.67,
      "text": "Jiahu"
     }
-   ]
+   ],
+   "highlight": {
+    "rivers": [
+     "yellow-river",
+     "yangtze"
+    ]
+   }
   }
  },
  {
@@ -557,6 +567,9 @@
     "routes": [
      "spread-med",
      "spread-danube"
+    ],
+    "rivers": [
+     "danube"
     ]
    }
   }
@@ -746,7 +759,12 @@
      "lon": 20.3,
      "text": "Lake Yoa"
     }
-   ]
+   ],
+   "highlight": {
+    "rivers": [
+     "nile"
+    ]
+   }
   },
   "image": {
    "src": "img/human/green-sahara-ends.webp",
@@ -908,7 +926,13 @@
      "lon": 20.4,
      "text": "Bronocice"
     }
-   ]
+   ],
+   "highlight": {
+    "rivers": [
+     "volga",
+     "don"
+    ]
+   }
   }
  }
 ]

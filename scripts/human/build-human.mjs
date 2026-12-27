@@ -48,6 +48,14 @@ const haveLayer = (id) => {
   return handLayers.includes(def.file.replace('.json', '.geojson')) || builtLayers.includes(def.file);
 };
 
+// Rivers a stop may name on its map, and what Natural Earth calls the stretches of each.
+const riverNames = readJson(join(SRC, 'map/river-names.json'));
+const riverIds = new Set(riverNames.map((r) => r.id));
+{
+  const known = new Set(readJson(join(SRC, 'map/rivers.json')).objects.rivers.geometries.map((g) => g.properties.name));
+  for (const r of riverNames) for (const n of r.names) if (!known.has(n)) err(`map/river-names.json ${r.id}`, `no river called "${n}" in rivers.json`);
+}
+
 // Named things a stop may highlight: features in hand-authored layers carry properties.id.
 const featureIds = { places: new Set(), routes: new Set() };
 for (const f of handLayers) {
@@ -82,6 +90,7 @@ function checkMap(where, m) {
     else if (!haveLayer(l) && !ALLOW_MISSING_LAYERS) err(where, `layer "${l}" has no data file yet`);
   }
   for (const p of m.highlight?.places ?? []) if (!featureIds.places.has(p)) err(where, `highlight place "${p}" is not in cities.geojson`);
+  for (const r of m.highlight?.rivers ?? []) if (!riverIds.has(r)) err(where, `highlight river "${r}" is not in river-names.json`);
   for (const r of m.highlight?.routes ?? []) if (!featureIds.routes.has(r)) err(where, `highlight route "${r}" is not in a hand-authored layer`);
   if (m.centerLon != null && (typeof m.centerLon !== 'number' || Math.abs(m.centerLon) > 180)) err(where, 'map.centerLon must be a longitude');
   for (const l of m.labels ?? []) if (Math.abs(l.lat) > 90 || Math.abs(l.lon) > 180 || !l.text) err(where, 'bad label');
@@ -233,3 +242,13 @@ for (const [from, to] of [['land-110m.json', 'land-110m.json'], ['land-50m.json'
 }
 // Terrain, made from Natural Earth's shaded relief (public domain).
 for (const f of ['relief-2048.webp', 'relief-4096.webp']) copyFileSync(join(SRC, 'map', f), join(OUT, 'map', f));
+
+// Rivers and lakes (Natural Earth, public domain) as nature left them: the maps go back 12,000 years, so canals and
+// reservoirs go, and so do lakes without a name, some of which are reservoirs too.
+const MAN_MADE = /Canal|Csatorna|Reservoir|Réservoir|^Rés\.|Res\.$|^(Lake (Volta|Kariba|Mead|Sakakawea|Argyle|Tharthar|Rossignol)|Razzaza Lake|F(or)?t\.? Peck Lake|Falcon Lake|Wheeler Lake|Shasta Lake|Millerton Lake|Williston Lake|Lago Gatun|Salton Sea|IJsselmeer|Van Blommestein Meer|Sarygamysh Köli)$/;
+for (const id of ['rivers', 'lakes']) {
+  const t = readJson(join(SRC, 'map', `${id}.json`)), o = t.objects[id];
+  o.geometries = o.geometries.filter((g) => !MAN_MADE.test(g.properties.name ?? '') && (id === 'rivers' || g.properties.name));
+  writeFileSync(join(OUT, 'map', `${id}.json`), JSON.stringify(t));
+}
+writeFileSync(join(OUT, 'map', 'river-names.json'), JSON.stringify(riverNames));

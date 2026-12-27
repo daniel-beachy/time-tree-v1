@@ -215,6 +215,9 @@
     ],
     "routes": [
      "trans-saharan"
+    ],
+    "rivers": [
+     "niger"
     ]
    }
   },

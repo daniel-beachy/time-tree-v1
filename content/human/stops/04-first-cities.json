@@ -50,6 +50,10 @@
    "highlight": {
     "places": [
      "uruk"
+    ],
+    "rivers": [
+     "tigris",
+     "euphrates"
     ]
    }
   },
@@ -124,6 +128,11 @@
    "highlight": {
     "places": [
      "uruk"
+    ],
+    "rivers": [
+     "tigris",
+     "euphrates",
+     "nile"
     ]
    }
   },
@@ -193,7 +202,13 @@
      "lon": 11,
      "text": "Corded Ware"
     }
-   ]
+   ],
+   "highlight": {
+    "rivers": [
+     "volga",
+     "don"
+    ]
+   }
   },
   "checked": "2026-12-26"
  },
@@ -260,6 +275,9 @@
     ],
     "routes": [
      "gulf-trade"
+    ],
+    "rivers": [
+     "indus"
     ]
    }
   },
@@ -386,6 +404,9 @@
    "highlight": {
     "places": [
      "giza"
+    ],
+    "rivers": [
+     "nile"
     ]
    }
   },
@@ -450,6 +471,9 @@
     "places": [
      "kerma",
      "thebes"
+    ],
+    "rivers": [
+     "nile"
     ]
    }
   },
@@ -511,6 +535,10 @@
     "places": [
      "ur",
      "uruk"
+    ],
+    "rivers": [
+     "tigris",
+     "euphrates"
     ]
    }
   },
@@ -568,6 +596,10 @@
     ],
     "polities": [
      "Babylonia"
+    ],
+    "rivers": [
+     "tigris",
+     "euphrates"
     ]
    }
   },
@@ -767,6 +799,9 @@
     ],
     "polities": [
      "Shang Dynasty"
+    ],
+    "rivers": [
+     "yellow-river"
     ]
    }
   },

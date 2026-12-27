@@ -269,6 +269,9 @@
     "polities": [
      "Kingdom of Kush",
      "Kingdom of Axum"
+    ],
+    "rivers": [
+     "nile"
     ]
    }
   }
@@ -432,6 +435,9 @@
      "Magadha - Haryanka dynasty",
      "Greek City-States",
      "Achaemenid Empire"
+    ],
+    "rivers": [
+     "ganges"
     ]
    }
   }

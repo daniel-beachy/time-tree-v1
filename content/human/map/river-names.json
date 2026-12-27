@@ -1,0 +1,14 @@
+[
+ { "id": "nile", "label": "Nile", "names": ["Nile"], "at": [[32.6, 26.2], [30.9, 29.2], [31.2, 19.6], [33.3, 17.3]] },
+ { "id": "tigris", "label": "Tigris", "names": ["Tigris", "Dicle"], "at": [[45.9, 32.6], [43.4, 35.6], [41.2, 37.6]] },
+ { "id": "euphrates", "label": "Euphrates", "names": ["Euphrates", "Al Furat", "Firat"], "at": [[41.2, 34.4], [39.2, 35.9], [38.0, 37.0]] },
+ { "id": "indus", "label": "Indus", "names": ["Indus"], "at": [[70.7, 29.6], [68.4, 26.4], [71.5, 32.4]] },
+ { "id": "yellow-river", "label": "Yellow River", "names": ["Huang"], "at": [[110.4, 37.5], [107.5, 40.7], [118.0, 37.3]] },
+ { "id": "yangtze", "label": "Yangtze", "names": ["Yangtze", "Chang Jiang", "Jinsha"], "at": [[112.0, 29.9], [117.0, 30.5], [106.5, 29.6]] },
+ { "id": "ganges", "label": "Ganges", "names": ["Ganges"], "at": [[85.1, 25.6], [80.4, 26.5]] },
+ { "id": "danube", "label": "Danube", "names": ["Danube", "Donau"], "at": [[24.5, 43.7], [19.0, 47.0], [14.3, 48.3]] },
+ { "id": "niger", "label": "Niger", "names": ["Niger"], "at": [[-4.0, 15.5], [3.3, 12.0], [6.6, 7.5]] },
+ { "id": "volga", "label": "Volga", "names": ["Volga"], "at": [[46.5, 50.2], [49.0, 54.5]] },
+ { "id": "don", "label": "Don", "names": ["Don"], "at": [[41.5, 49.7], [39.3, 51.5]] },
+ { "id": "mississippi", "label": "Mississippi", "names": ["Mississippi"], "at": [[-90.9, 34.5], [-91.3, 41.0]] }
+]
