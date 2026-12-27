@@ -27,6 +27,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-26 23:06 UTC | lock | D8a
 2026-12-26 23:16 UTC | done | D8a | First six stops of chapter 4 checked with records; the Great Pyramid moved from 2560 to about 2600 BCE, Uruk and early writing now rest on open sources instead of one unopenable book, about ten overstatements fixed, eight sources added; six sources read as abstracts only. D8b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 2026-12-27 00:06 UTC | lock | D8b
+2026-12-27 00:16 UTC | done | D8b | Last seven stops of chapter 4 checked with records, chapter 4 complete; the source of the Uluburun tin and Enheduanna's authorship are now shown as disputed, a Hammurabi quote corrected, about eight overstatements fixed, two sources added and one that no longer opens replaced; steppe-herders and caral re-opened and both pass; three papers read as abstracts only, one book as a sample. Subagents: one second reader (Opus)
 
 ## For the owner
 
@@ -58,6 +59,11 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-26, D8a: the introduction to chapter 4 now says cities appeared "in several parts of the world" instead of "separately", because no listed source says that of all five places. To reverse it, cite one that does and edit `content/human/chapters.json`.
 - 2026-12-26, D8a: two sources are magazine pieces: a Smithsonian article for what the papyrus logbooks record, and a London Review of Books review for the date of Khufu's burial. Tallet's own article opens only as an abstract.
 - 2026-12-26, for H3: in chapter 4, "Giza" sits on top of "Memphis" at every width, and at 375 px "Harappa" and "Mohenjo-daro" nearly touch, as do "Corded Ware" and "Yamnaya steppe".
+- 2026-12-27, D8b: `uluburun` no longer says where the ship's tin came from as a fact, because a 2023 paper rejects the 2022 result; both views are given, and the map marks Turkey, Central Asia and south-west England with question marks. To reverse it, restore the old sentence and labels, drop `berger-2023-uluburun`, and check the stop again.
+- 2026-12-27, D8b: `sargon-and-enheduanna` is now marked debated, because some scholars doubt that Enheduanna wrote the poems as they survive. The title still says "the first author we can name". To reverse it, set `confidence` back, cut the "What's in question" note and check the stop again.
+- 2026-12-27, D8b: the Oxford translation of Enheduanna's hymn (`etcsl-inana-b`) refused every request, so it was replaced by a National Geographic article. If it opens again, it is the better page for readers who want the poem itself.
+- 2026-12-27, D8b: the introduction to chapter 4 no longer lists mathematics and taxes as inventions of the first cities, because no source of its stops says so. To reverse it, cite one that does and edit `content/human/chapters.json`.
+- 2026-12-27, for H3: in chapter 4, "Uluburun wreck" and "Taurus: tin?" sit on top of each other at every width, as do "Ur" and "Uruk", "Babylon" and "Babylonia", and "Anyang" and "Shang Dynasty".
 
 ## D1: which sources open from here (2026-12-26)
 
