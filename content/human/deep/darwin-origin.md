@@ -14,7 +14,7 @@ Darwin's diary and letters survive, as do his publisher's records, so the book's
 
 It is often said that all 1,250 copies sold to the public on the first day. Darwin wrote as much in his diary. The bibliographer R. B. Freeman showed that this is a mistake: booksellers ordered about 1,500 copies at the publisher's trade sale two days earlier, and only about 1,170 were available to them. Nobody could know how quickly shops then sold them.
 
-The book sold quickly, but it also provoked outrage from some members of the Church of England, because it implicitly contradicted the belief in divine creation, and Darwin was accused of blasphemy. Critics also complained that he had not said enough about earlier writers on evolution, so he added a historical sketch to the third edition.
+The book soon became a bestseller, but it also provoked outrage from some members of the Church of England, because it implicitly contradicted the belief in divine creation, and Darwin was accused of blasphemy. Critics also complained that he had not said enough about earlier writers on evolution, so he added a historical sketch to the third edition.
 
 ## Why it matters
 
