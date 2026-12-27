@@ -1046,3 +1046,13 @@ Eighteen stops now have a picture, six in each chapter. Each shows the actual ob
 - **Height limit:** 380 px, 250 px on phones, so the text stays in view.
 - **Ice core:** NASA's page credits the laboratory but names no licence. The laboratory's staff were U.S. Geological Survey employees, and Wikimedia Commons lists the neighbouring section of the same core (GISP2, 1,837 metres) as public domain for that reason.
 - **Tried and left out:** Jericho's tower, Lake Toba and a Mehrgarh figurine (the files are on Wikimedia Commons, which refuses downloads from here), the *Homo sapiens* skull from Jebel Irhoud and the Olorgesailie hand axes (share-alike licences), and the Jōmon pots (only drawings). How to find pictures from the cloud is at the end of `docs/source-access.md`.
+
+### D11b: pictures for chapters 4 to 6 (2026-12-27, Opus)
+
+Twenty more stops have a picture: six in chapter 4, seven each in chapters 5 and 6. Twelve are from the Cleveland Museum of Art and three from the Art Institute of Chicago (CC0, read in each object's record), one from the Wellcome Collection (CC BY 4.0) and four from open papers (CC BY 4.0, read in each paper's licence statement).
+
+- **Captions** say only what the object's record or the figure's own caption says.
+- **An object of the kind, not the very one in the text:** the bull seal (`uruk`) and the tablet (`writing-begins`) come from Mesopotamia, but their records don't name Uruk. The tablet is a medical one and has no date in its record, which the caption says.
+- **`black-death`** shows two of the tombstones the stop is about. The writing on one was traced in black by the researchers; the caption says so.
+- **`polynesian-voyagers`** shows a 3D model made from drone photos of the real quarry, not a drawing; the caption says so.
+- **Tried and left out:** Hammurabi's pillar and a Roman road (Library of Congress: its record pages stopped answering, so the rights couldn't be read), Kerma, Lapita and Caral (no openly licensed photo found), the Uluburun ingots (the open paper shows tin from other wrecks), and a jade teapot from Great Zimbabwe (no date for it, and it looks recent).

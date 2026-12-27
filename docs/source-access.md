@@ -484,7 +484,10 @@ Measured on 2026-12-27 for item D11a.
 | Papers in PMC, including Nature and Science Advances | mostly | licence and captions from E-utilities; picture links (`cdn.ncbi.nlm.nih.gov/pmc/blobs/...`) are in the article's web page. If that shows a check page, try once more later. Check for CC BY: many are CC BY-NC |
 | eLife (CC BY) | yes | `iiif.elifesciences.org/lax/<number>%2Felife-<number>-fig1-v1.tif/full/1500,/0/default.jpg` |
 | National Park Service, NASA | yes | the picture's address on its page; read the credit under it, since some belong to others |
+| Art Institute of Chicago | yes | `api.artic.edu/api/v1/artworks/search?query[term][is_public_domain]=true&fields=id,title,date_display,image_id&q=...`; picture at `www.artic.edu/iiif/2/<image_id>/full/1686,/0/default.jpg` (some come only at 843 px) |
+| Minneapolis Institute of Art | search yes, pictures not tried | `search.artsmia.org/<words>`; take only `rights_type` Public Domain |
+| Library of Congress | on and off (503 after about ten requests) | `www.loc.gov/photos/?fo=json&q=...`; picture files on `tile.loc.gov` open, but read the rights on the item's page first |
 | Wellcome Collection, Cleveland Museum of Art | yes | `api.wellcomecollection.org/catalogue/v2/images?query=...&locations.license=cc-by,pdm,cc-0`; `openaccess-api.clevelandart.org/api/artworks/?q=...&cc0=1&has_image=1` |
-| The Met | search yes, objects on and off (410 on old addresses, 429 when busy) | `collectionapi.metmuseum.org/public/collection/v1.1/search?hasImages=true&isPublicDomain=true&q=...` |
+| The Met | search yes, objects no (404 for all eight tried in D11b; 410 on old addresses) | `collectionapi.metmuseum.org/public/collection/v1.1/search?hasImages=true&isPublicDomain=true&q=...` |
 | Wikimedia Commons | pages yes, picture files no (429, also in the sizes it recommends) | file pages are still good for reading a licence |
 | Openverse, Springer's picture server, Smithsonian | no (429, 503, 403) | |
