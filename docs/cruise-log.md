@@ -49,6 +49,8 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 06:22 UTC | lock | H3
 2026-12-27 06:33 UTC | done | H3 | Labels are placed by importance and never touch: 42 pairs touched at 1440 px and 133 at 375 px, now none, and none sits on a highlighted place (also 0 at 1024 px). `npm run check:labels` checks all 111 map stops. State names stay on their state or get a thin line to it. Looked at every map at 375 px and most at 1440 px, small; five names don't fit at 375 px. Label movement while panning was timed (6 ms a frame at 4x slowdown), not watched. Subagents: none
 2026-12-27 07:06 UTC | lock | H4
+2026-12-27 07:13 UTC | done | H4 | A page of 30 screens, one for every 10,000 years, opened from the landing page, with 54 checked stops at their true place, a marker and a skip to farming; `npm run check:scale` measures it. Also fixed: Back from a chapter could be overwritten by the chapter's own address. Looked at 1440, 1024 and 375 px; 60 frames a second at 4x slowdown in headless Chromium, not tried on a real phone. Subagents: none
+2026-12-27 07:13 UTC | lock | H5
 
 ## For the owner
 
@@ -117,6 +119,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-27, for H5: names that find no room: "Nazi Germany" on `second-world-war` at 1024 and 375 px (the "Auschwitz-Birkenau" label covers it at that zoom), "Kingdom of the Franks" on `plagues-and-falls` at the same widths, and at 375 px "Sri Lanka" on `empires-end` and "Viking settlements" on `norse-in-newfoundland`. A closer view on those stops would help.
 - 2026-12-27, for H5: "Beringia" on `first-dogs` never shows, because its point (170 degrees west) is at the far left of the world, not beside Siberia. Moving the label to about 178 degrees east would fix it.
 - 2026-12-27, for H5: the world map fills only about half the height of the panel at 1440 px, with empty sea above and below it.
+- 2026-12-27, H4: the long scroll is its own page (`#/human/to-scale`) with a button under the strip on the landing page, because 30 screens in the middle of the landing page would bury the chapters. To reverse it, put `LongScroll` in `src/human/Landing.tsx` in place of the button.
 
 ## D1: which sources open from here (2026-12-26)
 
