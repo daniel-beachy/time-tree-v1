@@ -122,7 +122,17 @@
     ]
    }
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/rise-of-islam.webp",
+   "width": 1280,
+   "height": 957,
+   "alt": "A parchment page of angular Arabic writing in gold, inside a patterned border.",
+   "caption": "A page of a Qur'an written in gold on parchment in North Africa in the 800s.",
+   "credit": "Cleveland Museum of Art",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1993.39.2.a"
+  }
  },
  {
   "id": "maya-and-cahokia",
@@ -391,7 +401,17 @@
     ]
    }
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/swahili-and-great-zimbabwe.webp",
+   "width": 1280,
+   "height": 718,
+   "alt": "Part of a broken white porcelain dish painted with blue flowers and dots.",
+   "caption": "Chinese blue-and-white porcelain found at Great Zimbabwe.",
+   "credit": "Chirikure and others 2017, PLOS ONE (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1371/journal.pone.0178335"
+  }
  },
  {
   "id": "norse-in-newfoundland",
@@ -471,7 +491,17 @@
     }
    ]
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "image": {
+   "src": "img/human/norse-in-newfoundland.webp",
+   "width": 693,
+   "height": 462,
+   "alt": "Four pieces of dark old wood: a split log, a gnarled stump, a thin branch and a curved stick.",
+   "caption": "Wood from the Norse camp. All but the curved stick could be dated, to trees felled in 1021. X marks where samples were taken; the bars are five centimetres long.",
+   "credit": "M. Kuitems, in Kuitems and others 2021, Nature",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1038/s41586-021-03972-8"
+  }
  },
  {
   "id": "chola-srivijaya-angkor",
@@ -542,6 +572,16 @@
      "Khmer Empire"
     ]
    }
+  },
+  "image": {
+   "src": "img/human/chola-srivijaya-angkor.webp",
+   "width": 1060,
+   "height": 1280,
+   "alt": "A bronze figure with four arms dancing on one leg inside a ring of flames.",
+   "caption": "The Hindu god Shiva as Lord of the Dance, cast in bronze in Chola south India in the 1000s.",
+   "credit": "Cleveland Museum of Art (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.clevelandart.org/art/1930.331"
   }
  },
  {
@@ -630,6 +670,16 @@
      "text": "Samoa"
     }
    ]
+  },
+  "image": {
+   "src": "img/human/polynesian-voyagers.webp",
+   "width": 990,
+   "height": 899,
+   "alt": "Large stone figures lying side by side in a rock-cut trench, still joined to the rock beneath.",
+   "caption": "Unfinished statues, called moai, still attached to the rock in a quarry on Rapa Nui. This is a 3D model built from drone photos.",
+   "credit": "Lipo and others 2025, PLOS ONE (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1371/journal.pone.0336251"
   }
  },
  {
@@ -842,6 +892,16 @@
      "Cuzco"
     ]
    }
+  },
+  "image": {
+   "src": "img/human/tenochtitlan-and-cusco.webp",
+   "width": 864,
+   "height": 990,
+   "alt": "A square block of grey stone carved with a sun-like sign in the centre and other signs around it.",
+   "caption": "A stone from the ritual centre of Tenochtitlan, carved about 1503 for the start of Moctezuma II's reign. The sign in the centre stands for the present age of the world.",
+   "credit": "Art Institute of Chicago (cropped)",
+   "licence": "CC0",
+   "sourceUrl": "https://www.artic.edu/artworks/75644"
   }
  },
  {
@@ -916,6 +976,16 @@
      "text": "Issyk-Kul"
     }
    ]
+  },
+  "image": {
+   "src": "img/human/black-death.webp",
+   "width": 489,
+   "height": 266,
+   "alt": "Two rounded grey tombstones. On the left one, writing and a cross are traced in black.",
+   "caption": "Two of the tombstones from Kyrgyzstan that name pestilence, from 1338 and 1339. On the left one, the researchers traced the inscription.",
+   "credit": "P.-G. Borbone, in Spyrou and others 2022, Nature (cropped)",
+   "licence": "CC BY 4.0",
+   "sourceUrl": "https://doi.org/10.1038/s41586-022-04800-3"
   }
  },
  {
