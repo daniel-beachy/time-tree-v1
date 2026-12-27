@@ -36,6 +36,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 03:17 UTC | done | D10a | First seven stops of chapter 9 checked with records; military losses of 1914 to 1918 shown as estimates, a death toll given for the Partition of India, the number of named Holocaust victims updated, fertiliser dates and the blame for the Green Revolution's harm corrected, chapter intro reworded, two sources added; two papers read as abstracts only. D10b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 2026-12-27 04:06 UTC | lock | D10b
 2026-12-27 04:14 UTC | done | D10b | Last seven stops of chapter 9 checked with records, chapter 9 complete, so all 119 stops are now checked; an outdated claim about antibiotics corrected, about eight wordings softened or made clearer, three sources added; second-world-war and china-revolution-famine-reform re-opened and both pass. Subagents: one second reader (Opus)
+2026-12-27 04:14 UTC | lock | D11a
 
 ## For the owner
 
