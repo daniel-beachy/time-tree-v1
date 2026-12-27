@@ -12,7 +12,7 @@ import type { Feature, FeatureCollection, Geometry, Position } from 'geojson';
 import { feature } from 'topojson-client';
 import { loadJson } from '../lib/content';
 import type { LayerId, MapState, RegionId } from '../lib/types';
-import { around, inside, LabelSheet, near, slice, type Ask, type Box, type Slices } from './labels';
+import { apart, around, at, beads, covers, hearts, inside, LabelSheet, near, slice, type Box, type Slices, type Spots, type Try } from './labels';
 import { loadRelief, type Relief, type ReliefSize } from './relief';
 import { PAD, type ReliefLevel } from './reliefMath';
 
@@ -536,26 +536,34 @@ export class MapEngine {
     const placeAt = spot ? scr(spot) : null;
     const dot = ([px, py]: [number, number], r: number): Box => [px - r, py - r, px + r, py + r];
     const lit = cities.filter((d) => hiPlaces.has(String(d.f.properties.id)));
-    const lines = [...routesShown, ...farmShown].flatMap(({ d }) => this.beads(d, scr));
+    const lines = [...routesShown, ...farmShown].flatMap(({ d }) => { const p = d.pts?.map(scr) ?? []; return p.slice(1).flatMap((q, i) => beads(p[i], q)); });
     const sheet = new LabelSheet(w, h, (t, size, italic) => this.width(t, size, italic),
       [...(placeAt ? [dot(placeAt, 10)] : []), ...lit.map((d) => dot(scr(d.xy!), 9)), ...this.covered],
       [...cities.map((d) => dot(scr(d.xy!), 3)), ...lines]);
-    const ask = (text: unknown, sizes: number[], spots: Ask['spots'], color: string, alpha = 1, italic = false) => sheet.place({ text: String(text), sizes, spots, color, alpha, italic });
+    const askTries = (text: unknown, tries: Try[], color: string, alpha = 1, italic = false) => sheet.place({ text: String(text), tries, color, alpha, italic });
+    const ask = (text: unknown, sizes: number[], spots: Spots, color: string, alpha = 1, italic = false) => askTries(text, at(sizes, spots), color, alpha, italic);
 
     // In order of importance: what the stop points at, what it says, then the background.
     for (const d of lit) ask(d.f.properties.name, [13, 12, 11], around(scr(d.xy!), 9), COLORS.accent, a('cities'));
     for (const l of s.labels ?? []) {
       const p = this.projection([l.lon, l.lat]); if (!p) continue;
-      const at = scr(p), onPlace = placeAt && Math.hypot(at[0] - placeAt[0], at[1] - placeAt[1]) < 14;
-      ask(l.text, [12, 11], onPlace ? around(placeAt, 10) : near(at), COLORS.said, this.anim ? 0.5 : 1, true);
+      const l0 = scr(p), onPlace = placeAt && Math.hypot(l0[0] - placeAt[0], l0[1] - placeAt[1]) < 14;
+      ask(l.text, [12, 11], onPlace ? around(placeAt, 10) : near(l0), COLORS.said, this.anim ? 0.5 : 1, true);
     }
     const sized = a('polities') > 0 ? polities.filter((d) => d.xy).sort((p, q) => (q.size ?? 0) - (p.size ?? 0)) : [];
     const frame = { k, x, y, w, h };
-    for (const d of sized) if (isHi(d)) ask(d.f.properties.name, [12.5, 11, 10], inside(this.slicesOf(d), frame, true), COLORS.text, a('polities'));
+    // A named state's label goes inside it, else a little over its edges, else beside it with a line to it.
+    const hiStates = sized.filter(isHi);
+    for (const d of hiStates) {
+      const sl = this.slicesOf(d), rest = hiStates.filter((o) => o !== d).map((o) => this.slicesOf(o));
+      const tries: Try[] = [...at([12.5, 11, 10], inside(sl, frame)), ...at([11, 10], inside(sl, frame, 0.5))];
+      for (const to of hearts(sl, frame)) tries.push(...at([11, 10], apart(to, (px, py) => rest.some((o) => covers(o, frame, px, py)))).map((t) => ({ ...t, to })));
+      askTries(d.f.properties.name, tries, COLORS.text, a('polities'));
+    }
     for (const { d, o, on } of [...farmShown].sort((p, q) => Number(q.on) - Number(p.on))) {
       const line = d.f.geometry.type === 'LineString';
-      const label = line ? d.f.properties.label : d.f.properties.name, at = line ? d.pts?.[d.pts.length - 1] : d.xy;
-      if (label && at) ask(label, on ? [12, 11] : [11, 10], line ? around(scr(at), 8) : near(scr(at)), COLORS.farmText, Math.max(o, 0.6));
+      const label = line ? d.f.properties.label : d.f.properties.name, p = line ? d.pts?.[d.pts.length - 1] : d.xy;
+      if (label && p) ask(label, on ? [12, 11] : [11, 10], line ? around(scr(p), 8) : near(scr(p)), COLORS.farmText, Math.max(o, 0.6));
     }
     if (a('hominins') > 0) for (const d of this.layers.get('hominins') ?? []) if (d.xy && this.alive(d.f.properties)) ask(d.f.properties.name, [11, 10], d.path ? near(scr(d.xy)) : around(scr(d.xy), 16), '#e8a48f', a('hominins'), true);
     for (const { d, o } of routesShown) {
@@ -567,11 +575,18 @@ export class MapEngine {
     let n = 0;
     for (const d of sized) {
       if (n >= MAX_POLITY_LABELS || (d.size ?? 0) * k * (w / 360) < 34) break;
-      if (!isHi(d) && ask(d.f.properties.name, [11, 10, 9], inside(this.slicesOf(d), frame, false), COLORS.muted, a('polities') * 0.9)) n++;
+      if (!isHi(d) && ask(d.f.properties.name, [11, 10, 9], inside(this.slicesOf(d), frame), COLORS.muted, a('polities') * 0.9)) n++;
     }
     if (k >= 2.5) for (const d of cities) if (!hiPlaces.has(String(d.f.properties.id))) ask(d.f.properties.name, [11, 10], (tw, th) => around(scr(d.xy!), 4)(tw, th).slice(0, 4), COLORS.text, a('cities'));
 
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineWidth = 3; ctx.strokeStyle = COLORS.halo;
+    for (const { line, alpha } of sheet.placed) if (line) {
+      const [x0, y0, x1, y1] = line, trace = () => { ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke(); };
+      ctx.globalAlpha = alpha; trace();
+      ctx.lineWidth = 1; ctx.strokeStyle = COLORS.text; trace();
+      ctx.fillStyle = COLORS.text; ctx.beginPath(); ctx.arc(x1, y1, 1.8, 0, Math.PI * 2); ctx.fill();
+      ctx.lineWidth = 3; ctx.strokeStyle = COLORS.halo;
+    }
     for (const l of sheet.placed) {
       ctx.font = font(l.size, !!l.italic); ctx.globalAlpha = l.alpha; ctx.fillStyle = l.color;
       ctx.strokeText(l.text, l.x, l.y); ctx.fillText(l.text, l.x, l.y);
@@ -586,15 +601,6 @@ export class MapEngine {
     let v = this.widths.get(key);
     if (v == null) { this.ctx.font = font(size, italic); v = this.ctx.measureText(text).width; this.widths.set(key, v); }
     return v;
-  }
-  /** Small boxes along a line, so names can stay off it. */
-  private beads(d: Drawn, scr: (p: [number, number]) => [number, number]): Box[] {
-    const out: Box[] = [], pts = d.pts?.map(scr) ?? [];
-    for (let i = 1; i < pts.length; i++) {
-      const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], n = Math.min(60, Math.ceil(Math.hypot(x1 - x0, y1 - y0) / 8));
-      for (let j = 0; j <= n; j++) { const px = x0 + ((x1 - x0) * j) / n, py = y0 + ((y1 - y0) * j) / n; out.push([px - 1.5, py - 1.5, px + 1.5, py + 1.5]); }
-    }
-    return out;
   }
   private slicesOf(d: Drawn): Slices {
     if (!d.slices) {

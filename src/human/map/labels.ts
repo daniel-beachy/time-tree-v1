@@ -5,13 +5,17 @@
 export type Box = [number, number, number, number];
 /** The middle of a label for one of its possible places, given the label's width and height. */
 export type Spots = (w: number, h: number) => [number, number][];
-export interface Ask { text: string; sizes: number[]; color: string; alpha: number; italic?: boolean; spots: Spots }
-export interface Placed extends Ask { size: number; x: number; y: number }
+/** One way to place a label: how big, where, and the point a thin line should lead to if the name stands apart from its thing. */
+export interface Try { size: number; spots: Spots; to?: [number, number] }
+export interface Ask { text: string; tries: Try[]; color: string; alpha: number; italic?: boolean }
+export interface Placed extends Ask { size: number; x: number; y: number; /** The leader line, from the label's edge. */ line?: [number, number, number, number] }
+/** The same places at each size, largest first. */
+export const at = (sizes: number[], spots: Spots): Try[] => sizes.map((size) => ({ size, spots }));
 
 const GAP_X = 5, GAP_Y = 2;
 const hit = (a: Box, b: Box, gx = 0, gy = 0) => a[0] < b[2] + gx && b[0] < a[2] + gx && a[1] < b[3] + gy && b[1] < a[3] + gy;
 /** The same name in another spelling counts as the same: Cusco and Cuzco, Chang'an and Changan. */
-const same = (s: string) => s.toLowerCase().normalize('NFD').replace(/[^a-z]/g, '').replace(/z/g, 's');
+const same = (s: string) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '').replace(/z/g, 's');
 
 export class LabelSheet {
   readonly placed: Placed[] = [];
@@ -30,19 +34,33 @@ export class LabelSheet {
   place(a: Ask): boolean {
     const name = same(a.text);
     if (this.names.has(name) || a.alpha <= 0.05) return false;
-    for (const size of a.sizes) {
+    for (const { size, spots, to } of a.tries) {
       const tw = this.measure(a.text, size, !!a.italic), th = size * 1.1;
-      const free = a.spots(tw, th).map(([x, y]) => ({ x, y, box: [x - tw / 2, y - th / 2, x + tw / 2, y + th / 2] as Box }))
-        .filter(({ box: b }) => b[0] >= 3 && b[1] >= 3 && b[2] <= this.w - 3 && b[3] <= this.h - 3
-          && !this.boxes.some((o) => hit(b, o, GAP_X, GAP_Y)) && !this.blocked.some((o) => hit(b, o)));
+      const free = spots(tw, th).map(([x, y]) => ({ x, y, box: [x - tw / 2, y - th / 2, x + tw / 2, y + th / 2] as Box, line: undefined as Placed['line'], beads: [] as Box[] }))
+        .filter((c) => {
+          const b = c.box;
+          if (b[0] < 3 || b[1] < 3 || b[2] > this.w - 3 || b[3] > this.h - 3 || this.boxes.some((o) => hit(b, o, GAP_X, GAP_Y)) || this.blocked.some((o) => hit(b, o))) return false;
+          if (!to) return true;
+          // The line leaves from the nearest edge of the label and may not run through another one.
+          const x = Math.max(b[0], Math.min(b[2], to[0])), y = Math.max(b[1], Math.min(b[3], to[1]));
+          c.line = [x, y, to[0], to[1]]; c.beads = beads([x, y], to);
+          return !c.beads.some((d) => this.boxes.some((o) => hit(d, o)));
+        });
       const best = free.find(({ box }) => !this.avoid.some((o) => hit(box, o))) ?? free[0];
       if (!best) continue;
-      this.boxes.push(best.box); this.names.add(name);
-      this.placed.push({ ...a, size, x: best.x, y: best.y });
+      this.boxes.push(best.box); this.names.add(name); this.blocked.push(...best.beads);
+      this.placed.push({ ...a, size, x: best.x, y: best.y, line: best.line });
       return true;
     }
     return false;
   }
+}
+
+/** Small boxes along a line, so names can stay off it. */
+export function beads([x0, y0]: [number, number], [x1, y1]: [number, number]): Box[] {
+  const n = Math.min(60, Math.ceil(Math.hypot(x1 - x0, y1 - y0) / 8)), out: Box[] = [];
+  for (let j = 0; j <= n; j++) { const x = x0 + ((x1 - x0) * j) / (n || 1), y = y0 + ((y1 - y0) * j) / (n || 1); out.push([x - 1.5, y - 1.5, x + 1.5, y + 1.5]); }
+  return out;
 }
 
 /** Around a dot of radius `r`: above, below, beside, then the corners. */
@@ -89,45 +107,75 @@ export function slice(rings: [number, number][][], home?: [number, number] | nul
   };
 }
 
+export interface Frame { k: number; x: number; y: number; w: number; h: number }
+
 /**
- * Inside a state where the whole name fits on it, roomiest first and only where it can be seen; with `beside`, also just
- * outside it. `at` turns map units into screen pixels.
+ * Inside a state, roomiest first and only where it can be seen. `over` is how much of the name may stick out in all:
+ * 0 keeps it inside, 0.5 lets a quarter hang over each side, as printed maps do with small states.
  */
-export const inside = (s: Slices, at: { k: number; x: number; y: number; w: number; h: number }, beside: boolean): Spots => (tw, th) => {
+export const inside = (s: Slices, f: Frame, over = 0): Spots => (tw, th) => {
   const out: [number, number][] = [];
   for (const { box, step, rows } of s.parts) {
     const found: { x: number; y: number; score: number }[] = [];
-    const reach = Math.floor(th / 2 / (step * at.k) + 0.5), midY = ((box[1] + box[3]) / 2) * at.k + at.y;
+    // How many slices the letters reach into, up and down. Those must be inside too, unless the name may stick out.
+    const reach = over ? 0 : Math.floor(th / 2 / (step * f.k) + 0.5), midY = ((box[1] + box[3]) / 2) * f.k + f.y;
     rows.forEach((spans, r) => {
-      const y = (box[1] + (r + 0.5) * step) * at.k + at.y;
-      if (y < th || y > at.h - th) return;
+      const y = (box[1] + (r + 0.5) * step) * f.k + f.y;
+      if (y < th || y > f.h - th || r < reach || r + reach >= ROWS) return;
       for (const [a, b] of spans) {
-        let x0 = a * at.k + at.x, x1 = b * at.k + at.x;
-        // The rows the letters reach into must be inside too.
-        for (let i = Math.max(0, r - reach); i <= Math.min(ROWS - 1, r + reach); i++) {
+        let x0 = Math.max(4, a * f.k + f.x), x1 = Math.min(f.w - 4, b * f.k + f.x);
+        for (let i = r - reach; i <= r + reach && x1 > x0; i++) {
           if (i === r) continue;
-          const over = rows[i].map(([c, d]) => [Math.max(x0, c * at.k + at.x), Math.min(x1, d * at.k + at.x)]).sort((p, q) => q[1] - q[0] - (p[1] - p[0]))[0];
-          if (!over || over[1] <= over[0]) { x1 = x0; break; }
-          x0 = over[0]; x1 = over[1];
+          const shared = rows[i].map(([c, d]) => [Math.max(x0, c * f.k + f.x), Math.min(x1, d * f.k + f.x)]).sort((p, q) => q[1] - q[0] - (p[1] - p[0]))[0];
+          if (shared) [x0, x1] = shared; else x1 = x0;
         }
-        if (r - reach < 0 || r + reach > ROWS - 1) x1 = Math.min(x1, x0 + (step * at.k >= th ? x1 - x0 : 0));
-        x0 = Math.max(x0, 4); x1 = Math.min(x1, at.w - 4);
         const room = x1 - x0 - tw - 4;
-        if (room < 0) continue;
+        if (x1 <= x0 || room < -over * tw) continue;
         const off = Math.abs(y - midY) * 0.6;
         found.push({ x: (x0 + x1) / 2, y, score: Math.min(room, tw) - off });
-        if (room > tw * 0.4) for (const f of [0.2, 0.8]) found.push({ x: x0 + tw / 2 + 2 + room * f, y, score: Math.min(room, tw) - off - tw * 0.5 });
+        if (room > tw * 0.4) for (const g of [0.2, 0.8]) found.push({ x: x0 + tw / 2 + 2 + room * g, y, score: Math.min(room, tw) - off - tw * 0.5 });
       }
     });
-    found.sort((a, b) => b.score - a.score);
-    for (const f of found.slice(0, 40)) out.push([f.x, f.y]);
-  }
-  if (beside && s.parts.length) {
-    const [a, b, c, d] = s.parts[0].box, x0 = a * at.k + at.x, y0 = b * at.k + at.y, x1 = c * at.k + at.x, y1 = d * at.k + at.y;
-    const x = (x0 + x1) / 2, y = (y0 + y1) / 2;
-    // On the shape's own middle if it is small, then around it.
-    out.push([x, y0 - th * 0.7], [x, y1 + th * 0.7], [x1 + tw / 2 + 4, y], [x0 - tw / 2 - 4, y], [x1 + tw * 0.3, y0 - th * 0.7], [x0 - tw * 0.3, y0 - th * 0.7], [x1 + tw * 0.3, y1 + th * 0.7], [x0 - tw * 0.3, y1 + th * 0.7]);
-    for (const f of [1.8, 2.9]) out.push([x, y0 - th * f], [x, y1 + th * f]);
+    found.sort((p, q) => q.score - p.score);
+    for (const c of found.slice(0, 40)) out.push([c.x, c.y]);
   }
   return out;
+};
+
+/** Whether a point on screen lies in the state. */
+export const covers = (s: Slices, f: Frame, x: number, y: number) => s.parts.some(({ box, step, rows }) => {
+  const mx = (x - f.x) / f.k, row = rows[Math.floor(((y - f.y) / f.k - box[1]) / step)];
+  return !!row?.some(([a, b]) => mx >= a && mx <= b);
+});
+
+/** Points a leader line may end on: the middle of the widest slice that can be seen, then others spread up and down the shape. */
+export function hearts(s: Slices, f: Frame): [number, number][] {
+  for (const { box, step, rows } of s.parts) {
+    const mid: { p: [number, number]; wide: number }[] = [];
+    rows.forEach((spans, r) => {
+      const y = (box[1] + (r + 0.5) * step) * f.k + f.y;
+      if (y < 6 || y > f.h - 6) return;
+      let row: { p: [number, number]; wide: number } | null = null;
+      for (const [a, b] of spans) {
+        const x0 = Math.max(6, a * f.k + f.x), x1 = Math.min(f.w - 6, b * f.k + f.x);
+        if (x1 > x0 && x1 - x0 > (row?.wide ?? 0)) row = { p: [(x0 + x1) / 2, y], wide: x1 - x0 };
+      }
+      if (row) mid.push(row);
+    });
+    if (!mid.length) continue;
+    const best = mid.reduce((p, q) => (q.wide > p.wide ? q : p));
+    return [best, ...[0.5, 0.25, 0.75, 0.1, 0.9].map((q) => mid[Math.floor(q * (mid.length - 1))])].map((m) => m.p);
+  }
+  return [];
+}
+
+/** Around a point at growing distances, for a name with a leader line. Places for which `poor` is true come last. */
+export const apart = ([x, y]: [number, number], poor: (x: number, y: number) => boolean): Spots => (tw, th) => {
+  const good: [number, number][] = [], rest: [number, number][] = [];
+  for (const d of [10, 18, 28, 40, 56, 76, 100]) for (const deg of [270, 90, 0, 180, 315, 225, 45, 135, 292, 248, 68, 112]) {
+    const c = Math.cos((deg * Math.PI) / 180), v = Math.sin((deg * Math.PI) / 180);
+    const p: [number, number] = [x + c * (d + tw / 2), y + v * (d + th / 2)];
+    ([-0.4, 0, 0.4].some((q) => poor(p[0] + q * tw, p[1])) ? rest : good).push(p);
+  }
+  return [...good, ...rest];
 };

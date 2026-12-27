@@ -65,8 +65,8 @@ await Promise.all(SCREENS.flatMap(([w, h, dpr]) => [0, 1].map(async (half) => {
       if (at.some((p) => hit(a.box, p))) add('place', a.t);
       if (r.panels.some((p) => hit(a.box, p))) add('panel', a.t);
     });
-    const drawn = new Set(r.text.map((t) => t.t.toLowerCase()));
-    for (const t of [...(s.map.labels ?? []).map((l) => l.text), ...(s.map.highlight?.polities ?? [])]) if (!drawn.has(t.toLowerCase())) add('left out', t);
+    const drawn = new Set(r.text.map((t) => t.t.toLowerCase().replace(/z/g, 's')));
+    for (const t of [...(s.map.labels ?? []).map((l) => l.text), ...(s.map.highlight?.polities ?? [])]) if (!drawn.has(t.toLowerCase().replace(/z/g, 's'))) add('left out', t);
     if (shots) await page.locator('.hs-mapcol').screenshot({ path: join(shots, `${s.chapter}-${String(stops.indexOf(s)).padStart(3, '0')}-${s.id}-${w}.png`) });
   }
   await ctx.close();
