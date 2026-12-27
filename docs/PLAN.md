@@ -1063,5 +1063,5 @@ Eighteen more stops have a picture: six in chapter 7, seven in chapter 8 and fiv
 
 - **Captions** say only what the picture's record says, or what can be read in the picture. That the bars on John Snow's map mark deaths comes from his own book (Project Gutenberg 72894).
 - **Pictures by people of the time**, called what they are: Akbar's elephant hunt was painted for him some 40 years later, the screen in `tokugawa-and-qing` shows Portuguese merchants before they were shut out, and `meiji-japan` has a Japanese print of Perry.
-- **`first-world-war`** shows wounded soldiers being treated, from a page printed at the time. No faces or injuries can be made out.
+- **`first-world-war`** shows wounded soldiers being treated, from a page printed at the time. Nothing graphic can be seen.
 - **Tried and left out:** a 1750 engraving of a Potosí mine and lithographs of an opium factory (artists' impressions), and Wedgwood's anti-slavery medallion (the stop doesn't cover abolition). No good free picture turned up for the Great Dying, Haiti, the Scramble for Africa, the Second World War, the end of empires, China or the web.
