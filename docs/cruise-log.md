@@ -33,6 +33,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 02:06 UTC | lock | D9b
 2026-12-27 02:15 UTC | done | D9b | Last six stops of chapter 8 checked with records, chapter 8 complete; the Darwin and Wallace announcement, the ban on Chinese labourers, who could vote in Meiji Japan, a wrong metric figure for the first flight and the order of events in the Herero genocide corrected, a map added to the first flight, four sources added; haitian-revolution and first-billion re-opened and both pass; two papers read as abstracts only. Subagents: one second reader (Opus)
 2026-12-27 03:06 UTC | lock | D10a
+2026-12-27 03:17 UTC | done | D10a | First seven stops of chapter 9 checked with records; military losses of 1914 to 1918 shown as estimates, a death toll given for the Partition of India, the number of named Holocaust victims updated, fertiliser dates and the blame for the Green Revolution's harm corrected, chapter intro reworded, two sources added; two papers read as abstracts only. D10b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 
 ## For the owner
 
@@ -78,6 +79,11 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-27, D9b: `first-flight` is now titled "The first successful aeroplane flight" and shows feet before metres, because the Smithsonian page's own metric figure is wrong (852 feet is 260 metres, not 255.6). To reverse it, edit the stop and check it again.
 - 2026-12-27, D9b: `first-flight` had no map and showed Africa from the stop before, so it got one of the United States in 1900. To reverse it, remove `map` from the stop.
 - 2026-12-27, for H3: in chapter 8, "Empire of Japan" sits on top of "Edo (Tokyo)" on `meiji-japan` at every width, and "London" on "Amsterdam" on `darwin-origin` at 1024 and 375 px.
+- 2026-12-27, D10a: `empires-end` now gives 200,000 to two million deaths at the Partition of India, from an article by the historian Sarah Ansari in The Conversation, a magazine site. To reverse it, restore "with great loss of life", drop `ansari-2017`, and check the stop again.
+- 2026-12-27, D10a: `second-world-war` now says Yad Vashem had recovered five million names by 2025, cited to NBC News because Yad Vashem's announcement didn't open and its FAQ page still says 4.7 million. To reverse it, restore that number, drop `nbc-names-2025`, and check the stop again.
+- 2026-12-27, D10a: the introduction to chapter 9 no longer mentions electricity or computers, because no stop covers them, and says "nearly half" of the chapter is charts (6 of 14 stops). To reverse it, edit `content/human/chapters.json`.
+- 2026-12-27, for the owner to decide: `first-world-war` doesn't mention the Armenian genocide. The fact-check rules forbid adding new subjects. The Holocaust Encyclopedia, already cited there, has an article on it.
+- 2026-12-27, for H3: in chapter 9, on `first-world-war` the label "Kingdom of Great Britain" sits near Turkey and "German Empire" inside Russia at every width; "Weimar Republic" overlaps the Soviet label at 375 px; on `empires-end` "Islamic Republic of Pakistan", "Republic of India" and "Burma" sit on top of each other, as do "Stalingrad" and "Nazi Germany" on `second-world-war`.
 
 ## D1: which sources open from here (2026-12-26)
 
