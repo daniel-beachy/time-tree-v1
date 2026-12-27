@@ -134,7 +134,8 @@ export function TimeChart({ series, from, to, log, at, marks = [], height, compa
             {marks.map((k, i) => {
               if (k.year > x1 || (k.yearEnd ?? k.year) < x0) return null;
               const cx = (x(Math.max(x0, k.year)) + x(Math.min(x1, k.yearEnd ?? k.year))) / 2;
-              return <text key={k.label} x={Math.min(width - m.r - 4, Math.max(m.l + 4, cx))} y={12 + (i % 2) * 13} textAnchor="middle" className="hs-marklabel">{k.label}</text>;
+              const half = k.label.length * 3.3; // about half the label's width, to keep it on the chart
+              return <text key={k.label} x={Math.min(width - half - 2, Math.max(half + 2, cx))} y={12 + (i % 2) * 13} textAnchor="middle" className="hs-marklabel">{k.label}</text>;
             })}
             {data.map((d, i) => <path key={d.s.id} d={path(d.pts) ?? ''} className="hs-line ahead" style={{ stroke: CHART_COLORS[i] }} />)}
             <g clipPath={`url(#${clip}a)`}>

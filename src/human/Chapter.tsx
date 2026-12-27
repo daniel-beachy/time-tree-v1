@@ -12,7 +12,7 @@ import { ScaleStrip } from './ScaleStrip';
 type Unit = 'date' | 'generations';
 
 /** One chapter: a sticky map driven by whichever stop card is in the reading position. */
-export function Chapter({ index, chapter, stopId, deepOpen }: { index: HumanIndex; chapter: ChapterT; stopId?: string; deepOpen?: boolean }) {
+export function Chapter({ index, chapter, stopId, deepOpen, visit }: { index: HumanIndex; chapter: ChapterT; stopId?: string; deepOpen?: boolean; /** Changes with every new address, also one naming the same stop again. */ visit: unknown }) {
   const [data, setData] = useState<ChapterData | null>(null);
   const [series, setSeries] = useState<Series[]>([]);
   const [err, setErr] = useState<string | null>(null);
@@ -54,6 +54,7 @@ export function Chapter({ index, chapter, stopId, deepOpen }: { index: HumanInde
   // Our own address-bar updates (below) also change the route, so only scroll when the route names a stop we are not already on.
   const activeId = useRef<string | null>(null);
   activeId.current = stop?.id ?? null;
+  const seen = useRef(visit);
   useEffect(() => {
     if (!data) return;
     if (stopId && stopId !== activeId.current) {
@@ -63,10 +64,12 @@ export function Chapter({ index, chapter, stopId, deepOpen }: { index: HumanInde
         const offset = stacked ? (mapPanel.current?.getBoundingClientRect().height ?? 0) + 16 : window.innerHeight * 0.3;
         window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - offset });
       }
-    }
-    if (stopId && deepOpen && data.deep[stopId]) setDeep(stopId);
+    } else if (!stopId && visit !== seen.current) window.scrollTo(0, 0); // the chapter's own number in the rail
+    seen.current = visit;
+    // An address without ?d=1 closes the deep dive that was open.
+    setDeep(stopId && deepOpen && data.deep[stopId] ? stopId : null);
     measure();
-  }, [data, stopId, deepOpen, measure]);
+  }, [data, stopId, deepOpen, visit, measure]);
 
   // Keep the address bar pointing at the stop being read, without adding history entries.
   useEffect(() => {
@@ -168,8 +171,9 @@ export function Chapter({ index, chapter, stopId, deepOpen }: { index: HumanInde
                 from={s.chart.from} to={s.chart.to} log={s.chart.log} marks={s.chart.marks} at={s.yearEnd ?? s.year} />
             )}
             {s.kind === 'chart' && s.chart?.note && <p className="small muted">{s.chart.note}</p>}
-            {s.confidence !== 'established' && (s.debate ?? s.dateNote) && <p className="hs-debate small"><b>What's in question:</b> {s.debate ?? s.dateNote}</p>}
-            {s.confidence === 'established' && s.dateNote && <p className="small muted">{s.dateNote}</p>}
+            {/* A debated stop always says what is in question; an established one can have an open question too. */}
+            {(s.debate || (s.confidence !== 'established' && s.dateNote)) && <p className="hs-debate small"><b>{s.confidence === 'established' ? 'Still argued over:' : "What's in question:"}</b> {s.debate ?? s.dateNote}</p>}
+            {s.dateNote && (s.debate || s.confidence === 'established') && <p className="small muted">{s.dateNote}</p>}
             <div className="hs-actions">
               {s.deep && data?.deep[s.id] && <button className="btn sm hs-deeper" onClick={() => setDeep(s.id)}>Go deeper</button>}
               <details className="hs-src">

@@ -120,7 +120,14 @@
     "polities": [
      "Umayyad Caliphate"
     ]
-   }
+   },
+   "labels": [
+    {
+     "lat": 39.6,
+     "lon": -3.5,
+     "text": "Spain, from 711"
+    }
+   ]
   },
   "checked": "2026-12-26",
   "image": {

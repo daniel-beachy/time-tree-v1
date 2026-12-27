@@ -46,6 +46,11 @@ export function Landing({ index }: { index: HumanIndex }) {
         </div>
       </section>
 
+      <section className="section">
+        <span className="eyebrow">Where it comes from</span>
+        <p className="muted" style={{ maxWidth: 720 }}>Every stop lists its sources, and every one was checked against them. <a href={href('human', ['sources'])}>Sources & method</a> says how, credits the maps and pictures, and lists everything cited.</p>
+      </section>
+
       {pop && (
         <section className="section">
           <span className="eyebrow">People alive, 10,000 BCE to today</span>

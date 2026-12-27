@@ -15,7 +15,8 @@ const num = (n: number) => n.toLocaleString('en-US');
 
 /** Years before 10,000 BCE read as "N years ago"; later ones as calendar dates. */
 const isDeep = (y: Year) => y < -10000;
-const yearsAgo = (y: Year) => sig(2000 - y, 2000 - y >= 100000 ? 2 : 3);
+/** Three figures, so the date above a card never disagrees with the text below it (135,000, not 140,000). */
+const yearsAgo = (y: Year) => sig(2000 - y, 3);
 
 function one(y: Year): string {
   if (isDeep(y)) return `${num(yearsAgo(y))} years ago`;
