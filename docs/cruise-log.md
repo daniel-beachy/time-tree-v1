@@ -57,6 +57,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 07:23 UTC | done | B2 | Done with B1, on the same branch: the second species stays when it is picked first. `npm run check:tree` failed before and passes now
 2026-12-27 07:23 UTC | done | B3 | Same branch and check: Clear, or removing the last species, leaves an empty tree; a first visit still opens the preset
 2026-12-27 07:23 UTC | done | B4 | Same branch and check: no range is shown where none is published, in the quiz (text and bar) and in the pop-up on a fork
+2026-12-27 08:06 UTC | lock | D12
 
 ## For the owner
 
