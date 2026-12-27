@@ -45,6 +45,8 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 06:06 UTC | lock | H1
 2026-12-27 06:13 UTC | done | H1 | Mountains now show on the map at every zoom, drawn off the main thread after the map itself; land off screen is skipped. Checked on 12 stops at 1440, 1024 and 375 px. At 4x CPU slowdown panning has a median of 60 fps, the same as without terrain; headless Chromium has no graphics card, and close up at 2x pixels one frame in ten took 100 ms or more (67 ms or more without terrain), so a real laptop wasn't measured. Subagents: none
 2026-12-27 06:13 UTC | lock | H2
+2026-12-27 06:22 UTC | done | H2 | Rivers and lakes appear with zoom, 20 stops name the rivers they are about, the coast has a soft edge, Antarctica is out of the world view and ice-age maps show no rivers. Looked at 13 stops at 1440 and 375 px and four of them at three zooms; 1024 px was only shot, not looked at closely. Panning at 4x slowdown keeps a median of 60 fps, but close up at 2x pixels one frame in ten still takes over 100 ms without a graphics card. Subagents: none
+2026-12-27 06:22 UTC | lock | H3
 
 ## For the owner
 
@@ -106,6 +108,9 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-27, D11c: three pictures are works made at the time rather than photographs or finds: Akbar's elephant hunt, a Japanese screen of Portuguese merchants and a Japanese print of Commodore Perry. The captions say so. To drop one, remove `image` from the stop.
 - 2026-12-27, D11c: `buried-sunshine` shows boys working in a Pennsylvania coal breaker in 1911, though the text is about England, and `eight-billion` shows city lights of 2012. To drop one, remove `image` from the stop.
 - 2026-12-27, for D12: the pictures come to 7.0 MB in all, loaded one by one as the reader scrolls.
+- 2026-12-27, H2: lakes made by dams, and canals, are left off every map, including the modern ones, so Lake Volta and the Suez Canal don't show in chapter 9. To reverse it, empty `MAN_MADE` in `scripts/human/build-human.mjs`.
+- 2026-12-27, H2: the Aral Sea is drawn as it is today, a few remnants, also on old maps, because no free outline of the old lake is in the repo. Rivers also have today's courses.
+- 2026-12-27, for D12: the sources page should credit Natural Earth for the terrain, rivers and lakes, and say that rivers follow today's courses.
 
 ## D1: which sources open from here (2026-12-26)
 
