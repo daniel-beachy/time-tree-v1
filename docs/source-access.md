@@ -173,13 +173,14 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `heggarty-2023` | abstract | PubMed |
 | `archaeology-kerma-2020` | full | https://archaeology.org/issues/september-october-2020/features/sudan-kerma-nubian-kingdom/ |
 | `archaeology-enheduanna-2022` | full | https://archaeology.org/issues/november-december-2022/features/akkadians-enheduanna-poet-politician/ |
-| `etcsl-inana-b` | full | https://etcsl.orinst.ox.ac.uk/section4/tr4072.htm |
+| `natgeo-enheduanna-2026` | full | its own page; replaces `etcsl-inana-b`, which refused every request on Dec 27 |
 | `louvre-hammurabi` | full | https://collections.louvre.fr/en/ark:/53355/cl010174436 |
 | `avalon-hammurabi` | full | https://avalon.law.yale.edu/ancient/hamcode.asp |
 | `denham-2012` | abstract | OpenAlex |
 | `burley-2012` | full | PMC3492438 (E-utilities XML) |
 | `skoglund-2016` | full | PMC5515717 (E-utilities XML) |
 | `powell-2022` | full | PMC9710885 (E-utilities XML) |
+| `berger-2023-uluburun` | full | https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1211478/full |
 | `liu-2020` | full | https://www.cambridge.org/core/services/aop-cambridge-core/content/view/38A7B64D6D538A3A7B96F912BBEE9592/S0033822220000909a.pdf/div-class-title-radiocarbon-dating-of-oracle-bones-of-late-shang-period-in-ancient-china-div.pdf |
 | `green-2022-indus` | full | https://doi.org/10.3389/fpos.2022.823071 |
 | `green-2021-indus` | abstract | https://doi.org/10.1007/s10814-020-09147-9 |
@@ -190,11 +191,11 @@ Measured on 2026-12-26 for item D1 of the cruise queue. The table of hosts and t
 | `rao-2010` | full | https://aclanthology.org/J10-4016.pdf |
 | `kathayat-2017` | full | PMC5733109 (E-utilities XML) |
 | `niederman-2021` | full | PMC8630182 (E-utilities XML) |
-| `manning-2023` | full | https://doi.org/10.1038/s41586-022-05693-y |
+| `manning-2023` | full | PMC9946833 (E-utilities XML); the DOI page answered 503 on Dec 27 |
 | `middleton-2024` | full | https://doi.org/10.15184/aqy.2023.187 |
 | `archaeology-ugarit-2021` | full | https://archaeology.org/issues/july-august-2021/features/ugarit-bronze-age-archive/ |
 | `archaeology-jaffa-2017` | full | https://archaeology.org/issues/july-august-2017/features/jaffa-egypt-canaan-colony/ |
-| `feldman-2019` | full | https://doi.org/10.1126/sciadv.aax0061 |
+| `feldman-2019` | full | PMC6609216 (E-utilities XML); the DOI page answered 403 on Dec 27 |
 | `kaniewski-2011` | full | https://doi.org/10.1371/journal.pone.0020232 |
 | `hinzen-2018` | abstract | https://doi.org/10.1785/0120170348 |
 | `millek-2023` | full | publisher's sample only |
