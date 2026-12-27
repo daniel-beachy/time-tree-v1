@@ -13,6 +13,7 @@ import { feature } from 'topojson-client';
 import { loadJson } from '../lib/content';
 import type { LayerId, MapState, RegionId } from '../lib/types';
 import { loadRelief, type Relief, type ReliefSize } from './relief';
+import { PAD, type ReliefLevel } from './reliefMath';
 
 type Props = Record<string, unknown> & { id?: string; name?: string; from?: number; to?: number; date?: number; kind?: string; label?: string };
 type Feat = Feature<Geometry, Props>;
@@ -258,14 +259,23 @@ export class MapEngine {
     shores.set(this.lon0, { far: make(1024, [9, 6.5, 4.5, 3, 1.5], 0.07, 3), near: make(2048, [7, 5.5, 4, 2.8, 1.8, 0.9], 0.065, 1.2) });
     this.requestDraw();
   }
-  /** Lays a picture of the whole globe over the map, between two map heights. Only the part on screen is drawn, so a close-up costs no more than the world view. */
-  private blit(img: CanvasImageSource & { width: number; height: number }, alpha: number, top = -Infinity, bottom = Infinity) {
-    const { ctx, view: { k, x, y }, w, h, globe: [gx, gy, gw, gh] } = this;
+  /**
+   * Lays a picture of the whole globe over the map, between two map heights. Only the part on screen is drawn, so a
+   * close-up costs no more than the world view. A picture in tiles is cut on whole screen pixels, so no seams show.
+   */
+  private blit(pic: HTMLCanvasElement | ReliefLevel, alpha: number, top = -Infinity, bottom = Infinity) {
+    const { ctx, dpr, view: { k, x, y }, w, h, globe: [gx, gy, gw, gh] } = this;
     const x0 = Math.max(gx, -x / k), y0 = Math.max(gy, -y / k, top), x1 = Math.min(gx + gw, (w - x) / k), y1 = Math.min(gy + gh, (h - y) / k, bottom);
     if (x1 <= x0 || y1 <= y0 || alpha <= 0) return;
-    const sx = img.width / gw, sy = img.height / gh;
+    const sx = pic.width / gw, sy = pic.height / gh;
     ctx.globalAlpha = alpha;
-    ctx.drawImage(img, (x0 - gx) * sx, (y0 - gy) * sy, (x1 - x0) * sx, (y1 - y0) * sy, x0, y0, x1 - x0, y1 - y0);
+    if (pic instanceof HTMLCanvasElement) ctx.drawImage(pic, (x0 - gx) * sx, (y0 - gy) * sy, (x1 - x0) * sx, (y1 - y0) * sy, x0, y0, x1 - x0, y1 - y0);
+    else for (const t of pic.tiles) {
+      const cut = (v: number, shift: number) => (Math.round((v * k + shift) * dpr) / dpr - shift) / k;
+      const a0 = Math.max(x0, cut(gx + t.x / sx, x)), b0 = Math.max(y0, cut(gy + t.y / sy, y));
+      const a1 = Math.min(x1, cut(gx + (t.x + t.w) / sx, x)), b1 = Math.min(y1, cut(gy + (t.y + t.h) / sy, y));
+      if (a1 > a0 && b1 > b0) ctx.drawImage(t.img, (a0 - gx) * sx - t.x + PAD, (b0 - gy) * sy - t.y + PAD, (a1 - a0) * sx, (b1 - b0) * sy, a0, b0, a1 - a0, b1 - b0);
+    }
     ctx.globalAlpha = 1;
   }
   private drawRelief(antarctica: number) {

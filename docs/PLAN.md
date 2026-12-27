@@ -1074,3 +1074,13 @@ Eighteen more stops have a picture: six in chapter 7, seven in chapter 8 and fiv
 - **Without it:** a browser that can't draw off the main thread, or a failed download, leaves the flat map as it was.
 - **Land** is now cut into separate pieces, and pieces off screen are skipped.
 - **Tuning the look:** the two ceilings and curves in `tint()`, and the gain in the worker.
+
+### H2: rivers, lakes and coast (2026-12-27, Opus)
+
+- **Rivers and lakes** come from `rivers.json` and `lakes.json` (Natural Earth). `build-human.mjs` drops canals, reservoirs and unnamed lakes, because the maps go back 12,000 years. They load after the map. The closer the view, the more rivers show; a lake shows once it is a few pixels wide.
+- **Named rivers:** a stop's `map.highlight.rivers` lists ids from `content/human/map/river-names.json`. Those rivers are drawn at every zoom, stronger, on top of states, with their name at the first free spot in `at`. The validator checks the ids. 20 stops use it.
+- **Ice-age views:** no rivers or lakes on a map with the `paleo` layer or a year before 10,000 BCE (`RIVERS_FROM`), and the soft coast also follows the land the low seas exposed.
+- **Rivers have today's courses**, also on old maps. The sources page should say so (D12).
+- **The soft coast** is painted once per middle longitude into two pictures, for the world view and close up, so it costs nothing while panning.
+- **Antarctica** is left out until the view is zoomed in more than twice, and the world view is centred on the lived-in latitudes.
+- **Large pictures are cut into tiles** (`ReliefLevel` in `reliefMath.ts`). With one 4096 px image plus the coast picture, Chrome stalled for 120 ms on every frame at 4x slowdown.

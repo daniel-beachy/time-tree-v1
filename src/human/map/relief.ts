@@ -1,9 +1,10 @@
 // Terrain shading for the map: asks the worker for it once per size and middle longitude, then keeps the result.
 import type { ReliefJob, ReliefResult } from './relief.worker';
+import type { ReliefLevel } from './reliefMath';
 
 export type ReliefSize = 2048 | 4096;
 /** The same picture at falling sizes, largest first. */
-export type Relief = ImageBitmap[];
+export type Relief = ReliefLevel[];
 
 let worker: Worker | null = null;
 let nextId = 1;
