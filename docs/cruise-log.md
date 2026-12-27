@@ -37,6 +37,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 04:06 UTC | lock | D10b
 2026-12-27 04:14 UTC | done | D10b | Last seven stops of chapter 9 checked with records, chapter 9 complete, so all 119 stops are now checked; an outdated claim about antibiotics corrected, about eight wordings softened or made clearer, three sources added; second-world-war and china-revolution-famine-reform re-opened and both pass. Subagents: one second reader (Opus)
 2026-12-27 04:14 UTC | lock | D11a
+2026-12-27 04:28 UTC | done | D11a | Pictures on 18 stops, six each in chapters 1 to 3, from CC BY papers and public-domain collections, with captions; the build now checks size and caption; each looked at on its card at 1440 and 375 px, seven also at 1024. Lake Toba, Jericho's tower and Mehrgarh have none, because Wikimedia refuses downloads from here. Subagents: none
 
 ## For the owner
 
@@ -91,6 +92,9 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 - 2026-12-27, D10b: the carbon dioxide stop stays at 2024 although 2025 is out (39.0 billion tonnes). To move it on, change `to` in `scripts/human/fetch-series.mjs`, fetch again, edit the stop and check it again.
 - 2026-12-27, D10b: the last sentences of `living-longer` on antibiotics now set a 2010 review beside a WHO count from 2024. To reverse it, cut the WHO sentence, drop `who-antibacterials-2024`, and check the stop again.
 - 2026-12-27, for D12: at 375 px the "COVID-19" label on the carbon dioxide chart is cut off at the right edge.
+- 2026-12-27, D11a: picture cards got a caption line saying what the picture shows, which the plan didn't ask for. To reverse it, remove `{s.image.caption}` in `src/human/Chapter.tsx`.
+- 2026-12-27, D11a: `early-ventures` shows the real skull of a child from Qafzeh, and `not-alone` the bones of *Homo naledi*, because the stops are about those finds. To drop one, remove `image` from the stop; its check still holds.
+- 2026-12-27, for D11b and D11c: where pictures can be fetched from the cloud is at the end of `docs/source-access.md`. Wikimedia Commons can't be used from here.
 
 ## D1: which sources open from here (2026-12-26)
 
