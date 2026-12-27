@@ -32,6 +32,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 01:17 UTC | done | D9a | First seven stops of chapter 8 checked with records; a wrong literacy claim, the uncertainty of the first billion, the start of the first Opium War and who coined "vaccination" fixed, the vaccines deep dive moved to sources that open, the end of slavery added to the Haiti stop, chapter intro rewritten, eleven sources added; two papers read as abstracts only. D9b must go to another run, which also re-opens two of these stops. Subagents: one second reader (Opus)
 2026-12-27 02:06 UTC | lock | D9b
 2026-12-27 02:15 UTC | done | D9b | Last six stops of chapter 8 checked with records, chapter 8 complete; the Darwin and Wallace announcement, the ban on Chinese labourers, who could vote in Meiji Japan, a wrong metric figure for the first flight and the order of events in the Herero genocide corrected, a map added to the first flight, four sources added; haitian-revolution and first-billion re-opened and both pass; two papers read as abstracts only. Subagents: one second reader (Opus)
+2026-12-27 03:06 UTC | lock | D10a
 
 ## For the owner
 
