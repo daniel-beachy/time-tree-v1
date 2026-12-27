@@ -25,9 +25,12 @@ export const SUGGESTED: [string, string][] = [
   ['Homo sapiens', 'Pan troglodytes'],
 ];
 
+/** Stands for "nothing picked" in an address, where an empty value would vanish. */
+export const NONE = '_';
+
 /** Resolve a route arg (NCBI id for snapshot species, or scientific name for live ones). */
 export async function resolveSpecies(tree: Tree, arg: string | undefined): Promise<Species | null> {
-  if (!arg) return null;
+  if (!arg || arg === NONE) return null;
   const id = Number(arg);
   if (Number.isFinite(id) && tree.species.has(id)) return tree.species.get(id)!;
   const byName = tree.allSpecies().find((s) => s.sci.toLowerCase() === arg.toLowerCase());
@@ -60,7 +63,7 @@ export function Relate({ args }: { args: string[] }) {
   }, [args[0], args[1]]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const set = (x: Species | null, y: Species | null) => {
-    go('relate', [x ? spArg(x) : '_', ...(y ? [spArg(y)] : [])].filter((v, i) => i === 0 || v));
+    go('relate', [x ? spArg(x) : NONE, ...(y ? [spArg(y)] : [])].filter((v, i) => i === 0 || v));
   };
 
   const ready = a && b && a.id !== b.id;
