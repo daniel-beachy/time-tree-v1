@@ -64,6 +64,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-28 19:07 UTC | lock | Z1
 2026-12-28 19:24 UTC | done | Z1 | 25 bugs in `docs/bugs-found.md`, worst first, each reproduced and then gone over by a fresh subagent that tried to disprove it: none fell, 12 were corrected. Six are major, all in the Tree of Life part, such as dates printed over each other on Relate and cut-off labels in the tours. Nothing is fixed: Z2 is for another run. Not checked: whether each group's Wikipedia text is the right one (requests refused), a real phone, Safari, Firefox. Subagents: 1 Opus (the skeptic)
 2026-12-28 20:06 UTC | lock | Z2
+2026-12-28 20:31 UTC | done | Z2 | Published (workflow green), 12 pages opened live at 1440 and 375 px without errors. All 25 bugs of `docs/bugs-found.md` reproduced on the old build and fixed; none dropped or left. New `npm run check:bugs` has a check for each, all failing on the old build and passing now. A fresh subagent then read the fixes: two new faults and several gaps, all fixed before release, with three older ones it or the screenshots showed. `check:human`, `check:tree`, `check:chapters`, `check:labels` and `check:scale` pass. Every item in this queue is done. Not checked: a real phone, Safari, Firefox, and slow or failing lookups against the real TimeTree and iNaturalist (they were played by the test). wip-Z2 is merged but can't be deleted from the cloud. Subagents: 1 Opus (the second reader)
 
 ## For the owner
 
@@ -189,3 +190,4 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 | 9 | 48 | 44 | 2 | 2 | 0 |
 
 **Order of the chapters: unchanged.** Of the 21 hosts behind chapters 1 and 6, six don't open (29%, under the one-third line). Chapter 6 is nearly all readable. Chapter 1 leans on journals: 23 of its 42 sources open only as an abstract, so its claims may need cutting back to the abstracts.
+- 2026-12-28, Z2: a group with a single species now opens the nearest fork above it, with that species chosen, instead of an empty tree (`clampFocus` in `src/views/Explore.tsx`). The About page no longer promises that everything works offline, only the pages already opened. To make the first promise true, load every section's code in the background after the first page.
