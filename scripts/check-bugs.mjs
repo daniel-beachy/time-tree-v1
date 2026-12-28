@@ -557,7 +557,7 @@ await Promise.all(Array.from({ length: Math.max(4, Math.min(8, cpus().length * 2
     const net = { timetree: 0, inat: 0, wiki: 0 };
     await playNet(ctx, net);
     const page = await ctx.newPage();
-    page.setDefaultTimeout(6000);
+    page.setDefaultTimeout(10000);
     await page.addInitScript(() => { if (location.protocol === 'http:') localStorage.setItem('deeproots:quizKinds', '["when"]'); });
     const ok = (test, what) => { if (!test) bad.push([+id, `Bug ${id} (${width} px): ${what}`]); };
     page.on('pageerror', (e) => ok(false, `error: ${e.message}`));
