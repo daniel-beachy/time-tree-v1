@@ -64,6 +64,13 @@ Where: `views/Quiz.tsx` (no `catch`, and no loading state), `views/Build.tsx` (`
 
 Status: open
 
+### 24. Human Story on a phone: the "whole story, to scale" panel opens half off the screen
+In a chapter at phone width, press the thin coloured bar under the map. The panel opens upwards from it and its Close button is above the top of the screen (99 px above at 375 x 812, 54 px at 412 x 915), with the heading. At 375 px chapter 1 is hidden too, at 375 x 667 chapters 1 to 3. Pressing the bar again is the only way to close it without leaving; Escape doesn't. Fine at 768 px and wider.
+
+Where: `.hs-scale-pop` in `human/human.css` (`bottom: calc(100% + 10px)`, no limit to its height) and `human/ScaleStrip.tsx`.
+
+Status: open
+
 ## Minor
 
 ### 8. Splits of 233 to 252 million years are said to be "in the age of dinosaurs"
@@ -74,7 +81,7 @@ Where: `eraContext` in `views/Relate.tsx`: `age >= 252` should follow the `dinos
 Status: open
 
 ### 9. "Based on 0 studies"
-Human and *E. coli*, `#/relate/9606/562`, says "4.25 billion years ago, based on 0 studies · why a range?" with no range. American robin and European robin, `#/relate/9188/37610`, has a range from 0 studies. Seven forks have no studies of their own, one of them the root. Also: Relate gives orca and dolphin "Likely between 0k ya and 15.1 Mya" (`#/relate/9733/9739`), where the published lower end is 0.
+Human and *E. coli*, `#/relate/9606/562`, says "4.25 billion years ago, based on 0 studies · why a range?" with no range. American robin and European robin, `#/relate/9188/37610`, has a range from 0 studies. Seven forks have no studies of their own, one of them the root, so it shows on 10,897 of the 95,266 pairs. Also: Relate gives orca and dolphin "Likely between 0k ya and 15.1 Mya" (`#/relate/9733/9739`), where the published lower end is 0.
 
 Where: the `.ci` line in `views/Relate.tsx`.
 
@@ -131,6 +138,13 @@ Status: open
 `#/relate/50%/9606` opens as an empty page, without even the header. `#/explore/1.5` says "Something went wrong".
 
 Where: `decodeURIComponent` in `parse()`, `lib/router.ts`; `clampFocus` in `views/Explore.tsx` accepts fractions.
+
+Status: open
+
+### 25. Human Story: a chart stop is a blank panel if the chart data doesn't load
+With `data/human/series.json` failing, `#/human/modern-world/living-longer` covers the map with an empty panel, and nothing says why.
+
+Where: `loadSeries().catch(() => {})` in `human/Chapter.tsx`; the panel turns on whether or not there is anything to draw.
 
 Status: open
 
