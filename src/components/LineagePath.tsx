@@ -48,7 +48,7 @@ export function LineagePath({ tree, a, b, mrca }: { tree: Tree; a: Species; b: S
   const la = useMemo(() => side(a), [a, mrca, W, tree.version]); // eslint-disable-line react-hooks/exhaustive-deps
   const lb = useMemo(() => side(b), [b, mrca, W, tree.version]); // eslint-disable-line react-hooks/exhaustive-deps
   const evs = EVENTS.filter((e) => e.major && e.age < top * 0.97 && e.age > 0.02);
-  const events = placeEvents(evs, y, W, foot, [
+  const events = placeEvents(evs, y, W, xa, xb, foot, [
     ...la.map((n) => groupBox(n.name, n.age, xa, -1)), ...lb.map((n) => groupBox(n.name, n.age, xb, 1)),
     [xm - 100, y(top) - 32, xm + 100, y(top) - 14],
   ]);
@@ -107,13 +107,16 @@ export function LineagePath({ tree, a, b, mrca }: { tree: Tree; a: Species; b: S
 type Box = [x0: number, y0: number, x1: number, y1: number];
 const hits = (a: Box, b: Box) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
 
-/** Finds each event a place at the right-hand edge where its label touches no other: above its line, below it, or only the icon. */
-function placeEvents(evs: WorldEvent[], y: (age: number) => number, W: number, foot: number, taken: Box[]) {
+/** Finds each event a place at the right-hand edge where its label touches no other: above its line, below it, or only the icon on it. */
+function placeEvents(evs: WorldEvent[], y: (age: number) => number, W: number, xa: number, xb: number, foot: number, taken: Box[]) {
   const all = [...taken];
   return evs.map((e) => {
     const full = `${e.icon} ${e.title} · ${fmtShort(e.age)}`, at = y(e.age);
     const tries: [string, number, number][] = [[full, W - 10, at - 4], [full, W - 10, at + 12]];
-    for (let x = W - 10; x > W * 0.66; x -= 18) tries.push([e.icon, x, at - 4]);
+    // The icon fits at the edge, or in the gap between the two lines.
+    const spots: number[] = [];
+    for (let x = W - 10; x > xa + 18; x -= 6) if (x > xb + 24 || x < xb - 6) spots.push(x);
+    for (const by of [at + 4, at - 4, at + 12]) for (const x of spots) tries.push([e.icon, x, by]);
     for (const [text, x, by] of tries) {
       const box: Box = [x - textWidth(text, 10) - 4, by - 11, x + 2, by + 4];
       if (by > foot - 2 || all.some((b) => hits(b, box))) continue;

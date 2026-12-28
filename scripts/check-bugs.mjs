@@ -388,6 +388,9 @@ const tests = {
       const names = await boxes(page, '.lp-leaf'), events = await boxes(page, '.lp-event'), groups = await boxes(page, '.lp-node'), svg = (await boxes(page, '.lineage svg'))[0];
       const hit = [...overlaps(names), ...overlaps(events), ...overlaps(events, groups), ...overlaps(names, events)];
       ok(!hit.length, `${h}: ${hit.length} overlaps, first ${hit[0]}`);
+      // Every dotted line says what it is: all but "today" have a label, whole or as an icon.
+      const lines = await page.locator('.lineage svg g > line').count();
+      ok(events.length - 1 === lines, `${h}: ${lines - events.length + 1} events have no label`);
       const out = [...names, ...events].filter((b) => b.x0 < svg.x0 || b.x1 > svg.x1);
       ok(!out.length, `${h}: "${out[0]?.t}" runs off the edge`);
     }
