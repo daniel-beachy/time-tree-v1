@@ -62,6 +62,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 08:28 UTC | lock | D13
 2026-12-27 08:30 UTC | done | D13 | `human-story` merged to `main` and published (154c5b6, workflow green). The live site shows all nine chapters and 119 stops with no errors at 1440 and 375 px. Twelve Tree of Life pages compared with the site as it was: nothing gone, only the links to Human Story added. Every item above the extra round is done. Not tried on a real phone, Safari or Firefox. Subagents: none
 2026-12-28 19:07 UTC | lock | Z1
+2026-12-28 19:24 UTC | done | Z1 | 25 bugs in `docs/bugs-found.md`, worst first, each reproduced and then gone over by a fresh subagent that tried to disprove it: none fell, 12 were corrected. Six are major, all in the Tree of Life part, such as dates printed over each other on Relate and cut-off labels in the tours. Nothing is fixed: Z2 is for another run. Not checked: whether each group's Wikipedia text is the right one (requests refused), a real phone, Safari, Firefox. Subagents: 1 Opus (the skeptic)
 
 ## For the owner
 
