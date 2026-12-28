@@ -75,6 +75,8 @@ const overlaps = (list, others = list) => list.flatMap((a, i) => others.slice(ot
 const pickFrom = async (page, box, text, option = 0) => { await box.locator('input').fill(text); await box.locator('.picker-opt', { hasText: new RegExp(text, 'i') }).nth(option).click(); };
 const pairs = JSON.parse(`[["Homo sapiens","Agaricus bisporus"],["Gallus gallus","Alligator mississippiensis"],["Elephas maximus","Trichechus manatus"],["Homo sapiens","Pan troglodytes"],["Homo sapiens","Escherichia coli"]]`).map((p) => p.map(idOf));
 
+const shows = (loc) => loc.first().waitFor().then(() => true, () => false);
+
 // ── one test per bug ────────────────────────────────────────────────────────────────────────────
 const WIDE = [1440, 900], PHONE = [375, 812], TABLET = [1024, 768];
 const tests = {
@@ -197,6 +199,8 @@ const tests = {
     const text = await page.innerText('.explore');
     ok(!/Center = 1 million years ago/.test(text), 'the date in the middle is made up');
     ok((await page.locator('.leaf').count()) >= 2, 'the tree has one dot');
+    const view = page.viewportSize(), dots = await boxes(page, '.leaf');
+    ok(dots.every((d) => d.x0 > 0 && d.x1 < view.width && d.y0 > 0 && d.y1 < view.height), 'part of the small tree is off the screen');
     ok(/button mushroom/i.test(text), 'nothing says which species the group is');
   } },
   6: { at: [WIDE], async run(page, ok, net) {
@@ -215,8 +219,7 @@ const tests = {
     net.timetree = 'fail';
     await page.goto('about:blank');
     await page.goto(`${base}#/build?ids=9606,9685,${MONAL}`);
-    await page.waitForTimeout(500);
-    ok(/Lophophorus impejanus/.test(await page.innerText('.build-panel')), 'Build a Tree: nothing says the third species is missing');
+    ok(await shows(page.locator('.build-panel', { hasText: 'Lophophorus impejanus' })), 'Build a Tree: nothing says the third species is missing');
     await pickFrom(page, page.locator('.build-add'), 'octopus');
     await page.waitForTimeout(300);
     ok(/Lophophorus/.test(page.url()) && /6645/.test(page.url()), 'Build a Tree: the missing species is dropped from the address');
@@ -436,8 +439,7 @@ const tests = {
     ok(/Human/.test(await page.innerText('.pick-row').catch(() => '')), 'the other species is lost');
     await page.goto('about:blank');
     await page.goto(`${base}#/explore/1.5`);
-    await page.waitForTimeout(400);
-    ok(await page.locator('.ex-svg').count(), '#/explore/1.5 does not open');
+    ok(await shows(page.locator('.ex-svg')), '#/explore/1.5 does not open');
   } },
   18: { at: [WIDE, PHONE], async run(page, ok) {
     let fail = true;
@@ -518,6 +520,7 @@ const tests = {
     await page.mouse.move(400, 450);
     for (let i = 0; i < 4; i++) { await page.mouse.wheel(0, -200); await page.waitForTimeout(40); }
     ok(await page.locator('.hs-reset').waitFor().then(() => true, () => false), 'no Reset view after zooming');
+    await page.waitForTimeout(300); // the wheel has come to rest
     await page.setViewportSize({ width: 1440, height: 800 });
     await page.waitForTimeout(500);
     ok(!(await page.locator('.hs-reset').count()), 'Reset view stays when there is nothing to reset');

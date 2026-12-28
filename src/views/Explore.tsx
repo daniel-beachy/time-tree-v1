@@ -97,7 +97,7 @@ export function Explore({ args, query }: { args: string[]; query: URLSearchParam
     zoomRef.current = zoom;
     svg.call(zoom).on('dblclick.zoom', null);
     // start zoomed onto a selected species (deep links), otherwise show the whole tree
-    const start = selD && !selD.children.length ? flyT(selD, leafScale) : d3.zoomIdentity.translate(cx, height / 2);
+    const start = selD && !selD.children.length && only == null ? flyT(selD, leafScale) : d3.zoomIdentity.translate(cx, height / 2);
     // Only the window changed size: keep a view the visitor moved, with the same spot of the tree in the middle.
     const was = placed.current, now = d3.zoomTransform(svgRef.current);
     const moved = was?.focus === focus && Math.abs(now.k - was.start.k) + Math.abs(now.x - was.start.x) + Math.abs(now.y - was.start.y) > 0.5;
@@ -113,7 +113,7 @@ export function Explore({ args, query }: { args: string[]; query: URLSearchParam
   };
 
   useEffect(() => {
-    if (selD && !selD.children.length) flyTo(selD, leafScale);
+    if (selD && !selD.children.length && only == null) flyTo(selD, leafScale);
   }, [selD?.i]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const select = (i: number | null) => go('explore', [focus], { sel: i ?? undefined }, true);
