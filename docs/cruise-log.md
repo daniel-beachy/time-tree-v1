@@ -61,6 +61,7 @@ Newest last. One line per event: `YYYY-MM-DD HH:MM UTC | lock, done or blocked |
 2026-12-27 08:28 UTC | done | D12 | Sources and method page, README section and CLAUDE.md written; every chapter gone through at 1440 and 375 px by script and by eye (1024 px by script), notes in `docs/qa/2026-12-27-release.md`; all "for D12" notes below handled; 212 KB to first render, 3.90 MB of data. Not tried on a real phone, Safari or Firefox. Subagents: none
 2026-12-27 08:28 UTC | lock | D13
 2026-12-27 08:30 UTC | done | D13 | `human-story` merged to `main` and published (154c5b6, workflow green). The live site shows all nine chapters and 119 stops with no errors at 1440 and 375 px. Twelve Tree of Life pages compared with the site as it was: nothing gone, only the links to Human Story added. Every item above the extra round is done. Not tried on a real phone, Safari or Firefox. Subagents: none
+2026-12-28 19:07 UTC | lock | Z1
 
 ## For the owner
 
