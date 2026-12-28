@@ -49,6 +49,7 @@ written and checked by an AI model (Claude), not by a historian.
 | `npm run check:labels` | No map labels touch, and no highlighted place is hidden |
 | `npm run check:scale` | Every mark on the 30-screen scroll sits at its true date |
 | `npm run check:tree` | The Tree of Life pages where bugs were found before |
+| `npm run check:bugs` | One check for each bug in `docs/bugs-found.md` |
 
 The browser checks run on the built site (`npm run build` first) and need Playwright, which is not a
 dependency: `npm i --no-save playwright`.

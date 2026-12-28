@@ -19,7 +19,7 @@ An interactive guide to the tree of life (`src/views/`, dates from TimeTree) wit
 ## Checks
 
 - Always: `npm run check:human` and `npm run build`.
-- After changes on screen (build first, needs Playwright): `npm run check:chapters` (over a minute; `-- --only <chapter> --width 375` is quicker), `check:labels` after map changes, `check:scale` after changes to the long scroll or dates, `check:tree` after changes to the Tree of Life pages. Also look at 1440, 1024 and 375 px yourself.
+- After changes on screen (build first, needs Playwright): `npm run check:chapters` (over a minute; `-- --only <chapter> --width 375` is quicker), `check:labels` after map changes, `check:scale` after changes to the long scroll or dates, `check:tree` and `check:bugs` after changes to the Tree of Life pages. Also look at 1440, 1024 and 375 px yourself.
 
 ## Things that are easy to get wrong
 

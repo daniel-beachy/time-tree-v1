@@ -1,8 +1,14 @@
 import type { Species, Tree } from './data';
+import { fmtShort } from './format';
 
 export function splitAge(tree: Tree, a: Species, b: Species) {
   const m = tree.mrca(a.node, b.node);
   return { node: m, age: tree.nodes[m].a, n: tree.nodes[m] };
+}
+
+/** TimeTree moves some dates to fit the rest of its tree, so a date can lie outside the range of its own studies. */
+export function movedOut(n: { a: number; lo: number; hi: number }) {
+  return n.hi > 0 && ((n.a > n.hi && fmtShort(n.a) !== fmtShort(n.hi)) || (n.a < n.lo && fmtShort(n.a) !== fmtShort(n.lo)));
 }
 
 /** Nearest named group at or above node i */

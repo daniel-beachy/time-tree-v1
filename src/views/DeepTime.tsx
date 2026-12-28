@@ -18,6 +18,7 @@ interface Item { kind: 'split' | 'event'; age: number; key: string; y: number; t
 export function DeepTime({ args }: { args: string[] }) {
   const tree = useTree();
   const [sp, setSp] = useState<Species | null>(null);
+  const [err, setErr] = useState('');
   const [mode, setMode] = usePref<ScaleMode>('scale', 'log');
   const [ref, width] = useWidth<HTMLDivElement>();
   const narrow = width < 720;
@@ -25,7 +26,10 @@ export function DeepTime({ args }: { args: string[] }) {
   const [heights, setHeights] = useState<Record<string, number>>({});
 
   useEffect(() => {
-    resolveSpecies(tree, args[0] ?? '9606').then((s) => setSp(s ?? tree.species.get(9606)!)).catch(() => setSp(tree.species.get(9606)!));
+    let live = true;
+    const show = (s: Species | null, why: string) => { if (live) { setSp(s ?? tree.species.get(9606)!); setErr(why); } };
+    resolveSpecies(tree, args[0] ?? '9606').then((s) => show(s, ''), (e) => show(null, `${(e as Error).message} This is the human line instead.`));
+    return () => { live = false; };
   }, [args[0]]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const OLDEST = 4540;
@@ -106,8 +110,9 @@ export function DeepTime({ args }: { args: string[] }) {
           <div className="eyebrow">Deep Time</div>
           <h1>A family history, 4.5 billion years deep</h1>
           <p className="muted" style={{ marginTop: 8, maxWidth: 640 }}>
-            Scroll down to travel back in time. On the {narrow ? 'timeline' : 'left'}, every moment the {sp ? <b>{lcName(sp.name)}</b> : 'chosen'} lineage parted ways with another branch of life. {narrow ? '' : 'On the right, what was happening on Earth.'}
+            Scroll down to travel back in time. On the {narrow ? 'timeline' : 'left'}, every moment the {sp ? <b>{lcName(sp)}</b> : 'chosen'} lineage parted ways with another branch of life. {narrow ? '' : 'On the right, what was happening on Earth.'}
           </p>
+          {err && <p className="error small" style={{ marginTop: 8 }}>{err}</p>}
         </div>
         <div className="dt-controls">
           <div style={{ minWidth: 260 }}><SpeciesPicker value={sp} onPick={(s) => go('time', [spArg(s)])} /></div>
@@ -122,7 +127,7 @@ export function DeepTime({ args }: { args: string[] }) {
         <div className="hd-icon" aria-hidden>🌍</div>
         <div>
           <h3>All of human history is thinner than the line below</h3>
-          <p>On this timeline's true scale, the 300,000 years of our species take up less than half a pixel. The Human Story opens that sliver up.</p>
+          <p>On this timeline's true scale, the 300,000 years of our species take up about a pixel at most. The Human Story opens that sliver up.</p>
         </div>
         <span className="hd-go">Open →</span>
       </a>
@@ -175,7 +180,7 @@ function SplitCard({ node, kin, count, sp }: { node: number; kin: Species[]; cou
       </div>
       <p className="small">Parted ways with the ancestors of {count > kin.length ? <>{count} species, including </> : ''}
         {kin.map((k, i) => (
-          <span key={k.id}>{i > 0 && (i === kin.length - 1 && count <= kin.length ? ' and ' : ', ')}<a href={href('relate', [spArg(sp), spArg(k)])} style={{ color: GROUP_COLORS[k.group] }}>{lcName(k.name)}</a></span>
+          <span key={k.id}>{i > 0 && (i === kin.length - 1 && count <= kin.length ? ' and ' : ', ')}<a href={href('relate', [spArg(sp), spArg(k)])} style={{ color: GROUP_COLORS[k.group] }}>{lcName(k)}</a></span>
         ))}
       </p>
     </div>

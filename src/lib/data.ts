@@ -154,7 +154,7 @@ export class Tree {
   }
 
   async studies(i: number): Promise<Study[]> {
-    if (!this.studyTable) this.studyTable = await (await fetch(asset('data/studies.json'))).json();
+    if (!this.studyTable) this.studyTable = await getJson<StudyTable>('data/studies.json');
     const rows = this.studyTable!.node[i] || [];
     return rows.map(([r, time]) => {
       const [author, year, title, pubmed, ref] = this.studyTable!.refs[r];
@@ -200,14 +200,17 @@ export function asset(path: string) {
   return import.meta.env.BASE_URL + path;
 }
 
+async function getJson<T>(path: string): Promise<T> {
+  const r = await fetch(asset(path));
+  if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
+  return r.json();
+}
+
 let treePromise: Promise<Tree> | null = null;
 export function loadTree(): Promise<Tree> {
   treePromise ??= (async () => {
-    const [t, s] = await Promise.all([
-      fetch(asset('data/tree.json')).then((r) => r.json()),
-      fetch(asset('data/species.json')).then((r) => r.json()),
-    ]);
+    const [t, s] = await Promise.all([getJson<{ nodes: RawNode[]; meta: Meta }>('data/tree.json'), getJson<Species[]>('data/species.json')]);
     return new Tree(t.nodes, s, t.meta);
-  })();
+  })().catch((e) => { treePromise = null; throw e; }); // the next call tries again
   return treePromise;
 }

@@ -12,7 +12,7 @@ export function ageParts(mya: number): { value: string; unit: string; short: str
   }
   const years = mya * 1e6;
   const v = years >= 10000 ? Math.round(years / 1000) * 1000 : Math.round(years / 100) * 100;
-  return { value: v.toLocaleString('en-US'), unit: 'years ago', short: `${(v / 1000).toLocaleString('en-US')}k ya` };
+  return { value: v.toLocaleString('en-US'), unit: 'years ago', short: v ? `${(v / 1000).toLocaleString('en-US')}k ya` : '0' };
 }
 
 export const fmtAge = (mya: number) => { const p = ageParts(mya); return `${p.value} ${p.unit}`; };
@@ -184,8 +184,11 @@ const KEEP_CAPS = new Set(('African Amborella American Anna\'s Antarctic Aquifex
   'Hoffmann\'s Iberian Indian Japanese Komodo Lyme Nile North Norway Pacific Paramecium Philippine Portuguese Prochlorococcus Pseudomonas Roman ' +
   'Salmonella Senegal Siamese South Streptomyces Sunda Tasmanian Tetrahymena Thermus Toxoplasma Trichoplax Venus Virginia Volvox Welwitschia West').split(' '));
 
-/** A common name as it reads mid-sentence: "the blue whale", but "the American robin". */
-export function lcName(name: string) {
+/**
+ * A species' name as it reads mid-sentence: "the blue whale", but "the American robin". A name written in capitals
+ * ("Old World swallowtail") stays as it is, and so does one from the live data, which can start with a place or a genus.
+ */
+export function lcName({ name, live }: { name: string; live?: boolean }) {
   const first = name.split(/[ -]/)[0];
-  return KEEP_CAPS.has(first) ? name : name.charAt(0).toLowerCase() + name.slice(1);
+  return live || KEEP_CAPS.has(first) || /^\S+ [A-Z][a-z]/.test(name) ? name : name.charAt(0).toLowerCase() + name.slice(1);
 }
