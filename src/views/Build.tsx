@@ -30,10 +30,13 @@ export function Build({ query }: { query: URLSearchParams }) {
   const [loading, setLoading] = useState(false);
   const svgRef = useRef<SVGSVGElement>(null);
   const idsArg = query.get('ids') ?? '';
+  const presetIds = (names: string[]) => names.map((n) => tree.allSpecies().find((s) => s.sci === n)).filter(Boolean).map((s) => spArg(s!));
+  const wanted = idsArg ? idsArg.split(',').filter((a) => a && a !== NONE) : presetIds(PRESETS[0][2]);
+  const [round, setRound] = useState(0); // a new start drops a species that is still being looked up
 
   useEffect(() => {
     let live = true;
-    const ids = idsArg ? idsArg.split(',').filter(Boolean) : PRESETS[0][2];
+    const ids = wanted;
     setLoading(true);
     Promise.allSettled(ids.map((a) => resolveSpecies(tree, a))).then((r) => {
       if (!live) return;
@@ -45,9 +48,10 @@ export function Build({ query }: { query: URLSearchParams }) {
     return () => { live = false; };
   }, [idsArg, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Species that couldn't be loaded stay in the address, so that a link keeps them until the visitor drops them.
-  const update = (next: Species[], keep = missing.map((m) => m.arg)) => go('build', [], { ids: [...next.map(spArg), ...keep].join(',') || NONE }, true);
-  const presetIds = (names: string[]) => names.map((n) => tree.allSpecies().find((s) => s.sci === n)).filter(Boolean).map((s) => spArg(s!));
+  // Edits change the address, not the list on screen, which can be behind while a species loads. One that couldn't be
+  // loaded stays in the address, so that a link keeps it until the visitor drops it.
+  const update = (next: string[]) => go('build', [], { ids: next.join(',') || NONE }, true);
+  const is = (arg: string, s: Species) => arg === String(s.id) || arg.toLowerCase() === s.sci.toLowerCase();
   const newick = useMemo(() => (list.length >= 2 ? toNewick(tree, list) : ''), [list, tree, tree.version]);
 
   return (
@@ -61,9 +65,9 @@ export function Build({ query }: { query: URLSearchParams }) {
       <div className="build-presets row">
         <span className="small muted">Start from:</span>
         {PRESETS.map(([icon, label, names]) => (
-          <button key={label} className="chip" onClick={() => go('build', [], { ids: presetIds(names).join(',') })}>{icon} {label}</button>
+          <button key={label} className="chip" onClick={() => { setRound(round + 1); go('build', [], { ids: presetIds(names).join(',') }); }}>{icon} {label}</button>
         ))}
-        {list.length + missing.length > 0 && <button className="chip" onClick={() => update([], [])}>✕ Clear</button>}
+        {wanted.length > 0 && <button className="chip" onClick={() => { setRound(round + 1); update([]); }}>✕ Clear</button>}
       </div>
 
       <div className="panel build-panel">
@@ -71,12 +75,12 @@ export function Build({ query }: { query: URLSearchParams }) {
           {list.map((s) => (
             <span key={s.id} className="chip build-chip" style={{ borderColor: GROUP_COLORS[s.group] + '66' }}>
               <SpeciesPhoto sp={s} size={20} round /> {s.name}{s.live && <span className="tiny" style={{ color: 'var(--glow)' }}> live</span>}
-              <button aria-label={`Remove ${s.name}`} onClick={() => update(list.filter((x) => x.id !== s.id))}>×</button>
+              <button aria-label={`Remove ${s.name}`} onClick={() => update(wanted.filter((a) => !is(a, s)))}>×</button>
             </span>
           ))}
           <div className="build-add">
-            <SpeciesPicker compact many placeholder={list.length ? 'Add a species…' : 'Search any species…'} value={null}
-              exclude={list.map((s) => s.id)} onPick={(s) => list.length < 40 && update([...list, s])} />
+            <SpeciesPicker key={round} compact many placeholder={list.length ? 'Add a species…' : 'Search any species…'} value={null}
+              exclude={list.map((s) => s.id)} onPick={(s) => { if (wanted.length < 40 && !wanted.some((a) => is(a, s))) update([...wanted, spArg(s)]); }} />
           </div>
         </div>
 
@@ -101,7 +105,7 @@ export function Build({ query }: { query: URLSearchParams }) {
             <p className="error">Not in this tree: {missing.map((m) => m.arg).join(', ')}. {[...new Set(missing.map((m) => m.why))].join(' ')}</p>
             <div className="row" style={{ gap: 6, marginTop: 8 }}>
               <button className="btn sm ghost" onClick={() => setAttempt(attempt + 1)}>Try again</button>
-              <button className="btn sm ghost" onClick={() => update(list, [])}>Leave out</button>
+              <button className="btn sm ghost" onClick={() => update(wanted.filter((a) => !missing.some((m) => m.arg === a)))}>Leave out</button>
             </div>
           </div>
         )}

@@ -110,6 +110,9 @@ const tests = {
       ok(!cut.length, `${s}: ${cut.length} cut off, first "${cut[0]?.t}"`);
       const leaves = overlaps(await boxes(page, '.dtr-leaf text'));
       ok(!leaves.length, `${s}: names overlap: ${leaves[0]}`);
+      const forks = overlaps(await boxes(page, '.dtr-node text'));
+      ok(!forks.length, `${s}: dates overlap: ${forks[0]}`);
+      ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${s}: the page scrolls sideways`);
     }
     if (page.viewportSize().width === 1440) {
       await page.goto(`${base}#/tours/dinosaurs/2`);
@@ -179,6 +182,16 @@ const tests = {
     await pickFrom(page, second, 'octopus');
     await page.waitForTimeout(1600);
     ok(/Lophophorus%20impejanus\/6645$/.test(page.url()), `Two boxes: the address ends at ${page.url().split('#')[1]}`);
+    // Build a Tree: a new start drops a pick that is still loading, and quick edits don't undo each other.
+    await fresh('#/build?ids=9606,9685');
+    await pickFrom(page, page.locator('.build-add'), 'himalayan monal');
+    await page.click('text=🐒 Primates');
+    await page.waitForTimeout(1600);
+    ok((await page.locator('.build-chip').count()) === 7 && !/Loph/.test(page.url()), 'Build a Tree: a late pick joins the preset chosen after it');
+    await fresh(`#/build?ids=9606,9685,${MONAL}`);
+    for (const [name, id] of [['octopus', 6645], ['chicken', 9031]]) { await pickFrom(page, page.locator('.build-add'), name); ok(page.url().includes(id), `Build a Tree: no ${name}`); }
+    ok(/9606,9685,Loph.*,6645,9031/.test(decodeURIComponent(page.url())), `Build a Tree: quick picks leave ${page.url().split('ids=')[1]}`);
+    await page.waitForTimeout(1500);
     // A pick on a page the visitor has left.
     await fresh('#/build?ids=9606,9685');
     await pickFrom(page, page.locator('.build-add'), 'himalayan monal');
@@ -193,7 +206,7 @@ const tests = {
     await page.waitForTimeout(1600);
     ok(/Text about/.test(await page.innerText('.ex-panel')) && !/Text about human/i.test(await page.innerText('.ex-panel')), 'Tree of Life: the octopus has the text about humans');
   } },
-  5: { at: [WIDE], async run(page, ok) {
+  5: { at: [WIDE, PHONE], async run(page, ok) {
     await page.goto(`${base}#/explore/5485`); // Agaricus, with one species
     await page.waitForSelector('.ex-legend');
     const text = await page.innerText('.explore');
@@ -279,10 +292,20 @@ const tests = {
     await box.locator('input').fill('qwertyzzz');
     await page.waitForTimeout(800);
     ok(/reach|connection/i.test(await box.innerText()), 'a failed search never ends');
+    net.inat = 0;
+    await page.route(/api\.inaturalist/, (r) => r.fulfill({ status: 429, json: { error: 'busy' }, headers: { 'Access-Control-Allow-Origin': '*' } }));
+    await box.locator('input').fill('qwertyyy');
+    await page.waitForTimeout(800);
+    ok(/reach|connection/i.test(await box.innerText()), 'a refused search says that nothing was found');
+    await page.unroute(/api\.inaturalist/);
     net.inat = 1500;
     await box.locator('input').fill('qwertyzzzz');
     await page.waitForTimeout(500);
     ok(/Searching/.test(await box.innerText()), 'a running search is not shown');
+    await page.goto(`${base}#/build?ids=9606,9685`);
+    await page.locator('.build-add input').fill('homo sapiens');
+    await page.waitForTimeout(200);
+    ok(/Already here: Human/.test(await page.innerText('.build-add')), 'a species that is in the tree is said not to exist');
   } },
   10: { at: [WIDE], async run(page, ok) {
     await page.goto(`${base}#/relate/9031/8496`);
@@ -300,6 +323,9 @@ const tests = {
       ok(!/\b0 studies/.test(t) && !/0k ya/.test(t), `${h} says "${t}"`);
     }
     ok(/between 0 and 15\.1 Mya/.test(await page.innerText('.ci')), 'the range of orca and dolphin does not start at 0');
+    await page.goto(`${base}#/relate/9188/37610`);
+    await page.waitForSelector('.ci');
+    ok(!/its studies/i.test(await page.innerText('.ci')), 'it speaks of studies, and says there are none');
     await page.goto(`${base}#/explore?sel=1442`);
     await page.waitForSelector('.ex-panel h2');
     ok(!/\b0 studies/.test(await page.innerText('.ex-panel')), 'the Tree of Life panel says "0 studies"');
@@ -501,6 +527,19 @@ const tests = {
     await page.waitForTimeout(900);
     const reset = await at();
     ok(Math.abs(reset[0] - 1) < 0.01, 'Reset view does not work');
+    // A flight to a species ends there, also when the window changes on the way or after its panel is closed.
+    await page.locator('.ex-search input').fill('octopus');
+    await page.locator('.picker-opt').first().click();
+    await page.waitForTimeout(250);
+    await page.setViewportSize({ width, height: height - 90 });
+    await page.waitForTimeout(900);
+    const [there] = await at();
+    await page.click('.ex-panel .modal-x');
+    await page.setViewportSize({ width, height: height - 60 });
+    await page.waitForTimeout(400);
+    ok(there > 2.4 && Math.abs((await at())[0] - there) < 0.01, `the flight to a species ends at ${there.toFixed(2)}, and at ${(await at())[0].toFixed(2)} after closing its panel`);
+    await page.click('text=Reset view');
+    await page.waitForTimeout(900);
     // A view nobody moved still follows the window.
     await page.setViewportSize({ width, height });
     await page.waitForTimeout(400);

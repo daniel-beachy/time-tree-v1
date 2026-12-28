@@ -74,8 +74,11 @@ export function SpeciesPicker({ value, onPick, placeholder, autoFocus, compact, 
   const term = q.trim();
   const live = found.term && term.startsWith(found.term) ? found.list : [];
 
+  /** Species left out of the results because the page has them already. */
+  const there = term.length < 3 ? [] : exclude.map((id) => tree.species.get(id)).filter((s) => s && (norm(s.name).includes(norm(term)) || norm(s.sci).includes(norm(term))));
   const options: Option[] = [...local.map((sp) => ({ kind: 'local' as const, sp })), ...live.map((t) => ({ kind: 'live' as const, t }))];
 
+  const at = Math.max(0, Math.min(hi, options.length - 1)); // the list can shrink under the highlight
   useEffect(() => { setHi(0); }, [q]);
   useEffect(() => {
     const close = (e: MouseEvent) => { if (!box.current?.contains(e.target as Node)) setOpen(false); };
@@ -129,9 +132,9 @@ export function SpeciesPicker({ value, onPick, placeholder, autoFocus, compact, 
           onChange={(e) => { setQ(e.target.value); setOpen(true); }}
           onFocus={() => setOpen(true)}
           onKeyDown={(e) => {
-            if (e.key === 'ArrowDown') { setHi((h) => Math.max(0, Math.min(h + 1, options.length - 1))); e.preventDefault(); }
-            if (e.key === 'ArrowUp') { setHi((h) => Math.max(h - 1, 0)); e.preventDefault(); }
-            if (e.key === 'Enter' && options[hi]) choose(options[hi]);
+            if (e.key === 'ArrowDown') { setHi(Math.max(0, Math.min(at + 1, options.length - 1))); e.preventDefault(); }
+            if (e.key === 'ArrowUp') { setHi(Math.max(at - 1, 0)); e.preventDefault(); }
+            if (e.key === 'Enter' && options[at]) choose(options[at]);
           }}
           aria-label="Search species"
         />
@@ -140,16 +143,16 @@ export function SpeciesPicker({ value, onPick, placeholder, autoFocus, compact, 
       {err && <div className="picker-err">{err}</div>}
       {open && q.trim() && (
         <div className="picker-menu">
-          {options.length === 0 && <div className="picker-empty">{term.length < 3 ? 'Keep typing…' : found.term !== term ? 'Searching…'
+          {options.length === 0 && <div className="picker-empty">{term.length < 3 ? 'Keep typing…' : there.length ? `Already here: ${there.map((s) => s!.name).join(', ')}.` : found.term !== term ? 'Searching…'
             : found.failed ? "Nothing in our collection, and the wider search can't be reached. Check your connection." : `Nothing found for “${term}”.`}</div>}
           {options.map((o, i) => o.kind === 'local' ? (
-            <button key={'l' + o.sp.id} className={'picker-opt' + (i === hi ? ' hi' : '')} onMouseEnter={() => setHi(i)} onClick={() => choose(o)}>
+            <button key={'l' + o.sp.id} className={'picker-opt' + (i === at ? ' hi' : '')} onMouseEnter={() => setHi(i)} onClick={() => choose(o)}>
               <SpeciesPhoto sp={o.sp} size={34} round />
               <span className="po-text"><b>{o.sp.name}</b><i className="sci">{o.sp.sci}</i></span>
               <span className="po-tag">{GROUP_ICONS[o.sp.group]}</span>
             </button>
           ) : (
-            <button key={'i' + o.t.id} className={'picker-opt' + (i === hi ? ' hi' : '')} onMouseEnter={() => setHi(i)} onClick={() => choose(o)}>
+            <button key={'i' + o.t.id} className={'picker-opt' + (i === at ? ' hi' : '')} onMouseEnter={() => setHi(i)} onClick={() => choose(o)}>
               <div className="sp-photo" style={{ width: 34, height: 34, borderRadius: '50%' }}>
                 {o.t.default_photo ? <img src={o.t.default_photo.square_url} alt="" /> : <span className="sp-photo-icon">{GROUP_ICONS[iconicToGroup(o.t.iconic_taxon_name)]}</span>}
               </div>

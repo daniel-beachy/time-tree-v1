@@ -15,7 +15,7 @@
 .tour-age { color: var(--glow); font-weight: 600; border-bottom: 1px dashed #5ef0c866; }
 .tour-age:hover { text-decoration: none; border-bottom-style: solid; }
 .tour-events { margin-top: 14px; padding: 10px 14px; border-radius: 12px; background: #ffb46b10; border: 1px solid #ffb46b33; display: grid; gap: 4px; }
-.tour-nav { justify-content: space-between; margin-top: 24px; }
+.tour-nav { flex-wrap: wrap; justify-content: space-between; margin-top: 24px; }
 .tour-tree { padding: 14px; overflow: hidden; }
 .seg.sm button { padding: 4px 10px; font-size: 12px; }
 

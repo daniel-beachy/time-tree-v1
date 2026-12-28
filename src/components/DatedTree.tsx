@@ -101,6 +101,19 @@ export const DatedTree = forwardRef<SVGSVGElement, Props>(function DatedTree({ s
     }
     return [left(date)];
   };
+  // The highlighted fork's label first, then the others, oldest first, where they don't sit on one already there.
+  const taken: number[][] = [];
+  const labels = new Map<number, ReturnType<typeof forkLabel>>();
+  const forks = layout ? layout.nodes.filter((d) => d.children.length).sort((a, b) => +(b.i === focusNode) - +(a.i === focusNode) || b.age - a.age) : [];
+  for (const d of forks) {
+    const isFocus = d.i === focusNode, name = tree.nodes[d.i].n;
+    if (!isFocus && layout!.rows > 8) continue;
+    const label = forkLabel(d, isFocus && name && !narrow ? friendly(name) ?? name : '');
+    const boxes = label.map((l) => { const w = textWidth(l.text, 10, { mono: true }); return l.anchor === 'end' ? [l.x - w, l.y - 9, l.x, l.y + 3] : [l.x, l.y - 9, l.x + w, l.y + 3]; });
+    if (boxes.some((b) => taken.some((t) => b[0] < t[2] && t[0] < b[2] && b[1] < t[3] && t[1] < b[3]))) continue;
+    taken.push(...boxes);
+    labels.set(d.i, label);
+  }
   /** A leaf's name with the scientific one beside it, or under it, or a long name on two lines. */
   const leafLines = (sp: Species, bold: boolean): { text: string; sci?: boolean; beside?: boolean }[] => {
     const room = labelW - 14 - (onRemove ? 18 : 0), size = narrow ? 12 : 14;
@@ -144,14 +157,12 @@ export const DatedTree = forwardRef<SVGSVGElement, Props>(function DatedTree({ s
           {/* internal nodes */}
           {layout.nodes.filter((d) => d.children.length).map((d) => {
             const isFocus = d.i === focusNode;
-            const name = tree.nodes[d.i].n;
-            const labels = isFocus || layout.rows <= 8 ? forkLabel(d, isFocus && name && !narrow ? friendly(name) ?? name : '') : [];
             return (
               <g key={'n' + d.i} className="dtr-node" onMouseEnter={() => setHover(d)} onMouseLeave={() => setHover(null)}>
                 {isFocus && <circle cx={x(d.age)} cy={yOf(d)} r={11} fill="#5ef0c822" stroke="#5ef0c8" />}
                 <circle cx={x(d.age)} cy={yOf(d)} r={isFocus ? 5 : 3.5} fill={isFocus ? '#5ef0c8' : '#0c1224'} stroke={isFocus ? '#5ef0c8' : '#c7cde6'} strokeWidth={1.2} />
                 <rect x={x(d.age) - 10} y={yOf(d) - 10} width={20} height={20} fill="transparent" />
-                {labels.map((label) => (
+                {labels.get(d.i)?.map((label) => (
                   <text key={label.anchor} x={label.x} y={label.y} fontSize={10} textAnchor={label.anchor} fill={isFocus ? '#5ef0c8' : '#8a93b8'} fontFamily="JetBrains Mono, monospace" className="halo">
                     {label.text}
                   </text>

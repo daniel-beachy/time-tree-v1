@@ -29,7 +29,9 @@ export function Explore({ args, query }: { args: string[]; query: URLSearchParam
   const gRef = useRef<SVGGElement>(null);
   const zoomRef = useRef<d3.ZoomBehavior<SVGSVGElement, unknown> | null>(null);
   const [k, setK] = useState(1);
-  const placed = useRef<{ focus: number; start: d3.ZoomTransform; cx: number; cy: number; R: number } | null>(null);
+  // Where the view was last sent: the whole tree, or a node. Null once the visitor has moved it.
+  const aim = useRef<'all' | { i: number; scale: number } | null>('all');
+  const placed = useRef<{ focus: number; cx: number; cy: number; R: number } | null>(null);
 
   useEffect(() => {
     const f = () => setHeight(Math.max(420, window.innerHeight - (wrapRef.current?.getBoundingClientRect().top ?? 64)));
@@ -48,7 +50,8 @@ export function Explore({ args, query }: { args: string[]; query: URLSearchParam
   const panelW = width > 900 ? 360 : 0;
   const cx = (width - panelW) / 2;
   const size = Math.min(width - panelW, height);
-  const R = Math.max(160, size / 2 - (nLeaves > 140 ? 40 : 110));
+  // A small tree shows its names at once, so on a phone it shrinks to leave them room.
+  const R = Math.max(nLeaves > 12 ? 160 : 76, size / 2 - (nLeaves > 140 ? 40 : 110));
   const rootAge = root.age || 1;
 
   // Radial layout: angle from leaf order, radius from age (stretched/log scale)
@@ -84,12 +87,14 @@ export function Explore({ args, query }: { args: string[]; query: URLSearchParam
 
   // on phones the panel is a bottom sheet, so aim above it
   const flyT = (d: DNode, scale: number) => d3.zoomIdentity.translate(cx, width <= 760 ? height * 0.27 : height / 2).scale(scale).translate(-(d.x ?? 0), -(d.y ?? 0));
+  const whole = () => d3.zoomIdentity.translate(cx, height / 2);
   const leafScale = Math.max(2.5, Math.min(5, nLeaves / 90));
   // zoom/pan
   useEffect(() => {
     if (!svgRef.current || !width) return;
     const svg = d3.select(svgRef.current);
     const zoom = d3.zoom<SVGSVGElement, unknown>().scaleExtent([0.5, 24]).on('zoom', (e) => {
+      if (e.sourceEvent) aim.current = null;
       gRef.current?.setAttribute('transform', e.transform.toString());
       const nk = Math.pow(2, Math.round(Math.log2(e.transform.k) * 2) / 2);
       setK((old) => (old === nk ? old : nk));
@@ -97,18 +102,19 @@ export function Explore({ args, query }: { args: string[]; query: URLSearchParam
     zoomRef.current = zoom;
     svg.call(zoom).on('dblclick.zoom', null);
     // start zoomed onto a selected species (deep links), otherwise show the whole tree
-    const start = selD && !selD.children.length && only == null ? flyT(selD, leafScale) : d3.zoomIdentity.translate(cx, height / 2);
-    // Only the window changed size: keep a view the visitor moved, with the same spot of the tree in the middle.
-    const was = placed.current, now = d3.zoomTransform(svgRef.current);
-    const moved = was?.focus === focus && Math.abs(now.k - was.start.k) + Math.abs(now.x - was.start.x) + Math.abs(now.y - was.start.y) > 0.5;
-    const kept = was && moved ? d3.zoomIdentity.translate(cx, height / 2).scale(now.k)
-      .translate(((now.x - was.cx) / now.k) * (R / was.R), ((now.y - was.cy) / now.k) * (R / was.R)) : null;
-    placed.current = { focus, start, cx, cy: height / 2, R };
-    svg.call(zoom.transform, kept ?? start);
+    const was = placed.current;
+    if (was?.focus !== focus) aim.current = selD && !selD.children.length && only == null ? { i: selD.i, scale: leafScale } : 'all';
+    placed.current = { focus, cx, cy: height / 2, R };
+    // If only the window changed size, aim at the same thing again, or keep the spot the visitor moved to in the middle.
+    const to = aim.current, node = to && to !== 'all' ? byIndex.get(to.i) : null, now = d3.zoomTransform(svgRef.current);
+    svg.call(zoom.transform, node && to && to !== 'all' ? flyT(node, to.scale)
+      : to || !was ? whole()
+        : d3.zoomIdentity.translate(cx, height / 2).scale(now.k).translate(((now.x - was.cx) / now.k) * (R / was.R), ((now.y - was.cy) / now.k) * (R / was.R)));
   }, [width, height, focus, cx]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const flyTo = (d: DNode, scale = 4) => {
     if (!svgRef.current || !zoomRef.current) return;
+    aim.current = { i: d.i, scale };
     d3.select(svgRef.current).transition().duration(900).call(zoomRef.current.transform, flyT(d, scale));
   };
 
@@ -171,7 +177,7 @@ export function Explore({ args, query }: { args: string[]; query: URLSearchParam
           ))}
         </nav>
         <div className="ex-search">
-          <SpeciesPicker compact placeholder="Find a species on the tree…" value={sel != null ? tree.byNode.get(sel) : null} onPick={(s) => {
+          <SpeciesPicker key={focus} compact placeholder="Find a species on the tree…" value={sel != null ? tree.byNode.get(sel) : null} onPick={(s) => {
             // focus must contain the species
             const inFocus = tree.ancestors(s.node).includes(focus);
             go('explore', [inFocus ? focus : 0], { sel: s.node }, !inFocus ? false : true);
@@ -240,7 +246,7 @@ export function Explore({ args, query }: { args: string[]; query: URLSearchParam
         )}
         <div className="ex-legend">
           <div className="row small" style={{ gap: 10 }}>
-            <button className="btn sm ghost" onClick={() => svgRef.current && zoomRef.current && d3.select(svgRef.current).transition().duration(600).call(zoomRef.current.transform, d3.zoomIdentity.translate(cx, height / 2))}>⟲ Reset view</button>
+            <button className="btn sm ghost" onClick={() => { aim.current = 'all'; if (svgRef.current && zoomRef.current) d3.select(svgRef.current).transition().duration(600).call(zoomRef.current.transform, whole()); }}>⟲ Reset view</button>
             <Explain topic="readtree">How to read this</Explain>
           </div>
           <p className="tiny muted" style={{ marginTop: 6 }}>Center = {fmtAge(rootAge)} · edge = today · scroll/pinch to zoom · tap any branch point</p>
@@ -361,7 +367,7 @@ function SidePanel({ tree, d, focus, onClose, onFly }: { tree: Tree; d: DNode; f
           {n.n && friendly(n.n) && <div className="sci">{n.n}</div>}
           {!n.n && <p className="small muted">A branching point within <i>{friendly(named) || named}</i>. <Explain topic="unnamed">Why unnamed?</Explain></p>}
           <div className="big-mini"><span className="grad">{n.u ? '?' : fmtShort(n.a).replace(/ (Mya|Bya)/, '')}</span> <span className="muted small">{n.u ? 'no time estimate' : fmtAge(n.a).replace(/^[\d.,]+ /, '')}</span></div>
-          {n.hi > 0 && <p className="tiny muted">{movedOut(n) ? `its studies point to ${fmtShort(n.lo)} – ${fmtShort(n.hi)}, but the date was moved to fit the rest of the tree` : `likely ${fmtShort(n.lo)} – ${fmtShort(n.hi)}`}{n.k > 0 && ` · ${n.k} ${n.k === 1 ? 'study' : 'studies'}`}</p>}
+          {n.hi > 0 && <p className="tiny muted">{movedOut(n) ? `published range ${fmtShort(n.lo)} – ${fmtShort(n.hi)}, but the date was moved to fit the rest of the tree` : `likely ${fmtShort(n.lo)} – ${fmtShort(n.hi)}`}{n.k > 0 && ` · ${n.k} ${n.k === 1 ? 'study' : 'studies'}`}</p>}
           {wiki?.extract && n.n && <p className="small text2" style={{ marginTop: 10 }}>{wiki.extract.slice(0, 320)}{wiki.extract.length > 320 ? '…' : ''}</p>}
           <div className="row" style={{ marginTop: 12, gap: 6 }}>
             {groupsHere.map(([g, c]) => <span key={g} className="chip"><span className="dot" style={{ background: GROUP_COLORS[g] }} />{tree.meta.groups[g] || g} {c}</span>)}

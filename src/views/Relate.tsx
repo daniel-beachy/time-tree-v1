@@ -156,7 +156,7 @@ function RelateResult({ a, b }: { a: Species; b: Species }) {
             <div className="v grad">{parts.value}</div>
             <div className="u">{parts.unit}</div>
             <div className="ci">
-              {movedOut(n) ? <>Its studies point to {fmtShort(n.lo)} to {fmtShort(n.hi)}, but TimeTree moved the date to fit the rest of its tree · </>
+              {movedOut(n) ? <>The published range is {fmtShort(n.lo)} to {fmtShort(n.hi)}, but TimeTree moved the date to fit the rest of its tree · </>
                 : n.hi > 0 ? <>Likely between {fmtShort(n.lo)} and {fmtShort(n.hi)} · </> : null}
               {n.k > 0 ? <>based on {n.k} {n.k === 1 ? 'study' : 'studies'}</> : 'no studies listed for this split itself'} ·{' '}
               {movedOut(n) ? <Explain topic="adjusted">why was it moved?</Explain> : <Explain topic="ci">{n.hi > 0 ? 'why a range?' : 'why no range?'}</Explain>}

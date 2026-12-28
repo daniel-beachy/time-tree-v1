@@ -214,7 +214,7 @@ function WhenView({ q, done, onAnswer }: { q: Extract<Question, { type: 'when' }
       {done && (
         <div className="q-explain fadein">
           <p>The best estimate is <b>{fmtAge(q.age)}</b>{q.hi > 0 && (movedOut({ a: q.age, lo: q.lo, hi: q.hi })
-            ? <> (its studies point to {fmtShort(q.lo)}–{fmtShort(q.hi)}, but TimeTree moved the date to fit the rest of its tree)</>
+            ? <> (the published range is {fmtShort(q.lo)}–{fmtShort(q.hi)}, but TimeTree moved the date to fit the rest of its tree)</>
             : <> (95% range {fmtShort(q.lo)}–{fmtShort(q.hi)})</>)}. You guessed {fmtAge(done.guess!)} —{' '}
             {(() => { const r = done.guess! / q.age; return r > 1 ? `${r.toFixed(r < 10 ? 1 : 0)}× too old` : `${(1 / r).toFixed(1 / r < 10 ? 1 : 0)}× too recent`; })()}.
             {' '}Anything within 2×{q.hi > 0 && ' or inside the range'} counts.
