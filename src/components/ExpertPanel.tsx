@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { Species, Study, Tree } from '../lib/data';
 import { fetchMrca } from '../lib/live';
 import { fmtMya } from '../lib/format';
+import { textWidth, useFonts } from '../lib/measure';
 import { Explain } from './Explain';
 import { useWidth } from './TimeStrip';
 import './ExpertPanel.css';
@@ -10,6 +11,8 @@ import './ExpertPanel.css';
 export function ExpertPanel({ tree, node, species }: { tree: Tree; node: number; species: Species[] }) {
   const [open, setOpen] = useState(false);
   const [studies, setStudies] = useState<Study[] | null>(null);
+  const [failed, setFailed] = useState(false);
+  const [attempt, setAttempt] = useState(0);
   const [estimates, setEstimates] = useState<number[] | null>(null);
   const [liveMeta, setLiveMeta] = useState<{ ttid: number; taxon: number } | null>(null);
   const n = tree.nodes[node];
@@ -18,15 +21,15 @@ export function ExpertPanel({ tree, node, species }: { tree: Tree; node: number;
   useEffect(() => {
     if (!open) return;
     let live = true;
-    setStudies(null); setEstimates(null); setLiveMeta(null);
-    tree.studies(node).then((s) => live && setStudies(s));
+    setStudies(null); setFailed(false); setEstimates(null); setLiveMeta(null);
+    tree.studies(node).then((s) => live && setStudies(s)).catch(() => live && setFailed(true));
     fetchMrca(ids).then((r) => {
       if (!live || !r) return;
       setEstimates(r.estimates);
       setLiveMeta({ ttid: r.raw.mrca_ttid, taxon: r.raw.taxon_id });
     });
     return () => { live = false; };
-  }, [open, node, ids.join('+')]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [open, node, ids.join('+'), attempt]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const times = estimates?.length ? estimates : studies?.map((s) => s.time).filter((t) => t > 0) ?? [];
   const outside = n.hi > 0 && (n.a > n.hi * 1.001 || n.a < n.lo * 0.999);
@@ -75,7 +78,7 @@ export function ExpertPanel({ tree, node, species }: { tree: Tree; node: number;
               <span className="eyebrow">Studies behind this node</span>
               {studies && studies.length > 0 && <button className="btn sm ghost" onClick={csv}>Download CSV</button>}
             </div>
-            {!studies ? <div className="spinner" style={{ margin: 12 }} /> : studies.length === 0 ? (
+            {failed ? <p className="small" style={{ marginTop: 8 }}>Couldn't load the list of studies. <button className="btn sm ghost" onClick={() => setAttempt(attempt + 1)}>Try again</button></p> : !studies ? <div className="spinner" style={{ margin: 12 }} /> : studies.length === 0 ? (
               <p className="muted small" style={{ marginTop: 8 }}>No per-node study list in the offline snapshot for this node{species.some((s) => s.live) ? ' (it was added live)' : ''}. See timetree.org for full details.</p>
             ) : (
               <div className="studies">
@@ -130,7 +133,11 @@ function Histogram({ values, mark, lo, hi }: { values: number[]; mark: number; l
     return { bins, x0: a, x1: b };
   }, [values, mark]);
   const max = Math.max(...bins.map((b) => b.c));
+  // The label goes to the left of its line where the right-hand side has no room for it.
+  useFonts();
+  const said = `adjusted ${mark.toFixed(1)}`;
   const sx = (v: number) => pad + ((v - x0) / (x1 - x0)) * (W - pad * 2);
+  const left = sx(mark) + 8 + textWidth(said, 11, { mono: true }) > W;
   return (
     <div ref={ref} className="histo">
       {w > 0 && (
@@ -142,7 +149,7 @@ function Histogram({ values, mark, lo, hi }: { values: number[]; mark: number; l
             </rect>
           ))}
           <line x1={sx(mark)} x2={sx(mark)} y1={0} y2={H} stroke="var(--warm)" strokeWidth={2} />
-          <text x={sx(mark)} y={10} dx={4} className="histo-l">adjusted {mark.toFixed(1)}</text>
+          <text x={sx(mark)} y={10} dx={left ? -4 : 4} textAnchor={left ? 'end' : 'start'} className="histo-l">{said}</text>
           <text x={pad} y={H + 16} className="histo-t">{x0.toFixed(0)} Mya</text>
           <text x={W - pad} y={H + 16} textAnchor="end" className="histo-t">{x1.toFixed(0)} Mya</text>
         </svg>

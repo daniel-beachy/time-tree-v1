@@ -2,6 +2,12 @@
 
 export const PROXY = (import.meta.env.VITE_TIMETREE_PROXY as string | undefined) || 'https://deep-roots-timetree-proxy.daniel-beachy.workers.dev';
 
+/** Whether this site answers right now. */
+export async function reachable(): Promise<boolean> {
+  if (!navigator.onLine) return false;
+  try { return (await fetch(location.pathname, { method: 'HEAD', cache: 'no-store' })).ok; } catch { return false; }
+}
+
 const memo = new Map<string, Promise<unknown>>();
 
 function cached<T>(key: string, fn: () => Promise<T>): Promise<T> {
@@ -14,9 +20,9 @@ function cached<T>(key: string, fn: () => Promise<T>): Promise<T> {
 
 export function fetchTimeTree<T>(path: string): Promise<T> {
   return cached('tt' + path, async () => {
-    const res = await fetch(PROXY + path);
+    const res = await fetch(PROXY + path).catch(() => { throw new Error(`Couldn't reach TimeTree. Check your connection and try again.`); });
     const text = await res.text();
-    try { return JSON.parse(text) as T; } catch { throw new Error('TimeTree returned an unexpected response'); }
+    try { return JSON.parse(text) as T; } catch { throw new Error('TimeTree returned an unexpected response.'); }
   });
 }
 
@@ -54,7 +60,9 @@ export interface InatTaxon {
 export function searchInat(q: string): Promise<InatTaxon[]> {
   return cached('inat' + q.toLowerCase(), async () => {
     const url = `https://api.inaturalist.org/v1/taxa/autocomplete?q=${encodeURIComponent(q)}&per_page=10&is_active=true`;
-    const j = await (await fetch(url)).json();
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`iNaturalist: HTTP ${res.status}`);
+    const j = await res.json();
     return (j.results || []) as InatTaxon[];
   });
 }

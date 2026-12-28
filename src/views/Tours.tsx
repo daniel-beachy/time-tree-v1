@@ -66,6 +66,8 @@ function TourStepView({ tour, step }: { tour: Tour; step: number }) {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      // Alt + Left is the browser's Back, and an open explainer covers the page.
+      if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || document.querySelector('[role="dialog"]')) return;
       if ((e.target as HTMLElement).closest('input, textarea')) return;
       if (e.key === 'ArrowRight' && !last) go('tours', [tour.id, step + 2]);
       if (e.key === 'ArrowLeft' && step > 0) go('tours', [tour.id, step]);

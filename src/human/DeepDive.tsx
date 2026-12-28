@@ -1,4 +1,5 @@
 import { useEffect, useRef, type ReactNode } from 'react';
+import { useDialog } from '../lib/dialog';
 import { fmtWhen } from './lib/time';
 import type { DeepSection, Source, Stop } from './lib/types';
 
@@ -19,24 +20,11 @@ function inline(text: string): ReactNode[] {
 /** Level 3: the longer read behind a stop, with its sources. */
 export function DeepDive({ stop, sections, sources, onClose }: { stop: Stop; sections: DeepSection[]; sources: Source[]; onClose: () => void }) {
   const ref = useRef<HTMLDivElement>(null);
+  useDialog(ref, onClose);
   useEffect(() => {
-    const prev = document.activeElement as HTMLElement | null;
-    ref.current?.focus();
-    const key = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
-      // Keep Tab inside the drawer while it is open.
-      if (e.key === 'Tab' && ref.current) {
-        const f = ref.current.querySelectorAll<HTMLElement>('a[href], button');
-        if (!f.length) return;
-        const first = f[0], last = f[f.length - 1];
-        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-      }
-    };
-    document.addEventListener('keydown', key);
     document.body.style.overflow = 'hidden';
-    return () => { document.removeEventListener('keydown', key); document.body.style.overflow = ''; prev?.focus(); };
-  }, [onClose]);
+    return () => { document.body.style.overflow = ''; };
+  }, []);
   const cited = stop.sources.map((id) => sources.find((s) => s.id === id)).filter((s): s is Source => !!s);
   return (
     <div className="hs-deep-back" onClick={onClose}>

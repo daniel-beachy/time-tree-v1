@@ -25,22 +25,33 @@ export function Build({ query }: { query: URLSearchParams }) {
   const [mode, setMode] = usePref<ScaleMode>('scale', 'log');
   const [events, setEvents] = usePref<boolean>('buildEvents', true);
   const [list, setList] = useState<Species[]>([]);
+  const [missing, setMissing] = useState<{ arg: string; why: string }[]>([]);
+  const [attempt, setAttempt] = useState(0);
   const [loading, setLoading] = useState(false);
   const svgRef = useRef<SVGSVGElement>(null);
   const idsArg = query.get('ids') ?? '';
+  const presetIds = (names: string[]) => names.map((n) => tree.allSpecies().find((s) => s.sci === n)).filter(Boolean).map((s) => spArg(s!));
+  const wanted = idsArg ? idsArg.split(',').filter((a) => a && a !== NONE) : presetIds(PRESETS[0][2]);
+  const [round, setRound] = useState(0); // a new start drops a species that is still being looked up
 
   useEffect(() => {
-    const ids = idsArg ? idsArg.split(',').filter(Boolean) : PRESETS[0][2];
+    let live = true;
+    const ids = wanted;
     setLoading(true);
-    Promise.all(ids.map((a) => resolveSpecies(tree, a).catch(() => null))).then((r) => {
+    Promise.allSettled(ids.map((a) => resolveSpecies(tree, a))).then((r) => {
+      if (!live) return;
       const seen = new Set<number>();
-      setList(r.filter((s): s is Species => !!s && !seen.has(s.id) && !!seen.add(s.id)));
+      setList(r.flatMap((x) => (x.status === 'fulfilled' && x.value ? [x.value] : [])).filter((s) => !seen.has(s.id) && !!seen.add(s.id)));
+      setMissing(r.flatMap((x, i) => (x.status === 'rejected' ? [{ arg: ids[i], why: (x.reason as Error).message }] : [])));
       setLoading(false);
     });
-  }, [idsArg]); // eslint-disable-line react-hooks/exhaustive-deps
+    return () => { live = false; };
+  }, [idsArg, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const update = (next: Species[]) => go('build', [], { ids: next.map(spArg).join(',') || NONE }, true);
-  const presetIds = (names: string[]) => names.map((n) => tree.allSpecies().find((s) => s.sci === n)).filter(Boolean).map((s) => spArg(s!));
+  // Edits change the address, not the list on screen, which can be behind while a species loads. One that couldn't be
+  // loaded stays in the address, so that a link keeps it until the visitor drops it.
+  const update = (next: string[]) => go('build', [], { ids: next.join(',') || NONE }, true);
+  const is = (arg: string, s: Species) => arg === String(s.id) || arg.toLowerCase() === s.sci.toLowerCase();
   const newick = useMemo(() => (list.length >= 2 ? toNewick(tree, list) : ''), [list, tree, tree.version]);
 
   return (
@@ -54,9 +65,9 @@ export function Build({ query }: { query: URLSearchParams }) {
       <div className="build-presets row">
         <span className="small muted">Start from:</span>
         {PRESETS.map(([icon, label, names]) => (
-          <button key={label} className="chip" onClick={() => go('build', [], { ids: presetIds(names).join(',') })}>{icon} {label}</button>
+          <button key={label} className="chip" onClick={() => { setRound(round + 1); go('build', [], { ids: presetIds(names).join(',') }); }}>{icon} {label}</button>
         ))}
-        {list.length > 0 && <button className="chip" onClick={() => update([])}>✕ Clear</button>}
+        {wanted.length > 0 && <button className="chip" onClick={() => { setRound(round + 1); update([]); }}>✕ Clear</button>}
       </div>
 
       <div className="panel build-panel">
@@ -64,12 +75,12 @@ export function Build({ query }: { query: URLSearchParams }) {
           {list.map((s) => (
             <span key={s.id} className="chip build-chip" style={{ borderColor: GROUP_COLORS[s.group] + '66' }}>
               <SpeciesPhoto sp={s} size={20} round /> {s.name}{s.live && <span className="tiny" style={{ color: 'var(--glow)' }}> live</span>}
-              <button aria-label={`Remove ${s.name}`} onClick={() => update(list.filter((x) => x.id !== s.id))}>×</button>
+              <button aria-label={`Remove ${s.name}`} onClick={() => update(wanted.filter((a) => !is(a, s)))}>×</button>
             </span>
           ))}
           <div className="build-add">
-            <SpeciesPicker compact placeholder={list.length ? 'Add a species…' : 'Search any species…'} value={null}
-              exclude={list.map((s) => s.id)} onPick={(s) => list.length < 40 && update([...list, s])} />
+            <SpeciesPicker key={round} compact many placeholder={list.length ? 'Add a species…' : 'Search any species…'} value={null}
+              exclude={list.map((s) => s.id)} onPick={(s) => { if (wanted.length < 40 && !wanted.some((a) => is(a, s))) update([...wanted, spArg(s)]); }} />
           </div>
         </div>
 
@@ -89,6 +100,15 @@ export function Build({ query }: { query: URLSearchParams }) {
           )}
         </div>
 
+        {!loading && missing.length > 0 && (
+          <div className="small" style={{ padding: '10px 6px' }}>
+            <p className="error">Not in this tree: {missing.map((m) => m.arg).join(', ')}. {[...new Set(missing.map((m) => m.why))].join(' ')}</p>
+            <div className="row" style={{ gap: 6, marginTop: 8 }}>
+              <button className="btn sm ghost" onClick={() => setAttempt(attempt + 1)}>Try again</button>
+              <button className="btn sm ghost" onClick={() => update(wanted.filter((a) => !missing.some((m) => m.arg === a)))}>Leave out</button>
+            </div>
+          </div>
+        )}
         {loading && <div className="row muted small" style={{ padding: 20 }}><span className="spinner" /> Loading species…</div>}
         {!loading && list.length < 2 && <p className="muted" style={{ padding: '30px 6px' }}>Add at least two species to draw a tree.</p>}
         {list.length >= 2 && <DatedTree ref={svgRef} species={list} mode={mode} events={events ? 'major' : []} rowH={list.length > 16 ? 28 : 36} />}
@@ -119,13 +139,20 @@ function toNewick(tree: Tree, list: Species[]): string {
   return rec(root) + ';';
 }
 
+/** The credit gets a row of its own under the dates. */
+const CREDIT_H = 14;
+
 function svgString(svg: SVGSVGElement) {
+  const w = +svg.getAttribute('width')!, h = +svg.getAttribute('height')! + CREDIT_H;
   const clone = svg.cloneNode(true) as SVGSVGElement;
+  clone.setAttribute('height', String(h));
+  clone.setAttribute('viewBox', `0 0 ${w} ${h}`);
+  clone.querySelector('.dt-bg')?.setAttribute('height', String(h));
   clone.querySelectorAll('.dtr-x').forEach((n) => n.remove());
   clone.querySelectorAll('text').forEach((t) => { if (!t.getAttribute('fill')) t.setAttribute('fill', '#e8ecff'); });
   clone.querySelectorAll('.halo').forEach((t) => { t.setAttribute('paint-order', 'stroke'); t.setAttribute('stroke', '#070b16'); t.setAttribute('stroke-width', '3'); });
   const credit = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-  credit.setAttribute('x', '8'); credit.setAttribute('y', String(+svg.getAttribute('height')! - 4));
+  credit.setAttribute('x', '8'); credit.setAttribute('y', String(h - 5));
   credit.setAttribute('font-size', '9'); credit.setAttribute('fill', '#5c6488');
   credit.textContent = 'Deep Roots · divergence times from TimeTree 5 (timetree.org)';
   clone.appendChild(credit);
@@ -142,7 +169,7 @@ function download(name: string, data: string | Blob, type: string) {
 }
 
 function downloadPng(svg: SVGSVGElement) {
-  const w = +svg.getAttribute('width')!, h = +svg.getAttribute('height')!;
+  const w = +svg.getAttribute('width')!, h = +svg.getAttribute('height')! + CREDIT_H;
   const img = new Image();
   img.onload = () => {
     const c = document.createElement('canvas');

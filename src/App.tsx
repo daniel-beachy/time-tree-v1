@@ -1,6 +1,7 @@
 import { Component, lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
 import { loadTree, type Tree } from './lib/data';
 import { useRoute, href } from './lib/router';
+import { reachable } from './lib/live';
 import { TreeContext } from './components/TreeContext';
 import { Home } from './views/Home';
 import { Relate } from './views/Relate';
@@ -28,11 +29,14 @@ export default function App() {
   const route = useRoute();
   const [tree, setTree] = useState<Tree | null>(null);
   const [err, setErr] = useState<string | null>(null);
+  const [attempt, setAttempt] = useState(0);
   useEffect(() => { window.scrollTo(0, 0); }, [route.view]);
 
   // Human Story is its own area: it has its own palette (src/human/human.css) and does not need the species tree.
   const human = route.view === 'human';
-  useEffect(() => { if (!human) loadTree().then(setTree).catch((e) => setErr(String(e))); }, [human]);
+  useEffect(() => {
+    if (!human) loadTree().then((t) => { setTree(t); setErr(null); }).catch((e) => setErr(String(e)));
+  }, [human, attempt]);
   useEffect(() => {
     if (human) document.documentElement.dataset.area = 'human';
     else delete document.documentElement.dataset.area;
@@ -41,7 +45,7 @@ export default function App() {
   const full = route.view === 'explore';
   let body: React.ReactNode;
   if (human) body = <HumanArea args={route.args} query={route.query} />;
-  else if (!tree) body = <div className="center" style={{ flex: 1, padding: 80 }}>{err ? <p className="error">Couldn't load data: {err}</p> : <div className="spinner" />}</div>;
+  else if (!tree) body = <div className="center" style={{ flex: 1, padding: 80 }}>{err ? <div><p className="error">Couldn't load data: {err}</p><button className="btn" style={{ marginTop: 14 }} onClick={() => { setErr(null); setAttempt(attempt + 1); }}>Try again</button></div> : <div className="spinner" />}</div>;
   else {
     switch (route.view) {
       case 'relate': body = <Relate args={route.args} />; break;
@@ -95,16 +99,20 @@ export default function App() {
 }
 
 /** Keeps one broken view from blanking the whole app. */
-class ViewBoundary extends Component<{ children: ReactNode }, { error: Error | null }> {
-  state = { error: null as Error | null };
-  static getDerivedStateFromError(error: Error) { return { error }; }
+class ViewBoundary extends Component<{ children: ReactNode }, { error: Error | null; offline: boolean }> {
+  state = { error: null as Error | null, offline: false };
+  static getDerivedStateFromError(error: Error) { return { error, offline: !navigator.onLine }; }
+  /** Without a connection a reload would lose the whole page, so look first. */
+  retry = async () => { if (await reachable()) location.reload(); else this.setState({ offline: true }); };
   render() {
     if (!this.state.error) return this.props.children;
     return (
       <div className="panel" style={{ maxWidth: 520, margin: '60px auto', textAlign: 'center' }}>
         <h2>Something went wrong</h2>
-        <p className="muted" style={{ margin: '10px 0 18px' }}>This page failed to load. The site may have just been updated.</p>
-        <button className="btn" onClick={() => location.reload()}>Reload</button>
+        <p className="muted" style={{ margin: '10px 0 18px' }}>{this.state.offline
+          ? 'This page failed to load, and there seems to be no connection. Pages you have already opened still work.'
+          : 'This page failed to load. The site may have just been updated.'}</p>
+        <button className="btn" onClick={this.retry}>Try again</button>
       </div>
     );
   }

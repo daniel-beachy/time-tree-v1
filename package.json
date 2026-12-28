@@ -14,6 +14,7 @@
     "check:chapters": "node scripts/human/check-chapters.mjs",
     "check:scale": "node scripts/human/check-scale.mjs",
     "check:tree": "node scripts/check-tree-pages.mjs",
+    "check:bugs": "node scripts/check-bugs.mjs",
     "check:photos": "node scripts/check-photos.mjs"
   },
   "dependencies": {

@@ -76,7 +76,7 @@ export function Home() {
                 <div className="f3-photos">
                   <SpeciesPhoto sp={sx} size={52} round /><SpeciesPhoto sp={sy} size={52} round /><SpeciesPhoto sp={sz} size={52} round />
                 </div>
-                <p>The <b>{lcName(sx.name)}</b> is more closely related to the <b>{lcName(sy.name)}</b> ({fmtShort(xy)}) than to the <b>{lcName(sz.name)}</b> ({fmtShort(xz)}).</p>
+                <p>The <b>{lcName(sx)}</b> is more closely related to the <b>{lcName(sy)}</b> ({fmtShort(xy)}) than to the <b>{lcName(sz)}</b> ({fmtShort(xz)}).</p>
               </a>
             );
           })}

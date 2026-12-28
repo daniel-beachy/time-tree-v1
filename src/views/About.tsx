@@ -43,7 +43,7 @@ export function About() {
         <h2>The collection and live species</h2>
         <p>
           The site ships with a curated snapshot of <b>{tree.species.size.toLocaleString()} species</b> chosen to cover every major branch of life,
-          from humans to archaea, built on <b>{built}</b>. That makes everything instant and works offline once loaded.
+          from humans to archaea, built on <b>{built}</b>. That makes everything instant, and the pages you have opened keep working offline.
         </p>
         <p>
           You can also search for <em>any</em> species: picks tagged “live” are fetched from TimeTree on demand through a small caching proxy
