@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { EVENTS, EVENT_COLORS, INTERVALS, type WorldEvent } from '../data/events';
 import { timeScale, type ScaleMode } from '../lib/timescale';
 import { fmtAge, fmtShort } from '../lib/format';
+import { textWidth, useFonts } from '../lib/measure';
 import { usePref } from '../lib/store';
 import { Explain } from './Explain';
 import './TimeStrip.css';
@@ -43,6 +44,18 @@ export function TimeStrip({ markers = [], oldest = 4540, events = 'major', title
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [evs, W, mode, oldest]);
 
+  // Every tick gets its mark, but only the dates that fit are printed. "now" comes first, then back in time.
+  useFonts();
+  const tick = (t: number) => (t === 0 ? 'now' : fmtShort(t));
+  const dated = new Set<number>();
+  let free = Infinity;
+  for (const t of x.ticks().sort((a, b) => a - b)) {
+    const half = textWidth(tick(t), 10, { mono: true }) / 2;
+    if (x(t) + half > free) continue;
+    dated.add(t);
+    free = x(t) - half - 8;
+  }
+
   const markerY = 30;
   const bandY = 64;
   const axisY = bandY + 22;
@@ -82,7 +95,7 @@ export function TimeStrip({ markers = [], oldest = 4540, events = 'major', title
             {x.ticks().map((t) => (
               <g key={t} transform={`translate(${x(t)},${axisY})`}>
                 <line y1={0} y2={5} className="ts-axis" />
-                <text y={16} textAnchor="middle" className="ts-tick">{t === 0 ? 'now' : fmtShort(t)}</text>
+                {dated.has(t) && <text y={16} textAnchor="middle" className="ts-tick">{tick(t)}</text>}
               </g>
             ))}
             {/* markers (CI bands + split lines) */}

@@ -2,6 +2,12 @@
 
 export const PROXY = (import.meta.env.VITE_TIMETREE_PROXY as string | undefined) || 'https://deep-roots-timetree-proxy.daniel-beachy.workers.dev';
 
+/** Whether this site answers right now. */
+export async function reachable(): Promise<boolean> {
+  if (!navigator.onLine) return false;
+  try { return (await fetch(location.pathname, { method: 'HEAD', cache: 'no-store' })).ok; } catch { return false; }
+}
+
 const memo = new Map<string, Promise<unknown>>();
 
 function cached<T>(key: string, fn: () => Promise<T>): Promise<T> {
@@ -14,7 +20,7 @@ function cached<T>(key: string, fn: () => Promise<T>): Promise<T> {
 
 export function fetchTimeTree<T>(path: string): Promise<T> {
   return cached('tt' + path, async () => {
-    const res = await fetch(PROXY + path);
+    const res = await fetch(PROXY + path).catch(() => { throw new Error(`Couldn't reach TimeTree. Check your connection and try again.`); });
     const text = await res.text();
     try { return JSON.parse(text) as T; } catch { throw new Error('TimeTree returned an unexpected response'); }
   });

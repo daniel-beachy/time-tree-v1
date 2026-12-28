@@ -15,6 +15,7 @@ type Unit = 'date' | 'generations';
 export function Chapter({ index, chapter, stopId, deepOpen, visit }: { index: HumanIndex; chapter: ChapterT; stopId?: string; deepOpen?: boolean; /** Changes with every new address, also one naming the same stop again. */ visit: unknown }) {
   const [data, setData] = useState<ChapterData | null>(null);
   const [series, setSeries] = useState<Series[]>([]);
+  const [seriesErr, setSeriesErr] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const [active, setActive] = useState(0); // 0 is the intro card, 1..n are stops
   const [deep, setDeep] = useState<string | null>(null);
@@ -22,11 +23,12 @@ export function Chapter({ index, chapter, stopId, deepOpen, visit }: { index: Hu
   const cards = useRef<HTMLDivElement>(null);
   const mapPanel = useRef<HTMLDivElement>(null);
 
+  const getSeries = useCallback(() => { setSeriesErr(false); loadSeries().then(setSeries).catch(() => setSeriesErr(true)); }, []);
   useEffect(() => {
     setData(null); setActive(0); setErr(null);
     loadChapter(chapter.id).then(setData).catch((e) => setErr(String(e)));
-    loadSeries().then(setSeries).catch(() => {});
-  }, [chapter.id]);
+    getSeries();
+  }, [chapter.id, getSeries]);
 
   const stops = useMemo(() => data?.stops ?? [], [data]);
   const stop: Stop | null = active > 0 ? stops[active - 1] ?? null : null;
@@ -106,6 +108,13 @@ export function Chapter({ index, chapter, stopId, deepOpen, visit }: { index: Hu
         <div className="hs-stage">
           <HumanMap state={mapState} polityYears={index.polityYears} place={chartStop ? null : stop?.place ?? null} />
           <div className={'hs-chartpanel' + (chartStop ? ' on' : '')} aria-hidden={!chartStop}>
+            {panelStop?.chart && seriesErr && (
+              <>
+                <h3>{panelStop.chart.title ?? panelStop.title}</h3>
+                <p className="error">Couldn't load the data for this chart.</p>
+                <button className="btn sm" style={{ alignSelf: 'flex-start', marginTop: 10 }} onClick={getSeries}>Try again</button>
+              </>
+            )}
             {panelStop?.chart && panelSeries.length > 0 && (
               <>
                 <h3>{panelStop.chart.title ?? panelStop.title}</h3>

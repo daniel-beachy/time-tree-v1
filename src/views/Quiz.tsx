@@ -8,7 +8,7 @@ import { EVENTS } from '../data/events';
 import { fmtAge, fmtDuration, fmtShort, lcName } from '../lib/format';
 import { go, href } from '../lib/router';
 import { usePref } from '../lib/store';
-import { makeCloser, makeEvent, makeOdd, makeWhen, pick, splitAge, type Question } from '../lib/insights';
+import { makeCloser, makeEvent, makeOdd, makeWhen, movedOut, pick, splitAge, type Question } from '../lib/insights';
 import { resolveSpecies, spArg } from './Relate';
 import './Quiz.css';
 
@@ -39,13 +39,24 @@ export function Quiz({ query }: { query: URLSearchParams }) {
   const [q, setQ] = useState<Question | null>(null);
   const [done, setDone] = useState<null | { correct: boolean; guess?: number; chosen?: number | string }>(null);
   const [n, setN] = useState(0);
+  const [loading, setLoading] = useState(true);
+  const [drawn, setDrawn] = useState(0);
+  const [err, setErr] = useState('');
   const withArg = query.get('with') ?? '';
 
   useEffect(() => {
-    Promise.all(withArg.split(',').filter(Boolean).map((a) => resolveSpecies(tree, a))).then((list) => {
-      setFocus(list.filter((s): s is Species => !!s));
+    let live = true;
+    setLoading(true);
+    Promise.allSettled(withArg.split(',').filter(Boolean).map((a) => resolveSpecies(tree, a))).then((list) => {
+      if (!live) return;
+      const found = list.flatMap((r) => (r.status === 'fulfilled' && r.value ? [r.value] : []));
+      const why = [...new Set(list.flatMap((r) => (r.status === 'rejected' ? [(r.reason as Error).message] : [])))].join(' ');
+      setErr(why && `${why} ${found.length ? '' : 'Here are questions about any species instead.'}`);
+      setFocus(found);
+      setLoading(false);
       setN((x) => x + 1);
     });
+    return () => { live = false; };
   }, [withArg]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
@@ -61,6 +72,7 @@ export function Quiz({ query }: { query: URLSearchParams }) {
       if (kind === 'event') next = makeEvent(tree, EVENTS, Math.random, a, b);
     }
     setQ(next);
+    setDrawn(n);
     setDone(null);
   }, [n]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -106,13 +118,15 @@ export function Quiz({ query }: { query: URLSearchParams }) {
         </div>
       </div>
 
+      {err && !loading && <p className="error small" style={{ marginBottom: 12 }}>{err}</p>}
       <div className="panel quiz-card" key={n}>
-        {!q && <p className="muted">Couldn’t make a question with these settings. Try enabling more question types.</p>}
-        {q?.type === 'closer' && <CloserView q={q} done={done} onAnswer={(i) => answer(i === q.answer, { chosen: i })} />}
-        {q?.type === 'when' && <WhenView q={q} done={done} onAnswer={(g) => answer(whenCorrect(g, q), { guess: g })} />}
-        {q?.type === 'odd' && <OddView q={q} done={done} onAnswer={(i) => answer(i === q.answer, { chosen: i })} />}
-        {q?.type === 'event' && <EventView q={q} done={done} onAnswer={(c) => answer(c === q.answer, { chosen: c })} />}
-        {done && (
+        {loading && <p className="muted row" style={{ gap: 10 }}><span className="spinner" /> Loading species…</p>}
+        {!loading && !q && n === drawn && <p className="muted">Couldn’t make a question with these settings. Try enabling more question types.</p>}
+        {!loading && q?.type === 'closer' && <CloserView q={q} done={done} onAnswer={(i) => answer(i === q.answer, { chosen: i })} />}
+        {!loading && q?.type === 'when' && <WhenView q={q} done={done} onAnswer={(g) => answer(whenCorrect(g, q), { guess: g })} />}
+        {!loading && q?.type === 'odd' && <OddView q={q} done={done} onAnswer={(i) => answer(i === q.answer, { chosen: i })} />}
+        {!loading && q?.type === 'event' && <EventView q={q} done={done} onAnswer={(c) => answer(c === q.answer, { chosen: c })} />}
+        {!loading && done && (
           <div className="quiz-next fadein">
             <span className={'verdict ' + (done.correct ? 'ok' : 'no')}>{done.correct ? (stats.streak >= 3 ? `🔥 ${stats.streak} in a row!` : '✅ Correct!') : '❌ Not quite'}</span>
             <button className="btn" autoFocus onClick={() => setN(n + 1)}>Next question →</button>
@@ -147,7 +161,7 @@ function CloserView({ q, done, onAnswer }: { q: Extract<Question, { type: 'close
     <>
       <div className="q-title">
         <SpeciesPhoto sp={q.target} size={56} round />
-        <h2>Is the <span style={{ color: 'var(--glow)' }}>{lcName(q.target.name)}</span> more closely related to…</h2>
+        <h2>Is the <span style={{ color: 'var(--glow)' }}>{lcName(q.target)}</span> more closely related to…</h2>
       </div>
       <div className="q-opts two">
         {q.options.map((o, i) => (
@@ -158,7 +172,7 @@ function CloserView({ q, done, onAnswer }: { q: Extract<Question, { type: 'close
       </div>
       {done && (
         <div className="q-explain fadein">
-          <p>The {lcName(q.target.name)}’s lineage parted from the {lcName(near.name)}’s <b>{fmtAge(q.ages[q.answer])}</b>, but from the {lcName(far.name)}’s much earlier — <b>{fmtAge(q.ages[1 - q.answer])}</b>.
+          <p>The {lcName(q.target)}’s lineage parted from the {lcName(near)}’s <b>{fmtAge(q.ages[q.answer])}</b>, but from the {lcName(far)}’s much earlier — <b>{fmtAge(q.ages[1 - q.answer])}</b>.
             {near.group !== q.target.group && far.group === q.target.group && ' Looks can be deceiving: similar body shapes can evolve independently.'}
           </p>
           <p className="small muted">“Closer” means sharing a more recent common ancestor. <Explain topic="readtree">How to read relatedness</Explain></p>
@@ -177,7 +191,7 @@ function WhenView({ q, done, onAnswer }: { q: Extract<Question, { type: 'when' }
     <>
       <div className="q-title">
         <div className="q-pair"><SpeciesPhoto sp={q.a} size={56} round /><SpeciesPhoto sp={q.b} size={56} round /></div>
-        <h2>When did the <span style={{ color: 'var(--glow)' }}>{lcName(q.a.name)}</span> and the <span style={{ color: 'var(--glow2)' }}>{lcName(q.b.name)}</span> share their last common ancestor?</h2>
+        <h2>When did the <span style={{ color: 'var(--glow)' }}>{lcName(q.a)}</span> and the <span style={{ color: 'var(--glow2)' }}>{lcName(q.b)}</span> share their last common ancestor?</h2>
       </div>
       <div className="when-guess">
         <div className="when-val mono">{fmtAge(done?.guess ?? guess)}</div>
@@ -199,7 +213,9 @@ function WhenView({ q, done, onAnswer }: { q: Extract<Question, { type: 'when' }
       </div>
       {done && (
         <div className="q-explain fadein">
-          <p>The best estimate is <b>{fmtAge(q.age)}</b>{q.hi > 0 && <> (95% range {fmtShort(q.lo)}–{fmtShort(q.hi)})</>}. You guessed {fmtAge(done.guess!)} —{' '}
+          <p>The best estimate is <b>{fmtAge(q.age)}</b>{q.hi > 0 && (movedOut({ a: q.age, lo: q.lo, hi: q.hi })
+            ? <> (its studies point to {fmtShort(q.lo)}–{fmtShort(q.hi)}, but TimeTree moved the date to fit the rest of its tree)</>
+            : <> (95% range {fmtShort(q.lo)}–{fmtShort(q.hi)})</>)}. You guessed {fmtAge(done.guess!)} —{' '}
             {(() => { const r = done.guess! / q.age; return r > 1 ? `${r.toFixed(r < 10 ? 1 : 0)}× too old` : `${(1 / r).toFixed(1 / r < 10 ? 1 : 0)}× too recent`; })()}.
             {' '}Anything within 2×{q.hi > 0 && ' or inside the range'} counts.
           </p>
@@ -226,7 +242,7 @@ function OddView({ q, done, onAnswer }: { q: Extract<Question, { type: 'odd' }>;
       </div>
       {done && (
         <div className="q-explain fadein">
-          <p>The {lcName(pair[0].name)} and the {lcName(pair[1].name)} shared an ancestor <b>{fmtAge(q.pairAge)}</b>. The {lcName(out.name)} branched off earlier, <b>{fmtAge(splitAge(tree, out, pair[0]).age)}</b>.</p>
+          <p>The {lcName(pair[0])} and the {lcName(pair[1])} shared an ancestor <b>{fmtAge(q.pairAge)}</b>. The {lcName(out)} branched off earlier, <b>{fmtAge(splitAge(tree, out, pair[0]).age)}</b>.</p>
           <Links pairs={[[pair[0], pair[1]], [out, pair[0]]]} />
         </div>
       )}
@@ -240,7 +256,7 @@ function EventView({ q, done, onAnswer }: { q: Extract<Question, { type: 'event'
     <>
       <div className="q-title">
         <div className="q-pair"><SpeciesPhoto sp={q.a} size={56} round /><SpeciesPhoto sp={q.b} size={56} round /></div>
-        <h2>Did the <span style={{ color: 'var(--glow)' }}>{lcName(q.a.name)}</span> and <span style={{ color: 'var(--glow2)' }}>{lcName(q.b.name)}</span> lineages split <u>before</u> or <u>after</u> this?</h2>
+        <h2>Did the <span style={{ color: 'var(--glow)' }}>{lcName(q.a)}</span> and <span style={{ color: 'var(--glow2)' }}>{lcName(q.b)}</span> lineages split <u>before</u> or <u>after</u> this?</h2>
       </div>
       <div className="q-event"><span className="q-ev-icon">{ev.icon}</span><div><b>{ev.title}</b><p className="small muted">{ev.blurb}</p>{done && <span className="mono small" style={{ color: 'var(--warm)' }}>{fmtAge(ev.age)}</span>}</div></div>
       <div className="q-opts two">

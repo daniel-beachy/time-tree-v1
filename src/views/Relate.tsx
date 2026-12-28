@@ -10,7 +10,7 @@ import { GROUP_COLORS, type Species, type Tree } from '../lib/data';
 import { ageParts, eventsSince, fmtAge, fmtDuration, fmtShort, friendly, periodAt } from '../lib/format';
 import { EVENTS, type WorldEvent } from '../data/events';
 import { go, href } from '../lib/router';
-import { makeCloser, namedGroup, pick, splitAge, type CloserQ } from '../lib/insights';
+import { makeCloser, movedOut, namedGroup, shuffle, splitAge, type CloserQ } from '../lib/insights';
 import { inatExtras, searchInat, wikiSummary, type WikiSummary } from '../lib/live';
 import './Relate.css';
 
@@ -35,7 +35,7 @@ export async function resolveSpecies(tree: Tree, arg: string | undefined): Promi
   if (Number.isFinite(id) && tree.species.has(id)) return tree.species.get(id)!;
   const byName = tree.allSpecies().find((s) => s.sci.toLowerCase() === arg.toLowerCase());
   if (byName) return byName;
-  if (Number.isFinite(id)) return null;
+  if (Number.isFinite(id)) throw new Error(`There is no species with the number ${arg} in our collection.`);
   // Deep link to a live species: borrow its common name and photo from iNaturalist when we can.
   const t = await searchInat(arg).then((r) => r.find((x) => x.name.toLowerCase() === arg.toLowerCase())).catch(() => undefined);
   return tree.addLive(arg, t ? inatExtras(t) : {});
@@ -53,12 +53,16 @@ export function Relate({ args }: { args: string[] }) {
 
   useEffect(() => {
     let live = true;
-    setErr(null);
     setLoading(true);
-    Promise.all([resolveSpecies(tree, args[0]), resolveSpecies(tree, args[1])])
-      .then(([x, y]) => { if (live) { setA(x); setB(y); } })
-      .catch((e) => live && setErr(e.message))
-      .finally(() => live && setLoading(false));
+    // One that can't be found leaves its own box empty and keeps the other.
+    Promise.allSettled([resolveSpecies(tree, args[0]), resolveSpecies(tree, args[1])]).then(([x, y]) => {
+      if (!live) return;
+      setA(x.status === 'fulfilled' ? x.value : null);
+      setB(y.status === 'fulfilled' ? y.value : null);
+      const why = [x, y].flatMap((r) => (r.status === 'rejected' ? [(r.reason as Error).message] : []));
+      setErr(why.length ? [...new Set(why)].join(' ') : null);
+      setLoading(false);
+    });
     return () => { live = false; };
   }, [args[0], args[1]]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -88,12 +92,18 @@ export function Relate({ args }: { args: string[] }) {
           </div>
         )}
         {a && b && a.id === b.id && <p className="muted" style={{ marginTop: 12 }}>That's the same species twice — pick something different to compare.</p>}
-        {err && <p className="error" style={{ marginTop: 12 }}>{err}</p>}
+        {err && !loading && <p className="error" style={{ marginTop: 12 }}>{err}</p>}
         {loading && <div className="center" style={{ padding: 40 }}><div className="spinner" /></div>}
       </div>
       {ready && !loading && <RelateResult key={`${a.id}-${b.id}`} a={a} b={b} />}
     </div>
   );
+}
+
+/** The controls low on the page show another pair, whose headline is at the top. Going back keeps the browser's own place. */
+function toTop(e?: React.MouseEvent) {
+  if (e && (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)) return; // opens elsewhere
+  setTimeout(() => window.scrollTo(0, 0));
 }
 
 function RelateResult({ a, b }: { a: Species; b: Species }) {
@@ -146,8 +156,10 @@ function RelateResult({ a, b }: { a: Species; b: Species }) {
             <div className="v grad">{parts.value}</div>
             <div className="u">{parts.unit}</div>
             <div className="ci">
-              {n.hi > 0 ? <>Likely between {fmtShort(n.lo)} and {fmtShort(n.hi)} · </> : null}
-              based on {n.k} {n.k === 1 ? 'study' : 'studies'} · <Explain topic="ci">why a range?</Explain>
+              {movedOut(n) ? <>Its studies point to {fmtShort(n.lo)} to {fmtShort(n.hi)}, but TimeTree moved the date to fit the rest of its tree · </>
+                : n.hi > 0 ? <>Likely between {fmtShort(n.lo)} and {fmtShort(n.hi)} · </> : null}
+              {n.k > 0 ? <>based on {n.k} {n.k === 1 ? 'study' : 'studies'}</> : 'no studies listed for this split itself'} ·{' '}
+              {movedOut(n) ? <Explain topic="adjusted">why was it moved?</Explain> : <Explain topic="ci">{n.hi > 0 ? 'why a range?' : 'why no range?'}</Explain>}
             </div>
           </>
         )}
@@ -202,7 +214,7 @@ function RelateResult({ a, b }: { a: Species; b: Species }) {
           </p>
           <div className="row" style={{ marginTop: 12, gap: 8 }}>
             {cousins.sample.map((s) => (
-              <a key={s.id} className="chip" href={href('relate', [spArg(a), spArg(s)])}>
+              <a key={s.id} className="chip" href={href('relate', [spArg(a), spArg(s)])} onClick={toTop}>
                 <span className="dot" style={{ background: GROUP_COLORS[s.group] }} />{s.name}
               </a>
             ))}
@@ -221,8 +233,9 @@ function RelateResult({ a, b }: { a: Species; b: Species }) {
         <a className="btn" href={href('explore', [node])}>See this ancestor on the tree of life →</a>
         <a className="btn ghost" href={href('build', [], { ids: [a, b, ...cousins.sample.slice(0, 4)].map(spArg).join(',') })}>Build a tree with these</a>
         <button className="btn ghost" onClick={() => {
-          const pool = tree.allSpecies().filter((s) => s.famous);
-          go('relate', [spArg(pick(pool)), spArg(pick(pool))]);
+          const [x, y] = shuffle(tree.allSpecies().filter((s) => s.famous));
+          go('relate', [spArg(x), spArg(y)]);
+          toTop();
         }}>🎲 Random pair</button>
       </div>
     </div>
@@ -256,7 +269,7 @@ function MiniQuiz({ a, b }: { a: Species; b: Species }) {
             <p>{right ? '✅ Correct!' : '❌ Not quite.'} The {q.target.name} split from the {q.options[q.answer].name} {fmtAge(q.ages[q.answer])}, but from the {q.options[1 - q.answer].name} {fmtAge(q.ages[1 - q.answer])}.</p>
             <div className="row" style={{ marginTop: 10 }}>
               <a className="btn sm" href={href('quiz', [], { with: [a, b].map(spArg).join(',') })}>More questions about {a.name} & {b.name} →</a>
-              <a className="btn sm ghost" href={href('relate', [spArg(q.target), spArg(q.options[1 - q.answer])])}>Compare those two</a>
+              <a className="btn sm ghost" href={href('relate', [spArg(q.target), spArg(q.options[1 - q.answer])])} onClick={toTop}>Compare those two</a>
             </div>
           </div>
         )}
@@ -282,7 +295,7 @@ function earthContext(age: number, since: WorldEvent[]): React.ReactNode {
 function eraContext(age: number) {
   if (age >= 1000) return 'Their common ancestor was a single-celled microbe — complex, many-celled life did not exist yet.';
   if (age >= 541) return 'Their common ancestor lived before the Cambrian explosion, when life in the oceans was small and soft-bodied.';
-  if (age >= 252) return 'Their common ancestor lived before the first dinosaurs.';
+  if (age >= EVENTS.find((e) => e.id === 'dinos')!.age) return 'Their common ancestor lived before the first dinosaurs.';
   if (age >= 66) return 'Their common ancestor lived in the age of dinosaurs.';
   if (age >= 2.6) return 'They split after the dinosaurs disappeared, in the age of mammals.';
   return 'They split during the age of ice ages — when early humans were also evolving.';

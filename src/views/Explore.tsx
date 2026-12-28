@@ -12,7 +12,7 @@ import { EVENTS, EVENT_COLORS } from '../data/events';
 import { fmtAge, fmtShort, friendly } from '../lib/format';
 import { go, href } from '../lib/router';
 import { wikiSummary, type WikiSummary } from '../lib/live';
-import { namedGroup, pick } from '../lib/insights';
+import { movedOut, namedGroup, pick } from '../lib/insights';
 import { spArg } from './Relate';
 import './Explore.css';
 
@@ -20,8 +20,8 @@ const RING_EVENTS = ['kpg', 'permian', 'cambrian', 'goe', 'dinos', 'flowers', 'l
 
 export function Explore({ args, query }: { args: string[]; query: URLSearchParams }) {
   const tree = useTree();
-  const focus = clampFocus(tree, Number(args[0] ?? 0));
-  const sel = query.get('sel') != null ? Number(query.get('sel')) : null;
+  const { focus, only } = clampFocus(tree, Number(args[0] ?? 0));
+  const sel = query.get('sel') != null ? Number(query.get('sel')) : only;
   const [hover, setHover] = useState<DNode | null>(null);
   const [wrapRef, width] = useWidth<HTMLDivElement>();
   const [height, setHeight] = useState(600);
@@ -29,6 +29,7 @@ export function Explore({ args, query }: { args: string[]; query: URLSearchParam
   const gRef = useRef<SVGGElement>(null);
   const zoomRef = useRef<d3.ZoomBehavior<SVGSVGElement, unknown> | null>(null);
   const [k, setK] = useState(1);
+  const placed = useRef<{ focus: number; start: d3.ZoomTransform; cx: number; cy: number; R: number } | null>(null);
 
   useEffect(() => {
     const f = () => setHeight(Math.max(420, window.innerHeight - (wrapRef.current?.getBoundingClientRect().top ?? 64)));
@@ -97,7 +98,13 @@ export function Explore({ args, query }: { args: string[]; query: URLSearchParam
     svg.call(zoom).on('dblclick.zoom', null);
     // start zoomed onto a selected species (deep links), otherwise show the whole tree
     const start = selD && !selD.children.length ? flyT(selD, leafScale) : d3.zoomIdentity.translate(cx, height / 2);
-    svg.call(zoom.transform, start);
+    // Only the window changed size: keep a view the visitor moved, with the same spot of the tree in the middle.
+    const was = placed.current, now = d3.zoomTransform(svgRef.current);
+    const moved = was?.focus === focus && Math.abs(now.k - was.start.k) + Math.abs(now.x - was.start.x) + Math.abs(now.y - was.start.y) > 0.5;
+    const kept = was && moved ? d3.zoomIdentity.translate(cx, height / 2).scale(now.k)
+      .translate(((now.x - was.cx) / now.k) * (R / was.R), ((now.y - was.cy) / now.k) * (R / was.R)) : null;
+    placed.current = { focus, start, cx, cy: height / 2, R };
+    svg.call(zoom.transform, kept ?? start);
   }, [width, height, focus, cx]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const flyTo = (d: DNode, scale = 4) => {
@@ -164,7 +171,7 @@ export function Explore({ args, query }: { args: string[]; query: URLSearchParam
           ))}
         </nav>
         <div className="ex-search">
-          <SpeciesPicker compact placeholder="Find a species on the tree…" onPick={(s) => {
+          <SpeciesPicker compact placeholder="Find a species on the tree…" value={sel != null ? tree.byNode.get(sel) : null} onPick={(s) => {
             // focus must contain the species
             const inFocus = tree.ancestors(s.node).includes(focus);
             go('explore', [inFocus ? focus : 0], { sel: s.node }, !inFocus ? false : true);
@@ -246,11 +253,11 @@ export function Explore({ args, query }: { args: string[]; query: URLSearchParam
   );
 }
 
-function clampFocus(tree: Tree, f: number) {
-  if (!Number.isFinite(f) || f < 0 || f >= tree.nodes.length) return 0;
-  // a leaf can't be a focus — use its branching parent
-  if (!tree.children[f].length) return tree.branchingAncestor(f);
-  return f;
+/** The group to draw. One with a single species has no tree of its own: draw the nearest fork above it, with that species chosen. */
+function clampFocus(tree: Tree, f: number): { focus: number; only: number | null } {
+  if (!Number.isInteger(f) || f < 0 || f >= tree.nodes.length) return { focus: 0, only: null };
+  const under = tree.leavesUnder(f);
+  return under.length < 2 ? { focus: tree.branchingAncestor(f), only: under[0]?.node ?? null } : { focus: f, only: null };
 }
 
 function Branches({ root, k, highlight }: { root: DNode; k: number; highlight: Set<number> }) {
@@ -313,9 +320,11 @@ function SidePanel({ tree, d, focus, onClose, onFly }: { tree: Tree; d: DNode; f
   const named = n.n || tree.nodes[namedGroup(tree, d.i)].n;
   const [wiki, setWiki] = useState<WikiSummary | null>(null);
   useEffect(() => {
+    let live = true;
     setWiki(null);
     const title = sp ? (sp.wiki?.split('/wiki/')[1] ? decodeURIComponent(sp.wiki.split('/wiki/')[1]) : sp.sci) : n.n;
-    if (title) wikiSummary(title).then(setWiki);
+    if (title) wikiSummary(title).then((w) => { if (live) setWiki(w); });
+    return () => { live = false; };
   }, [d.i]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const members = useMemo(() => (sp ? [] : tree.leavesUnder(d.i)), [d.i]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -352,7 +361,7 @@ function SidePanel({ tree, d, focus, onClose, onFly }: { tree: Tree; d: DNode; f
           {n.n && friendly(n.n) && <div className="sci">{n.n}</div>}
           {!n.n && <p className="small muted">A branching point within <i>{friendly(named) || named}</i>. <Explain topic="unnamed">Why unnamed?</Explain></p>}
           <div className="big-mini"><span className="grad">{n.u ? '?' : fmtShort(n.a).replace(/ (Mya|Bya)/, '')}</span> <span className="muted small">{n.u ? 'no time estimate' : fmtAge(n.a).replace(/^[\d.,]+ /, '')}</span></div>
-          {n.hi > 0 && <p className="tiny muted">likely {fmtShort(n.lo)} – {fmtShort(n.hi)} · {n.k} studies</p>}
+          {n.hi > 0 && <p className="tiny muted">{movedOut(n) ? `its studies point to ${fmtShort(n.lo)} – ${fmtShort(n.hi)}, but the date was moved to fit the rest of the tree` : `likely ${fmtShort(n.lo)} – ${fmtShort(n.hi)}`}{n.k > 0 && ` · ${n.k} ${n.k === 1 ? 'study' : 'studies'}`}</p>}
           {wiki?.extract && n.n && <p className="small text2" style={{ marginTop: 10 }}>{wiki.extract.slice(0, 320)}{wiki.extract.length > 320 ? '…' : ''}</p>}
           <div className="row" style={{ marginTop: 12, gap: 6 }}>
             {groupsHere.map(([g, c]) => <span key={g} className="chip"><span className="dot" style={{ background: GROUP_COLORS[g] }} />{tree.meta.groups[g] || g} {c}</span>)}

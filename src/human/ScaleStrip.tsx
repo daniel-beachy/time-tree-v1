@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { href } from '../lib/router';
 import { NOW, START, fmtGenerations, scalePos } from './lib/time';
 import type { Chapter, HumanIndex, Year } from './lib/types';
@@ -13,10 +13,19 @@ const fmtShare = (v: number) => (v >= 10 ? `${Math.round(v)}%` : v >= 1 ? `${v.t
  */
 export function ScaleStrip({ index, year, active, big }: { index: HumanIndex; year?: Year; active?: string; big?: boolean }) {
   const [open, setOpen] = useState(false);
+  const box = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const key = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
+    const away = (e: PointerEvent) => { if (!box.current?.contains(e.target as Node)) setOpen(false); };
+    document.addEventListener('keydown', key);
+    document.addEventListener('pointerdown', away);
+    return () => { document.removeEventListener('keydown', key); document.removeEventListener('pointerdown', away); };
+  }, [open]);
   const recent = index.chapters.filter((c) => c.n >= 3);
   const recentShare = recent.reduce((t, c) => t + share(c), 0);
   return (
-    <div className={'hs-scale' + (big ? ' big' : '')}>
+    <div ref={box} className={'hs-scale' + (big ? ' big' : '')}>
       <button className="hs-scale-bar" onClick={() => setOpen(!open)} aria-expanded={open} aria-label="The whole story to scale. Show how much of it each chapter covers.">
         {index.chapters.map((c) => (
           <span key={c.id} className={'hs-band' + (c.id === active ? ' on' : '')} style={{ left: pct(scalePos(c.from)), width: pct(scalePos(c.to) - scalePos(c.from)), background: c.color }} />

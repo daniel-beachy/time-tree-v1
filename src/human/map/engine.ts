@@ -142,7 +142,7 @@ export class MapEngine {
     this.canvas.height = Math.round(h * this.dpr);
     this.zoom.translateExtent([[0, 0], [w, h]]).extent([[0, 0], [w, h]]);
     this.reproject();
-    if (this.state) { this.view = this.viewFor(this.state); this.anim = null; this.syncZoom(); }
+    if (this.state) { this.view = this.viewFor(this.state); this.userMoved = false; this.anim = null; this.syncZoom(); }
     if (first && this.state) this.setState(this.state, true);
     this.requestDraw();
   }

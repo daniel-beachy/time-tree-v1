@@ -6,6 +6,8 @@ import { displayTree, eachNode, ladderize, type DNode } from '../lib/layout';
 import { timeScale, type ScaleMode } from '../lib/timescale';
 import { EVENTS, EVENT_COLORS } from '../data/events';
 import { fmtAge, fmtShort, friendly } from '../lib/format';
+import { movedOut } from '../lib/insights';
+import { textWidth, useFonts, wrapText } from '../lib/measure';
 import { href } from '../lib/router';
 import { spArg } from '../views/Relate';
 import './DatedTree.css';
@@ -48,7 +50,7 @@ export const DatedTree = forwardRef<SVGSVGElement, Props>(function DatedTree({ s
   const W = Math.max(width, 320);
   const narrow = W < 560;
   const labelW = narrow ? 130 : 270;
-  const top = 34, padL = narrow ? 40 : 56;
+  const top = 34, padL = narrow ? 48 : 56; // room for the date of the oldest fork
   const H = layout ? top + layout.rows * rowH + 34 : 0;
   const rootAge = layout?.root.age ?? 1;
   // log offset = youngest fork, so the most recent splits get room whatever the tree's age
@@ -78,6 +80,36 @@ export const DatedTree = forwardRef<SVGSVGElement, Props>(function DatedTree({ s
       return true;
     });
   }, [x, oldest]);
+
+  // Labels are measured, so that none runs off the drawing or over another branch.
+  useFonts();
+  const branches = layout ? layout.nodes.filter((d) => d.parent).flatMap((d) => {
+    const px = x(d.parent!.age), py = yOf(d.parent!), y = yOf(d);
+    return [[px, Math.min(py, y), px, Math.max(py, y)], [px, y, x(d.age), y]];
+  }) : [];
+  /** A fork's label: left of the fork, else its name goes to the right where nothing is in the way, else only the date is shown. */
+  const forkLabel = (d: DNode, name: string) => {
+    const px = x(d.age), y = yOf(d), date = fmtShort(d.age), full = name ? `${date} · ${name}` : date;
+    const w = textWidth(full, 10, { mono: true });
+    const left = (text: string) => ({ text, x: px - 6, y: y - 7, anchor: 'end' as const });
+    if (px - 6 - w >= 2) return [left(full)];
+    const nw = textWidth(name, 10, { mono: true });
+    if (name && px + 13 + nw < x(0) - 6) {
+      for (const by of [y + 4, y - 7, y + 14]) {
+        if (!branches.some(([x0, y0, x1, y1]) => x1 > px + 6 && x0 < px + 15 + nw && y1 > by - 10 && y0 < by + 3)) return [left(date), { text: name, x: px + 13, y: by, anchor: 'start' as const }];
+      }
+    }
+    return [left(date)];
+  };
+  /** A leaf's name with the scientific one beside it, or under it, or a long name on two lines. */
+  const leafLines = (sp: Species, bold: boolean): { text: string; sci?: boolean; beside?: boolean }[] => {
+    const room = labelW - 14 - (onRemove ? 18 : 0), size = narrow ? 12 : 14;
+    const wide = (s: string) => textWidth(s, size, { weight: bold ? 600 : 400 });
+    if (wide(sp.name) > room) return wrapText(sp.name, room, wide).map((text) => ({ text }));
+    const sci = textWidth(sp.sci, 11, { italic: true });
+    if (narrow || sci > room) return [{ text: sp.name }];
+    return [{ text: sp.name }, { text: sp.sci, sci: true, beside: wide(sp.name) + 6 + sci <= room }];
+  };
 
   return (
     <div ref={ref} className="dated-tree">
@@ -113,16 +145,17 @@ export const DatedTree = forwardRef<SVGSVGElement, Props>(function DatedTree({ s
           {layout.nodes.filter((d) => d.children.length).map((d) => {
             const isFocus = d.i === focusNode;
             const name = tree.nodes[d.i].n;
+            const labels = isFocus || layout.rows <= 8 ? forkLabel(d, isFocus && name && !narrow ? friendly(name) ?? name : '') : [];
             return (
               <g key={'n' + d.i} className="dtr-node" onMouseEnter={() => setHover(d)} onMouseLeave={() => setHover(null)}>
                 {isFocus && <circle cx={x(d.age)} cy={yOf(d)} r={11} fill="#5ef0c822" stroke="#5ef0c8" />}
                 <circle cx={x(d.age)} cy={yOf(d)} r={isFocus ? 5 : 3.5} fill={isFocus ? '#5ef0c8' : '#0c1224'} stroke={isFocus ? '#5ef0c8' : '#c7cde6'} strokeWidth={1.2} />
                 <rect x={x(d.age) - 10} y={yOf(d) - 10} width={20} height={20} fill="transparent" />
-                {(isFocus || layout.rows <= 8) && (
-                  <text x={x(d.age) - 6} y={yOf(d) - 7} fontSize={10} textAnchor="end" fill={isFocus ? '#5ef0c8' : '#8a93b8'} fontFamily="JetBrains Mono, monospace" className="halo">
-                    {fmtShort(d.age)}{isFocus && name && !narrow ? ` · ${friendly(name) ?? name}` : ''}
+                {labels.map((label) => (
+                  <text key={label.anchor} x={label.x} y={label.y} fontSize={10} textAnchor={label.anchor} fill={isFocus ? '#5ef0c8' : '#8a93b8'} fontFamily="JetBrains Mono, monospace" className="halo">
+                    {label.text}
                   </text>
-                )}
+                ))}
               </g>
             );
           })}
@@ -130,14 +163,19 @@ export const DatedTree = forwardRef<SVGSVGElement, Props>(function DatedTree({ s
           {layout.nodes.filter((d) => !d.children.length).map((d) => {
             const sp = tree.byNode.get(d.i);
             if (!sp) return null;
-            const inFocus = focus?.some((f) => f.id === sp.id);
+            const inFocus = !!focus?.some((f) => f.id === sp.id);
+            const lines = leafLines(sp, inFocus), two = lines.length > 1 && !lines[1].beside;
+            // Each name leads to a comparison: with the other one of the pair, or with the human; the human's own with another species here.
+            const other = focus ? (focus[0].id === sp.id ? focus[1] : focus[0]) : sp.id === 9606 ? species.find((s) => s.id !== 9606) : null;
             return (
               <g key={'l' + d.i} className="dtr-leaf">
                 <circle cx={x(0)} cy={yOf(d)} r={4} fill={GROUP_COLORS[sp.group]} />
-                <a href={href('relate', [spArg(sp), focus ? spArg(focus[0].id === sp.id ? focus[1] : focus[0]) : '9606'])}>
-                  <text x={x(0) + 10} y={yOf(d) + 4} fontSize={narrow ? 12 : 14} fill={inFocus ? '#5ef0c8' : '#e8ecff'} fontWeight={inFocus ? 600 : 400}>
-                    {sp.name}
-                    {!narrow && <tspan fill="#8a93b8" fontSize={11} fontStyle="italic" dx={6}>{sp.sci}</tspan>}
+                <a href={href('relate', [spArg(sp), other ? spArg(other) : '9606'])}>
+                  <text x={x(0) + 10} y={yOf(d) + (two ? -2 : 4)} fontSize={narrow ? 12 : 14} fill={inFocus ? '#5ef0c8' : '#e8ecff'} fontWeight={inFocus ? 600 : 400}>
+                    <title>{`${sp.name} · ${sp.sci}`}</title>
+                    {lines.map((l, i) => (
+                      <tspan key={i} {...(i && two ? { x: x(0) + 10, dy: 13 } : i ? { dx: 6 } : {})} {...(l.sci ? { fill: '#8a93b8', fontSize: 11, fontStyle: 'italic', fontWeight: 400 } : {})}>{l.text}</tspan>
+                    ))}
                   </text>
                 </a>
                 {onRemove && (
@@ -152,7 +190,7 @@ export const DatedTree = forwardRef<SVGSVGElement, Props>(function DatedTree({ s
         <div className="dtr-tip" style={{ left: Math.min(x(hover.age) + 14, W - 250), top: yOf(hover) + 12 }}>
           <b>{tree.nodes[hover.i].n ? friendly(tree.nodes[hover.i].n) ?? tree.nodes[hover.i].n : 'Common ancestor'}</b>
           <div className="mono small" style={{ color: 'var(--glow)' }}>{fmtAge(hover.age)}</div>
-          {!tree.nodes[hover.i].u && tree.nodes[hover.i].hi > 0 && <div className="tiny muted">95% CI {fmtShort(tree.nodes[hover.i].lo)}–{fmtShort(tree.nodes[hover.i].hi)}</div>}
+          {!tree.nodes[hover.i].u && tree.nodes[hover.i].hi > 0 && <div className="tiny muted">95% CI {fmtShort(tree.nodes[hover.i].lo)}–{fmtShort(tree.nodes[hover.i].hi)}{movedOut(tree.nodes[hover.i]) && ', but the date was moved to fit the rest of the tree'}</div>}
           <div className="tiny muted">{hover.leaves} species below</div>
         </div>
       )}

@@ -5,10 +5,13 @@ import { useSyncExternalStore } from 'react';
 
 export interface Route { view: string; args: string[]; query: URLSearchParams }
 
+/** A stray % is not an encoding: keep such a part as it was typed. */
+function decode(s: string) { try { return decodeURIComponent(s); } catch { return s; } }
+
 function parse(): Route {
   const raw = window.location.hash.replace(/^#\/?/, '');
   const [path, qs = ''] = raw.split('?');
-  const [view = '', ...args] = path.split('/').filter(Boolean).map(decodeURIComponent);
+  const [view = '', ...args] = path.split('/').filter(Boolean).map(decode);
   return { view: view || 'home', args, query: new URLSearchParams(qs) };
 }
 

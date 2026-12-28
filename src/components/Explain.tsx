@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react';
+import { useRef, useState } from 'react';
+import { useDialog } from '../lib/dialog';
 import './Explain.css';
 
 export interface Topic { title: string; body: React.ReactNode }
@@ -96,15 +97,12 @@ export function Explain({ topic, children }: { topic: keyof typeof TOPICS; child
 }
 
 export function ExplainModal({ topic, onClose }: { topic: keyof typeof TOPICS; onClose: () => void }) {
-  useEffect(() => {
-    const k = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
-    window.addEventListener('keydown', k);
-    return () => window.removeEventListener('keydown', k);
-  }, [onClose]);
+  const ref = useRef<HTMLDivElement>(null);
+  useDialog(ref, onClose);
   const t = TOPICS[topic];
   return (
     <div className="modal-back" onClick={onClose}>
-      <div className="modal fadein" role="dialog" aria-modal="true" aria-label={t.title} onClick={(e) => e.stopPropagation()}>
+      <div ref={ref} className="modal fadein" role="dialog" aria-modal="true" aria-label={t.title} tabIndex={-1} onClick={(e) => e.stopPropagation()}>
         <button className="modal-x" onClick={onClose} aria-label="Close">×</button>
         <div className="eyebrow">Explainer</div>
         <h2>{t.title}</h2>
