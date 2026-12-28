@@ -10,6 +10,7 @@ import { displayTree, eachNode, ladderize, leavesOf, type DNode } from '../lib/l
 import { timeScale } from '../lib/timescale';
 import { EVENTS, EVENT_COLORS } from '../data/events';
 import { fmtAge, fmtShort, friendly } from '../lib/format';
+import { textWidth, useFonts } from '../lib/measure';
 import { go, href } from '../lib/router';
 import { wikiSummary, type WikiSummary } from '../lib/live';
 import { movedOut, namedGroup, pick } from '../lib/insights';
@@ -51,7 +52,9 @@ export function Explore({ args, query }: { args: string[]; query: URLSearchParam
   const cx = (width - panelW) / 2;
   const size = Math.min(width - panelW, height);
   // A small tree shows its names at once, so on a phone it shrinks to leave them room.
-  const R = Math.max(nLeaves > 12 ? 160 : 76, size / 2 - (nLeaves > 140 ? 40 : 110));
+  useFonts();
+  const longest = nLeaves > 12 ? 0 : Math.max(...leavesOf(root).map((d) => textWidth(tree.byNode.get(d.i)?.name ?? '', 13, { weight: 600 })));
+  const R = longest ? Math.max(48, size / 2 - Math.max(110, longest + 14)) : Math.max(160, size / 2 - (nLeaves > 140 ? 40 : 110));
   const rootAge = root.age || 1;
 
   // Radial layout: angle from leaf order, radius from age (stretched/log scale)

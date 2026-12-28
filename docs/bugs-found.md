@@ -40,7 +40,7 @@ Same cause, smaller effect:
 
 Where: the effects in `views/Build.tsx`, `views/DeepTime.tsx`, `views/Quiz.tsx`, `components/SpeciesPicker.tsx` (`searchInat` and `choose`) and `SidePanel` in `views/Explore.tsx`. None ignores an answer that is out of date; the address effect in `views/Relate.tsx` does it right.
 
-Status: fixed, on all the pages listed. A late answer is ignored if something else was chosen. On Build a Tree a species picked before a preset is added to it, not put in its place. A pick also no longer pulls the visitor back to a page they left.
+Status: fixed, on all the pages listed. A late answer is ignored if something else was chosen. On Build a Tree quick edits no longer undo each other either. A pick also no longer pulls the visitor back to a page they left.
 
 ### 5. Groups with one species open an empty tree with a wrong date
 On Relate, the groups along the two family lines link to the tree of life. For a group with a single species in the collection (1,012 of the named ones, though not every one is linked) the page is empty but for one dot with its name running off the bottom, and says "Center = 1 million years ago", which is made up. The panel beside it says "1 species in our collection, all descended from one ancestor that lived 34.3 million years ago". See `#/relate/9606/5341` and press "Agaricus": `#/explore/5485`.
@@ -79,7 +79,7 @@ In any species box, type something that matches nothing ("qwertyzz"), or search 
 
 Where: the empty state in `components/SpeciesPicker.tsx` doesn't know whether a search is running, finished or failed.
 
-Status: fixed. It says when nothing was found, and when the search can't be reached.
+Status: fixed. It says when nothing was found, when the search can't be reached or refuses, and when the species is in the tree already.
 
 ### 10. Splits of 233 to 252 million years are said to be "in the age of dinosaurs"
 `#/relate/9031/8496`, chicken and American alligator, is one of the suggested pairs: 243 million years. One line says that both lineages have since lived through "First dinosaurs" (233 million in the site's own list), the next that "their common ancestor lived in the age of dinosaurs". 204 of the 95,266 pairs.
@@ -201,6 +201,14 @@ Deep Time says that 300,000 years take up "less than half a pixel". On the linea
 Where: the Human Story box in `views/DeepTime.tsx`.
 
 Status: fixed. It says "about a pixel at most": measured 0.34 px at 1440, 0.77 at 375 and 1.01 at 320.
+
+## Found while fixing (Z2)
+
+A second reader went over the fixes and found two new faults and some gaps in them, all fixed before release. These older ones were not on the list, and are fixed too:
+
+- The dates of two forks could be printed on top of each other in a tree (`#/tours/fish-to-you/6`). The older fork keeps its date; the other shows it on hover.
+- The last step of a tour scrolled sideways on a phone (`#/tours/dinosaurs/3`).
+- On a phone, the names in a small tree of life ran off both sides (`#/explore/5485`).
 
 ## Looked at, and no bug found
 

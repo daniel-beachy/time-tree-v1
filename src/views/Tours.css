@@ -20,7 +20,8 @@
 .seg.sm button { padding: 4px 10px; font-size: 12px; }
 
 @media (max-width: 900px) {
-  .tour-grid2 { grid-template-columns: 1fr; }
+  .tour-grid2 { grid-template-columns: minmax(0, 1fr); }
+  .tour-nav .btn { white-space: normal; }
   .tour-text h1 { font-size: 24px; }
   .tour-body { font-size: 16px; }
 }
